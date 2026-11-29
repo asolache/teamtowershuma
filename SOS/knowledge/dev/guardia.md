@@ -170,8 +170,10 @@ per setmana, la volta sencera en sis setmanes)
     portades, embut, disseny web, frontera Molekulon, els dos de Molekulon i
     nou sectors i models del VNA). Hi faltava `negoci/trajectoria.md`, la
     biografia d'on surten la portada, les propostes i la premsa, sense
-    capçalera: ara entra amb màrqueting i comunicació, pública i vigent (diu
-    «el que es pot dir», sense xifres). El seu enllaç a `mapa-web.md` era mort
+    capçalera: ara entra amb màrqueting i comunicació, vigent i **privada**:
+    no porta xifres, però anomena clients que el sedàs atura i no deixa que
+    sigui pública. Si la vols pública, cal treure'n els noms (vegeu «Esperen
+    l'Álvaro»). El seu enllaç a `mapa-web.md` era mort
     (el fitxer va passar a privat amb els quatre de xifres): ara cita
     `Teamtowers-estrategia/negocio-huma/mapa-web.md` (privat), com fa
     `vision/embut-comu.md`. `cervell.js --check` en verd, 55 documents.
@@ -190,5 +192,6 @@ per setmana, la volta sencera en sis setmanes)
 ## Esperen l'Álvaro (el guardià no les toca)
 
 - `mapa-web/`: és de venda; ¿fa de «landing» amb scroll o va en pantalles?
+- `negoci/trajectoria.md`: ¿pública sense els noms de clients que atura el sedàs, o es queda privada? (#439)
 - `SOS/formacio.html`: la porta el fil del catàleg formatiu.
 - `knowledge-base/stakeholders.html` («Stakeholders Dashboard», en anglès, de la generació anterior): publicada, sense cap enllaç que hi porti i sense estils (`styles.css` no existeix). ¿Es retira amb un 301 com les catorze de l'01/10? Fins llavors, `test-enllacos.mjs` la té apartada.
