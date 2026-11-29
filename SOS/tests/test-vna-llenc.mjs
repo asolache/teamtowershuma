@@ -33,7 +33,8 @@ import { pathToFileURL } from 'node:url';
 import { join } from 'node:path';
 
 const ARREL = join(import.meta.dirname, '..', '..');
-const VNA = pathToFileURL(join(ARREL, 'SOS', 'vna.html')).href;
+/* El dibuix viu a la pantalla «El cas» des del 29/11/2026: «Inici» és la promesa. */
+const VNA = pathToFileURL(join(ARREL, 'SOS', 'vna.html')).href + '#el-cas';
 
 let fail = 0;
 const ok = (c, m) => { if (c) console.log('  ✓ ' + m); else { fail++; console.log('  ✗ ' + m); } };
@@ -246,7 +247,7 @@ console.log('\n/vna · el llenç i les vuit lectures');
     tornar: !!document.querySelector('[data-tornar]')
   }));
   ok(es.lang === 'es', 'el commutador posa `lang="es"` a la pàgina');
-  ok(/Quién/.test(es.h1), 'el títol es tradueix: «' + es.h1.slice(0, 34) + '»');
+  ok(/Mira dónde/.test(es.h1), 'el títol es tradueix: «' + es.h1.slice(0, 34) + '»');
   ok(/Quién/.test(es.node || ''), 'i les etiquetes de dins del dibuix també');
   ok(/Quién|vino/.test(es.rol), 'i les fitxes dels rols');
   ok(/Dónde/.test(es.molla || ''), 'i les etiquetes d\'accessibilitat');
