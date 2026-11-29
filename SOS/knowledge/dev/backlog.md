@@ -5764,3 +5764,27 @@ el PR és mergeat.
   (l'altre portal), que conserva la seva adreça directa.
 - **Pendent · El correu comprovat:** un enllaç d'un sol ús enviat al correu
   (cal un enviador) deixaria tornar a entrar des de qualsevol aparell.
+
+## La pàgina de la consultoria de mapes de valor (/vna)
+
+L'Àlvaro, 29/11/2026 (fil «Mejorar la página de consultoría de mapas de
+valor»): que es percebi la proposta de valor, amb les vistes més avançades que
+ja tenim i el castell; i «es tu organización, no la casa». Va donar el «sí» a la
+proposta de set pantalles. Es tanca quan ho ha mirat a la preview i el PR és
+mergeat.
+
+- **Fet · La promesa primer:** «Inici» diu què s'emporta qui contracta (què
+  cobrar, què repartir, quina relació cuidar) i porta a /cliente/.
+- **Fet · El diagnòstic del cas:** `build-mapavalor.js` passa el celler pel
+  motor comú (`mapa-valor.js`: salut, deu regles, dotze àrees, qui decideix) i
+  per les cinc capes (`base-vna.js`). Es calcula en generar.
+- **Fet · Les tres vistes:** xarxa, castell (`castell-colla.js`, ara amb els
+  fluxos del cas per `data-fluxos-ca/-es`), cinc capes i el cervell.
+- **Fet · Com es fa i les tres portes:** quatre passes amb els deu plegats, què
+  t'emportes i «Comença».
+- **Fet · «Organització» i no «casa»** als textos del mètode; «el celler» al cas.
+- **Pendent · El vocabulari del castell a part:** «Els rols», «Les
+  construccions», «La nostra xarxa» i «La colla» encara són a `/vna`, al
+  darrere. Moure'ls a una pàgina pròpia vol canviar `build-castells.js`,
+  `check-vna.js` i qui llegeix la colla de `vna.html` (molekulandia, perfil).
+  Quan surtin, el sostre de `check-kiss.js` (ara 101 KB) torna a baixar.
