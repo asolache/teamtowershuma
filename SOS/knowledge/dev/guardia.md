@@ -126,7 +126,7 @@ per setmana, la volta sencera en sis setmanes)
   els que hi falten, els enllaços morts i el que el VNA hi diu (els rols i
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
-- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [ ] màrqueting · [ ] vendes ·
+- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#PRNUM) · [ ] vendes ·
   [ ] finances · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
@@ -164,6 +164,28 @@ per setmana, la volta sencera en sis setmanes)
     intercanvi que ho digui. Per a la cua D: a cada ofici, qui explica el
     negoci fora (xarxes, ressenyes, premsa local) amb el que dona i rep, o
     `arees.communication: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **màrqueting** (29/11/2026, #PRNUM):
+  - Documents: 17 del tronc comú porten el rol (els dos de `marketing/`,
+    portades, embut, disseny web, frontera Molekulon, els dos de Molekulon i
+    nou sectors i models del VNA). Hi faltava `negoci/trajectoria.md`, la
+    biografia d'on surten la portada, les propostes i la premsa, sense
+    capçalera: ara entra amb màrqueting i comunicació, pública i vigent (diu
+    «el que es pot dir», sense xifres). El seu enllaç a `mapa-web.md` era mort
+    (el fitxer va passar a privat amb els quatre de xifres): ara cita
+    `Teamtowers-estrategia/negocio-huma/mapa-web.md` (privat), com fa
+    `vision/embut-comu.md`. `cervell.js --check` en verd, 55 documents.
+  - VNA (`MapaValor.arees` sobre les 35 peces de `base.json` amb intercanvis):
+    17 cobreixen l'àrea (sobretot per «visibilidad», «reseña», «promoción»),
+    18 no. Hi falten 3 dels 7 models (`negoci`, `cura_social`, `formacio`),
+    11 de 14 sectors i 4 de 14 oficis (escola d'idiomes, formació de
+    professionals, restaurant, salut autònoma). `negoci`, `formacio` i
+    `cultura` diuen màrqueting a la capçalera i el seu mapa no ho diu.
+    `negoci` té el rol «Quien te recomienda», però «recomana/recomienda» no és
+    cap paraula de l'àrea: es podria afegir a `taxonomia-universal.json`
+    (canvi del motor, peça a part). Per a la cua D: a cada ofici, qui el fa
+    conèixer (web, ressenyes, prescriptors, campanyes) amb el que dona i rep,
+    o `arees.marketing: "no-aplica"` si de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 
