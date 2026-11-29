@@ -126,7 +126,7 @@ per setmana, la volta sencera en sis setmanes)
   els que hi falten, els enllaços morts i el que el VNA hi diu (els rols i
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
-- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#PRNUM) · [ ] vendes ·
+- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [ ] vendes ·
   [ ] finances · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
@@ -165,7 +165,7 @@ per setmana, la volta sencera en sis setmanes)
     negoci fora (xarxes, ressenyes, premsa local) amb el que dona i rep, o
     `arees.communication: "no-aplica"` si de debò no n'hi ha.
 
-- Torn de **màrqueting** (29/11/2026, #PRNUM):
+- Torn de **màrqueting** (29/11/2026, #439):
   - Documents: 17 del tronc comú porten el rol (els dos de `marketing/`,
     portades, embut, disseny web, frontera Molekulon, els dos de Molekulon i
     nou sectors i models del VNA). Hi faltava `negoci/trajectoria.md`, la
