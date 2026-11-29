@@ -131,20 +131,22 @@ const L = {
     T('El sistema que manté viu el mapa, sense compte', 'El sistema que mantiene vivo el mapa, sin cuenta')]
 };
 const LLOC = [
+  /* 29/11/2026 · Álvaro: els titulars dels desplegables diuen el servei:
+     Consultoria, Desenvolupament web i Formació. Els enllaços no canvien. */
   /* ══ 1 · DIAGNÒSTIC, MAPA I MILLORA ══════════════════════════════════
      El producte. L'ordre és el camí de client: saber on ets, entendre el
      mètode, fer-ne un, i després què es compra i a quin preu. */
-  { id: 'valor', lbl: T('Mapa de valor', 'Mapa de valor'), ic: '🗺',
+  { id: 'valor', lbl: T('Consultoria', 'Consultoría'), ic: '🗺',
     links: [L.vna, L.editor, L.cataleg, L.preus] },
   /* ══ 2 · LA WEB ═══════════════════════════════════════════════════════
      El servei de desenvolupament web: la web surt del mapa. Les dues pàgines
      són esborranys `noindex`, però des del menú s'hi ha de poder arribar. */
-  { id: 'web', lbl: T('La teva web', 'Tu web'), ic: '🌐',
+  { id: 'web', lbl: T('Desenvolupament web', 'Desarrollo web'), ic: '🌐',
     links: [L.mapaWeb, L.conecta] },
   /* ══ 3 · EL SOS COM A FORMACIÓ ACCIÓ ══════════════════════════════════
      No les eines una per una: la porta del SOS, la formació i els fluxos. Qui
      hi entra troba a dins la barra del SOS amb la resta. */
-  { id: 'formacio', lbl: T('SOS i formació', 'SOS y formación'), ic: '🎓',
+  { id: 'formacio', lbl: T('Formació', 'Formación'), ic: '🎓',
     links: [L.app, L.formacio, L.ia] },
   /* ══ 4 · QUI HO SIGNA ═════════════════════════════════════════════════ */
   { id: 'casa', lbl: T('Qui som', 'Quiénes somos'), ic: '🏛', links: [
