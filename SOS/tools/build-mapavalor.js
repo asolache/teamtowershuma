@@ -99,8 +99,8 @@ const FASES = [
     d: 'De quina activitat parlem i on s\'acaba. És el que decideix si surt un mapa que es llegeix o un de quaranta nodes que no es llegeix a cap sala.',
     dEs: 'De qué actividad hablamos y dónde se acaba. Es lo que decide si sale un mapa que se lee o uno de cuarenta nodos que no se lee en ninguna sala.' },
   { id: 'qui', n: 2, t: 'Decidir qui convidem', tEs: 'Decidir a quién invitamos',
-    d: 'Un grup divers de la casa i del seu entorn, o com a mínim gent que conegui qui hi ha a fora. Amb trenta persones es fa en dos o tres grups en paral·lel.',
-    dEs: 'Un grupo diverso de la casa y de su entorno, o como mínimo gente que conozca quién hay fuera. Con treinta personas se hace en dos o tres grupos en paralelo.' },
+    d: 'Un grup divers de l\'organització i del seu entorn, o com a mínim gent que conegui qui hi ha a fora. Amb trenta persones es fa en dos o tres grups en paral·lel.',
+    dEs: 'Un grupo diverso de la organización y de su entorno, o como mínimo gente que conozca quién hay fuera. Con treinta personas se hace en dos o tres grupos en paralelo.' },
   { id: 'mapa', n: 3, t: 'Identificar els rols i les seves transaccions', tEs: 'Identificar los roles y sus transacciones',
     d: 'Els noms primer, els rols després, i llavors què s\'intercanvien. Entre 8 i 10 rols, i els que tenen més intercanvis van més al centre.',
     dEs: 'Los nombres primero, los roles después, y entonces qué se intercambian. Entre 8 y 10 roles, y los que tienen más intercambios van más al centro.' },
@@ -126,8 +126,8 @@ const PROCES = [
      que es descobreix a mitja feina; és el que decideix la mida de l'encàrrec,
      i per això va al pas 0 i a `perque` del paquet. */
   { n: 0, fase: 'abast', t: 'L\'abast: a quina escala es mapa', tEs: 'El alcance: a qué escala se mapea', tip: 'preparació',
-    d: 'Si la casa és gran, no es fa un sol mapa: es fa **amb zoom**. Un nivell primer —la direcció, el comitè, el consell— i el que hi ha dins de cada node es mapa a part si la decisió ho demana. Un mapa de quaranta nodes no es llegeix a una sala, i a la sala és on s\'ha de llegir. **Segons la criticitat de l\'anàlisi, això vol més d\'una sessió**, i es diu abans i no a mitges.',
-    dEs: 'Si la casa es grande, no se hace un solo mapa: se hace **con zoom**. Un nivel primero —la dirección, el comité, el consejo— y lo que hay dentro de cada nodo se mapea aparte si la decisión lo pide. Un mapa de cuarenta nodos no se lee en una sala, y en la sala es donde hay que leerlo. **Según la criticidad del análisis, esto pide más de una sesión**, y se dice antes y no a medias.' },
+    d: 'Si l\'organització és gran, no es fa un sol mapa: es fa **amb zoom**. Un nivell primer —la direcció, el comitè, el consell— i el que hi ha dins de cada node es mapa a part si la decisió ho demana. Un mapa de quaranta nodes no es llegeix a una sala, i a la sala és on s\'ha de llegir. **Segons la criticitat de l\'anàlisi, això vol més d\'una sessió**, i es diu abans i no a mitges.',
+    dEs: 'Si la organización es grande, no se hace un solo mapa: se hace **con zoom**. Un nivel primero —la dirección, el comité, el consejo— y lo que hay dentro de cada nodo se mapea aparte si la decisión lo pide. Un mapa de cuarenta nodos no se lee en una sala, y en la sala es donde hay que leerlo. **Según la criticidad del análisis, esto pide más de una sesión**, y se dice antes y no a medias.' },
   { n: 1, fase: 'qui', t: 'Qui hi ha a la sala', tEs: 'Quién hay en la sala', tip: 'preparació',
     d: 'El mapa el dibuixa qui hi és, no el consultor. Si falta un rol a la sala, el seu tros de mapa serà el que algú altre creu que fa — i aquest és el tros que sempre surt malament.',
     dEs: 'El mapa lo dibuja quien está, no el consultor. Si falta un rol en la sala, su trozo de mapa será lo que otra persona cree que hace — y ese es el trozo que siempre sale mal.' },
@@ -135,8 +135,8 @@ const PROCES = [
     d: 'Es llisten les funcions que algú fa de debò. Surten sempre rols que no consten a cap lloc: qui desencalla, qui recorda com es feia, qui truca quan ningú vol trucar.',
     dEs: 'Se listan las funciones que alguien hace de verdad. Salen siempre roles que no constan en ningún sitio: quien desatasca, quien recuerda cómo se hacía, quien llama cuando nadie quiere llamar.' },
   { n: 3, fase: 'mapa', t: 'Les transaccions tangibles · els «must»', tEs: 'Las transacciones tangibles · los «must»', tip: 'dibuix',
-    d: 'Qui lliura què a qui, del que es podria facturar. És la part fàcil i la que tothom ja sap, i encara no explica per què la casa funciona.',
-    dEs: 'Quién entrega qué a quién, de lo que se podría facturar. Es la parte fácil y la que todo el mundo ya sabe, y todavía no explica por qué la casa funciona.' },
+    d: 'Qui lliura què a qui, del que es podria facturar. És la part fàcil i la que tothom ja sap, i encara no explica per què l\'organització funciona.',
+    dEs: 'Quién entrega qué a quién, de lo que se podría facturar. Es la parte fácil y la que todo el mundo ya sabe, y todavía no explica por qué la organización funciona.' },
   { n: 4, fase: 'mapa', t: 'Les transaccions intangibles · els «extra»', tEs: 'Las transacciones intangibles · los «extra»', tip: 'dibuix',
     d: 'La mateixa pregunta per al que no consta. Aquí és on apareix la meitat del mapa que no havia vist mai ningú junta.',
     dEs: 'La misma pregunta para lo que no consta. Aquí es donde aparece la mitad del mapa que nadie había visto nunca junta.' },
@@ -153,8 +153,8 @@ const PROCES = [
     d: 'Tres llistes curtes: què es pot començar a cobrar, què s\'ha de repartir perquè no depengui d\'una persona, i quin vincle s\'ha de reparar abans que caigui. Amb nom i data, o no és una decisió.',
     dEs: 'Tres listas cortas: qué se puede empezar a cobrar, qué hay que repartir para que no dependa de una persona, y qué vínculo hay que reparar antes de que caiga. Con nombre y fecha, o no es una decisión.' },
   { n: 9, fase: 'valida', t: 'El mapa queda viu', tEs: 'El mapa queda vivo', tip: 'decisió',
-    d: 'Es carrega al SOS i és de la casa. Un mapa en un PDF caduca el primer dia que algú canvia de rol; un mapa que es pot editar es torna a mirar d\'aquí a sis mesos.',
-    dEs: 'Se carga en el SOS y es de la casa. Un mapa en un PDF caduca el primer día que alguien cambia de rol; un mapa que se puede editar se vuelve a mirar dentro de seis meses.' }
+    d: 'Es carrega al SOS i és de l\'organització. Un mapa en un PDF caduca el primer dia que algú canvia de rol; un mapa que es pot editar es torna a mirar d\'aquí a sis mesos.',
+    dEs: 'Se carga en el SOS y es de la organización. Un mapa en un PDF caduca el primer día que alguien cambia de rol; un mapa que se puede editar se vuelve a mirar dentro de seis meses.' }
 ];
 /* El tipus de pas, en castellà. És una etiqueta curta i repetida, i per això va
    a part i no com a `tipEs` quatre vegades repetit a cada entrada. */
@@ -199,11 +199,11 @@ const CELLER = {
      Allee. Un sol procés seria exactament el que això no és. */
   processos: [
     { id: 'visita', nom: 'La visita reservada', nomEs: 'La visita reservada',
-      d: 'Des que algú reserva el viatge fins que la casa sap què ha preguntat. Vuit passos, i tres no es poden facturar.',
-      dEs: 'Desde que alguien reserva el viaje hasta que la casa sabe qué ha preguntado. Ocho pasos, y tres no se pueden facturar.' },
+      d: 'Des que algú reserva el viatge fins que el celler sap què ha preguntat. Vuit passos, i tres no es poden facturar.',
+      dEs: 'Desde que alguien reserva el viaje hasta que la bodega sabe qué ha preguntado. Ocho pasos, y tres no se pueden facturar.' },
     { id: 'poble', nom: 'El dia al poble', nomEs: 'El día en el pueblo',
-      d: 'El que fa que la visita duri dos dies i no una hora. Comença i acaba a la casa, i pel mig no hi passa.',
-      dEs: 'Lo que hace que la visita dure dos días y no una hora. Empieza y acaba en la casa, y por el medio no pasa.' },
+      d: 'El que fa que la visita duri dos dies i no una hora. Comença i acaba al celler, i pel mig no hi passa.',
+      dEs: 'Lo que hace que la visita dure dos días y no una hora. Empieza y acaba en la bodega, y por el medio no pasa.' },
     { id: 'canal', nom: 'La venda pel canal', nomEs: 'La venta por el canal',
       d: 'De la vinya al camió. Tres passos, tots tangibles — i aquí hi ha la troballa del cas.',
       dEs: 'De la viña al camión. Tres pasos, todos tangibles — y aquí está el hallazgo del caso.' }
@@ -228,8 +228,8 @@ const CELLER = {
       d: 'Vinya, verema i celler. Produeix el tangible que tothom veu i, de passada, tot el que després es podrà explicar.',
       dEs: 'Viña, vendimia y bodega. Produce el tangible que todo el mundo ve y, de paso, todo lo que después se podrá contar.' },
     { id: 'acollida', nom: 'Qui rep i explica', nomEs: 'Quién recibe y explica', x: 320, y: 200, cami: 'visitant',
-      d: 'Obre la porta, ensenya la casa i posa nom a les coses. És el node que avui sovint no existeix com a rol, i el fa qui pot quan truquen.',
-      dEs: 'Abre la puerta, enseña la casa y pone nombre a las cosas. Es el nodo que hoy a menudo no existe como rol, y lo hace quien puede cuando llaman.' },
+      d: 'Obre la porta, ensenya el celler i posa nom a les coses. És el node que avui sovint no existeix com a rol, i el fa qui pot quan truquen.',
+      dEs: 'Abre la puerta, enseña la bodega y pone nombre a las cosas. Es el nodo que hoy a menudo no existe como rol, y lo hace quien puede cuando llaman.' },
     { id: 'operador', nom: 'L\'operador de luxe', nomEs: 'El operador de lujo', x: 540, y: 128, cami: 'visitant',
       d: 'Conserge d\'hotel, agència especialitzada o qui tria el viatge d\'algú altre. No compra vi: compra no equivocar-se.',
       dEs: 'Conserje de hotel, agencia especializada o quien elige el viaje de otra persona. No compra vino: compra no equivocarse.' },
@@ -258,8 +258,8 @@ const CELLER = {
     ['vi', 'acollida', 'tangible', 'el vi, la verema i el celler obert', 'intangible', 'saber què pregunta i què paga qui ve',
       'el vino, la vendimia y la bodega abierta', 'saber qué pregunta y qué paga quien viene',
       ['visita', 5], ['visita', 8]],
-    ['acollida', 'visitant', 'intangible', 'el relat de la casa: qui poda, per què aquell vessant', 'tangible', 'el que paga per l\'experiència, no per l\'ampolla',
-      'el relato de la casa: quién poda, por qué esa ladera', 'lo que paga por la experiencia, no por la botella',
+    ['acollida', 'visitant', 'intangible', 'el relat del celler: qui poda, per què aquell vessant', 'tangible', 'el que paga per l\'experiència, no per l\'ampolla',
+      'el relato de la bodega: quién poda, por qué esa ladera', 'lo que paga por la experiencia, no por la botella',
       ['visita', 6], ['visita', 7]],
     ['operador', 'acollida', 'intangible', 'la confiança del seu client, que és el que de debò ven', 'tangible', 'una experiència exclusiva i hores reservades',
       'la confianza de su cliente, que es lo que de verdad vende', 'una experiencia exclusiva y horas reservadas',
@@ -278,8 +278,8 @@ const CELLER = {
     ['terra', 'vi', 'intangible', 'el lloc que fa que aquell vi sigui d\'allà', 'tangible', 'vinya treballada i camins oberts',
       'el lugar que hace que ese vino sea de allí', 'viña trabajada y caminos abiertos',
       'sempre', ['canal', 1]],
-    ['acollida', 'poble', 'intangible', 'visitants amb temps i ganes de quedar-se', 'intangible', 'que el poble els tracti com la casa ha promès',
-      'visitantes con tiempo y ganas de quedarse', 'que el pueblo los trate como la casa ha prometido',
+    ['acollida', 'poble', 'intangible', 'visitants amb temps i ganes de quedar-se', 'intangible', 'que el poble els tracti com el celler ha promès',
+      'visitantes con tiempo y ganas de quedarse', 'que el pueblo los trate como la bodega ha prometido',
       ['poble', 1], ['poble', 4]]
   ],
   /* El tipus del que l'etiqueta no diu, com qui el tria a mà al Kanban. Els
@@ -296,12 +296,12 @@ const CELLER = {
   troballes: [
     { t: 'El canal no compra res que no es pugui facturar',
       tEs: 'El canal no compra nada que no se pueda facturar',
-      d: 'Tots els lliuraments amb el distribuïdor són tangibles. No és un retret —és la seva feina—, però vol dir que <b>tot el que la casa produeix i no es pot facturar, per aquí se\'n va de franc</b>: el relat, el lloc, la família, el vessant.',
-      dEs: 'Todas las entregas con el distribuidor son tangibles. No es un reproche —es su trabajo—, pero quiere decir que <b>todo lo que la casa produce y no se puede facturar, por aquí se va gratis</b>: el relato, el lugar, la familia, la ladera.' },
+      d: 'Tots els lliuraments amb el distribuïdor són tangibles. No és un retret —és la seva feina—, però vol dir que <b>tot el que el celler produeix i no es pot facturar, per aquí se\'n va de franc</b>: el relat, el lloc, la família, el vessant.',
+      dEs: 'Todas las entregas con el distribuidor son tangibles. No es un reproche —es su trabajo—, pero quiere decir que <b>todo lo que la bodega produce y no se puede facturar, por aquí se va gratis</b>: el relato, el lugar, la familia, la ladera.' },
     { t: 'El camí del visitant sí que els paga',
       tEs: 'El camino del visitante sí que los paga',
-      d: 'Aquí els intangibles no són un extra: <b>són el producte</b>. L\'operador no ven vi, ven no equivocar-se; el visitant no paga l\'ampolla, paga haver-hi estat. I això la casa ja ho produeix cada dia sense cobrar-ho.',
-      dEs: 'Aquí los intangibles no son un extra: <b>son el producto</b>. El operador no vende vino, vende no equivocarse; el visitante no paga la botella, paga haber estado. Y eso la casa ya lo produce cada día sin cobrarlo.' },
+      d: 'Aquí els intangibles no són un extra: <b>són el producte</b>. L\'operador no ven vi, ven no equivocar-se; el visitant no paga l\'ampolla, paga haver-hi estat. I això el celler ja ho produeix cada dia sense cobrar-ho.',
+      dEs: 'Aquí los intangibles no son un extra: <b>son el producto</b>. El operador no vende vino, vende no equivocarse; el visitante no paga la botella, paga haber estado. Y eso la bodega ya lo produce cada día sin cobrarlo.' },
     { t: 'Hi ha un node que no existeix com a rol',
       tEs: 'Hay un nodo que no existe como rol',
       d: '«Qui rep i explica» avui sol ser qui pot quan truquen. <b>És el node que sosté tot el camí de la dreta</b>, i mentre no sigui el rol d\'algú amb temps assignat, el marge que hi ha a la dreta no s\'hi arriba.',
@@ -333,8 +333,8 @@ const CELLER = {
     diuEs: 'Un nodo que no es de nadie no se para un día malo: se para cada día un rato, y no sale en ningún informe.'
   },
   /* La frase que impedeix que això es llegeixi com una promesa de marge. */
-  avis: 'Aquest mapa és un exemple treballat, no el d\'un celler concret, i no porta cap xifra: el marge el calcula la casa amb els seus números. El que el mapa aporta no és una previsió — és <b>on mirar</b>, i quins lliuraments avui se\'n van sense cobrar.',
-  avisEs: 'Este mapa es un ejemplo trabajado, no el de una bodega concreta, y no lleva ninguna cifra: el margen lo calcula la casa con sus números. Lo que el mapa aporta no es una previsión — es <b>dónde mirar</b>, y qué entregas hoy se van sin cobrar.'
+  avis: 'Aquest mapa és un exemple treballat, no el d\'un celler concret, i no porta cap xifra: el marge el calcula el celler amb els seus números. El que el mapa aporta no és una previsió — és <b>on mirar</b>, i quins lliuraments avui se\'n van sense cobrar.',
+  avisEs: 'Este mapa es un ejemplo trabajado, no el de una bodega concreta, y no lleva ninguna cifra: el margen lo calcula la bodega con sus números. Lo que el mapa aporta no es una previsión — es <b>dónde mirar</b>, y qué entregas hoy se van sin cobrar.'
 };
 
 /* ══ EL ZOOM · UN NODE CONTÉ UN MAPA ════════════════════════════════════════
@@ -366,16 +366,16 @@ const DINS = {
     titolSvgEs: 'El nodo «Quién recibe y explica», abierto',
     descSvg: 'Cinc rols dins del node que avui no és de ningú: qui agafa el telèfon, qui porta l\'agenda, qui fa la visita, qui dona de menjar i qui ho explica a fora. Deu lliuraments, i la meitat no es factura.',
     descSvgEs: 'Cinco roles dentro del nodo que hoy no es de nadie: quien coge el teléfono, quien lleva la agenda, quien hace la visita, quien da de comer y quien lo cuenta fuera. Diez entregas, y la mitad no se factura.',
-    una: 'El node que la casa no té assignat, obert. Són cinc feines, no una — i avui les fa qui pot.',
-    unaEs: 'El nodo que la casa no tiene asignado, abierto. Son cinco trabajos, no uno — y hoy los hace quien puede.',
+    una: 'El node que el celler no té assignat, obert. Són cinc feines, no una — i avui les fa qui pot.',
+    unaEs: 'El nodo que la bodega no tiene asignado, abierto. Son cinco trabajos, no uno — y hoy los hace quien puede.',
     colors: { nucli: 'var(--green)' },
     nodes: [
       { id: 'tel', nom: 'Qui agafa el telèfon', nomEs: 'Quién coge el teléfono', cami: 'nucli',
-        d: 'La primera veu de la casa. Qui decideix, sense saber-ho, si aquella trucada acaba en visita.',
-        dEs: 'La primera voz de la casa. Quien decide, sin saberlo, si esa llamada acaba en visita.' },
+        d: 'La primera veu del celler. Qui decideix, sense saber-ho, si aquella trucada acaba en visita.',
+        dEs: 'La primera voz de la bodega. Quien decide, sin saberlo, si esa llamada acaba en visita.' },
       { id: 'agenda', nom: 'Qui porta l\'agenda', nomEs: 'Quién lleva la agenda', cami: 'nucli',
-        d: 'Qui sap quines hores queden lliures i qui ve demà. Si això viu en un cap i no en un full, la casa no pot créixer.',
-        dEs: 'Quien sabe qué horas quedan libres y quién viene mañana. Si esto vive en una cabeza y no en una hoja, la casa no puede crecer.' },
+        d: 'Qui sap quines hores queden lliures i qui ve demà. Si això viu en un cap i no en un full, el celler no pot créixer.',
+        dEs: 'Quien sabe qué horas quedan libres y quién viene mañana. Si esto vive en una cabeza y no en una hoja, la bodega no puede crecer.' },
       { id: 'visita', nom: 'Qui fa la visita', nomEs: 'Quién hace la visita', cami: 'nucli',
         d: 'Qui camina la vinya i posa nom a les coses. És l\'únic rol d\'aquí que el visitant recorda.',
         dEs: 'Quien camina la viña y pone nombre a las cosas. Es el único rol de aquí que el visitante recuerda.' },
@@ -430,8 +430,8 @@ const DINS = {
         d: 'El tall, la criança i quan s\'embotella. Decideix sobre el que ja ha passat a la vinya, i per això el retorn importa.',
         dEs: 'El corte, la crianza y cuándo se embotella. Decide sobre lo que ya ha pasado en la viña, y por eso el retorno importa.' },
       { id: 'papers', nom: 'Qui porta els papers', nomEs: 'Quién lleva los papeles', cami: 'nucli',
-        d: 'Registres, denominació, declaracions. No apareix a cap relat de la casa i sense ell no es ven una ampolla.',
-        dEs: 'Registros, denominación, declaraciones. No aparece en ningún relato de la casa y sin él no se vende una botella.' }
+        d: 'Registres, denominació, declaracions. No apareix a cap relat del celler i sense ell no es ven una ampolla.',
+        dEs: 'Registros, denominación, declaraciones. No aparece en ningún relato de la bodega y sin él no se vende una botella.' }
     ],
     parells: [
       ['vinya', 'celler', 'tangible', 'el raïm, el dia que toca', 'intangible', 'quin raïm necessita i de quin vessant',
@@ -499,8 +499,8 @@ const DECIDEIX = [
     ambEs: 'De dos a cuatro puntos marcados con un corazón: dónde hay que mirar porque de ahí depende que lo demás fluya.' },
   { cegues: 'Si el que heu muntat sobreviurà a qui el va muntar',
     cegaEs: 'Si lo que habéis montado sobrevivirá a quien lo montó',
-    amb: 'El mapa queda a la casa i es pot tornar a mirar d\'aquí a sis mesos. Un PDF caduca el primer dia que algú canvia de rol.',
-    ambEs: 'El mapa se queda en la casa y se puede volver a mirar dentro de seis meses. Un PDF caduca el primer día que alguien cambia de rol.' }
+    amb: 'El mapa queda a l\'organització i es pot tornar a mirar d\'aquí a sis mesos. Un PDF caduca el primer dia que algú canvia de rol.',
+    ambEs: 'El mapa se queda en la organización y se puede volver a mirar dentro de seis meses. Un PDF caduca el primer día que alguien cambia de rol.' }
 ];
 
 /* ══ PER QUÈ FUNCIONA, I QUÈ HO PROVA ════════════════════════════════════════
@@ -718,6 +718,20 @@ function blocSessio() {
   const i18h = k => ` data-i18n-html="${k}"`;
   const f = [];
   f.push('<!-- GENERAT per SOS/tools/build-mapavalor.js · no s\'edita a mà -->');
+  /* Com es llegeix i com és a la sala: el mètode per dins, per a qui el vol
+     conèixer. Van després de «Comença» (29/11/2026): qui ve a contractar ja ho
+     ha vist tot abans d'arribar aquí. */
+  f.push('<section class="mv-sec" id="com-es-llegeix" data-pantalla-nom="Com es llegeix" data-pantalla-nom-ca="Com es llegeix" data-pantalla-nom-es="Cómo se lee">');
+  f.push(`<h2${i18('vn.not.h2')}>${VN['vn.not.h2'].ca}</h2>`);
+  f.push(`<p class="mv-sub"${i18('vn.not.sub')}>${VN['vn.not.sub'].ca}</p>`);
+  f.push('<div class="mv-not">');
+  NOTACIO.forEach(n => {
+    f.push(`<div class="mv-nt ${n.k}"><div class="mv-nt-h"><b data-i18n="vn.not.${n.k}.n">${esc(n.nom)}</b>`
+      + `<span data-i18n="vn.not.${n.k}.s">${esc(n.sub)}</span></div>`
+      + `<p data-i18n="vn.not.${n.k}.d">${esc(n.d)}</p></div>`);
+  });
+  f.push('</div>');
+  f.push('</section>');
   f.push('<section class="mv-sec" id="a-la-sala" data-pantalla-nom="A la sala" data-pantalla-nom-ca="A la sala" data-pantalla-nom-es="En la sala">');
   f.push(`<h2${i18('vn.ses.h2')}>${VN['vn.ses.h2'].ca}</h2>`);
   f.push(`<p class="mv-sub"${i18h('vn.ses.sub')}>${VN['vn.ses.sub'].ca}</p>`);
@@ -728,25 +742,6 @@ function blocSessio() {
     `<span class="se-l"><i class="se-i ${l.k}"></i><b data-i18n="vn.lg.${l.k}.t">${esc(l.t)}</b> `
     + `<span data-i18n="vn.lg.${l.k}.d">${esc(l.d)}</span></span>`).join('') + '</div>');
   f.push(`<p class="mv-nota"${i18h('vn.ses.nota')}>${VN['vn.ses.nota'].ca}</p>`);
-  f.push('</section>');
-
-  f.push('<section class="mv-sec" id="quatre-passes" data-pantalla-nom="Quatre passes" data-pantalla-nom-ca="Quatre passes" data-pantalla-nom-es="Cuatro pasos">');
-  f.push(`<h2${i18('vn.fa.h2')}>${VN['vn.fa.h2'].ca}</h2>`);
-  f.push(`<p class="mv-sub"${i18h('vn.fa.sub')}>${VN['vn.fa.sub'].ca}</p>`);
-  f.push('<ol class="mv-fa">');
-  FASES.forEach(x => {
-    const dins = PROCES.filter(y => y.fase === x.id);
-    /* El recompte de passos i la llista de títols es construeixen de les claus
-       dels passos, que ja existeixen al diccionari: repetir-los aquí com a text
-       voldria dir tenir dues vegades el mateix títol, i el dia que un canviés
-       només canviaria en un dels dos llocs. */
-    f.push(`<li><span class="mv-fn">${x.n}</span><b data-i18n="vn.f${x.n}.t">${esc(x.t)}</b>`
-      + `<p data-i18n="vn.f${x.n}.d">${esc(x.d)}</p>`
-      + `<span class="mv-fp">${dins.length} <span data-i18n="vn.fp.${dins.length === 1 ? 'un' : 'molts'}">`
-      + `${dins.length === 1 ? 'pas' : 'passos'}</span>: `
-      + dins.map(y => `<span data-i18n="vn.p${y.n}.t">${esc(y.t)}</span>`).join(' · ') + '</span></li>');
-  });
-  f.push('</ol>');
   f.push('</section>');
 
   /* ⚠ **Les vuit preguntes ja no van aquí.** Eren una secció d'aquest bloc i
@@ -885,8 +880,8 @@ const XARXA = {
      llegeix passant el ratolí, en castellà. */
   parells: [
     ['mapa', 'empreses', 'tangible', 'el mapa dels intercanvis reals i on es perd valor',
-      'intangible', 'accés al que de debò passa dins de la casa',
-      'el mapa de los intercambios reales y dónde se pierde valor', 'acceso a lo que de verdad pasa dentro de la casa'],
+      'intangible', 'accés al que de debò passa dins de l\'organització',
+      'el mapa de los intercambios reales y dónde se pierde valor', 'acceso a lo que de verdad pasa dentro de la organización'],
     ['mapa', 'institucions', 'tangible', 'el mapa del teixit: qui sosté què i de qui penja tot',
       'intangible', 'la porta al territori i la legitimitat de l\'encàrrec públic',
       'el mapa del tejido: quién sostiene qué y de quién cuelga todo', 'la puerta al territorio y la legitimidad del encargo público'],
@@ -944,8 +939,8 @@ const PAQUET = PAQUETS.find(p => p.id === 'mapa-organitzacio');
 
 const ENTREGABLES = [
   { t: 'El mapa dibuixat', tEs: 'El mapa dibujado',
-    d: 'Nodes, transaccions i les dues menes, amb els noms reals de la casa. En paper per a la sala i al SOS per continuar.',
-    dEs: 'Nodos, transacciones y las dos clases, con los nombres reales de la casa. En papel para la sala y en el SOS para continuar.' },
+    d: 'Nodes, transaccions i les dues menes, amb els noms reals de la teva organització. En paper per a la sala i al SOS per continuar.',
+    dEs: 'Nodos, transacciones y las dos clases, con los nombres reales de tu organización. En papel para la sala y en el SOS para continuar.' },
   { t: 'Les tres anàlisis', tEs: 'Los tres análisis',
     d: 'Intercanvi, impacte i creació de valor, escrites: què hi ha, no què n\'opinem.',
     dEs: 'Intercambio, impacto y creación de valor, escritos: qué hay, no qué opinamos.' },
@@ -953,8 +948,8 @@ const ENTREGABLES = [
     d: 'Què es pot cobrar, què s\'ha de repartir i quin vincle s\'ha de reparar. Amb nom i data.',
     dEs: 'Qué se puede cobrar, qué hay que repartir y qué vínculo hay que reparar. Con nombre y fecha.' },
   { t: 'El mapa viu', tEs: 'El mapa vivo',
-    d: 'Carregat al SOS, editable per la casa i sense dependre de nosaltres per tornar-lo a mirar.',
-    dEs: 'Cargado en el SOS, editable por la casa y sin depender de nosotros para volverlo a mirar.' },
+    d: 'Carregat al SOS, editable per la teva organització i sense dependre de nosaltres per tornar-lo a mirar.',
+    dEs: 'Cargado en el SOS, editable por tu organización y sin depender de nosotros para volverlo a mirar.' },
   /* 03/11/2026 · Àlvaro: fet en equip, el mapa alinea. No és un paper: és el
      que passa a la sala quan hi ha les persones adequades. */
   { t: 'Un equip alineat', tEs: 'Un equipo alineado',
@@ -1326,9 +1321,9 @@ function blocPols(svgId, tambe) {
      el tornaria a l'estat de repòs cada cop que algú canviés de llengua amb el
      pols aturat. El JavaScript de la pàgina tria l'atribut segons `lang`. */
   const SA = 'Un mapa dibuixat és una radiografia: diu què hi ha. Amb el pols posat es veu l\'altra cosa '
-    + '—<b>si allò circula</b>—, que és el que de debò decideix si una casa va bé.';
+    + '—<b>si allò circula</b>—, que és el que de debò decideix si una organització va bé.';
   const SA_ES = 'Un mapa dibujado es una radiografía: dice qué hay. Con el pulso puesto se ve la otra cosa '
-    + '—<b>si aquello circula</b>—, que es lo que de verdad decide si una casa va bien.';
+    + '—<b>si aquello circula</b>—, que es lo que de verdad decide si una organización va bien.';
   const ENC_CA = `${esc(ENC.per)} Amb aquest node aturat es paren <b>${FLUX_PARAT} dels ${cTot.n} lliuraments</b>, `
     + `i ${perduts} perden la meitat del que els arriba. ${esc(ENC.diu)}`;
   const ENC_ES = `${esc(ENC.perEs || ENC.per)} Con este nodo parado se paran <b>${FLUX_PARAT} de las ${cTot.n} entregas</b>, `
@@ -1384,7 +1379,7 @@ function blocPortada() {
     + `<div class="mv-cv">${cVisita.i} <span${i18('de')}>de</span> ${cVisita.n}</div>`
     + `<div class="mv-cd"${i18('visita.d')}>lliuraments intangibles. Aquí no són un extra: són el producte que es paga.</div></div>`);
   f.push('    </div>');
-  f.push(`    <p class="mv-tesi"${i18h('tesi')}><b>El marge no surt d'apujar el preu de l'ampolla.</b> Surt de <b>cobrar els intangibles que la casa ja produeix</b> —el relat, el lloc, la família, el vessant— i que avui se'n van amb el camió. El mapa no els inventa: ensenya que hi són i que no es cobren.</p>`);
+  f.push(`    <p class="mv-tesi"${i18h('tesi')}><b>El marge no surt d'apujar el preu de l'ampolla.</b> Surt de <b>cobrar els intangibles que el celler ja produeix</b> —el relat, el lloc, la família, el vessant— i que avui se'n van amb el camió. El mapa no els inventa: ensenya que hi són i que no es cobren.</p>`);
   /* I el que el mapa habilita després: saber què pot preparar una màquina.
      Va aquí i no en una secció a part perquè és la conseqüència del mapa, no
      un servei diferent — i perquè el número el dona el graf, no nosaltres. */
@@ -1434,8 +1429,8 @@ function dicMapa(l) {
       es: 'entregas intangibles. Aquí no son un extra: son el producto que se paga.'
     },
     'mv.tesi': {
-      ca: '<b>El marge no surt d\'apujar el preu de l\'ampolla.</b> Surt de <b>cobrar els intangibles que la casa ja produeix</b> —el relat, el lloc, la família, el vessant— i que avui se\'n van amb el camió. El mapa no els inventa: ensenya que hi són i que no es cobren.',
-      es: '<b>El margen no sale de subir el precio de la botella.</b> Sale de <b>cobrar los intangibles que la casa ya produce</b> —el relato, el lugar, la familia, la ladera— y que hoy se van con el camión. El mapa no los inventa: enseña que están y que no se cobran.'
+      ca: '<b>El marge no surt d\'apujar el preu de l\'ampolla.</b> Surt de <b>cobrar els intangibles que el celler ja produeix</b> —el relat, el lloc, la família, el vessant— i que avui se\'n van amb el camió. El mapa no els inventa: ensenya que hi són i que no es cobren.',
+      es: '<b>El margen no sale de subir el precio de la botella.</b> Sale de <b>cobrar los intangibles que la bodega ya produce</b> —el relato, el lugar, la familia, la ladera— y que hoy se van con el camión. El mapa no los inventa: enseña que están y que no se cobran.'
     },
     'mv.qui.k': { ca: 'I després, qui fa cada lliurament', es: 'Y después, quién hace cada entrega' },
     'mv.qui.maquina': QUI_TXT.maquina,
@@ -1486,13 +1481,35 @@ const VN = {
   /* ── El cap de la pàgina ───────────────────────────────────────────────── */
   'vn.eyebrow': { ca: 'Anàlisi de xarxes de valor · Verna Allee', es: 'Análisis de redes de valor · Verna Allee' },
   'vn.h1': {
-    ca: 'Qui dona què a qui, <em>i en quin ordre</em>',
-    es: 'Quién da qué a quién, <em>y en qué orden</em>'
+    ca: 'Mira on se t\'escapa <em>el valor que la teva organització ja produeix</em>',
+    es: 'Mira dónde se te escapa <em>el valor que tu organización ya produce</em>'
   },
   'vn.sub': {
-    ca: 'Un mapa de valor dibuixa <b>els rols d\'una casa i tot el que es lliuren</b> — també els favors, el relat i la confiança, que no surten a cap factura i sense els quals no funciona res. Aquí hi ha <b>un sol dibuix i vuit maneres de llegir-lo</b>, sobre un cas treballat. Dos dels rols s\'obren: a dins tenen el seu propi mapa.',
-    es: 'Un mapa de valor dibuja <b>los roles de una casa y todo lo que se entregan</b> — también los favores, el relato y la confianza, que no salen en ninguna factura y sin los cuales no funciona nada. Aquí hay <b>un solo dibujo y ocho maneras de leerlo</b>, sobre un caso trabajado. Dos de los roles se abren: dentro tienen su propio mapa.'
+    ca: 'Un mapa de valor dibuixa <b>qui dona què a qui</b> a la teva organització: el que es factura i també el que no surt a cap factura —la confiança, el saber, els favors— i sense el qual res funciona. Es fa amb el teu equip a la sala, i en sortiu amb tres decisions.',
+    es: 'Un mapa de valor dibuja <b>quién da qué a quién</b> en tu organización: lo que se factura y también lo que no sale en ninguna factura —la confianza, el saber, los favores— y sin lo cual nada funciona. Se hace con tu equipo en la sala, y salís con tres decisiones.'
   },
+  'vn.r1': { ca: '<b>Què pots començar a cobrar.</b> El valor que ja lliures i avui se\'n va de franc.', es: '<b>Qué puedes empezar a cobrar.</b> El valor que ya entregas y hoy se va gratis.' },
+  'vn.r2': { ca: '<b>Què cal repartir.</b> La feina que depèn d\'una sola persona, abans que se\'n vagi o es cremi.', es: '<b>Qué hay que repartir.</b> El trabajo que depende de una sola persona, antes de que se vaya o se queme.' },
+  'vn.r3': { ca: '<b>Quina relació cal cuidar.</b> El vincle que es trenca sense avisar, mentre encara és barat cuidar-lo.', es: '<b>Qué relación hay que cuidar.</b> El vínculo que se rompe sin avisar, mientras todavía es barato cuidarlo.' },
+  'vn.h.cta1': { ca: 'Prova-ho gratis amb la teva organització →', es: 'Pruébalo gratis con tu organización →' },
+  'vn.h.cta2': { ca: 'Mira un cas, pas a pas', es: 'Mira un caso, paso a paso' },
+  'vn.cas.k': { ca: 'Un cas treballat', es: 'Un caso trabajado' },
+  'vn.cas.h2': { ca: 'El que es factura, el que no, i la troballa', es: 'Lo que se factura, lo que no, y el hallazgo' },
+  'vn.cas.1': { ca: '<b>El que es factura.</b> El vi, la visita, el viatge: el que ja surt als comptes.', es: '<b>Lo que se factura.</b> El vino, la visita, el viaje: lo que ya sale en las cuentas.' },
+  'vn.cas.2': { ca: '<b>El que no consta enlloc.</b> El relat, la confiança, el lloc: la meitat del mapa que ningú havia vist junta.', es: '<b>Lo que no consta en ningún sitio.</b> El relato, la confianza, el lugar: la mitad del mapa que nadie había visto junta.' },
+  'vn.cas.3': { ca: '<b>La troballa.</b> El distribuïdor només compra el que es pot facturar: tota la resta que fa el celler, per aquí se\'n va de franc.', es: '<b>El hallazgo.</b> El distribuidor solo compra lo que se puede facturar: todo lo demás que hace la bodega, por ahí se va gratis.' },
+  'vn.lec.mes': { ca: 'Les vuit lectures del dibuix', es: 'Las ocho lecturas del dibujo' },
+  'vn.em.h2': { ca: 'Per on començar', es: 'Por dónde empezar' },
+  'vn.em.sub': { ca: 'Tres portes, segons el que necessiti la teva organització. Cap et compromet a la següent.', es: 'Tres puertas, según lo que necesite tu organización. Ninguna te compromete a la siguiente.' },
+  'vn.em.1t': { ca: 'El teu mapa, gratis', es: 'Tu mapa, gratis' },
+  'vn.em.1d': { ca: 'Explica\'ns amb qui treballes i et tornem el primer esborrany del mapa, amb el diagnòstic. Et contesta una persona.', es: 'Cuéntanos con quién trabajas y te devolvemos el primer borrador del mapa, con el diagnóstico. Te contesta una persona.' },
+  'vn.em.1a': { ca: 'Comença el teu mapa →', es: 'Empieza tu mapa →' },
+  'vn.em.2t': { ca: 'Una sessió amb el teu equip', es: 'Una sesión con tu equipo' },
+  'vn.em.2d': { ca: 'El dibuixem amb vosaltres a la sala, fem les tres anàlisis i en sortiu amb els moviments decidits, amb nom i data.', es: 'Lo dibujamos con vosotros en la sala, hacemos los tres análisis y salís con los movimientos decididos, con nombre y fecha.' },
+  'vn.em.2a': { ca: 'Demana-la', es: 'Pídela' },
+  'vn.em.3t': { ca: 'Aprendre a fer-ho', es: 'Aprender a hacerlo' },
+  'vn.em.3d': { ca: 'Per a qui vol facilitar-lo a la seva organització: els mòduls 3 i 17 de l\'Escola de participació.', es: 'Para quien quiere facilitarlo en su organización: los módulos 3 y 17 de la Escuela de participación.' },
+  'vn.em.3a': { ca: 'Mira la formació', es: 'Mira la formación' },
   'vn.v1': { ca: 'Vista mapa de valor', es: 'Vista mapa de valor' },
   'vn.v2': { ca: 'Vista castell', es: 'Vista castell' },
   'vn.rl.h2': { ca: 'I els noms dels rols, per si et sonen', es: 'Y los nombres de los roles, por si te suenan' },
@@ -1511,16 +1528,8 @@ const VN = {
     es: '<strong>De dónde sale el método.</strong> Es el análisis de redes de valor de <strong>Verna Allee</strong>: en vez de dibujar quién manda sobre quién, se dibuja <strong>quién entrega qué a quién</strong>, y se cuenta tanto lo que se factura como lo que no. La práctica en castellano y los «cuatro pasos grandes» salen del artículo de <strong>Antonio Blanco-Gracia e Ingrid Astiz</strong> en Pantheon.work (30/11/2018), y los corazones del pulso y las ocho preguntas, del guion de una sesión real con un equipo de dirección.'
   },
   'vn.peu2': {
-    ca: 'El cas del celler és <strong>un exemple treballat, no el d\'un celler concret</strong>, i no porta cap xifra d\'euros: el marge el calcula la casa amb els seus números. El que el mapa aporta no és una previsió — és on mirar.',
-    es: 'El caso de la bodega es <strong>un ejemplo trabajado, no el de una bodega concreta</strong>, y no lleva ninguna cifra de euros: el margen lo calcula la casa con sus números. Lo que el mapa aporta no es una previsión — es dónde mirar.'
-  },
-  'vn.cta1': { ca: 'Què contractes', es: 'Qué contratas' },
-  'vn.cta2': { ca: 'Fes el mapa de la teva casa →', es: 'Haz el mapa de tu casa →' },
-  'vn.cta3': { ca: 'Obre el SOS', es: 'Abre el SOS' },
-  'vn.cta4': { ca: 'La formació, de N0 a N3', es: 'La formación, de N0 a N3' },
-  'vn.peu3': {
-    ca: '<strong>I si el que busques és el curs:</strong> la ruta d\'aprenentatge viu a <a href="formacio.html">la formació</a>, amb 22 mòduls de N0 a N3. Aquesta pàgina és el mètode i el cas; allà és on s\'aprèn a facilitar-lo.',
-    es: '<strong>Y si lo que buscas es el curso:</strong> la ruta de aprendizaje vive en <a href="formacio.html">la formación</a>, con 22 módulos de N0 a N3. Esta página es el método y el caso; allí es donde se aprende a facilitarlo.'
+    ca: 'El cas del celler és <strong>un exemple treballat, no el d\'un celler concret</strong>, i no porta cap xifra d\'euros: el marge el calcula l\'organització amb els seus números. El que el mapa aporta no és una previsió — és on mirar.',
+    es: 'El caso de la bodega es <strong>un ejemplo trabajado, no el de una bodega concreta</strong>, y no lleva ninguna cifra de euros: el margen lo calcula la organización con sus números. Lo que el mapa aporta no es una previsión — es dónde mirar.'
   },
   'vn.not.h2': { ca: 'Com es llegeix un mapa', es: 'Cómo se lee un mapa' },
   'vn.not.sub': {
@@ -1532,8 +1541,7 @@ const VN = {
     ca: 'Els tres del mig marcats són <b>les tres anàlisis de Verna Allee</b>, que són el mètode i no una manera nostra de mirar-ho.',
     es: 'Los tres del medio marcados son <b>los tres análisis de Verna Allee</b>, que son el método y no una manera nuestra de mirarlo.'
   },
-  'vn.pas.en': { ca: 'passos en', es: 'pasos en' },
-  'vn.ent.h2': { ca: 'Què s\'endú la casa', es: 'Qué se lleva la casa' },
+  'vn.ent.h2': { ca: 'Què t\'emportes', es: 'Qué te llevas' },
   'vn.ent.nota': {
     ca: 'El mapa no és l\'entregable: el mapa és l\'eina. L\'entregable és <b>el que se\'n decideix</b>. Un mapa preciós del qual no surt cap moviment és una feina ben feta que no ha servit de res.',
     es: 'El mapa no es el entregable: el mapa es la herramienta. El entregable es <b>lo que se decide</b>. Un mapa precioso del que no sale ningún movimiento es un trabajo bien hecho que no ha servido de nada.'
@@ -1547,7 +1555,6 @@ const VN = {
     ca: '<b>Els entregables es diuen amb noms, no amb verbs.</b> «La comanda», no «comandar»; «avisar abans que falli» és una cosa que arriba o no arriba. El criteri és aquest: un entregable es diu entregable perquè <b>es pot comprovar si ha arribat</b>.',
     es: '<b>Los entregables se dicen con nombres, no con verbos.</b> «El pedido», no «pedir»; «avisar antes de que falle» es una cosa que llega o no llega. El criterio es este: un entregable se llama entregable porque <b>se puede comprobar si ha llegado</b>.'
   },
-  'vn.fa.h2': { ca: 'Les quatre passes grans', es: 'Los cuatro pasos grandes' },
   'vn.fa.sub': {
     ca: '10 passos són per executar; <b>quatre són per recordar</b>. Aquesta és l\'agrupació del guió de sessió, i és la que es fa servir a la sala.',
     es: '10 pasos son para ejecutar; <b>cuatro son para recordar</b>. Esta es la agrupación del guion de sesión, y es la que se usa en la sala.'
@@ -1580,13 +1587,13 @@ const VN = {
   },
   'vn.l.rols.t': { ca: 'Els rols', es: 'Los roles' },
   'vn.l.rols.d': {
-    ca: 'Set rols, no set persones i no set departaments. Un d\'ells no existeix com a rol en cap organigrama d\'aquesta casa, i és el que sosté la meitat del mapa.',
-    es: 'Siete roles, no siete personas y no siete departamentos. Uno de ellos no existe como rol en ningún organigrama de esta casa, y es el que sostiene la mitad del mapa.'
+    ca: 'Set rols, no set persones i no set departaments. Un d\'ells no existeix com a rol en cap organigrama d\'aquest celler, i és el que sosté la meitat del mapa.',
+    es: 'Siete roles, no siete personas y no siete departamentos. Uno de ellos no existe como rol en ningún organigrama de esta bodega, y es el que sostiene la mitad del mapa.'
   },
   'vn.l.must.t': { ca: 'Els «must»', es: 'Los «must»' },
   'vn.l.must.d': {
-    ca: 'El que és exigible entre rols: una comanda, un lliurament, una factura. És la part fàcil, la que tothom ja sap, i encara no explica per què la casa funciona.',
-    es: 'Lo que es exigible entre roles: un pedido, una entrega, una factura. Es la parte fácil, la que todo el mundo ya sabe, y todavía no explica por qué la casa funciona.'
+    ca: 'El que és exigible entre rols: una comanda, un lliurament, una factura. És la part fàcil, la que tothom ja sap, i encara no explica per què l\'organització funciona.',
+    es: 'Lo que es exigible entre roles: un pedido, una entrega, una factura. Es la parte fácil, la que todo el mundo ya sabe, y todavía no explica por qué la organización funciona.'
   },
   'vn.l.extra.t': { ca: 'Els «extra»', es: 'Los «extra»' },
   'vn.l.extra.d': {
@@ -1605,8 +1612,8 @@ const VN = {
   'vn.l.seq.sempre': { ca: 'I el que no entra a cap ordre', es: 'Y lo que no entra en ningún orden' },
   'vn.l.pols.t': { ca: 'El pols', es: 'El pulso' },
   'vn.l.pols.d': {
-    ca: 'Un mapa dibuixat és una radiografia: diu què hi ha. El pols diu l\'altra cosa —<b>si allò circula</b>— i és el que decideix si una casa va bé. De dos a quatre llocs del full es marquen amb un cor, que és on cal mirar-ho.',
-    es: 'Un mapa dibujado es una radiografía: dice qué hay. El pulso dice la otra cosa —<b>si aquello circula</b>— y es lo que decide si una casa va bien. De dos a cuatro sitios de la hoja se marcan con un corazón, que es donde hay que mirarlo.'
+    ca: 'Un mapa dibuixat és una radiografia: diu què hi ha. El pols diu l\'altra cosa —<b>si allò circula</b>— i és el que decideix si una organització va bé. De dos a quatre llocs del full es marquen amb un cor, que és on cal mirar-ho.',
+    es: 'Un mapa dibujado es una radiografía: dice qué hay. El pulso dice la otra cosa —<b>si aquello circula</b>— y es lo que decide si una organización va bien. De dos a cuatro sitios de la hoja se marcan con un corazón, que es donde hay que mirarlo.'
   },
   'vn.l.enc.t': { ca: 'I si un node s\'encalla', es: 'Y si un nodo se atasca' },
   'vn.l.enc.d': {
@@ -1615,8 +1622,8 @@ const VN = {
   },
   'vn.l.zoom.t': { ca: 'El zoom', es: 'El zoom' },
   'vn.l.zoom.d': {
-    ca: 'En una casa gran <b>no es mapa tot en un sol dibuix</b>: es fa amb zoom. Un nivell primer, i el que hi ha dins de cada node es mapa a part si la decisió ho demana.',
-    es: 'En una casa grande <b>no se mapea todo en un solo dibujo</b>: se hace con zoom. Un nivel primero, y lo que hay dentro de cada nodo se mapea aparte si la decisión lo pide.'
+    ca: 'En una organització gran <b>no es mapa tot en un sol dibuix</b>: es fa amb zoom. Un nivell primer, i el que hi ha dins de cada node es mapa a part si la decisió ho demana.',
+    es: 'En una organización grande <b>no se mapea todo en un solo dibujo</b>: se hace con zoom. Un nivel primero, y lo que hay dentro de cada nodo se mapea aparte si la decisión lo pide.'
   },
   'vn.l.zoom.per': {
     ca: 'Per sobre de dotze rols i cinquanta transaccions un mapa ja no es maneja a una sala — que és, dit d\'una altra manera, per què existeix el zoom.',
@@ -1643,47 +1650,210 @@ const VN = {
   'vn.det': { ca: 'es poden facturar', es: 'se pueden facturar' },
   'vn.dei': { ca: 'no consten enlloc', es: 'no constan en ningún sitio' },
   'vn.tesi': {
-    ca: '<b>El marge no surt d\'apujar el preu de l\'ampolla.</b> Surt de cobrar els intangibles que la casa ja produeix i que pel canal se\'n van de franc.',
-    es: '<b>El margen no sale de subir el precio de la botella.</b> Sale de cobrar los intangibles que la casa ya produce y que por el canal se van gratis.'
+    ca: '<b>El marge no surt d\'apujar el preu de l\'ampolla.</b> Surt de cobrar els intangibles que el celler ja produeix i que pel canal se\'n van de franc.',
+    es: '<b>El margen no sale de subir el precio de la botella.</b> Sale de cobrar los intangibles que la bodega ya produce y que por el canal se van gratis.'
   },
   'vn.xif.canal': { ca: 'lliuraments pel distribuïdor, i', es: 'entregas por el distribuidor, y' },
   'vn.xif.visita': { ca: 'pel camí del visitant, i', es: 'por el camino del visitante, y' },
   'vn.sempre.per': { ca: CELLER.sempreMotiu, es: CELLER.sempreMotiuEs }
 };
 
+/* ══ EL DIAGNÒSTIC I LES TRES VISTES · el motor comú, sobre el cas ═══════════
+   L'Álvaro (29/11/2026): la pàgina de la consultoria ha d'ensenyar **les vistes
+   més avançades que ja tenim** del mapa de valor. No es redibuixen aquí: el cas
+   del celler es passa pel mateix motor que fa servir /cliente/ i l'app
+   (`SOS/lib/mapa-valor.js`: la salut, les deu regles, les dotze àrees i qui
+   decideix) i per les cinc capes de `SOS/lib/base-vna.js`. Es calcula en
+   generar, i la pàgina surt amb el resultat escrit: es llegeix sense JavaScript
+   i el cercador el veu.
+
+   Si el cas canvia, el diagnòstic canvia sol. Si el motor canvia una regla,
+   també. Les frases de cada regla, àrea i capa van al diccionari per clau, i
+   les xifres van fora del diccionari (com a tota la pàgina). */
+const MapaValor = require(join(SOS, 'lib', 'mapa-valor.js'));
+const BaseVna = require(join(SOS, 'lib', 'base-vna.js'));
+const CAS = (() => {
+  const nomId = id => nodeDe(id).nom;
+  const seq = {};
+  CELLER.parells.forEach(p => {
+    if (p[8] === 'sempre') seq[nomId(p[0]) + '→' + nomId(p[1])] = 'sempre';
+    if (p[9] === 'sempre') seq[nomId(p[1]) + '→' + nomId(p[0])] = 'sempre';
+  });
+  return { abast: CELLER.titol, roles: CELLER.nodes.map(n => n.nom),
+    pairs: CELLER.parells.map(p => [nomId(p[0]), nomId(p[1]), p[2], p[3], p[4], p[5]]),
+    processos: CELLER.processos, troballes: CELLER.troballes, seq };
+})();
+const DIAG = {
+  salut: MapaValor.salut(CAS),
+  arees: MapaValor.arees(CAS),
+  decideix: MapaValor.decideix(CAS),
+  /* Cada lliurament, a la seva capa: [capa, què en català, què en castellà]. */
+  capes: CELLER.parells.flatMap(p => [[BaseVna.capa(p[3], p[2]), p[3], p[6]], [BaseVna.capa(p[5], p[4]), p[5], p[7]]])
+};
+/* Les deu regles, dites per a qui no ha fet mai un mapa. El que diu el motor
+   (`diu`) és per a qui el dibuixa; això és per a qui el contracta. */
+const REGLA_TXT = {
+  abast: ['Està dit de què parlem i on s\'acaba', 'Está dicho de qué hablamos y dónde acaba'],
+  rols: ['Entre sis i dotze rols: es llegeix en una sala', 'Entre seis y doce roles: se lee en una sala'],
+  menes: ['Almenys un terç del que circula és intangible', 'Al menos un tercio de lo que circula es intangible'],
+  reciprocitat: ['Cada relació va i torna', 'Cada relación va y vuelve'],
+  solts: ['Ningú queda fora: tots donen i reben', 'Nadie se queda fuera: todos dan y reciben'],
+  densitat: ['Prou relacions preguntades', 'Suficientes relaciones preguntadas'],
+  concentracio: ['Ningú concentra massa del que passa', 'Nadie concentra demasiado de lo que pasa'],
+  xifres: ['Cap xifra inventada', 'Ninguna cifra inventada'],
+  noms: ['Rols pel que fan, no noms de persones', 'Roles por lo que hacen, no nombres de personas'],
+  processos: ['Més d\'un camí, i marcat el que passa sempre', 'Más de un camino, y marcado lo que pasa siempre']
+};
+const FIGURA = { 1: 'pilar', 2: 'torre', 3: 'tres', 4: 'quatre' };
+Object.assign(VN, {
+  'vn.dura': { ca: PAQUET ? PAQUET.dura : '', es: PAQUET ? PAQUET.duraEs || PAQUET.dura : '' },
+  'vn.pas.tots': { ca: 'passos, un per un', es: 'pasos, uno por uno' },
+  'dg.h2': { ca: 'El diagnòstic: el mateix mapa, revisat en un minut', es: 'El diagnóstico: el mismo mapa, revisado en un minuto' },
+  'dg.sub': {
+    ca: 'Abans de la sessió, el SOS revisa el mapa amb <b>les deu regles del mètode</b> i el compara amb <b>les dotze àrees que té qualsevol organització</b>. El que hi falta no és un error: és la pregunta que farem a la sala.',
+    es: 'Antes de la sesión, el SOS revisa el mapa con <b>las diez reglas del método</b> y lo compara con <b>las doce áreas que tiene cualquier organización</b>. Lo que falta no es un error: es la pregunta que haremos en la sala.'
+  },
+  'dg.salut': { ca: 'de salut del mapa, sobre 100', es: 'de salud del mapa, sobre 100' },
+  'dg.salut.d': { ca: 'Les regles del mètode compten el doble que les de l\'organització.', es: 'Las reglas del método cuentan el doble que las de la organización.' },
+  'dg.regles': { ca: 'Les deu regles', es: 'Las diez reglas' },
+  'dg.arees': { ca: 'Les dotze àrees d\'una organització', es: 'Las doce áreas de una organización' },
+  'dg.arees.d': { ca: 'Marcades, les que el mapa ja toca. Buides, les que ningú ha dit qui porta.', es: 'Marcadas, las que el mapa ya toca. Vacías, las que nadie ha dicho quién lleva.' },
+  'dg.preg': { ca: 'I les preguntes per a la sessió', es: 'Y las preguntas para la sesión' },
+  'dg.nota': {
+    ca: 'Això ho fa la màquina en un minut. <b>El que no fa és la sessió</b>: que el teu equip hi posi noms, ho discuteixi i decideixi què canvia.',
+    es: 'Esto lo hace la máquina en un minuto. <b>Lo que no hace es la sesión</b>: que tu equipo le ponga nombres, lo discuta y decida qué cambia.'
+  },
+  'vv.h2': { ca: 'Tres maneres de mirar el mateix mapa', es: 'Tres maneras de mirar el mismo mapa' },
+  'vv.sub': {
+    ca: 'No són tres estudis: és el mateix mapa, girat. Cada vista respon una pregunta que l\'altra no veu.',
+    es: 'No son tres estudios: es el mismo mapa, girado. Cada vista responde una pregunta que la otra no ve.'
+  },
+  'vv.xa.t': { ca: 'La xarxa · qui dona què a qui', es: 'La red · quién da qué a quién' },
+  'vv.xa.d': {
+    ca: 'El dibuix del cas: els rols, el que es factura i el que no consta enlloc. És on es veu <b>per on se\'n va el valor</b>.',
+    es: 'El dibujo del caso: los roles, lo que se factura y lo que no consta en ningún sitio. Es donde se ve <b>por dónde se va el valor</b>.'
+  },
+  'vv.xa.a': { ca: 'Torna al dibuix', es: 'Vuelve al dibujo' },
+  'vv.cc.t': { ca: 'El castell · qui aguanta i qui corona', es: 'El castell · quién sostiene y quién corona' },
+  'vv.cc.d': {
+    ca: 'Cada camí de valor és un pilar del castell: a baix qui aguanta el pes, a dalt qui corona davant del client, i a sota la pinya. <b>On falta gent, el castell no puja.</b>',
+    es: 'Cada camino de valor es un pilar del castell: abajo quien aguanta el peso, arriba quien corona ante el cliente, y debajo la pinya. <b>Donde falta gente, el castell no sube.</b>'
+  },
+  'vv.cc.n': { ca: 'camins de valor al cas, i per això és un', es: 'caminos de valor en el caso, y por eso es un' },
+  'vv.cc.pos': { ca: 'Toca una posició per veure què vol dir en una organització.', es: 'Toca una posición para ver qué quiere decir en una organización.' },
+  'vv.ca.t': { ca: 'Les cinc capes · de què està fet el que circula', es: 'Las cinco capas · de qué está hecho lo que circula' },
+  'vv.ca.d': {
+    ca: 'Un mapa que se sosté té alguna cosa a cada capa. Una capa buida és una pregunta, no un error.',
+    es: 'Un mapa que se sostiene tiene algo en cada capa. Una capa vacía es una pregunta, no un error.'
+  },
+  'vv.ce.t': { ca: 'El cervell · el mapa, viu', es: 'El cerebro · el mapa, vivo' },
+  'vv.ce.d': {
+    ca: 'Quan el mapa queda carregat al SOS, entra al cervell de la teva organització: el que s\'aprèn a cada sessió queda escrit i ordenat, i la següent comença amb tot això.',
+    es: 'Cuando el mapa queda cargado en el SOS, entra en el cerebro de tu organización: lo que se aprende en cada sesión queda escrito y ordenado, y la siguiente empieza con todo eso.'
+  },
+  'vv.ce.a': { ca: 'Mira un cervell per dins, en 3D', es: 'Mira un cerebro por dentro, en 3D' }
+});
+Object.entries(REGLA_TXT).forEach(([id, [ca, es]]) => { VN['dg.r.' + id] = { ca, es }; });
+MapaValor.AREES.forEach(a => { VN['dg.a.' + a.id] = { ca: a.ca, es: a.es }; });
+DIAG.arees.falten.forEach(a => { VN['dg.q.' + a.id] = { ca: a.pregunta.ca, es: a.pregunta.es }; });
+if (!DIAG.decideix.ok) VN['dg.q.decideix'] = { ca: DIAG.decideix.pregunta.ca, es: DIAG.decideix.pregunta.es };
+BaseVna.CAPES.forEach(c => {
+  const ex = DIAG.capes.find(x => x[0] === c.id);
+  VN['vv.c.' + c.id + '.n'] = { ca: c.nom.ca, es: c.nom.es };
+  VN['vv.c.' + c.id + '.d'] = { ca: c.diu.ca, es: c.diu.es };
+  VN['vv.c.' + c.id + '.x'] = ex ? { ca: '«' + ex[1] + '»', es: '«' + ex[2] + '»' } : { ca: c.pregunta.ca, es: c.pregunta.es };
+});
+
+function blocDiagnosi() {
+  const i18 = k => ` data-i18n="${k}"`;
+  const i18h = k => ` data-i18n-html="${k}"`;
+  const s = DIAG.salut, a = DIAG.arees, f = [];
+  f.push('<section class="mv-sec" id="diagnostic" data-pantalla-nom="El diagnòstic" data-pantalla-nom-ca="El diagnòstic" data-pantalla-nom-es="El diagnóstico">');
+  f.push(`<h2${i18('dg.h2')}>${VN['dg.h2'].ca}</h2>`);
+  f.push(`<p class="mv-sub"${i18h('dg.sub')}>${VN['dg.sub'].ca}</p>`);
+  f.push('<div class="dg">');
+  f.push(`<div class="dg-salut"><b class="dg-n">${s.punts}</b><span${i18('dg.salut')}>${VN['dg.salut'].ca}</span>`
+    + `<p${i18('dg.salut.d')}>${esc(VN['dg.salut.d'].ca)}</p></div>`);
+  f.push(`<div class="dg-b"><h3${i18('dg.regles')}>${VN['dg.regles'].ca}</h3><ul class="dg-r">`);
+  s.regles.forEach(r => f.push(`<li class="${r.ok ? 'ok' : 'no'}"><span class="dg-k" aria-hidden="true">${r.ok ? '✓' : '○'}</span>`
+    + `<span${i18('dg.r.' + r.id)}>${esc(REGLA_TXT[r.id][0])}</span></li>`));
+  f.push('</ul></div>');
+  f.push(`<div class="dg-b"><h3${i18('dg.arees')}>${VN['dg.arees'].ca}</h3>`
+    + `<p class="dg-d"><b>${a.cobertes.length + a.noAplica.length}</b> / ${a.total} · <span${i18('dg.arees.d')}>${esc(VN['dg.arees.d'].ca)}</span></p><ul class="dg-a">`);
+  MapaValor.AREES.forEach(x => {
+    const te = a.falten.every(y => y.id !== x.id);
+    f.push(`<li class="${te ? 'ok' : 'no'}"><span class="dg-k" aria-hidden="true">${te ? '✓' : '○'}</span><span${i18('dg.a.' + x.id)}>${esc(x.ca)}</span></li>`);
+  });
+  f.push('</ul></div>');
+  const qs = [...(DIAG.decideix.ok ? [] : ['decideix']), ...a.falten.map(x => x.id)];
+  if (qs.length) {
+    f.push(`<div class="dg-b dg-q"><h3${i18('dg.preg')}>${VN['dg.preg'].ca}</h3><ol>`);
+    qs.forEach(k => f.push(`<li${i18('dg.q.' + k)}>${esc(VN['dg.q.' + k].ca)}</li>`));
+    f.push('</ol></div>');
+  }
+  f.push('</div>');
+  f.push(`<p class="mv-nota"${i18h('dg.nota')}>${VN['dg.nota'].ca}</p>`);
+  f.push('</section>');
+
+  /* ── Les tres vistes ──────────────────────────────────────────────────── */
+  const n = CELLER.processos.length, fig = FIGURA[n] || 'quatre';
+  f.push('<section class="mv-sec" id="vistes" data-pantalla-nom="Les vistes" data-pantalla-nom-ca="Les vistes" data-pantalla-nom-es="Las vistas">');
+  f.push(`<h2${i18('vv.h2')}>${VN['vv.h2'].ca}</h2>`);
+  f.push(`<p class="mv-sub"${i18('vv.sub')}>${esc(VN['vv.sub'].ca)}</p>`);
+  f.push('<div class="vv">');
+  f.push(`<div class="vv-c"><h3${i18('vv.xa.t')}>${VN['vv.xa.t'].ca}</h3><p${i18h('vv.xa.d')}>${VN['vv.xa.d'].ca}</p>`
+    + `<a class="btn btn-sm" href="#el-cas"${i18('vv.xa.a')}>${VN['vv.xa.a'].ca}</a></div>`);
+  f.push(`<div class="vv-c vv-cc"><h3${i18('vv.cc.t')}>${VN['vv.cc.t'].ca}</h3><p${i18h('vv.cc.d')}>${VN['vv.cc.d'].ca}</p>`
+    + `<p class="vv-n"><b>${n}</b> <span${i18('vv.cc.n')}>${VN['vv.cc.n'].ca}</span> <b>${fig}</b>: `
+    + CELLER.processos.map(p => `<span${i18('vn.pr.' + p.id + '.nom')}>${esc(p.nom)}</span>`).join(' · ') + '.</p>'
+    + `<div data-castell-colla="${fig}" data-fluxos-ca="${esc(CELLER.processos.map(p => p.nom).join('|'))}" data-fluxos-es="${esc(CELLER.processos.map(p => p.nomEs || p.nom).join('|'))}"><p${i18('vv.cc.pos')}>${VN['vv.cc.pos'].ca}</p></div></div>`);
+  f.push(`<div class="vv-c"><h3${i18('vv.ca.t')}>${VN['vv.ca.t'].ca}</h3><p${i18('vv.ca.d')}>${esc(VN['vv.ca.d'].ca)}</p><ul class="vv-ca">`);
+  BaseVna.CAPES.forEach(c => {
+    const q = DIAG.capes.filter(x => x[0] === c.id).length;
+    f.push(`<li class="${q ? 'ok' : 'no'}"><b${i18('vv.c.' + c.id + '.n')}>${esc(c.nom.ca)}</b> <span class="vv-q">${q}</span>`
+      + ` <span class="vv-d"${i18('vv.c.' + c.id + '.d')}>${esc(c.diu.ca)}</span>`
+      + `<span class="vv-x"${i18('vv.c.' + c.id + '.x')}>${esc(VN['vv.c.' + c.id + '.x'].ca)}</span></li>`);
+  });
+  f.push('</ul></div>');
+  f.push(`<div class="vv-c"><h3${i18('vv.ce.t')}>${VN['vv.ce.t'].ca}</h3><p${i18('vv.ce.d')}>${esc(VN['vv.ce.d'].ca)}</p>`
+    + `<a class="btn btn-sm" href="/SOS/cervell.html"${i18('vv.ce.a')}>${VN['vv.ce.a'].ca}</a></div>`);
+  f.push('</div>');
+  f.push('</section>');
+  return f.join('\n');
+}
+
 // VNA · la notació, el procés amb les tres anàlisis, i els entregables.
 function blocProces() {
   const i18 = k => ` data-i18n="${k}"`;
   const i18h = k => ` data-i18n-html="${k}"`;
   const f = [];
-  f.push('<section class="mv-sec" id="com-es-llegeix" data-pantalla-nom="Com es llegeix" data-pantalla-nom-ca="Com es llegeix" data-pantalla-nom-es="Cómo se lee">');
-  f.push(`<h2${i18('vn.not.h2')}>${VN['vn.not.h2'].ca}</h2>`);
-  f.push(`<p class="mv-sub"${i18('vn.not.sub')}>${VN['vn.not.sub'].ca}</p>`);
-  f.push('<div class="mv-not">');
-  NOTACIO.forEach(n => {
-    f.push(`<div class="mv-nt ${n.k}"><div class="mv-nt-h"><b data-i18n="vn.not.${n.k}.n">${esc(n.nom)}</b>`
-      + `<span data-i18n="vn.not.${n.k}.s">${esc(n.sub)}</span></div>`
-      + `<p data-i18n="vn.not.${n.k}.d">${esc(n.d)}</p></div>`);
-  });
-  f.push('</div>');
-  f.push('</section>');
-
+  /* Com es fa: les quatre passes grans al davant —són les que es recorden— i
+     els deu passos plegats a dins, per a qui els vulgui (29/11/2026). Abans
+     eren dues pantalles, i al mòbil la dels deu passos feia quatre alçades. */
   f.push('<section class="mv-sec" id="com-es-fa" data-pantalla-nom="Com es fa" data-pantalla-nom-ca="Com es fa" data-pantalla-nom-es="Cómo se hace">');
   f.push(`<h2${i18('vn.pas.h2')}>${VN['vn.pas.h2'].ca}</h2>`);
-  /* La xifra i la durada no van al diccionari: una xifra dins d'una frase
-     traduïda és una xifra que es pot quedar vella en una llengua i no en
-     l'altra. La durada la diu el catàleg, que és qui ho ven. */
-  f.push(`<p class="mv-sub">${PROCES.length} <span${i18('vn.pas.en')}>${VN['vn.pas.en'].ca}</span> `
-    + `${esc(PAQUET ? PAQUET.dura : '3 sessions')}. <span${i18h('vn.pas.sub')}>${VN['vn.pas.sub'].ca}</span></p>`);
+  f.push(`<p class="mv-sub"><b${i18('vn.dura')}>${esc(VN['vn.dura'].ca)}</b>. <span${i18h('vn.fa.sub')}>${VN['vn.fa.sub'].ca}</span></p>`);
+  f.push('<ol class="mv-fa">');
+  FASES.forEach(x => {
+    const dins = PROCES.filter(y => y.fase === x.id);
+    f.push(`<li><span class="mv-fn">${x.n}</span><b data-i18n="vn.f${x.n}.t">${esc(x.t)}</b>`
+      + `<p data-i18n="vn.f${x.n}.d">${esc(x.d)}</p>`
+      + `<span class="mv-fp">${dins.length} <span data-i18n="vn.fp.${dins.length === 1 ? 'un' : 'molts'}">`
+      + `${dins.length === 1 ? 'pas' : 'passos'}</span>: `
+      + dins.map(y => `<span data-i18n="vn.p${y.n}.t">${esc(y.t)}</span>`).join(' · ') + '</span></li>');
+  });
+  f.push('</ol>');
+  f.push(`<details class="mv-mes"><summary>${PROCES.length} <span${i18('vn.pas.tots')}>${VN['vn.pas.tots'].ca}</span></summary>`);
+  f.push(`<p class="mv-sub"${i18h('vn.pas.sub')}>${VN['vn.pas.sub'].ca}</p>`);
   f.push('<ol class="mv-pas">');
   PROCES.forEach(p => {
     f.push(`<li class="${p.tip}${p.allee ? ' allee' : ''}"><span class="mv-pk" data-i18n="vn.tip.${p.tip}">${p.tip}</span>` +
       `<b data-i18n="vn.p${p.n}.t">${esc(p.t)}</b><p data-i18n-html="vn.p${p.n}.d">${neg(p.d)}</p></li>`);
   });
-  f.push('</ol>');
+  f.push('</ol></details>');
   f.push('</section>');
 
-  f.push('<section class="mv-sec" id="que-sendu" data-pantalla-nom="Què s\'endú" data-pantalla-nom-ca="Què s\'endú" data-pantalla-nom-es="Qué se lleva">');
+  f.push('<section class="mv-sec" id="que-sendu" data-pantalla-nom="Què t\'emportes" data-pantalla-nom-ca="Què t\'emportes" data-pantalla-nom-es="Qué te llevas">');
   f.push(`<h2${i18('vn.ent.h2')}>${VN['vn.ent.h2'].ca}</h2>`);
   f.push(`<p class="mv-sub" data-i18n="vn.ent.sub">${esc(PAQUET ? PAQUET.endus : '')}</p>`);
   f.push('<div class="mv-ent">');
@@ -2186,6 +2356,7 @@ const DESTINS = [
   { f: join(ARREL, 'index.html'), marca: 'TT-VALOR', fn: blocValor },
   { f: join(SOS, 'vna.html'), marca: 'VNA-LLENC', fn: blocLlenc },
   { f: join(SOS, 'vna.html'), marca: 'VNA-LECTURES', fn: blocLectures },
+  { f: join(SOS, 'vna.html'), marca: 'VNA-DIAGNOSI', fn: blocDiagnosi },
   { f: join(SOS, 'vna.html'), marca: 'VNA-PROCES', fn: blocProces },
   { f: join(SOS, 'vna.html'), marca: 'VNA-SESSIO', fn: blocSessio }
 ];

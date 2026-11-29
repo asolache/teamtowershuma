@@ -18,6 +18,8 @@
  *   CastellColla.FIGURES                 les construccions
  *   CastellColla.posicions(id)           { tronc:[…], pom:[…] } de dalt a baix
  *   CastellColla.munta(caixa)            la vista, a [data-castell-colla]
+ *                                        (data-fluxos-ca / -es: els noms dels
+ *                                        fluxos d'un cas, separats per «|»)
  *
  * Les posicions són les de l'ofici; el que vol dir cada una en una casa és la
  * lectura de `build-castells.js` (POSICIONS), dita aquí des del flux de valor.
@@ -73,17 +75,17 @@
     es: ['Captar clientes', 'Hacer el servicio', 'Cobrar y fidelizar', 'Equipo', 'Proveedores', 'Comunicación', 'Formación', 'Red', 'Conocimiento']
   };
   var T = {
-    ca: { tria: 'Tria el castell', toca: 'Toca un casteller per veure què fa al castell i què és a la teva casa.', castell: 'Al castell', casa: 'Al teu flux',
+    ca: { tria: 'Tria el castell', toca: 'Toca un casteller per veure què fa al castell i què és a la teva organització.', castell: 'Al castell', casa: 'Al teu flux',
       quan: { pilar: 'Un sol flux de valor: un pilar. A dalt, només l\'enxaneta.', torre: 'Dos fluxos que s\'aguanten l\'un a l\'altre.',
-        tres: 'Tres fluxos: la casa que ja té una manera de fer.', quatre: 'Quatre fluxos amb una base ampla.',
-        cinc: 'Un tres i una torre: dues unitats que s\'aixequen juntes.', set: 'Un quatre i un tres: la casa amb dues àrees grans.',
-        nou: 'Tres tresos: una xarxa de cases.' },
+        tres: 'Tres fluxos: l\'organització que ja té una manera de fer.', quatre: 'Quatre fluxos amb una base ampla.',
+        cinc: 'Un tres i una torre: dues unitats que s\'aixequen juntes.', set: 'Un quatre i un tres: l\'organització amb dues àrees grans.',
+        nou: 'Tres tresos: una xarxa d\'organitzacions.' },
       pinya: 'La pinya', tit: 'El castell d\'una organització' },
-    es: { tria: 'Elige el castell', toca: 'Toca un casteller para ver qué hace en el castell y qué es en tu casa.', castell: 'En el castell', casa: 'En tu flujo',
+    es: { tria: 'Elige el castell', toca: 'Toca un casteller para ver qué hace en el castell y qué es en tu organización.', castell: 'En el castell', casa: 'En tu flujo',
       quan: { pilar: 'Un solo flujo de valor: un pilar. Arriba, solo la enxaneta.', torre: 'Dos flujos que se aguantan el uno al otro.',
-        tres: 'Tres flujos: la casa que ya tiene una manera de hacer.', quatre: 'Cuatro flujos con una base ancha.',
-        cinc: 'Un tres y una torre: dos unidades que se levantan juntas.', set: 'Un cuatro y un tres: la casa con dos áreas grandes.',
-        nou: 'Tres tres: una red de casas.' },
+        tres: 'Tres flujos: la organización que ya tiene una manera de hacer.', quatre: 'Cuatro flujos con una base ancha.',
+        cinc: 'Un tres y una torre: dos unidades que se levantan juntas.', set: 'Un cuatro y un tres: la organización con dos áreas grandes.',
+        nou: 'Tres tres: una red de organizaciones.' },
       pinya: 'La piña', tit: 'El castell de una organización' }
   };
 
@@ -149,7 +151,8 @@
     function ll() { return doc.documentElement.lang === 'es' ? 'es' : 'ca'; }
     function pinta() {
       var L = ll(), t = T[L], f = figura(st.f), x = P[st.p];
-      var fl = FLUX[L].slice(0, f.parts.reduce(function (a, b) { return a + b; }, 0));
+      var propis = (caixa.getAttribute('data-fluxos-' + L) || '').split('|').filter(Boolean);
+      var fl = (propis.length ? propis.concat(FLUX[L].slice(propis.length)) : FLUX[L]).slice(0, f.parts.reduce(function (a, b) { return a + b; }, 0));
       caixa.className = 'cc';
       caixa.innerHTML = '<div class="cc-tria" role="group" aria-label="' + esc(t.tria) + '">'
         + FIGURES.map(function (g) { return '<button type="button" data-f="' + g.id + '" aria-pressed="' + (g.id === st.f) + '">' + esc(g[L]) + '</button>'; }).join('')
