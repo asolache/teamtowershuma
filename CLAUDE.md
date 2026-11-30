@@ -28,3 +28,18 @@ Decidit per l'Álvaro el 21/10/2026.
 - A l'hora es mergegen els PR de la tanda, tots seguits. El que no estigui
   llest passa a la següent.
 - El que és urgent per a clients no espera: surt al moment amb la seva preview.
+
+# Models per fil
+
+Decidit per l'Álvaro el 30/11/2026 (`SOS/knowledge/dev/radar-claude.md`).
+Cada fil tria el model i l'esforç en començar, segons el que se li demana:
+
+| Fil | Model | Esforç |
+|---|---|---|
+| Pensar a fons: estratègia, inversió, visió, auditories, mapes difícils | Fable 5.2 | alt |
+| Desenvolupament: PR, webs, vistes del SOS | Opus 5.5 | mitjà |
+| Rutina: tandes, revisió del tauler, posts, resums | Sonnet 5.5 | baix |
+| Classificar i ordenar: correu, leads, etiquetes | Haiku 5.5 | baix |
+
+Si l'Álvaro diu «pensa a fons» o «Fable», el fil puja. Al codi, en canvi, el
+model el tria només el router (veda 182).
