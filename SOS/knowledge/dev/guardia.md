@@ -126,7 +126,7 @@ per setmana, la volta sencera en sis setmanes)
   els que hi falten, els enllaços morts i el que el VNA hi diu (els rols i
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
-- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [ ] vendes ·
+- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#PRN) ·
   [ ] finances · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
@@ -186,6 +186,31 @@ per setmana, la volta sencera en sis setmanes)
     (canvi del motor, peça a part). Per a la cua D: a cada ofici, qui el fa
     conèixer (web, ressenyes, prescriptors, campanyes) amb el que dona i rep,
     o `arees.marketing: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **vendes** (01/12/2026, dimarts; la cua A–C no tenia res a fer:
+  A6, A8, B11 i C12–C14 esperen el #430 o el #445, i els 20 tests vermells de
+  `run.mjs` són de l'app, la portada, `vna.html`, `sw.js`, `formacio.html` o
+  `cliente/`, tots amb PR obert o d'un altre fil · #PRN):
+  - Documents: 12 del tronc comú porten el rol (alta en un toc, guia de Zoho,
+    embut comú, taulers de la colla, leads públics i set sectors del VNA:
+    alimentació, dinamització comercial, negoci, ocupació, producte artesà,
+    servei tècnic i turisme). Cap enllaç relatiu mort als dotze;
+    `cervell.js --check` en verd. Hi faltaria `legal/encargo-cliente.md` (el
+    contracte que se signa quan el client diu sí), però és la plantilla que
+    `rgpd.js` omple tal qual: la capçalera s'hauria de saltar al generador
+    abans de posar-n'hi (peça a part, com `comando-peli.md`).
+  - VNA (`MapaValor.arees` sobre les 35 peces de `base.json` amb intercanvis):
+    29 cobreixen l'àrea (sobretot per «clientes», «servicio», «producto»), 6
+    no. Els 7 models hi són. Hi falten 5 sectors comunitaris (habitatge,
+    energia, joventut, acollida, territori), on el «sí» el donen veïnat,
+    famílies, sòcies consumidores o unitats de convivència, i un ofici:
+    formació de professionals, que diu «matrícula» i «contrato y pago» però
+    cap paraula de l'àrea. Es podria afegir «matricul», «inscrip», «contract»
+    i «veïnat/vecindario» a `taxonomia-universal.json` (canvi del motor, peça
+    a part). Cap sector que diu vendes a la capçalera queda sense l'àrea al
+    mapa. Per a la cua D: als sectors comunitaris, qui s'hi apunta i com
+    (inscripció, quota, adhesió) amb el que dona i rep, o
+    `arees.sales: "no-aplica"` si de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 
