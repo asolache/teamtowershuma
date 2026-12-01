@@ -126,7 +126,7 @@ per setmana, la volta sencera en sis setmanes)
   els que hi falten, els enllaços morts i el que el VNA hi diu (els rols i
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
-- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#PRN) ·
+- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
   [ ] finances · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
@@ -190,7 +190,7 @@ per setmana, la volta sencera en sis setmanes)
 - Torn de **vendes** (01/12/2026, dimarts; la cua A–C no tenia res a fer:
   A6, A8, B11 i C12–C14 esperen el #430 o el #445, i els 20 tests vermells de
   `run.mjs` són de l'app, la portada, `vna.html`, `sw.js`, `formacio.html` o
-  `cliente/`, tots amb PR obert o d'un altre fil · #PRN):
+  `cliente/`, tots amb PR obert o d'un altre fil · #446):
   - Documents: 12 del tronc comú porten el rol (alta en un toc, guia de Zoho,
     embut comú, taulers de la colla, leads públics i set sectors del VNA:
     alimentació, dinamització comercial, negoci, ocupació, producte artesà,
