@@ -1,3 +1,12 @@
+---
+tipo: informe
+de: casa
+rol: [marketing, comunicación]
+fase: crea
+visible: pública
+estado: vigente
+etiquetas: [portada, marca]
+---
 # La trajectòria d'Álvaro Solache · el que es pot dir i d'on surt
 
 > **Font**: correu de presentació escrit per ell mateix (setembre de 2026,
@@ -331,7 +340,8 @@ enllaç que s'obre a fora.
 
 ## 6 · Les webs fetes amb el mètode «mapa de valor i web»
 
-Les primeres webs fetes amb la metodologia de [`mapa-web.md`](mapa-web.md):
+Les primeres webs fetes amb la metodologia de
+`Teamtowers-estrategia/negocio-huma/mapa-web.md` (privat):
 mapa de valor primer, web amb IA després i el coneixement al repositori.
 **Font: l'Álvaro, al fil del projecte, el 08/10/2026.** Des d'aquí no s'han
 pogut obrir (la xarxa d'aquest entorn no hi arriba), o sigui que de cada una

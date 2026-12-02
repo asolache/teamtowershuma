@@ -237,7 +237,11 @@ else bad(`pes ${kb} KB gzip · PASSA el sostre de ${MAX_GZIP_KB} KB. O s'aprima,
    el seu enllaç i l'esquema del sistema sencer (navegador, domini, Netlify,
    GitHub, Google i els connectors), que porta a /conecta/. */
 const SOSTRES = [
-  ['SOS/vna.html', 95, 'el mètode sencer: el llenç, les vuit lectures, les construccions i el mapa de la casa'],
+  /* 95 → 101 (29/11/2026): la consultoria ara obre amb la promesa i hi entra el
+     diagnòstic del cas fet pel motor comú (salut, deu regles, dotze àrees),
+     les cinc capes, el castell de castell-colla.js i les tres portes. Baixarà
+     quan el vocabulari del castell i les construccions marxin a la seva pàgina. */
+  ['SOS/vna.html', 101, 'la promesa, el cas, el diagnòstic, les tres vistes, com es fa, les tres portes, i el mètode per dins (el llenç, les lectures, les construccions i el mapa de la casa)'],
   ['index.html', 75, 'la portada ven el mapa de valor, el que t\'emportes (també l\'equip alineat), el teu camí, la intel·ligència amb l\'esquema del sistema i el que ja automatitzem, i porta a les altres tres pàgines'],
   ['cataleg.html', 48, 'vint-i-un paquets i el mapa de cost'],
   ['qui-som.html', 32, 'el perfil, la trajectòria, els clients i les objeccions'],

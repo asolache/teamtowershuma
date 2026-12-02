@@ -131,20 +131,22 @@ const L = {
     T('El sistema que manté viu el mapa, sense compte', 'El sistema que mantiene vivo el mapa, sin cuenta')]
 };
 const LLOC = [
+  /* 29/11/2026 · Álvaro: els titulars dels desplegables diuen el servei:
+     Consultoria, Desenvolupament web i Formació. Els enllaços no canvien. */
   /* ══ 1 · DIAGNÒSTIC, MAPA I MILLORA ══════════════════════════════════
      El producte. L'ordre és el camí de client: saber on ets, entendre el
      mètode, fer-ne un, i després què es compra i a quin preu. */
-  { id: 'valor', lbl: T('Mapa de valor', 'Mapa de valor'), ic: '🗺',
+  { id: 'valor', lbl: T('Consultoria', 'Consultoría'), ic: '🗺',
     links: [L.vna, L.editor, L.cataleg, L.preus] },
   /* ══ 2 · LA WEB ═══════════════════════════════════════════════════════
      El servei de desenvolupament web: la web surt del mapa. Les dues pàgines
      són esborranys `noindex`, però des del menú s'hi ha de poder arribar. */
-  { id: 'web', lbl: T('La teva web', 'Tu web'), ic: '🌐',
+  { id: 'web', lbl: T('Desenvolupament web', 'Desarrollo web'), ic: '🌐',
     links: [L.mapaWeb, L.conecta] },
   /* ══ 3 · EL SOS COM A FORMACIÓ ACCIÓ ══════════════════════════════════
      No les eines una per una: la porta del SOS, la formació i els fluxos. Qui
      hi entra troba a dins la barra del SOS amb la resta. */
-  { id: 'formacio', lbl: T('SOS i formació', 'SOS y formación'), ic: '🎓',
+  { id: 'formacio', lbl: T('Formació', 'Formación'), ic: '🎓',
     links: [L.app, L.formacio, L.ia] },
   /* ══ 4 · QUI HO SIGNA ═════════════════════════════════════════════════ */
   { id: 'casa', lbl: T('Qui som', 'Quiénes somos'), ic: '🏛', links: [
@@ -270,10 +272,13 @@ const MARCA = ['/', 'Team', 'Towers', 'Humà'];
    costat de la marca: qui és a dins no ha de perdre el camí de sortida. */
 const SOS_CTA = ['/SOS/', T('Obre el SOS', 'Abre el SOS')];
 /* ── Una sola entrada (Àlvaro, 24/10/2026, veda 181) ─────────────────────────
-   Totes les webs porten el mateix accés: el portal del pas 2, amb GitHub o amb
-   correu i contrasenya. Aquí no es fa cap inici de sessió: és un enllaç a
-   /acceso, que `_redirects` porta a acceso.teamtowershuma.com. */
-const ENTRA = ['/acceso', T('Entra', 'Entra')];
+   Totes les webs porten el mateix accés, i aquí no es fa cap inici de sessió:
+   és un enllaç. Fins al 24/11/2026 era /acceso (el portal del pas 2, que
+   `_redirects` porta a acceso.teamtowershuma.com). */
+/* L'Àlvaro, 24/11/2026: «Entra» porta a l'espai de client, a «Tu cuenta», que és
+   on entra qui fa el seu mapa. El portal del pas 2 (/acceso) conserva la seva
+   adreça directa. */
+const ENTRA = ['/cliente/#cuenta', T('Entra', 'Entra')];
 const SOS_MARCA = ['/SOS/', 'El ', 'SOS', ''];
 
 /* Les pàgines de `SOS/` que **venen** una de les tres ofertes, i que per tant

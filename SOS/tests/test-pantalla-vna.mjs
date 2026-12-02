@@ -19,7 +19,10 @@ const ok = (c, m) => { if (c) { pass++; console.log('  ✓ ' + m); } else { fail
 const srv = await serve(join(DIR, '..', '..'), 0), BASE = 'http://127.0.0.1:' + srv.address().port + '/SOS/vna.html';
 const b = await chromium.launch(Object.assign({ args: ['--no-sandbox'] }, process.env.SOS_CHROMIUM ? { executablePath: process.env.SOS_CHROMIUM } : {}));
 
-const IDS = ['com-es-llegeix', 'com-es-fa', 'que-sendu', 'a-la-sala', 'quatre-passes', 'els-rols', 'construccions', 'xarxa', 'colla'];
+/* 29/11/2026: «Inici» és la promesa; el dibuix passa a «El cas», i després el
+   diagnòstic, les vistes, com es fa, què t'emportes i les tres portes. El
+   mètode per dins va al darrere. */
+const IDS = ['el-cas', 'diagnostic', 'vistes', 'com-es-fa', 'que-sendu', 'comenca', 'com-es-llegeix', 'a-la-sala', 'els-rols', 'construccions', 'xarxa', 'colla'];
 for (const [nom, vp] of [['tauleta', { width: 1180, height: 820 }], ['mòbil', { width: 390, height: 844 }]]) {
   console.log('\n══ SOS/vna.html · ' + nom + ' ══');
   const p = await b.newPage({ viewport: vp }), errs = [];
@@ -27,15 +30,16 @@ for (const [nom, vp] of [['tauleta', { width: 1180, height: 820 }], ['mòbil', {
   await p.goto(BASE, { waitUntil: 'load' });
   await p.waitForFunction(() => window.TTPantalla);
   const ps = await p.evaluate(() => TTPantalla.pantalles);
-  ok(ps.length === 10, ps.length + ' pantalles');
-  ok(ps[0].nom === 'Inici', 'la primera és «Inici», la del dibuix');
+  ok(ps.length === IDS.length + 1, ps.length + ' pantalles');
+  ok(ps[0].nom === 'Inici', 'la primera és «Inici», la de la promesa');
+  await p.evaluate(() => TTPantalla.mostra(1));
   ok(JSON.stringify(ps.slice(1).map(x => x.id)) === JSON.stringify(IDS), 'les altres, amb els seus id: ' + ps.slice(1).map(x => x.id).join(', '));
   ok(ps.every(x => x.nom && x.nom.length <= 20), 'cada pestanya té un nom curt');
   ok(await p.evaluate(() => getComputedStyle(document.getElementById('lzViz')).display !== 'none' && document.getElementById('lzViz').offsetParent !== null),
-    'el dibuix es veu a la primera pantalla');
+    'el dibuix es veu a «El cas»');
   if (nom === 'tauleta') {
     const alt = await p.evaluate(() => document.documentElement.scrollHeight / innerHeight);
-    ok(alt <= 2, '«Inici» fa ' + alt.toFixed(1) + ' alçades (abans, 9,3): les lectures llisquen elles');
+    ok(alt <= 2, '«El cas» fa ' + alt.toFixed(1) + ' alçades (abans, 9,3): les lectures llisquen elles');
     ok(await p.evaluate(() => { const r = document.querySelector('.lz-read'); return r.scrollHeight > r.clientHeight; }), 'la llista de lectures té el seu propi desplaçament');
     const alts = [];
     for (let i = 0; i < ps.length; i++) {

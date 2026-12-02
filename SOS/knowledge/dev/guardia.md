@@ -83,7 +83,8 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
    - [x] `SOS/compra.html` · Inici i les set pestanyes pròpies, ara de `pantalla.js`; taules, comanda i mapes llisquen (≤ 2,9 alçades) (#406)
 5. [x] Pantalles de més de 3 alçades a conecta/ia/escola: a `conecta/` els flujos (4,1) i el catàleg (5,7) ara són llistes que llisquen (1,5); ia i escola ja hi cabien; el test exigeix ≤ 3 (#397)
 6. [ ] `SOS/blog.html`: llista d'entrades que llisca i una entrada per pantalla
-7. [ ] `SOS/vedes.html`: filtre a dalt i llista que llisca
+   - Saltada el 24/11/2026: el PR #430 toca `SOS/blog.html`.
+7. [x] `SOS/vedes.html`: filtre fix a dalt; Inici · Índex · Les vedes · Context; índex i vedes llisquen (≤ 1,4 alçades) (#431)
 8. [ ] Quan n'hi hagi 8 o més: el `<script>` dins de les marques de `build-nav.js`
 
 **B · Que el que diu el repo sigui veritat**
@@ -94,12 +95,17 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
    - [ ] `test-rols`, `test-ux-flux` · són de l'app `SOS/index.html` (fil «Revisión UX de SOS»)
    - [ ] `test-cliente` · és de `cliente/` (fil del kanban)
    - Nota: les peces 1–8 es van saltar el 15/11 perquè #376/#378 toquen aquells fitxers.
-10. [ ] Enllaços morts del lloc i del SOS (`build-nav.js --check` i un rastreig de `href` interns)
+10. [x] Enllaços morts del lloc i del SOS: `test-enllacos.mjs` (a la CI) rastreja els `href` de 91 pàgines contra fitxers i `_redirects`; els tres morts de `/ia` i `/finances.html` van on viu ara allò (#432)
+   - 25/11/2026 (dimecres, cua D): el lot 2 d'oficis espera el #424 (mateixos fitxers); A6 i A8 esperen el #430 (`blog.html`, `build-nav.js`); de B9, `test-cost`/`test-endreca` són de la portada (#430), `test-mapavalor`/`test-vna-llenc` de `vna.html` (#430) i `test-ia` de `formacio.html`.
 11. [ ] Textos sense traduir: bloc de la pinya de `vna.html` (19 cadenes), bloc de l'embut del blog
 
 **C · Accessibilitat i pes**
 12. [ ] Camps sense nom i botons sense text accessible a les pàgines del SOS
+   - [x] Passada del 27/11/2026 (divendres; la cua D espera el #424): de les pàgines `SOS/*.html` sense PR obert, només `compra.html` en tenia, 112 camps; ara porten `aria-label` amb el producte i la unitat, i `test-compra.mjs` ho exigeix (#436)
+   - [ ] Falten les del #430 (`vna.html`, `blog.html`, els tres diagnòstics, `pressupost.html`, `vna-suport.html`) i l'app `SOS/index.html`: tornar-hi quan es mergegin
 13. [ ] Zones tàctils de menys de 44 px a mòbil a les pàgines amb `data-pantalla`
+   - [x] Passada del 28/11/2026 (dissabte; la jutgessa no té res a jutjar: el lot 1 encara és al #424): a les 13 pàgines amb `data-pantalla` (menys `cliente/`), les pestanyes de `pantalla.js` feien 40 px d'alt i la creu de l'avís del mòdul (`modul-pantalla.js`) 14 × 16; ara, al dit, 44 × 44. `test-tactil.mjs` ho mesura a l'iPhone 13 (#437)
+   - [ ] Falta la barra de navegació (marca, «casa», menú, «Entra», CTA i el CA/ES de `visio.html`: de 23 a 37 px d'alt). És de `build-nav.js`, que toca el #430: tornar-hi quan es mergegi
 14. [ ] Pes: cap pàgina per sobre del seu sostre gzip (portada 67 KB, app 550 KB); avisar si s'hi acosta
 
 **D · El cervell de VNA** (`SOS/knowledge/vna/`, veda 186)
@@ -129,7 +135,7 @@ per setmana, la volta sencera en sis setmanes)
   els que hi falten, els enllaços morts i el que el VNA hi diu (els rols i
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
-- [x] direcció i estratègia (#417) · [ ] comunicació · [ ] màrqueting · [ ] vendes ·
+- [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [ ] vendes ·
   [ ] finances · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
@@ -149,7 +155,49 @@ per setmana, la volta sencera en sis setmanes)
     i el mateix dia passen al repositori privat `Teamtowers-estrategia/negocio-huma/`;
     més endavant, una auditoria del cervell (organització i estructura).
 
+- Torn de **comunicació** (26/11/2026, #433):
+  - Documents: 9 del tronc comú porten el rol (guia d'estil de la IA, noms
+    oficials, portades, guia i flux de valor, els dos de Molekulon i els
+    sectors acollida, cultura i joventut). Hi faltaven els dos de
+    `knowledge/marketing/`, sense capçalera: ara entren al cervell amb
+    comunicació i màrqueting. La guia d'estil de marca, pública i vigent;
+    `social-posts.md`, privada i esborrany perquè el sedàs atura «pilot» a la
+    crida final. `vision/comando-peli.md` també parla del relat però el genera
+    `build-comando.js`: la capçalera s'hi ha de posar al generador (peça a part).
+    Cap enllaç relatiu mort als onze; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 35 peces de `base.json` amb intercanvis):
+    9 cobreixen l'àrea (sobretot per «relat», «difusió»), 26 no. Hi falten 5
+    dels 7 models (`negoci` inclòs), 11 de 14 sectors i 10 de 14 oficis
+    (restaurant, botiga, esdeveniments, escola d'idiomes…). Acollida i
+    joventut diuen comunicació a la capçalera i el seu mapa no té cap rol ni
+    intercanvi que ho digui. Per a la cua D: a cada ofici, qui explica el
+    negoci fora (xarxes, ressenyes, premsa local) amb el que dona i rep, o
+    `arees.communication: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **màrqueting** (29/11/2026, #439):
+  - Documents: 17 del tronc comú porten el rol (els dos de `marketing/`,
+    portades, embut, disseny web, frontera Molekulon, els dos de Molekulon i
+    nou sectors i models del VNA). Hi faltava `negoci/trajectoria.md`, la
+    biografia d'on surten la portada, les propostes i la premsa, sense
+    capçalera: ara entra amb màrqueting i comunicació, pública i vigent (diu
+    «el que es pot dir», sense xifres). El seu enllaç a `mapa-web.md` era mort
+    (el fitxer va passar a privat amb els quatre de xifres): ara cita
+    `Teamtowers-estrategia/negocio-huma/mapa-web.md` (privat), com fa
+    `vision/embut-comu.md`. `cervell.js --check` en verd, 55 documents.
+  - VNA (`MapaValor.arees` sobre les 35 peces de `base.json` amb intercanvis):
+    17 cobreixen l'àrea (sobretot per «visibilidad», «reseña», «promoción»),
+    18 no. Hi falten 3 dels 7 models (`negoci`, `cura_social`, `formacio`),
+    11 de 14 sectors i 4 de 14 oficis (escola d'idiomes, formació de
+    professionals, restaurant, salut autònoma). `negoci`, `formacio` i
+    `cultura` diuen màrqueting a la capçalera i el seu mapa no ho diu.
+    `negoci` té el rol «Quien te recomienda», però «recomana/recomienda» no és
+    cap paraula de l'àrea: es podria afegir a `taxonomia-universal.json`
+    (canvi del motor, peça a part). Per a la cua D: a cada ofici, qui el fa
+    conèixer (web, ressenyes, prescriptors, campanyes) amb el que dona i rep,
+    o `arees.marketing: "no-aplica"` si de debò no n'hi ha.
+
 ## Esperen l'Álvaro (el guardià no les toca)
 
 - `mapa-web/`: és de venda; ¿fa de «landing» amb scroll o va en pantalles?
 - `SOS/formacio.html`: la porta el fil del catàleg formatiu.
+- `knowledge-base/stakeholders.html` («Stakeholders Dashboard», en anglès, de la generació anterior): publicada, sense cap enllaç que hi porti i sense estils (`styles.css` no existeix). ¿Es retira amb un 301 com les catorze de l'01/10? Fins llavors, `test-enllacos.mjs` la té apartada.
