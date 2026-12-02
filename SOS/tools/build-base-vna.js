@@ -138,13 +138,43 @@ function construeix() {
     tipus, capes: BV.CAPES, peces, classes, pendents };
 }
 
+/* «Qui fa què» (02/12/2026, l'Álvaro: «mostrar más niveles como los roles»):
+   la mateixa base, lleugera, per a la vista del cervell (SOS/cervell/societat.js).
+   Sector (els 21 de la NACE) → ofici → rol → el que dona i el que rep, amb la
+   capa de cada intercanvi. També compta, per sector, les activitats que encara
+   no tenen ofici propi: és la feina que queda al guardià. */
+const SOCIETAT = join(VNA, 'societat.json');
+const KOSHA = { cos: 'anna', energia: 'prana', ment: 'mano', discerniment: 'vijnana', proposit: 'ananda' };
+function societat(b) {
+  const nets = s => String(s || '').trim();
+  const oficis = b.peces.filter(p => p.tipus === 'ofici');
+  const perClasse = {}; b.classes.forEach(c => { perClasse[c.codi] = c; });
+  const sectors = b.peces.filter(p => p.tipus === 'sector-antic').map(sa => {
+    const cls = b.classes.filter(c => (c.sector || []).indexOf(sa.id) >= 0);
+    const of = oficis.filter(o => (o.cnae || []).some(c => perClasse[c] && (perClasse[c].sector || []).indexOf(sa.id) >= 0)).map(o => ({
+      id: o.id, nom: o.nom, cnae: o.cnae, estat: o.font === 'models-mapa.js' ? 'a-ma' : (o.estat || 'esborrany'), centre: o.centre || '',
+      rols: (o.rols || []).map(r => nets(r.nom)),
+      ix: (o.intercanvis || []).map((x, i) => { const k = (o.capes || [])[i] || []; return [x[0], x[1], x[2] === 'tangible' ? 'T' : 'I', x[3], x[4] === 'tangible' ? 'T' : 'I', x[5], KOSHA[k[0]] || '', KOSHA[k[1]] || '']; })
+    }));
+    return { id: sa.id.replace('sec2009_', ''), nom: sa.nom, rols: (sa.rols || []).map(r => [nets(r.nom), r.castell || '']),
+      activitats: cls.length, ambOfici: cls.filter(c => c.nivell === 'exacta').length, oficis: of };
+  });
+  /* Els ponts: el mateix nom de rol en tres o més oficis. */
+  const compta = {}; oficis.forEach(o => { const vist = {}; (o.rols || []).forEach(r => { const k = nets(r.nom).toLowerCase(); if (!vist[k]) { vist[k] = 1; (compta[k] = compta[k] || { nom: nets(r.nom), n: 0 }).n++; } }); });
+  const ponts = Object.keys(compta).map(k => compta[k]).filter(x => x.n >= 3).sort((a, c) => c.n - a.n || a.nom.localeCompare(c.nom)).map(x => [x.nom, x.n]);
+  return { nota: 'GENERAT per SOS/tools/build-base-vna.js des de base.json. No s\'edita a mà.', activitats: b.classes.length,
+    ambOfici: b.cobertura.exacta, pendents: b.pendents.length, sectors, ponts };
+}
+
 const text = JSON.stringify(construeix(), null, 0).replace(/\},\{"id"/g, '},\n{"id"').replace(/\},\{"codi"/g, '},\n{"codi"') + '\n';
+const textSoc = JSON.stringify(societat(JSON.parse(text))).replace(/\]\},\{"id"/g, ']},\n{"id"') + '\n';
 if (process.argv.includes('--check')) {
   const ara = existsSync(SORTIDA) ? readFileSync(SORTIDA, 'utf8') : '';
   if (ara !== text) { console.error('✗ SOS/knowledge/vna/base.json no està al dia. Refés-lo amb: node SOS/tools/build-base-vna.js'); process.exit(1); }
+  if ((existsSync(SOCIETAT) ? readFileSync(SOCIETAT, 'utf8') : '') !== textSoc) { console.error('✗ SOS/knowledge/vna/societat.json no està al dia. Refés-lo amb: node SOS/tools/build-base-vna.js'); process.exit(1); }
   console.log('✓ base.json al dia');
 } else {
-  writeFileSync(SORTIDA, text);
+  writeFileSync(SORTIDA, text); writeFileSync(SOCIETAT, textSoc);
   const b = JSON.parse(text), c = b.cobertura;
   console.log('base.json: ' + b.peces.length + ' peces ' + JSON.stringify(b.tipus) + ' · ' + b.cataleg.classes + ' classes: ' + c.exacta + ' exactes, ' + c.aproximada + ' aproximades, ' + c.nomesSector + ' només sector, ' + c.res + ' res · ' + (text.length / 1024).toFixed(0) + ' KB');
   /* Qui decideix (MapaValor.decideix): les peces amb intercanvis que no ho diuen, per a la cua D del guardià. */
