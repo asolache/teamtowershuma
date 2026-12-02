@@ -44,6 +44,16 @@ const llista = s => (Array.isArray(s) ? s : String(s || '').split(/[,·]/)).map(
    educació, salut, cultura, professionals), l'administració i la indústria pesada al final. */
 const PRIORITAT = ['I', 'G', 'T', 'Q', 'S', 'R', 'N', 'O', 'F', 'A', 'C', 'J', 'K', 'M', 'H', 'L', 'E', 'D', 'B', 'P', 'U', 'V'];
 /* Divisions de la indústria que són ofici de petit taller: van abans que la resta de la C. */
+/* Els quatre focus del negoci van davant de tot (02/12/2026, l'Àlvaro: «que no pare»).
+   Lots de 10 en aquest ordre: A Fent Pinya, B Events Penedès, C TeamTowers Humà,
+   D SOS comunitari, E la resta del barri. Després, la resta per PRIORITAT.
+   Informe: /mnt/project-files/producto/informe-mapas-cnae.md, apartat 2. */
+const FOCUS = [
+  '93.12', '94.99', '85.51', '85.52', '93.29', '93.19', '90.31', '72.20', '78.10', '94.12',
+  '01.21', '11.01', '46.34', '47.25', '79.11', '79.12', '49.39', '74.20', '96.23', '77.39',
+  '69.20', '69.10', '73.11', '62.10', '62.20', '63.10', '59.11', '18.12', '73.20', '82.99',
+  '84.11', '88.10', '88.91', '88.99', '87.30', '35.14', '91.11', '10.71', '47.21', '01.13',
+  '38.21', '81.30', '96.21', '47.22', '41.00', '43.99', '91.21', '91.30', '49.32', '53.20'];
 const C_PETITA = ['10', '11', '13', '14', '15', '16', '18', '23', '25', '31', '32', '33'];
 
 /* El codi exacte dels oficis que ja hi eren (revisat a mà el 15/11/2026 contra la NACE 2.1). */
@@ -118,7 +128,7 @@ function construeix() {
   });
   const compta = k => classes.filter(c => c.nivell === k).length;
   const perSeccio = {}; classes.forEach(c => { const s = perSeccio[c.seccio] = perSeccio[c.seccio] || { total: 0, especifica: 0 }; s.total++; if (c.nivell === 'exacta' || c.nivell === 'aproximada') s.especifica++; });
-  const rang = c => { const i = PRIORITAT.indexOf(c.seccio); return (i < 0 ? 99 : i) * 2 + (c.seccio === 'C' && C_PETITA.indexOf(c.codi.slice(0, 2)) < 0 ? 1 : 0); };
+  const rang = c => { const f = FOCUS.indexOf(c.codi); if (f >= 0) return f - FOCUS.length; const i = PRIORITAT.indexOf(c.seccio); return (i < 0 ? 99 : i) * 2 + (c.seccio === 'C' && C_PETITA.indexOf(c.codi.slice(0, 2)) < 0 ? 1 : 0); };
   const pendents = classes.filter(c => c.nivell !== 'exacta').sort((a, b) => rang(a) - rang(b) || a.codi.localeCompare(b.codi)).map(c => c.codi);
   const tipus = {}; peces.forEach(p => { tipus[p.tipus] = (tipus[p.tipus] || 0) + 1; });
 

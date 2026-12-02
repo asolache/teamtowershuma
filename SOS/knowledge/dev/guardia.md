@@ -45,6 +45,13 @@ l'API ni cap crèdit. Cada ofici passa per `salutOfici` (sota 70 es descarta) i
 entra a `base/oficis-generats.json` com a **esborrany**: una persona el revisa
 abans que el vegi un client.
 
+**Que no pari (l'Álvaro, 02/12/2026).** L'ordre de `pendents` el marquen els
+quatre focus del negoci (`FOCUS` a `build-base-vna.js`): lot A Fent Pinya,
+B Events Penedès, C TeamTowers Humà, D SOS comunitari, E la resta del barri;
+després, la resta del catàleg. Si el PR del lot anterior encara no s'ha
+mergejat, el lot nou **no espera**: surt d'una branca nova feta sobre la del PR
+obert, i el seu PR ho diu («va sobre el #N»). La tanda els entra en ordre.
+
 ## Què no fa mai
 
 - Mergear, tocar producció o Netlify, escriure fora (correus, Zoho, la web
@@ -100,7 +107,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     peticions del lot a `banc-mapes/resultats/a-ma/`, i `--ingereix <fitxer>`
     fa passar les respostes pel mateix camí (salut, descartats, `build-base-vna.js`).
     Test que ho cobreixi. (#405)
-16. [ ] Lots de 10 en l'ordre de `pendents` (comença per l'hostaleria, 55.x).
+16. [ ] Lots de 10 en l'ordre de `pendents` (des del 02/12/2026, els focus A–E; abans, l'hostaleria 55.x).
     Marca aquí el lot i el PR: «lot N · codis · entrats/descartats (#PR)».
     Cada ofici diu les àrees que li falten (`arees_falten`, de `MapaValor.arees`):
     una àrea crítica que falta va a «falta», o l'ofici no entra.
