@@ -3,6 +3,674 @@
  "estat": "esborrany",
  "oficis": [
   {
+   "id": "0121_viticultor_de_finca_familiar",
+   "cnae": "01.21",
+   "classe": "Cultivo de la vid",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🍇",
+   "paraules": "viña, cepa, vendimia, uva, parcela, poda, tratamientos, cooperativa, vinya, cep, verema, raïm, parcel·la, esporga",
+   "veda": {
+    "clau": [
+     "**Viticultora → celler: confiança en la parcel·la.** El celler paga més la uva quan sap d'on ve i com s'ha cuidat.",
+     "**Colla de vinya → viticultora: ull a la cep.** Qui poda i verema veu la plaga abans que ningú.",
+     "**Enoturista → finca: recomanació.** Una passejada per la vinya ven més que una etiqueta."
+    ],
+    "falta": [
+     "El relleu: qui portarà la finca d'aquí a deu anys",
+     "El coneixement de cada parcel·la, que només és al cap de qui la treballa"
+    ],
+    "preguntes": [
+     "A qui veneu la uva i com es fixa el preu?",
+     "Qui us avisa primer quan hi ha una plaga?",
+     "Qui visita la vinya i què se'n emporta?"
+    ],
+    "senyals": [
+     "El celler repeteix i paga per qualitat",
+     "La mateixa colla torna cada verema",
+     "Visitants que tornen i porten amics"
+    ]
+   },
+   "es": {
+    "nom": "Viticultor de finca familiar",
+    "diu": "Para una viticultora o finca familiar que cultiva la viña y vende la uva a bodegas o cooperativas.",
+    "roles": [
+     "Propietaria de la finca vitícola",
+     "Equipo de viña y temporeros",
+     "Bodega o cooperativa compradora",
+     "Técnico agrónomo de campo",
+     "Consejo regulador de la denominación",
+     "Proveedores de planta y tratamientos",
+     "Enoturista y vecino que recomienda"
+    ],
+    "pairs": [
+     [
+      "Propietaria de la finca vitícola",
+      "Bodega o cooperativa compradora",
+      "tangible",
+      "uva sana en su punto",
+      "tangible",
+      "pago por kilo y grado"
+     ],
+     [
+      "Propietaria de la finca vitícola",
+      "Bodega o cooperativa compradora",
+      "intangible",
+      "historia y relato de la parcela",
+      "intangible",
+      "valoración de la calidad"
+     ],
+     [
+      "Propietaria de la finca vitícola",
+      "Equipo de viña y temporeros",
+      "tangible",
+      "jornal, contrato y calendario",
+      "intangible",
+      "oficio y cuidado de la cepa"
+     ],
+     [
+      "Equipo de viña y temporeros",
+      "Propietaria de la finca vitícola",
+      "intangible",
+      "avisos de lo que ven",
+      "intangible",
+      "formación y planificación de vendimia"
+     ],
+     [
+      "Técnico agrónomo de campo",
+      "Propietaria de la finca vitícola",
+      "intangible",
+      "diagnóstico de suelo y plagas",
+      "tangible",
+      "honorarios y datos de campo"
+     ],
+     [
+      "Consejo regulador de la denominación",
+      "Propietaria de la finca vitícola",
+      "tangible",
+      "registro, normativa y etiqueta",
+      "tangible",
+      "cuota y declaración de cosecha"
+     ],
+     [
+      "Proveedores de planta y tratamientos",
+      "Propietaria de la finca vitícola",
+      "tangible",
+      "planta, abono y material",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Enoturista y vecino que recomienda",
+      "Propietaria de la finca vitícola",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "paseo por la viña y relato"
+     ],
+     [
+      "Bodega o cooperativa compradora",
+      "Enoturista y vecino que recomienda",
+      "intangible",
+      "marca del territorio",
+      "tangible",
+      "compra de vino"
+     ],
+     [
+      "Técnico agrónomo de campo",
+      "Equipo de viña y temporeros",
+      "intangible",
+      "formación en poda y tratamientos",
+      "intangible",
+      "datos de campo de cada parcela"
+     ]
+    ],
+    "passos": [
+     "Dibujar a quién se vende la uva y qué vuelve",
+     "Registrar cada parcela y su cultivo",
+     "Cuidar al equipo de viña todo el año",
+     "Abrir la viña a visitas con la bodega",
+     "Pensar el relevo de la finca"
+    ],
+    "centre": "Propietaria de la finca vitícola",
+    "bona": "Que la bodega sepa de qué parcela viene cada uva y lo pague."
+   },
+   "ca": {
+    "nom": "Viticultor de finca familiar",
+    "diu": "Per a una viticultora o finca familiar que conrea la vinya i ven el raïm a cellers o cooperatives.",
+    "roles": [
+     "Propietària de la finca vitícola",
+     "Colla de vinya i temporers",
+     "Celler o cooperativa compradora",
+     "Tècnic agrònom de camp",
+     "Consell regulador de la denominació",
+     "Proveïdors de planta i tractaments",
+     "Enoturista i veí que recomana"
+    ],
+    "pairs": [
+     [
+      "Propietària de la finca vitícola",
+      "Celler o cooperativa compradora",
+      "tangible",
+      "raïm sa al seu punt",
+      "tangible",
+      "pagament per quilo i grau"
+     ],
+     [
+      "Propietària de la finca vitícola",
+      "Celler o cooperativa compradora",
+      "intangible",
+      "història i relat de la parcel·la",
+      "intangible",
+      "valoració de la qualitat"
+     ],
+     [
+      "Propietària de la finca vitícola",
+      "Colla de vinya i temporers",
+      "tangible",
+      "jornal, contracte i calendari",
+      "intangible",
+      "ofici i cura del cep"
+     ],
+     [
+      "Colla de vinya i temporers",
+      "Propietària de la finca vitícola",
+      "intangible",
+      "avisos del que veuen",
+      "intangible",
+      "formació i planificació de la verema"
+     ],
+     [
+      "Tècnic agrònom de camp",
+      "Propietària de la finca vitícola",
+      "intangible",
+      "diagnosi de sòl i plagues",
+      "tangible",
+      "honoraris i dades de camp"
+     ],
+     [
+      "Consell regulador de la denominació",
+      "Propietària de la finca vitícola",
+      "tangible",
+      "registre, normativa i etiqueta",
+      "tangible",
+      "quota i declaració de collita"
+     ],
+     [
+      "Proveïdors de planta i tractaments",
+      "Propietària de la finca vitícola",
+      "tangible",
+      "planta, adob i material",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Enoturista i veí que recomana",
+      "Propietària de la finca vitícola",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "passeig per la vinya i relat"
+     ],
+     [
+      "Celler o cooperativa compradora",
+      "Enoturista i veí que recomana",
+      "intangible",
+      "marca del territori",
+      "tangible",
+      "compra de vi"
+     ],
+     [
+      "Tècnic agrònom de camp",
+      "Colla de vinya i temporers",
+      "intangible",
+      "formació en poda i tractaments",
+      "intangible",
+      "dades de camp de cada parcel·la"
+     ]
+    ],
+    "passos": [
+     "Dibuixar a qui es ven el raïm i què torna",
+     "Registrar cada parcel·la i el seu cultiu",
+     "Cuidar la colla de vinya tot l'any",
+     "Obrir la vinya a visites amb el celler",
+     "Pensar el relleu de la finca"
+    ],
+    "centre": "Propietària de la finca vitícola",
+    "bona": "Que el celler sàpiga de quina parcel·la ve cada raïm i ho pagui."
+   },
+   "en": {
+    "nom": "Family vineyard grower",
+    "diu": "For a grower or family estate that farms vines and sells the grapes to wineries or co-ops.",
+    "roles": [
+     "Vineyard owner",
+     "Vineyard crew and seasonal pickers",
+     "Buying winery or co-op",
+     "Field agronomist",
+     "Appellation regulatory board",
+     "Plant and treatment suppliers",
+     "Wine tourist and neighbour who recommends"
+    ],
+    "pairs": [
+     [
+      "Vineyard owner",
+      "Buying winery or co-op",
+      "tangible",
+      "healthy grapes at ripeness",
+      "tangible",
+      "payment per kilo and degree"
+     ],
+     [
+      "Vineyard owner",
+      "Buying winery or co-op",
+      "intangible",
+      "story of the plot",
+      "intangible",
+      "feedback on quality"
+     ],
+     [
+      "Vineyard owner",
+      "Vineyard crew and seasonal pickers",
+      "tangible",
+      "wages, contract and schedule",
+      "intangible",
+      "craft and care of the vines"
+     ],
+     [
+      "Vineyard crew and seasonal pickers",
+      "Vineyard owner",
+      "intangible",
+      "alerts on what they see",
+      "intangible",
+      "training and harvest planning"
+     ],
+     [
+      "Field agronomist",
+      "Vineyard owner",
+      "intangible",
+      "soil and pest diagnosis",
+      "tangible",
+      "fees and field data"
+     ],
+     [
+      "Appellation regulatory board",
+      "Vineyard owner",
+      "tangible",
+      "register, rules and label",
+      "tangible",
+      "fee and harvest declaration"
+     ],
+     [
+      "Plant and treatment suppliers",
+      "Vineyard owner",
+      "tangible",
+      "plants, fertiliser and supplies",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Wine tourist and neighbour who recommends",
+      "Vineyard owner",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "vineyard walk and story"
+     ],
+     [
+      "Buying winery or co-op",
+      "Wine tourist and neighbour who recommends",
+      "intangible",
+      "territory brand",
+      "tangible",
+      "wine purchase"
+     ],
+     [
+      "Field agronomist",
+      "Vineyard crew and seasonal pickers",
+      "intangible",
+      "training in pruning and treatments",
+      "intangible",
+      "field data from each plot"
+     ]
+    ],
+    "passos": [
+     "Map who buys the grapes and what comes back",
+     "Record each plot and how it is farmed",
+     "Look after the vineyard crew all year",
+     "Open the vineyard to visits with the winery",
+     "Plan the estate's succession"
+    ],
+    "centre": "Vineyard owner",
+    "bona": "The winery should know which plot each grape comes from, and pay for it."
+   }
+  },
+  {
+   "id": "1101_destileria_artesana",
+   "cnae": "11.01",
+   "classe": "Destilación, rectificación y mezcla de bebidas alcohólicas",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🥃",
+   "paraules": "destilería, alambique, licor, vermut, ginebra, ratafía, aguardiente, botellas, destil·leria, alambí, licor, vermut, ratafia, ampolles",
+   "veda": {
+    "clau": [
+     "**Mestre destil·lador → clients: confiança en la recepta.** El licor es ven per qui el fa i d'on surten les herbes.",
+     "**Bars i botigues → destil·leria: prescripció.** El cambrer que el recomana val més que un anunci.",
+     "**Pagesos → destil·leria: matèria primera del territori.** Herba, fruita o brisa amb nom i origen."
+    ],
+    "falta": [
+     "Els permisos d'impostos especials i qui els porta",
+     "La relació amb els pagesos que dona l'origen"
+    ],
+    "preguntes": [
+     "D'on surt cada ingredient i qui el cull?",
+     "Quins bars us recomanen sense que els ho demaneu?",
+     "Qui porta el dipòsit fiscal i els precintes?"
+    ],
+    "senyals": [
+     "Bars que tornen a demanar sense visita comercial",
+     "Pagesos que reserven la collita per a vosaltres",
+     "Visites que acaben en compra i recomanació"
+    ]
+   },
+   "es": {
+    "nom": "Destilería artesana",
+    "diu": "Para una destilería pequeña que elabora licores, vermut o aguardientes con producto del territorio.",
+    "roles": [
+     "Gerencia de la destilería",
+     "Maestro destilador y equipo de elaboración",
+     "Agricultores y cooperativa que suministran",
+     "Bares y tiendas que recomiendan",
+     "Distribuidor de bebidas",
+     "Hacienda y aduana de impuestos especiales",
+     "Visitante de la destilería"
+    ],
+    "pairs": [
+     [
+      "Agricultores y cooperativa que suministran",
+      "Gerencia de la destilería",
+      "tangible",
+      "fruta, hierbas y orujo",
+      "tangible",
+      "pago y compromiso de compra"
+     ],
+     [
+      "Agricultores y cooperativa que suministran",
+      "Gerencia de la destilería",
+      "intangible",
+      "origen y saber del campo",
+      "intangible",
+      "valor para su cultivo"
+     ],
+     [
+      "Gerencia de la destilería",
+      "Maestro destilador y equipo de elaboración",
+      "tangible",
+      "alambique, recetas y salario",
+      "intangible",
+      "oficio y elaboración cuidada"
+     ],
+     [
+      "Gerencia de la destilería",
+      "Distribuidor de bebidas",
+      "tangible",
+      "botellas etiquetadas y precintadas",
+      "tangible",
+      "pedido por plataforma y pago"
+     ],
+     [
+      "Distribuidor de bebidas",
+      "Bares y tiendas que recomiendan",
+      "tangible",
+      "reparto y stock",
+      "tangible",
+      "pedido de reposición"
+     ],
+     [
+      "Bares y tiendas que recomiendan",
+      "Gerencia de la destilería",
+      "intangible",
+      "recomendación al cliente final",
+      "intangible",
+      "formación y relato de marca"
+     ],
+     [
+      "Hacienda y aduana de impuestos especiales",
+      "Gerencia de la destilería",
+      "intangible",
+      "control del depósito fiscal",
+      "tangible",
+      "impuestos especiales y declaraciones"
+     ],
+     [
+      "Gerencia de la destilería",
+      "Visitante de la destilería",
+      "intangible",
+      "visita y cata con relato",
+      "tangible",
+      "compra en tienda y reserva"
+     ],
+     [
+      "Visitante de la destilería",
+      "Bares y tiendas que recomiendan",
+      "intangible",
+      "reseñas y boca a boca",
+      "intangible",
+      "sensación de descubrimiento"
+     ]
+    ],
+    "passos": [
+     "Dibujar de dónde sale cada ingrediente",
+     "Ordenar depósito fiscal y etiquetado",
+     "Elegir distribuidor y bares prescriptores",
+     "Abrir la destilería a visitas",
+     "Medir qué bares repiten y por qué"
+    ],
+    "centre": "Gerencia de la destilería",
+    "bona": "Que cada botella cuente de qué campo y de qué manos sale."
+   },
+   "ca": {
+    "nom": "Destil·leria artesana",
+    "diu": "Per a una destil·leria petita que elabora licors, vermut o aiguardents amb producte del territori.",
+    "roles": [
+     "Gerència de la destil·leria",
+     "Mestre destil·lador i equip d'elaboració",
+     "Pagesos i cooperativa que subministren",
+     "Bars i botigues que recomanen",
+     "Distribuïdor de begudes",
+     "Hisenda i duana d'impostos especials",
+     "Visitant de la destil·leria"
+    ],
+    "pairs": [
+     [
+      "Pagesos i cooperativa que subministren",
+      "Gerència de la destil·leria",
+      "tangible",
+      "fruita, herbes i brisa",
+      "tangible",
+      "pagament i compromís de compra"
+     ],
+     [
+      "Pagesos i cooperativa que subministren",
+      "Gerència de la destil·leria",
+      "intangible",
+      "origen i saber del camp",
+      "intangible",
+      "valor per al seu cultiu"
+     ],
+     [
+      "Gerència de la destil·leria",
+      "Mestre destil·lador i equip d'elaboració",
+      "tangible",
+      "alambí, receptes i salari",
+      "intangible",
+      "ofici i elaboració acurada"
+     ],
+     [
+      "Gerència de la destil·leria",
+      "Distribuïdor de begudes",
+      "tangible",
+      "ampolles etiquetades i precintades",
+      "tangible",
+      "comanda per plataforma i pagament"
+     ],
+     [
+      "Distribuïdor de begudes",
+      "Bars i botigues que recomanen",
+      "tangible",
+      "repartiment i estoc",
+      "tangible",
+      "comanda de reposició"
+     ],
+     [
+      "Bars i botigues que recomanen",
+      "Gerència de la destil·leria",
+      "intangible",
+      "recomanació al client final",
+      "intangible",
+      "formació i relat de marca"
+     ],
+     [
+      "Hisenda i duana d'impostos especials",
+      "Gerència de la destil·leria",
+      "intangible",
+      "control del dipòsit fiscal",
+      "tangible",
+      "impostos especials i declaracions"
+     ],
+     [
+      "Gerència de la destil·leria",
+      "Visitant de la destil·leria",
+      "intangible",
+      "visita i tast amb relat",
+      "tangible",
+      "compra a botiga i reserva"
+     ],
+     [
+      "Visitant de la destil·leria",
+      "Bars i botigues que recomanen",
+      "intangible",
+      "ressenyes i boca-orella",
+      "intangible",
+      "sensació de descobriment"
+     ]
+    ],
+    "passos": [
+     "Dibuixar d'on surt cada ingredient",
+     "Ordenar dipòsit fiscal i etiquetatge",
+     "Triar distribuïdor i bars prescriptors",
+     "Obrir la destil·leria a visites",
+     "Mesurar quins bars repeteixen i per què"
+    ],
+    "centre": "Gerència de la destil·leria",
+    "bona": "Que cada ampolla expliqui de quin camp i de quines mans surt."
+   },
+   "en": {
+    "nom": "Craft distillery",
+    "diu": "For a small distillery making liqueurs, vermouth or spirits from local produce.",
+    "roles": [
+     "Distillery management",
+     "Master distiller and production team",
+     "Farmers and co-op who supply",
+     "Bars and shops that recommend",
+     "Drinks distributor",
+     "Tax office and excise authority",
+     "Distillery visitor"
+    ],
+    "pairs": [
+     [
+      "Farmers and co-op who supply",
+      "Distillery management",
+      "tangible",
+      "fruit, herbs and pomace",
+      "tangible",
+      "payment and purchase commitment"
+     ],
+     [
+      "Farmers and co-op who supply",
+      "Distillery management",
+      "intangible",
+      "origin and field knowledge",
+      "intangible",
+      "value for their crop"
+     ],
+     [
+      "Distillery management",
+      "Master distiller and production team",
+      "tangible",
+      "still, recipes and wages",
+      "intangible",
+      "craft and careful distilling"
+     ],
+     [
+      "Distillery management",
+      "Drinks distributor",
+      "tangible",
+      "labelled and sealed bottles",
+      "tangible",
+      "platform order and payment"
+     ],
+     [
+      "Drinks distributor",
+      "Bars and shops that recommend",
+      "tangible",
+      "delivery and stock",
+      "tangible",
+      "restock order"
+     ],
+     [
+      "Bars and shops that recommend",
+      "Distillery management",
+      "intangible",
+      "recommending to drinkers",
+      "intangible",
+      "training and brand story"
+     ],
+     [
+      "Tax office and excise authority",
+      "Distillery management",
+      "intangible",
+      "bonded warehouse control",
+      "tangible",
+      "excise duty and returns"
+     ],
+     [
+      "Distillery management",
+      "Distillery visitor",
+      "intangible",
+      "tour and tasting with story",
+      "tangible",
+      "shop purchase and booking"
+     ],
+     [
+      "Distillery visitor",
+      "Bars and shops that recommend",
+      "intangible",
+      "reviews and word of mouth",
+      "intangible",
+      "sense of discovery"
+     ]
+    ],
+    "passos": [
+     "Map where each ingredient comes from",
+     "Sort out bonded warehouse and labelling",
+     "Choose a distributor and prescriber bars",
+     "Open the distillery to visitors",
+     "Track which bars reorder and why"
+    ],
+    "centre": "Distillery management",
+    "bona": "Every bottle should tell which field and which hands it comes from."
+   }
+  },
+  {
    "id": "4611_agente_comercial_de_productos_agrarios",
    "cnae": "46.11",
    "classe": "Actividades de intermediarios del comercio al por mayor de materias primas agrarias, animales vivos, materias primas textiles y productos semielaborados",
@@ -692,6 +1360,1020 @@
     ],
     "centre": "Agency management",
     "bona": "Customers buy safety: the product arrives well and someone answers if it fails."
+   }
+  },
+  {
+   "id": "4634_distribuidor_de_bebidas_de_zona",
+   "cnae": "46.34",
+   "classe": "Comercio al por mayor de bebidas",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🚚",
+   "paraules": "distribuidor, almacén, reparto, ruta, bodegas, bares, restaurantes, pedidos, distribuïdor, magatzem, repartiment, ruta, cellers, bars, comandes",
+   "veda": {
+    "clau": [
+     "**Comercial de ruta → bar: consell.** El bar compra a qui li diu què es mou i què no.",
+     "**Cellers → distribuïdor: exclusiva de zona.** La confiança es paga amb cartera, no amb descompte.",
+     "**Repartidor → bar: puntualitat.** Un dissabte sense cervesa no es perdona."
+    ],
+    "falta": [
+     "El retorn d'envasos i barrils, i qui el compta",
+     "El que el repartidor sap de cada bar i no s'apunta enlloc"
+    ],
+    "preguntes": [
+     "Quins cellers us donen l'exclusiva i per què?",
+     "Qui avisa quan un bar baixa comandes?",
+     "Què passa amb barrils i caixes buides?"
+    ],
+    "senyals": [
+     "Bars que demanen consell abans de canviar la carta",
+     "Rutes sense incidències el cap de setmana",
+     "Cellers que us proposen novetats primer"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidor de bebidas de zona",
+    "diu": "Para un distribuidor pequeño de vinos, cervezas y refrescos que sirve a bares, restaurantes y tiendas de su comarca.",
+    "roles": [
+     "Gerencia del distribuidor",
+     "Equipo de almacén y repartidores",
+     "Comercial de ruta",
+     "Bodegas y fabricantes",
+     "Bares, restaurantes y tiendas clientes",
+     "Cocinero o sumiller que recomienda",
+     "Gestoría fiscal y aseguradora"
+    ],
+    "pairs": [
+     [
+      "Bodegas y fabricantes",
+      "Gerencia del distribuidor",
+      "tangible",
+      "producto y condiciones de zona",
+      "tangible",
+      "pedidos y pago puntual"
+     ],
+     [
+      "Bodegas y fabricantes",
+      "Gerencia del distribuidor",
+      "intangible",
+      "confianza y exclusiva",
+      "intangible",
+      "datos de rotación y mercado"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Equipo de almacén y repartidores",
+      "tangible",
+      "rutas, vehículo y salario",
+      "intangible",
+      "cuidado del stock y del cliente"
+     ],
+     [
+      "Equipo de almacén y repartidores",
+      "Bares, restaurantes y tiendas clientes",
+      "tangible",
+      "entrega puntual y envases",
+      "intangible",
+      "trato diario y avisos"
+     ],
+     [
+      "Comercial de ruta",
+      "Bares, restaurantes y tiendas clientes",
+      "intangible",
+      "consejo de carta y novedades",
+      "tangible",
+      "pedido semanal"
+     ],
+     [
+      "Bares, restaurantes y tiendas clientes",
+      "Gerencia del distribuidor",
+      "tangible",
+      "pago de facturas",
+      "intangible",
+      "fidelidad y comentarios"
+     ],
+     [
+      "Cocinero o sumiller que recomienda",
+      "Bares, restaurantes y tiendas clientes",
+      "intangible",
+      "difusión de vinos en su red",
+      "intangible",
+      "visibilidad de su criterio"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Cocinero o sumiller que recomienda",
+      "intangible",
+      "catas y formación",
+      "intangible",
+      "prescripción en sala"
+     ],
+     [
+      "Gestoría fiscal y aseguradora",
+      "Gerencia del distribuidor",
+      "tangible",
+      "contabilidad, seguros y normativa",
+      "tangible",
+      "honorarios y documentación"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Comercial de ruta",
+      "tangible",
+      "catálogo, app de pedidos y comisión",
+      "intangible",
+      "lo que se oye en la calle"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué bodegas y qué clientes sostienen la ruta",
+     "Ordenar almacén, stock y envases",
+     "Dar al comercial datos de cada cliente",
+     "Hacer catas con los que recomiendan",
+     "Revisar cada mes qué rota y qué no"
+    ],
+    "centre": "Gerencia del distribuidor",
+    "bona": "Que el bar vea al distribuidor como un consejero, no como un camión."
+   },
+   "ca": {
+    "nom": "Distribuïdor de begudes de zona",
+    "diu": "Per a un distribuïdor petit de vins, cerveses i refrescos que serveix bars, restaurants i botigues de la comarca.",
+    "roles": [
+     "Gerència del distribuïdor",
+     "Equip de magatzem i repartidors",
+     "Comercial de ruta",
+     "Cellers i fabricants",
+     "Bars, restaurants i botigues clients",
+     "Cuiner o sommelier que recomana",
+     "Gestoria fiscal i asseguradora"
+    ],
+    "pairs": [
+     [
+      "Cellers i fabricants",
+      "Gerència del distribuïdor",
+      "tangible",
+      "producte i condicions de zona",
+      "tangible",
+      "comandes i pagament puntual"
+     ],
+     [
+      "Cellers i fabricants",
+      "Gerència del distribuïdor",
+      "intangible",
+      "confiança i exclusiva",
+      "intangible",
+      "dades de rotació i mercat"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Equip de magatzem i repartidors",
+      "tangible",
+      "rutes, vehicle i salari",
+      "intangible",
+      "cura de l'estoc i del client"
+     ],
+     [
+      "Equip de magatzem i repartidors",
+      "Bars, restaurants i botigues clients",
+      "tangible",
+      "lliurament puntual i envasos",
+      "intangible",
+      "tracte diari i avisos"
+     ],
+     [
+      "Comercial de ruta",
+      "Bars, restaurants i botigues clients",
+      "intangible",
+      "consell de carta i novetats",
+      "tangible",
+      "comanda setmanal"
+     ],
+     [
+      "Bars, restaurants i botigues clients",
+      "Gerència del distribuïdor",
+      "tangible",
+      "pagament de factures",
+      "intangible",
+      "fidelitat i comentaris"
+     ],
+     [
+      "Cuiner o sommelier que recomana",
+      "Bars, restaurants i botigues clients",
+      "intangible",
+      "difusió de vins a la seva xarxa",
+      "intangible",
+      "visibilitat del seu criteri"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Cuiner o sommelier que recomana",
+      "intangible",
+      "tasts i formació",
+      "intangible",
+      "prescripció a sala"
+     ],
+     [
+      "Gestoria fiscal i asseguradora",
+      "Gerència del distribuïdor",
+      "tangible",
+      "comptabilitat, assegurances i normativa",
+      "tangible",
+      "honoraris i documentació"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Comercial de ruta",
+      "tangible",
+      "catàleg, app de comandes i comissió",
+      "intangible",
+      "el que se sent al carrer"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quins cellers i quins clients sostenen la ruta",
+     "Ordenar magatzem, estoc i envasos",
+     "Donar al comercial dades de cada client",
+     "Fer tasts amb els que recomanen",
+     "Revisar cada mes què roda i què no"
+    ],
+    "centre": "Gerència del distribuïdor",
+    "bona": "Que el bar vegi el distribuïdor com un conseller, no com un camió."
+   },
+   "en": {
+    "nom": "Local drinks wholesaler",
+    "diu": "For a small wine, beer and soft-drink wholesaler serving bars, restaurants and shops in its area.",
+    "roles": [
+     "Wholesaler management",
+     "Warehouse team and drivers",
+     "Route sales rep",
+     "Wineries and producers",
+     "Client bars, restaurants and shops",
+     "Chef or sommelier who recommends",
+     "Tax adviser and insurer"
+    ],
+    "pairs": [
+     [
+      "Wineries and producers",
+      "Wholesaler management",
+      "tangible",
+      "products and area terms",
+      "tangible",
+      "orders and timely payment"
+     ],
+     [
+      "Wineries and producers",
+      "Wholesaler management",
+      "intangible",
+      "trust and exclusivity",
+      "intangible",
+      "sell-through and market data"
+     ],
+     [
+      "Wholesaler management",
+      "Warehouse team and drivers",
+      "tangible",
+      "routes, van and wages",
+      "intangible",
+      "care of stock and clients"
+     ],
+     [
+      "Warehouse team and drivers",
+      "Client bars, restaurants and shops",
+      "tangible",
+      "timely delivery and returns",
+      "intangible",
+      "daily rapport and tip-offs"
+     ],
+     [
+      "Route sales rep",
+      "Client bars, restaurants and shops",
+      "intangible",
+      "menu advice and new products",
+      "tangible",
+      "weekly order"
+     ],
+     [
+      "Client bars, restaurants and shops",
+      "Wholesaler management",
+      "tangible",
+      "invoice payment",
+      "intangible",
+      "loyalty and feedback"
+     ],
+     [
+      "Chef or sommelier who recommends",
+      "Client bars, restaurants and shops",
+      "intangible",
+      "spreading wines through their network",
+      "intangible",
+      "visibility for their taste"
+     ],
+     [
+      "Wholesaler management",
+      "Chef or sommelier who recommends",
+      "intangible",
+      "tastings and training",
+      "intangible",
+      "in-room prescribing"
+     ],
+     [
+      "Tax adviser and insurer",
+      "Wholesaler management",
+      "tangible",
+      "accounts, insurance and compliance",
+      "tangible",
+      "fees and paperwork"
+     ],
+     [
+      "Wholesaler management",
+      "Route sales rep",
+      "tangible",
+      "catalogue, ordering app and commission",
+      "intangible",
+      "what is heard on the street"
+     ]
+    ],
+    "passos": [
+     "Map which wineries and clients carry the route",
+     "Organise warehouse, stock and returns",
+     "Give the rep data on each client",
+     "Hold tastings with recommenders",
+     "Review each month what sells and what not"
+    ],
+    "centre": "Wholesaler management",
+    "bona": "Bars should see the wholesaler as an adviser, not a lorry."
+   }
+  },
+  {
+   "id": "4725_tienda_de_vinos_y_bebidas_de_barrio",
+   "cnae": "47.25",
+   "classe": "Comercio al por menor de bebidas",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🍷",
+   "paraules": "vinoteca, bodega, cata, vinos, cervezas artesanas, consejo, barrio, celler, botiga de vins, tast, vins, cerveses, consell, barri",
+   "veda": {
+    "clau": [
+     "**Botiguera → client: consell.** Es ven l'ampolla que algú t'ha explicat.",
+     "**Productors → botiga: relat.** Conèixer qui ho fa permet explicar-ho.",
+     "**Client → veïns: recomanació.** El tast del divendres omple la botiga del dissabte."
+    ],
+    "falta": [
+     "El que el client va dir que li agradava, que ningú apunta",
+     "Les col·laboracions amb restaurants del barri"
+    ],
+    "preguntes": [
+     "Quants clients torneu a veure cada mes?",
+     "Quins productors coneixeu en persona?",
+     "Què us demanen que no teniu?"
+    ],
+    "senyals": [
+     "Clients que demanen «el que em recomanis»",
+     "Tastos plens sense anunciar-los gaire",
+     "Productors que us porten novetats abans"
+    ]
+   },
+   "es": {
+    "nom": "Tienda de vinos y bebidas de barrio",
+    "diu": "Para una vinoteca o tienda de bebidas de barrio que vende con consejo y catas.",
+    "roles": [
+     "Propietaria de la vinoteca",
+     "Equipo de tienda",
+     "Clientes del barrio",
+     "Bodegas y productores pequeños",
+     "Distribuidor de bebidas",
+     "Restaurante vecino que recomienda",
+     "Ayuntamiento y licencias"
+    ],
+    "pairs": [
+     [
+      "Propietaria de la vinoteca",
+      "Clientes del barrio",
+      "tangible",
+      "vino elegido y bien guardado",
+      "tangible",
+      "pago de la compra"
+     ],
+     [
+      "Propietaria de la vinoteca",
+      "Clientes del barrio",
+      "intangible",
+      "consejo y relato de cada vino",
+      "intangible",
+      "gustos, fidelidad y reseñas"
+     ],
+     [
+      "Bodegas y productores pequeños",
+      "Propietaria de la vinoteca",
+      "tangible",
+      "botellas a precio de bodega",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Bodegas y productores pequeños",
+      "Propietaria de la vinoteca",
+      "intangible",
+      "visita y saber del productor",
+      "intangible",
+      "visibilidad en el barrio"
+     ],
+     [
+      "Distribuidor de bebidas",
+      "Propietaria de la vinoteca",
+      "tangible",
+      "reposición y suministro",
+      "tangible",
+      "pago a plazo"
+     ],
+     [
+      "Propietaria de la vinoteca",
+      "Equipo de tienda",
+      "tangible",
+      "salario, horario y catas",
+      "intangible",
+      "atención y formación en vinos"
+     ],
+     [
+      "Restaurante vecino que recomienda",
+      "Clientes del barrio",
+      "intangible",
+      "recomendación de la tienda",
+      "intangible",
+      "clientes que vuelven al restaurante"
+     ],
+     [
+      "Propietaria de la vinoteca",
+      "Restaurante vecino que recomienda",
+      "intangible",
+      "vinos para su carta",
+      "tangible",
+      "pedido del restaurante"
+     ],
+     [
+      "Ayuntamiento y licencias",
+      "Propietaria de la vinoteca",
+      "tangible",
+      "licencia de venta de alcohol",
+      "tangible",
+      "tasas y cumplimiento"
+     ],
+     [
+      "Equipo de tienda",
+      "Clientes del barrio",
+      "intangible",
+      "newsletter y catas en la app",
+      "intangible",
+      "apuntarse y traer amigos"
+     ]
+    ],
+    "passos": [
+     "Dibujar quién compra y por consejo de quién",
+     "Conocer en persona a los productores",
+     "Montar una agenda de catas",
+     "Aliarse con restaurantes del barrio",
+     "Apuntar los gustos de cada cliente"
+    ],
+    "centre": "Propietaria de la vinoteca",
+    "bona": "Que cada cliente salga sabiendo por qué se lleva esa botella."
+   },
+   "ca": {
+    "nom": "Botiga de vins i begudes de barri",
+    "diu": "Per a una botiga de vins o begudes de barri que ven amb consell i tastos.",
+    "roles": [
+     "Propietària de la botiga de vins",
+     "Equip de botiga",
+     "Clients del barri",
+     "Cellers i productors petits",
+     "Distribuïdor de begudes",
+     "Restaurant veí que recomana",
+     "Ajuntament i llicències"
+    ],
+    "pairs": [
+     [
+      "Propietària de la botiga de vins",
+      "Clients del barri",
+      "tangible",
+      "vi triat i ben guardat",
+      "tangible",
+      "pagament de la compra"
+     ],
+     [
+      "Propietària de la botiga de vins",
+      "Clients del barri",
+      "intangible",
+      "consell i relat de cada vi",
+      "intangible",
+      "gustos, fidelitat i ressenyes"
+     ],
+     [
+      "Cellers i productors petits",
+      "Propietària de la botiga de vins",
+      "tangible",
+      "ampolles a preu de celler",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Cellers i productors petits",
+      "Propietària de la botiga de vins",
+      "intangible",
+      "visita i saber del productor",
+      "intangible",
+      "visibilitat al barri"
+     ],
+     [
+      "Distribuïdor de begudes",
+      "Propietària de la botiga de vins",
+      "tangible",
+      "reposició i subministrament",
+      "tangible",
+      "pagament a termini"
+     ],
+     [
+      "Propietària de la botiga de vins",
+      "Equip de botiga",
+      "tangible",
+      "salari, horari i tastos",
+      "intangible",
+      "atenció i formació en vins"
+     ],
+     [
+      "Restaurant veí que recomana",
+      "Clients del barri",
+      "intangible",
+      "recomanació de la botiga",
+      "intangible",
+      "clients que tornen al restaurant"
+     ],
+     [
+      "Propietària de la botiga de vins",
+      "Restaurant veí que recomana",
+      "intangible",
+      "vins per a la seva carta",
+      "tangible",
+      "comanda del restaurant"
+     ],
+     [
+      "Ajuntament i llicències",
+      "Propietària de la botiga de vins",
+      "tangible",
+      "llicència de venda d'alcohol",
+      "tangible",
+      "taxes i compliment"
+     ],
+     [
+      "Equip de botiga",
+      "Clients del barri",
+      "intangible",
+      "butlletí i tastos a l'app",
+      "intangible",
+      "apuntar-se i portar amics"
+     ]
+    ],
+    "passos": [
+     "Dibuixar qui compra i per consell de qui",
+     "Conèixer en persona els productors",
+     "Muntar una agenda de tastos",
+     "Aliar-se amb restaurants del barri",
+     "Apuntar els gustos de cada client"
+    ],
+    "centre": "Propietària de la botiga de vins",
+    "bona": "Que cada client surti sabent per què s'emporta aquella ampolla."
+   },
+   "en": {
+    "nom": "Neighbourhood wine and drinks shop",
+    "diu": "For a neighbourhood wine or drinks shop that sells through advice and tastings.",
+    "roles": [
+     "Wine shop owner",
+     "Shop team",
+     "Neighbourhood customers",
+     "Small wineries and producers",
+     "Drinks distributor",
+     "Neighbouring restaurant that recommends",
+     "Town hall and licences"
+    ],
+    "pairs": [
+     [
+      "Wine shop owner",
+      "Neighbourhood customers",
+      "tangible",
+      "well-chosen, well-kept wine",
+      "tangible",
+      "purchase payment"
+     ],
+     [
+      "Wine shop owner",
+      "Neighbourhood customers",
+      "intangible",
+      "advice and story of each wine",
+      "intangible",
+      "tastes, loyalty and reviews"
+     ],
+     [
+      "Small wineries and producers",
+      "Wine shop owner",
+      "tangible",
+      "bottles at cellar-door terms",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Small wineries and producers",
+      "Wine shop owner",
+      "intangible",
+      "visit and producer knowledge",
+      "intangible",
+      "visibility in the neighbourhood"
+     ],
+     [
+      "Drinks distributor",
+      "Wine shop owner",
+      "tangible",
+      "restocking and supply",
+      "tangible",
+      "deferred payment"
+     ],
+     [
+      "Wine shop owner",
+      "Shop team",
+      "tangible",
+      "wages, hours and tastings",
+      "intangible",
+      "service and wine training"
+     ],
+     [
+      "Neighbouring restaurant that recommends",
+      "Neighbourhood customers",
+      "intangible",
+      "recommending the shop",
+      "intangible",
+      "diners who come back"
+     ],
+     [
+      "Wine shop owner",
+      "Neighbouring restaurant that recommends",
+      "intangible",
+      "wines for their list",
+      "tangible",
+      "restaurant order"
+     ],
+     [
+      "Town hall and licences",
+      "Wine shop owner",
+      "tangible",
+      "alcohol sales licence",
+      "tangible",
+      "fees and compliance"
+     ],
+     [
+      "Shop team",
+      "Neighbourhood customers",
+      "intangible",
+      "newsletter and tastings in the app",
+      "intangible",
+      "signing up and bringing friends"
+     ]
+    ],
+    "passos": [
+     "Map who buys and on whose advice",
+     "Meet the producers in person",
+     "Set up a tasting diary",
+     "Team up with local restaurants",
+     "Note each customer's tastes"
+    ],
+    "centre": "Wine shop owner",
+    "bona": "Every customer should leave knowing why they chose that bottle."
+   }
+  },
+  {
+   "id": "4939_transporte_de_grupos_y_traslados",
+   "cnae": "49.39",
+   "classe": "Otros tipos de transporte terrestre de pasajeros n.c.o.p.",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🚐",
+   "paraules": "minibús, autocar, traslados, conductor, excursiones, grupos, rutas escolares, chófer, trasllats, conductor, excursions, grups, rutes, xofer",
+   "veda": {
+    "clau": [
+     "**Conductor → passatgers: seguretat i tracte.** Els grups recorden qui els va portar.",
+     "**Agències → transportista: volum.** La confiança es guanya arribant a l'hora.",
+     "**Taller → empresa: vehicle a punt.** Sense manteniment no hi ha servei."
+    ],
+    "falta": [
+     "Les hores de descans del conductor i qui les vigila",
+     "Qui omple els trajectes de tornada buits"
+    ],
+    "preguntes": [
+     "Qui us porta més serveis i per què us tria?",
+     "Com sabeu que el vehicle està a punt?",
+     "Què passa quan un conductor està de baixa?"
+    ],
+    "senyals": [
+     "Agències que reserven abans de demanar pressupost a altres",
+     "Zero incidències d'inspecció",
+     "Conductors que es queden anys"
+    ]
+   },
+   "es": {
+    "nom": "Transporte de grupos y traslados",
+    "diu": "Para una empresa pequeña o autónomo de minibús o autocar que hace traslados, excursiones y rutas.",
+    "roles": [
+     "Gerencia de la empresa de transporte",
+     "Conductores del equipo",
+     "Pasajeros y grupos",
+     "Agencias y operadores que contratan",
+     "Taller y proveedor de combustible",
+     "Administración de transporte e inspección",
+     "Escuela o asociación que recomienda"
+    ],
+    "pairs": [
+     [
+      "Agencias y operadores que contratan",
+      "Gerencia de la empresa de transporte",
+      "tangible",
+      "servicios contratados",
+      "tangible",
+      "vehículo, conductor y factura"
+     ],
+     [
+      "Agencias y operadores que contratan",
+      "Gerencia de la empresa de transporte",
+      "intangible",
+      "confianza y volumen",
+      "intangible",
+      "puntualidad y flexibilidad"
+     ],
+     [
+      "Conductores del equipo",
+      "Pasajeros y grupos",
+      "intangible",
+      "trato, seguridad y calma",
+      "intangible",
+      "reseñas y difusión en redes"
+     ],
+     [
+      "Gerencia de la empresa de transporte",
+      "Conductores del equipo",
+      "tangible",
+      "salario, cuadrante y formación",
+      "intangible",
+      "cuidado del vehículo y avisos"
+     ],
+     [
+      "Taller y proveedor de combustible",
+      "Gerencia de la empresa de transporte",
+      "tangible",
+      "mantenimiento y combustible",
+      "tangible",
+      "pago y pedido regular"
+     ],
+     [
+      "Administración de transporte e inspección",
+      "Gerencia de la empresa de transporte",
+      "tangible",
+      "licencias, ITV y tacógrafo",
+      "tangible",
+      "tasas, seguros y datos"
+     ],
+     [
+      "Escuela o asociación que recomienda",
+      "Gerencia de la empresa de transporte",
+      "intangible",
+      "recomendación a otras familias",
+      "intangible",
+      "servicio cuidado a los niños"
+     ],
+     [
+      "Conductores del equipo",
+      "Escuela o asociación que recomienda",
+      "intangible",
+      "puntualidad y trato a los niños",
+      "intangible",
+      "confianza y avisos de la escuela"
+     ],
+     [
+      "Gerencia de la empresa de transporte",
+      "Agencias y operadores que contratan",
+      "intangible",
+      "agenda y respuesta rápida",
+      "intangible",
+      "ideas de nuevas rutas"
+     ]
+    ],
+    "passos": [
+     "Dibujar quién contrata y por qué",
+     "Ordenar licencias, seguros y descansos",
+     "Planificar mantenimiento y agenda",
+     "Cuidar a los conductores",
+     "Buscar servicios para las vueltas vacías"
+    ],
+    "centre": "Gerencia de la empresa de transporte",
+    "bona": "Que el conductor sea la cara de la empresa y se le cuide como tal."
+   },
+   "ca": {
+    "nom": "Transport de grups i trasllats",
+    "diu": "Per a una empresa petita o autònom de minibús o autocar que fa trasllats, excursions i rutes.",
+    "roles": [
+     "Gerència de l'empresa de transport",
+     "Conductors de l'equip",
+     "Passatgers i grups",
+     "Agències i operadors que contracten",
+     "Taller i proveïdor de combustible",
+     "Administració de transport i inspecció",
+     "Escola o associació que recomana"
+    ],
+    "pairs": [
+     [
+      "Agències i operadors que contracten",
+      "Gerència de l'empresa de transport",
+      "tangible",
+      "serveis contractats",
+      "tangible",
+      "vehicle, conductor i factura"
+     ],
+     [
+      "Agències i operadors que contracten",
+      "Gerència de l'empresa de transport",
+      "intangible",
+      "confiança i volum",
+      "intangible",
+      "puntualitat i flexibilitat"
+     ],
+     [
+      "Conductors de l'equip",
+      "Passatgers i grups",
+      "intangible",
+      "tracte, seguretat i calma",
+      "intangible",
+      "ressenyes i difusió a xarxes"
+     ],
+     [
+      "Gerència de l'empresa de transport",
+      "Conductors de l'equip",
+      "tangible",
+      "salari, quadrant i formació",
+      "intangible",
+      "cura del vehicle i avisos"
+     ],
+     [
+      "Taller i proveïdor de combustible",
+      "Gerència de l'empresa de transport",
+      "tangible",
+      "manteniment i combustible",
+      "tangible",
+      "pagament i comanda regular"
+     ],
+     [
+      "Administració de transport i inspecció",
+      "Gerència de l'empresa de transport",
+      "tangible",
+      "llicències, ITV i tacògraf",
+      "tangible",
+      "taxes, assegurances i dades"
+     ],
+     [
+      "Escola o associació que recomana",
+      "Gerència de l'empresa de transport",
+      "intangible",
+      "recomanació a altres famílies",
+      "intangible",
+      "servei acurat als infants"
+     ],
+     [
+      "Conductors de l'equip",
+      "Escola o associació que recomana",
+      "intangible",
+      "puntualitat i tracte als infants",
+      "intangible",
+      "confiança i avisos de l'escola"
+     ],
+     [
+      "Gerència de l'empresa de transport",
+      "Agències i operadors que contracten",
+      "intangible",
+      "agenda i resposta ràpida",
+      "intangible",
+      "idees de rutes noves"
+     ]
+    ],
+    "passos": [
+     "Dibuixar qui contracta i per què",
+     "Ordenar llicències, assegurances i descansos",
+     "Planificar manteniment i agenda",
+     "Cuidar els conductors",
+     "Buscar serveis per a les tornades buides"
+    ],
+    "centre": "Gerència de l'empresa de transport",
+    "bona": "Que el conductor sigui la cara de l'empresa i se'l cuidi com a tal."
+   },
+   "en": {
+    "nom": "Group transport and transfers",
+    "diu": "For a small firm or owner-driver doing transfers, excursions and routes by minibus or coach.",
+    "roles": [
+     "Transport company management",
+     "Drivers",
+     "Passengers and groups",
+     "Hiring agencies and operators",
+     "Garage and fuel supplier",
+     "Transport authority and inspection",
+     "School or association that recommends"
+    ],
+    "pairs": [
+     [
+      "Hiring agencies and operators",
+      "Transport company management",
+      "tangible",
+      "booked services",
+      "tangible",
+      "vehicle, driver and invoice"
+     ],
+     [
+      "Hiring agencies and operators",
+      "Transport company management",
+      "intangible",
+      "trust and volume",
+      "intangible",
+      "punctuality and flexibility"
+     ],
+     [
+      "Drivers",
+      "Passengers and groups",
+      "intangible",
+      "care, safety and calm",
+      "intangible",
+      "reviews and word on social media"
+     ],
+     [
+      "Transport company management",
+      "Drivers",
+      "tangible",
+      "wages, rota and training",
+      "intangible",
+      "vehicle care and alerts"
+     ],
+     [
+      "Garage and fuel supplier",
+      "Transport company management",
+      "tangible",
+      "maintenance and fuel",
+      "tangible",
+      "payment and regular orders"
+     ],
+     [
+      "Transport authority and inspection",
+      "Transport company management",
+      "tangible",
+      "licences, roadworthiness and tachograph",
+      "tangible",
+      "fees, insurance and records"
+     ],
+     [
+      "School or association that recommends",
+      "Transport company management",
+      "intangible",
+      "recommending to other families",
+      "intangible",
+      "careful service for children"
+     ],
+     [
+      "Drivers",
+      "School or association that recommends",
+      "intangible",
+      "punctuality and care for children",
+      "intangible",
+      "trust and notices from the school"
+     ],
+     [
+      "Transport company management",
+      "Hiring agencies and operators",
+      "intangible",
+      "schedule and quick reply",
+      "intangible",
+      "ideas for new routes"
+     ]
+    ],
+    "passos": [
+     "Map who hires you and why",
+     "Sort out licences, insurance and rest times",
+     "Plan maintenance and schedule",
+     "Look after the drivers",
+     "Find work for empty return trips"
+    ],
+    "centre": "Transport company management",
+    "bona": "The driver is the face of the company and should be cared for as such."
    }
   },
   {
@@ -3809,6 +5491,650 @@
    }
   },
   {
+   "id": "7420_fotografa_de_reportajes_y_eventos",
+   "cnae": "74.20",
+   "classe": "Actividades de fotografía",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "📷",
+   "paraules": "fotógrafa, reportaje, bodas, eventos, sesión, retoque, encargo, portfolio, fotògrafa, reportatge, casaments, esdeveniments, sessió, retoc, encàrrec",
+   "veda": {
+    "clau": [
+     "**Fotògrafa → client: mirada.** Es paga com et veu algú altre, no el nombre de fotos.",
+     "**Organitzadors → fotògrafa: recomanació.** Un casament porta el següent.",
+     "**Client → fotògrafa: permís d'ús.** Una imatge que es pot ensenyar val per a tot el portfolio."
+    ],
+    "falta": [
+     "Els drets d'imatge i qui els firma",
+     "El temps d'edició, que ningú veu i és la meitat de la feina"
+    ],
+    "preguntes": [
+     "D'on us vénen els encàrrecs?",
+     "Quantes hores d'edició hi ha darrere d'una sessió?",
+     "Qui firma els permisos de les persones que surten?"
+    ],
+    "senyals": [
+     "Clients que us recomanen sense que ho demaneu",
+     "Organitzadors que us tenen a la llista",
+     "Imatges que es poden ensenyar amb permís"
+    ]
+   },
+   "es": {
+    "nom": "Fotógrafa de reportajes y eventos",
+    "diu": "Para una fotógrafa autónoma o un estudio pequeño que hace bodas, eventos, retratos y encargos de empresa.",
+    "roles": [
+     "Fotógrafa propietaria del estudio",
+     "Ayudante y equipo de edición",
+     "Clientes particulares y empresas",
+     "Organizadores de eventos y espacios",
+     "Laboratorio e imprenta",
+     "Cliente que recomienda",
+     "Gestoría y asesoría legal"
+    ],
+    "pairs": [
+     [
+      "Fotógrafa propietaria del estudio",
+      "Clientes particulares y empresas",
+      "tangible",
+      "reportaje editado y entregado",
+      "tangible",
+      "presupuesto y pago"
+     ],
+     [
+      "Fotógrafa propietaria del estudio",
+      "Clientes particulares y empresas",
+      "intangible",
+      "mirada y calma en la sesión",
+      "intangible",
+      "confianza y permiso de uso"
+     ],
+     [
+      "Fotógrafa propietaria del estudio",
+      "Ayudante y equipo de edición",
+      "tangible",
+      "encargo, horas y salario",
+      "intangible",
+      "elaboración y edición cuidada"
+     ],
+     [
+      "Organizadores de eventos y espacios",
+      "Fotógrafa propietaria del estudio",
+      "intangible",
+      "colaboración y recomendación",
+      "intangible",
+      "fotos para su web y redes"
+     ],
+     [
+      "Laboratorio e imprenta",
+      "Fotógrafa propietaria del estudio",
+      "tangible",
+      "álbumes y copias impresas",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Cliente que recomienda",
+      "Fotógrafa propietaria del estudio",
+      "intangible",
+      "reseñas y boca a boca",
+      "intangible",
+      "recuerdo bien contado"
+     ],
+     [
+      "Gestoría y asesoría legal",
+      "Fotógrafa propietaria del estudio",
+      "tangible",
+      "contratos, derechos de imagen y RGPD",
+      "tangible",
+      "honorarios y documentación"
+     ],
+     [
+      "Cliente que recomienda",
+      "Organizadores de eventos y espacios",
+      "intangible",
+      "recomendación de la fotógrafa",
+      "intangible",
+      "contactos de nuevos clientes"
+     ],
+     [
+      "Ayudante y equipo de edición",
+      "Clientes particulares y empresas",
+      "intangible",
+      "archivo digital y galería online",
+      "intangible",
+      "elección de sus fotos favoritas"
+     ]
+    ],
+    "passos": [
+     "Dibujar de dónde vienen los encargos",
+     "Ordenar contratos y permisos de imagen",
+     "Contar las horas de edición en el precio",
+     "Cuidar a organizadores y espacios",
+     "Pedir reseña al entregar"
+    ],
+    "centre": "Fotógrafa propietaria del estudio",
+    "bona": "Que el cliente pague por la mirada y no por el número de fotos."
+   },
+   "ca": {
+    "nom": "Fotògrafa de reportatges i esdeveniments",
+    "diu": "Per a una fotògrafa autònoma o un estudi petit que fa casaments, esdeveniments, retrats i encàrrecs d'empresa.",
+    "roles": [
+     "Fotògrafa propietària de l'estudi",
+     "Ajudant i equip d'edició",
+     "Clients particulars i empreses",
+     "Organitzadors d'esdeveniments i espais",
+     "Laboratori i impremta",
+     "Client que recomana",
+     "Gestoria i assessoria legal"
+    ],
+    "pairs": [
+     [
+      "Fotògrafa propietària de l'estudi",
+      "Clients particulars i empreses",
+      "tangible",
+      "reportatge editat i lliurat",
+      "tangible",
+      "pressupost i pagament"
+     ],
+     [
+      "Fotògrafa propietària de l'estudi",
+      "Clients particulars i empreses",
+      "intangible",
+      "mirada i calma a la sessió",
+      "intangible",
+      "confiança i permís d'ús"
+     ],
+     [
+      "Fotògrafa propietària de l'estudi",
+      "Ajudant i equip d'edició",
+      "tangible",
+      "encàrrec, hores i salari",
+      "intangible",
+      "elaboració i edició acurada"
+     ],
+     [
+      "Organitzadors d'esdeveniments i espais",
+      "Fotògrafa propietària de l'estudi",
+      "intangible",
+      "col·laboració i recomanació",
+      "intangible",
+      "fotos per a la seva web i xarxes"
+     ],
+     [
+      "Laboratori i impremta",
+      "Fotògrafa propietària de l'estudi",
+      "tangible",
+      "àlbums i còpies impreses",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Client que recomana",
+      "Fotògrafa propietària de l'estudi",
+      "intangible",
+      "ressenyes i boca-orella",
+      "intangible",
+      "record ben explicat"
+     ],
+     [
+      "Gestoria i assessoria legal",
+      "Fotògrafa propietària de l'estudi",
+      "tangible",
+      "contractes, drets d'imatge i RGPD",
+      "tangible",
+      "honoraris i documentació"
+     ],
+     [
+      "Client que recomana",
+      "Organitzadors d'esdeveniments i espais",
+      "intangible",
+      "recomanació de la fotògrafa",
+      "intangible",
+      "contactes de clients nous"
+     ],
+     [
+      "Ajudant i equip d'edició",
+      "Clients particulars i empreses",
+      "intangible",
+      "arxiu digital i galeria en línia",
+      "intangible",
+      "tria de les seves fotos preferides"
+     ]
+    ],
+    "passos": [
+     "Dibuixar d'on vénen els encàrrecs",
+     "Ordenar contractes i permisos d'imatge",
+     "Comptar les hores d'edició al preu",
+     "Cuidar organitzadors i espais",
+     "Demanar ressenya en lliurar"
+    ],
+    "centre": "Fotògrafa propietària de l'estudi",
+    "bona": "Que el client pagui per la mirada i no pel nombre de fotos."
+   },
+   "en": {
+    "nom": "Event and reportage photographer",
+    "diu": "For a freelance photographer or small studio doing weddings, events, portraits and corporate work.",
+    "roles": [
+     "Photographer and studio owner",
+     "Assistant and editing team",
+     "Private and business clients",
+     "Event planners and venues",
+     "Print lab",
+     "Client who recommends",
+     "Accountant and legal adviser"
+    ],
+    "pairs": [
+     [
+      "Photographer and studio owner",
+      "Private and business clients",
+      "tangible",
+      "edited and delivered shoot",
+      "tangible",
+      "quote and payment"
+     ],
+     [
+      "Photographer and studio owner",
+      "Private and business clients",
+      "intangible",
+      "eye and calm during the shoot",
+      "intangible",
+      "trust and usage permission"
+     ],
+     [
+      "Photographer and studio owner",
+      "Assistant and editing team",
+      "tangible",
+      "assignments, hours and pay",
+      "intangible",
+      "careful processing and editing"
+     ],
+     [
+      "Event planners and venues",
+      "Photographer and studio owner",
+      "intangible",
+      "collaboration and recommendation",
+      "intangible",
+      "photos for their website and social media"
+     ],
+     [
+      "Print lab",
+      "Photographer and studio owner",
+      "tangible",
+      "albums and prints",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Client who recommends",
+      "Photographer and studio owner",
+      "intangible",
+      "reviews and word of mouth",
+      "intangible",
+      "a memory well told"
+     ],
+     [
+      "Accountant and legal adviser",
+      "Photographer and studio owner",
+      "tangible",
+      "contracts, image rights and GDPR",
+      "tangible",
+      "fees and paperwork"
+     ],
+     [
+      "Client who recommends",
+      "Event planners and venues",
+      "intangible",
+      "recommending the photographer",
+      "intangible",
+      "new client contacts"
+     ],
+     [
+      "Assistant and editing team",
+      "Private and business clients",
+      "intangible",
+      "digital archive and online gallery",
+      "intangible",
+      "choice of favourite photos"
+     ]
+    ],
+    "passos": [
+     "Map where bookings come from",
+     "Sort out contracts and image releases",
+     "Count editing hours in the quote",
+     "Look after planners and venues",
+     "Ask for a review on delivery"
+    ],
+    "centre": "Photographer and studio owner",
+    "bona": "Clients should pay for the eye, not the number of photos."
+   }
+  },
+  {
+   "id": "7739_alquiler_de_material_para_eventos",
+   "cnae": "77.39",
+   "classe": "Alquiler de otra maquinaria, equipos y bienes materiales n.c.o.p.",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🎪",
+   "paraules": "alquiler, carpas, mobiliario, montaje, eventos, material, sonido, presupuesto, lloguer, carpes, mobiliari, muntatge, esdeveniments, material, so",
+   "veda": {
+    "clau": [
+     "**Equip de muntatge → organitzador: tranquil·litat.** Es paga que tot estigui a punt a l'hora.",
+     "**Espais i cellers → empresa: recomanació.** L'espai que et posa a la seva llista t'omple el calendari.",
+     "**Organitzador → empresa: comentaris.** Saber què ha fallat millora el muntatge següent."
+    ],
+    "falta": [
+     "El material que torna malmès i qui el paga",
+     "La temporada baixa: què fa l'equip a l'hivern"
+    ],
+    "preguntes": [
+     "Quins espais us recomanen?",
+     "Com es controla el material que surt i el que torna?",
+     "Qui firma les assegurances i permisos dels muntatges?"
+    ],
+    "senyals": [
+     "Espais que us posen a la llista sense demanar-ho",
+     "Material que torna sencer",
+     "Organitzadors que reserven per a l'any següent"
+    ]
+   },
+   "es": {
+    "nom": "Alquiler de material para eventos",
+    "diu": "Para una empresa pequeña que alquila y monta carpas, mobiliario, iluminación o sonido para eventos.",
+    "roles": [
+     "Gerencia de la empresa de alquiler",
+     "Equipo de montaje y almacén",
+     "Organizadores y clientes del evento",
+     "Espacios y bodegas partners que recomiendan",
+     "Fabricantes y proveedores de material",
+     "Ayuntamiento y aseguradora",
+     "Transportista"
+    ],
+    "pairs": [
+     [
+      "Gerencia de la empresa de alquiler",
+      "Organizadores y clientes del evento",
+      "tangible",
+      "material montado a tiempo",
+      "tangible",
+      "presupuesto y pago"
+     ],
+     [
+      "Equipo de montaje y almacén",
+      "Organizadores y clientes del evento",
+      "intangible",
+      "tranquilidad y soluciones",
+      "intangible",
+      "comentarios tras el evento"
+     ],
+     [
+      "Gerencia de la empresa de alquiler",
+      "Equipo de montaje y almacén",
+      "tangible",
+      "salario, agenda digital y formación",
+      "intangible",
+      "cuidado del material y oficio"
+     ],
+     [
+      "Espacios y bodegas partners que recomiendan",
+      "Gerencia de la empresa de alquiler",
+      "intangible",
+      "recomendación a organizadores",
+      "intangible",
+      "montajes que lucen su espacio"
+     ],
+     [
+      "Fabricantes y proveedores de material",
+      "Gerencia de la empresa de alquiler",
+      "tangible",
+      "material, piezas y reparación",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Ayuntamiento y aseguradora",
+      "Gerencia de la empresa de alquiler",
+      "tangible",
+      "permisos de montaje y póliza",
+      "tangible",
+      "tasas, seguro y normativa cumplida"
+     ],
+     [
+      "Transportista",
+      "Gerencia de la empresa de alquiler",
+      "tangible",
+      "transporte de material",
+      "tangible",
+      "ruta y pago"
+     ],
+     [
+      "Gerencia de la empresa de alquiler",
+      "Espacios y bodegas partners que recomiendan",
+      "intangible",
+      "catálogo y fotos para sus redes",
+      "intangible",
+      "visibilidad y nuevos eventos"
+     ],
+     [
+      "Equipo de montaje y almacén",
+      "Transportista",
+      "intangible",
+      "carga ordenada y avisos",
+      "intangible",
+      "entrega puntual en el espacio"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué espacios traen los eventos",
+     "Ordenar inventario y estado del material",
+     "Revisar permisos y seguros por montaje",
+     "Cuidar al equipo fuera de temporada",
+     "Pedir comentarios tras cada evento"
+    ],
+    "centre": "Gerencia de la empresa de alquiler",
+    "bona": "Que el organizador se olvide del material porque sabe que estará."
+   },
+   "ca": {
+    "nom": "Lloguer de material per a esdeveniments",
+    "diu": "Per a una empresa petita que lloga i munta carpes, mobiliari, il·luminació o so per a esdeveniments.",
+    "roles": [
+     "Gerència de l'empresa de lloguer",
+     "Equip de muntatge i magatzem",
+     "Organitzadors i clients de l'esdeveniment",
+     "Espais i cellers partners que recomanen",
+     "Fabricants i proveïdors de material",
+     "Ajuntament i asseguradora",
+     "Transportista"
+    ],
+    "pairs": [
+     [
+      "Gerència de l'empresa de lloguer",
+      "Organitzadors i clients de l'esdeveniment",
+      "tangible",
+      "material muntat a temps",
+      "tangible",
+      "pressupost i pagament"
+     ],
+     [
+      "Equip de muntatge i magatzem",
+      "Organitzadors i clients de l'esdeveniment",
+      "intangible",
+      "tranquil·litat i solucions",
+      "intangible",
+      "comentaris després de l'esdeveniment"
+     ],
+     [
+      "Gerència de l'empresa de lloguer",
+      "Equip de muntatge i magatzem",
+      "tangible",
+      "salari, agenda digital i formació",
+      "intangible",
+      "cura del material i ofici"
+     ],
+     [
+      "Espais i cellers partners que recomanen",
+      "Gerència de l'empresa de lloguer",
+      "intangible",
+      "recomanació a organitzadors",
+      "intangible",
+      "muntatges que llueixen el seu espai"
+     ],
+     [
+      "Fabricants i proveïdors de material",
+      "Gerència de l'empresa de lloguer",
+      "tangible",
+      "material, peces i reparació",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Ajuntament i asseguradora",
+      "Gerència de l'empresa de lloguer",
+      "tangible",
+      "permisos de muntatge i pòlissa",
+      "tangible",
+      "taxes, assegurança i normativa complerta"
+     ],
+     [
+      "Transportista",
+      "Gerència de l'empresa de lloguer",
+      "tangible",
+      "transport de material",
+      "tangible",
+      "ruta i pagament"
+     ],
+     [
+      "Gerència de l'empresa de lloguer",
+      "Espais i cellers partners que recomanen",
+      "intangible",
+      "catàleg i fotos per a les seves xarxes",
+      "intangible",
+      "visibilitat i nous esdeveniments"
+     ],
+     [
+      "Equip de muntatge i magatzem",
+      "Transportista",
+      "intangible",
+      "càrrega ordenada i avisos",
+      "intangible",
+      "lliurament puntual a l'espai"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quins espais porten els esdeveniments",
+     "Ordenar inventari i estat del material",
+     "Revisar permisos i assegurances per muntatge",
+     "Cuidar l'equip fora de temporada",
+     "Demanar comentaris després de cada esdeveniment"
+    ],
+    "centre": "Gerència de l'empresa de lloguer",
+    "bona": "Que l'organitzador s'oblidi del material perquè sap que hi serà."
+   },
+   "en": {
+    "nom": "Event equipment hire",
+    "diu": "For a small firm hiring out and setting up marquees, furniture, lighting or sound for events.",
+    "roles": [
+     "Hire company management",
+     "Set-up and warehouse crew",
+     "Event organisers and clients",
+     "Partner venues and wineries that recommend",
+     "Equipment makers and suppliers",
+     "Town hall and insurer",
+     "Haulier"
+    ],
+    "pairs": [
+     [
+      "Hire company management",
+      "Event organisers and clients",
+      "tangible",
+      "equipment set up on time",
+      "tangible",
+      "quote and payment"
+     ],
+     [
+      "Set-up and warehouse crew",
+      "Event organisers and clients",
+      "intangible",
+      "peace of mind and fixes",
+      "intangible",
+      "feedback after the event"
+     ],
+     [
+      "Hire company management",
+      "Set-up and warehouse crew",
+      "tangible",
+      "wages, digital schedule and training",
+      "intangible",
+      "care of equipment and craft"
+     ],
+     [
+      "Partner venues and wineries that recommend",
+      "Hire company management",
+      "intangible",
+      "recommending to organisers",
+      "intangible",
+      "set-ups that show off the venue"
+     ],
+     [
+      "Equipment makers and suppliers",
+      "Hire company management",
+      "tangible",
+      "equipment, parts and repairs",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Town hall and insurer",
+      "Hire company management",
+      "tangible",
+      "set-up permits and policy",
+      "tangible",
+      "fees, insurance and compliance"
+     ],
+     [
+      "Haulier",
+      "Hire company management",
+      "tangible",
+      "equipment transport",
+      "tangible",
+      "route and payment"
+     ],
+     [
+      "Hire company management",
+      "Partner venues and wineries that recommend",
+      "intangible",
+      "catalogue and photos for their social media",
+      "intangible",
+      "visibility and new events"
+     ],
+     [
+      "Set-up and warehouse crew",
+      "Haulier",
+      "intangible",
+      "orderly loading and notes",
+      "intangible",
+      "on-time delivery at the venue"
+     ]
+    ],
+    "passos": [
+     "Map which venues bring the events",
+     "Organise inventory and equipment condition",
+     "Check permits and insurance per set-up",
+     "Look after the crew off-season",
+     "Ask for feedback after each event"
+    ],
+    "centre": "Hire company management",
+    "bona": "Organisers should forget about the equipment because they know it will be there."
+   }
+  },
+  {
    "id": "7810_agencia_de_colocacion_local",
    "cnae": "78.10",
    "classe": "Actividades de las agencias de colocación",
@@ -4152,6 +6478,674 @@
     ],
     "centre": "Agency management",
     "bona": "Everyone should leave with a clear next step, even with no job offer today."
+   }
+  },
+  {
+   "id": "7911_agencia_de_viajes_de_proximidad",
+   "cnae": "79.11",
+   "classe": "Actividades de las agencias de viajes",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧳",
+   "paraules": "agencia, viajes, reservas, paquetes, vuelos, hoteles, grupos, asesoramiento, agència, viatges, reserves, paquets, grups, assessorament",
+   "veda": {
+    "clau": [
+     "**Agent → viatger: tranquil·litat.** Es paga que algú respongui quan el vol s'anul·la.",
+     "**Viatger → amics: recomanació.** El viatge ben explicat a la tornada porta el client següent.",
+     "**Proveïdors → agència: condicions.** La confiança amb l'hotel dona l'habitació bona."
+    ],
+    "falta": [
+     "L'assegurança i la garantia de viatge combinat, i qui en respon",
+     "El que el viatger explica en tornar, que no s'apunta"
+    ],
+    "preguntes": [
+     "Quants viatgers us vénen recomanats?",
+     "Qui atén una incidència un diumenge?",
+     "Amb quins hotels i guies teniu tracte directe?"
+    ],
+    "senyals": [
+     "Viatgers que repeteixen i porten el grup",
+     "Incidències resoltes sense que el client ho pateixi",
+     "Proveïdors que us guarden places"
+    ]
+   },
+   "es": {
+    "nom": "Agencia de viajes de proximidad",
+    "diu": "Para una agencia de viajes pequeña que asesora, reserva y acompaña al viajero.",
+    "roles": [
+     "Gerencia de la agencia",
+     "Agentes de viaje del equipo",
+     "Viajeros clientes",
+     "Proveedores: hoteles, aerolíneas y guías",
+     "Operador turístico mayorista",
+     "Viajero que recomienda",
+     "Aseguradora y registro de turismo"
+    ],
+    "pairs": [
+     [
+      "Agentes de viaje del equipo",
+      "Viajeros clientes",
+      "intangible",
+      "diseño del viaje y escucha",
+      "intangible",
+      "confianza y lo que sueñan"
+     ],
+     [
+      "Gerencia de la agencia",
+      "Viajeros clientes",
+      "tangible",
+      "viaje reservado y documentación",
+      "tangible",
+      "pago del viaje y comisión"
+     ],
+     [
+      "Proveedores: hoteles, aerolíneas y guías",
+      "Gerencia de la agencia",
+      "tangible",
+      "plazas y tarifas de agencia",
+      "tangible",
+      "reservas y pago"
+     ],
+     [
+      "Proveedores: hoteles, aerolíneas y guías",
+      "Gerencia de la agencia",
+      "intangible",
+      "trato preferente",
+      "intangible",
+      "clientes bien informados"
+     ],
+     [
+      "Operador turístico mayorista",
+      "Gerencia de la agencia",
+      "tangible",
+      "paquetes y red de partners",
+      "tangible",
+      "ventas y comisión"
+     ],
+     [
+      "Gerencia de la agencia",
+      "Agentes de viaje del equipo",
+      "tangible",
+      "salario, herramientas de reserva y formación",
+      "intangible",
+      "criterio y cuidado del cliente"
+     ],
+     [
+      "Viajero que recomienda",
+      "Gerencia de la agencia",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "atención especial al volver"
+     ],
+     [
+      "Aseguradora y registro de turismo",
+      "Gerencia de la agencia",
+      "tangible",
+      "seguro y garantía obligatoria",
+      "tangible",
+      "póliza y cumplimiento legal"
+     ],
+     [
+      "Agentes de viaje del equipo",
+      "Viajero que recomienda",
+      "intangible",
+      "atención en incidencias",
+      "intangible",
+      "relato del viaje en redes"
+     ]
+    ],
+    "passos": [
+     "Dibujar de dónde vienen los viajeros",
+     "Elegir proveedores con trato directo",
+     "Ordenar garantías, seguros y contratos",
+     "Preparar la atención de incidencias",
+     "Recoger lo que cuenta el viajero al volver"
+    ],
+    "centre": "Gerencia de la agencia",
+    "bona": "Que el viajero sepa que alguien responde si algo falla."
+   },
+   "ca": {
+    "nom": "Agència de viatges de proximitat",
+    "diu": "Per a una agència de viatges petita que assessora, reserva i acompanya el viatger.",
+    "roles": [
+     "Gerència de l'agència",
+     "Agents de viatge de l'equip",
+     "Viatgers clients",
+     "Proveïdors: hotels, aerolínies i guies",
+     "Operador turístic majorista",
+     "Viatger que recomana",
+     "Asseguradora i registre de turisme"
+    ],
+    "pairs": [
+     [
+      "Agents de viatge de l'equip",
+      "Viatgers clients",
+      "intangible",
+      "disseny del viatge i escolta",
+      "intangible",
+      "confiança i el que somien"
+     ],
+     [
+      "Gerència de l'agència",
+      "Viatgers clients",
+      "tangible",
+      "viatge reservat i documentació",
+      "tangible",
+      "pagament del viatge i comissió"
+     ],
+     [
+      "Proveïdors: hotels, aerolínies i guies",
+      "Gerència de l'agència",
+      "tangible",
+      "places i tarifes d'agència",
+      "tangible",
+      "reserves i pagament"
+     ],
+     [
+      "Proveïdors: hotels, aerolínies i guies",
+      "Gerència de l'agència",
+      "intangible",
+      "tracte preferent",
+      "intangible",
+      "clients ben informats"
+     ],
+     [
+      "Operador turístic majorista",
+      "Gerència de l'agència",
+      "tangible",
+      "paquets i xarxa de partners",
+      "tangible",
+      "vendes i comissió"
+     ],
+     [
+      "Gerència de l'agència",
+      "Agents de viatge de l'equip",
+      "tangible",
+      "salari, eines de reserva i formació",
+      "intangible",
+      "criteri i cura del client"
+     ],
+     [
+      "Viatger que recomana",
+      "Gerència de l'agència",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "atenció especial en tornar"
+     ],
+     [
+      "Asseguradora i registre de turisme",
+      "Gerència de l'agència",
+      "tangible",
+      "assegurança i garantia obligatòria",
+      "tangible",
+      "pòlissa i compliment legal"
+     ],
+     [
+      "Agents de viatge de l'equip",
+      "Viatger que recomana",
+      "intangible",
+      "atenció en incidències",
+      "intangible",
+      "relat del viatge a xarxes"
+     ]
+    ],
+    "passos": [
+     "Dibuixar d'on vénen els viatgers",
+     "Triar proveïdors amb tracte directe",
+     "Ordenar garanties, assegurances i contractes",
+     "Preparar l'atenció d'incidències",
+     "Recollir el que explica el viatger en tornar"
+    ],
+    "centre": "Gerència de l'agència",
+    "bona": "Que el viatger sàpiga que algú respon si alguna cosa falla."
+   },
+   "en": {
+    "nom": "Local travel agency",
+    "diu": "For a small travel agency that advises, books and supports travellers.",
+    "roles": [
+     "Agency management",
+     "Agency travel consultants",
+     "Client travellers",
+     "Suppliers: hotels, airlines and guides",
+     "Wholesale tour operator",
+     "Traveller who recommends",
+     "Insurer and tourism register"
+    ],
+    "pairs": [
+     [
+      "Agency travel consultants",
+      "Client travellers",
+      "intangible",
+      "trip design and listening",
+      "intangible",
+      "trust and what they dream of"
+     ],
+     [
+      "Agency management",
+      "Client travellers",
+      "tangible",
+      "booked trip and documents",
+      "tangible",
+      "trip payment and fee"
+     ],
+     [
+      "Suppliers: hotels, airlines and guides",
+      "Agency management",
+      "tangible",
+      "availability and agency rates",
+      "tangible",
+      "bookings and payment"
+     ],
+     [
+      "Suppliers: hotels, airlines and guides",
+      "Agency management",
+      "intangible",
+      "preferential treatment",
+      "intangible",
+      "well-informed guests"
+     ],
+     [
+      "Wholesale tour operator",
+      "Agency management",
+      "tangible",
+      "packages and partner network",
+      "tangible",
+      "sales and commission"
+     ],
+     [
+      "Agency management",
+      "Agency travel consultants",
+      "tangible",
+      "wages, booking tools and training",
+      "intangible",
+      "judgement and client care"
+     ],
+     [
+      "Traveller who recommends",
+      "Agency management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "special care on return"
+     ],
+     [
+      "Insurer and tourism register",
+      "Agency management",
+      "tangible",
+      "insurance and mandatory bond",
+      "tangible",
+      "premium and legal compliance"
+     ],
+     [
+      "Agency travel consultants",
+      "Traveller who recommends",
+      "intangible",
+      "help with incidents",
+      "intangible",
+      "trip story on social media"
+     ]
+    ],
+    "passos": [
+     "Map where travellers come from",
+     "Choose suppliers you deal with directly",
+     "Sort out bonds, insurance and contracts",
+     "Prepare incident support",
+     "Collect what travellers say on return"
+    ],
+    "centre": "Agency management",
+    "bona": "Travellers should know someone answers if something goes wrong."
+   }
+  },
+  {
+   "id": "7912_operador_de_experiencias_en_el_territorio",
+   "cnae": "79.12",
+   "classe": "Actividades de los operadores turísticos",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🗺️",
+   "paraules": "experiencias, rutas, enoturismo, grupos, guía, paquete, territorio, partners, experiències, rutes, enoturisme, grups, guia, paquet, territori",
+   "veda": {
+    "clau": [
+     "**Partners → operador: accés.** Un celler que obre la porta fora d'horari fa l'experiència.",
+     "**Guia → grup: relat del territori.** El que es recorda és la història, no l'itinerari.",
+     "**Operador → partners: clients que no tindrien.** Els grups arriben perquè algú els ha muntat."
+    ],
+    "falta": [
+     "Qui decideix el repartiment del preu entre partners",
+     "El retorn al territori: veïns i comerços que no surten al paquet"
+    ],
+    "preguntes": [
+     "Quins partners obren la porta i què en reben?",
+     "Com es reparteix el que paga el grup?",
+     "Què us diuen els guies després de cada sortida?"
+    ],
+    "senyals": [
+     "Partners que proposen experiències noves",
+     "Agències que repeteixen cada temporada",
+     "Grups que tornen amb altres persones"
+    ]
+   },
+   "es": {
+    "nom": "Operador de experiencias en el territorio",
+    "diu": "Para un operador pequeño que diseña experiencias y rutas con partners del territorio y las vende a grupos y agencias.",
+    "roles": [
+     "Dirección del operador",
+     "Guías y equipo de operaciones",
+     "Bodegas, alojamientos y restaurantes partners",
+     "Grupos y empresas clientes",
+     "Agencias de viajes que revenden",
+     "Transportista de grupos",
+     "Turismo comarcal y ayuntamiento"
+    ],
+    "pairs": [
+     [
+      "Dirección del operador",
+      "Grupos y empresas clientes",
+      "tangible",
+      "experiencia diseñada y reserva",
+      "tangible",
+      "pago del paquete"
+     ],
+     [
+      "Dirección del operador",
+      "Bodegas, alojamientos y restaurantes partners",
+      "tangible",
+      "grupos y pago acordado",
+      "intangible",
+      "acceso, saber y cariño local"
+     ],
+     [
+      "Bodegas, alojamientos y restaurantes partners",
+      "Dirección del operador",
+      "intangible",
+      "ideas de nuevas experiencias",
+      "intangible",
+      "alianza y visibilidad"
+     ],
+     [
+      "Guías y equipo de operaciones",
+      "Grupos y empresas clientes",
+      "intangible",
+      "relato del territorio y cuidado",
+      "intangible",
+      "emoción y reseñas"
+     ],
+     [
+      "Dirección del operador",
+      "Guías y equipo de operaciones",
+      "tangible",
+      "calendario, salario y formación",
+      "intangible",
+      "lo que pasa en cada salida"
+     ],
+     [
+      "Agencias de viajes que revenden",
+      "Dirección del operador",
+      "tangible",
+      "reventa a sus clientes",
+      "tangible",
+      "catálogo y comisión"
+     ],
+     [
+      "Transportista de grupos",
+      "Dirección del operador",
+      "tangible",
+      "transporte de grupos",
+      "tangible",
+      "contrato y pago"
+     ],
+     [
+      "Turismo comarcal y ayuntamiento",
+      "Dirección del operador",
+      "intangible",
+      "promoción y datos de turismo",
+      "intangible",
+      "turismo de calidad en la comarca"
+     ],
+     [
+      "Turismo comarcal y ayuntamiento",
+      "Dirección del operador",
+      "tangible",
+      "registro de operador y normativa",
+      "tangible",
+      "garantía y seguro"
+     ],
+     [
+      "Grupos y empresas clientes",
+      "Agencias de viajes que revenden",
+      "intangible",
+      "recomendación a otras empresas",
+      "intangible",
+      "confianza en el operador"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada partner",
+     "Pactar el reparto del precio con ellos",
+     "Formar a los guías en el relato",
+     "Ordenar registro, garantía y contratos",
+     "Recoger tras cada salida qué ha funcionado"
+    ],
+    "centre": "Dirección del operador",
+    "bona": "Que cada partner sepa qué gana y lo vea en cada grupo."
+   },
+   "ca": {
+    "nom": "Operador d'experiències al territori",
+    "diu": "Per a un operador petit que dissenya experiències i rutes amb partners del territori i les ven a grups i agències.",
+    "roles": [
+     "Direcció de l'operador",
+     "Guies i equip d'operacions",
+     "Cellers, allotjaments i restaurants partners",
+     "Grups i empreses clients",
+     "Agències de viatges que revenen",
+     "Transportista de grups",
+     "Turisme comarcal i ajuntament"
+    ],
+    "pairs": [
+     [
+      "Direcció de l'operador",
+      "Grups i empreses clients",
+      "tangible",
+      "experiència dissenyada i reserva",
+      "tangible",
+      "pagament del paquet"
+     ],
+     [
+      "Direcció de l'operador",
+      "Cellers, allotjaments i restaurants partners",
+      "tangible",
+      "grups i pagament acordat",
+      "intangible",
+      "accés, saber i estima local"
+     ],
+     [
+      "Cellers, allotjaments i restaurants partners",
+      "Direcció de l'operador",
+      "intangible",
+      "idees d'experiències noves",
+      "intangible",
+      "aliança i visibilitat"
+     ],
+     [
+      "Guies i equip d'operacions",
+      "Grups i empreses clients",
+      "intangible",
+      "relat del territori i cura",
+      "intangible",
+      "emoció i ressenyes"
+     ],
+     [
+      "Direcció de l'operador",
+      "Guies i equip d'operacions",
+      "tangible",
+      "calendari, salari i formació",
+      "intangible",
+      "el que passa a cada sortida"
+     ],
+     [
+      "Agències de viatges que revenen",
+      "Direcció de l'operador",
+      "tangible",
+      "revenda als seus clients",
+      "tangible",
+      "catàleg i comissió"
+     ],
+     [
+      "Transportista de grups",
+      "Direcció de l'operador",
+      "tangible",
+      "transport de grups",
+      "tangible",
+      "contracte i pagament"
+     ],
+     [
+      "Turisme comarcal i ajuntament",
+      "Direcció de l'operador",
+      "intangible",
+      "promoció i dades de turisme",
+      "intangible",
+      "turisme de qualitat a la comarca"
+     ],
+     [
+      "Turisme comarcal i ajuntament",
+      "Direcció de l'operador",
+      "tangible",
+      "registre d'operador i normativa",
+      "tangible",
+      "garantia i assegurança"
+     ],
+     [
+      "Grups i empreses clients",
+      "Agències de viatges que revenen",
+      "intangible",
+      "recomanació a altres empreses",
+      "intangible",
+      "confiança en l'operador"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada partner",
+     "Pactar el repartiment del preu amb ells",
+     "Formar els guies en el relat",
+     "Ordenar registre, garantia i contractes",
+     "Recollir després de cada sortida què ha funcionat"
+    ],
+    "centre": "Direcció de l'operador",
+    "bona": "Que cada partner sàpiga què hi guanya i ho vegi a cada grup."
+   },
+   "en": {
+    "nom": "Local experience tour operator",
+    "diu": "For a small operator designing experiences and routes with local partners and selling them to groups and agencies.",
+    "roles": [
+     "Operator director",
+     "Guides and operations team",
+     "Partner wineries, lodgings and restaurants",
+     "Client groups and companies",
+     "Reselling travel agencies",
+     "Group coach operator",
+     "District tourism office and town hall"
+    ],
+    "pairs": [
+     [
+      "Operator director",
+      "Client groups and companies",
+      "tangible",
+      "designed experience and booking",
+      "tangible",
+      "package payment"
+     ],
+     [
+      "Operator director",
+      "Partner wineries, lodgings and restaurants",
+      "tangible",
+      "groups and agreed payment",
+      "intangible",
+      "access, knowledge and local warmth"
+     ],
+     [
+      "Partner wineries, lodgings and restaurants",
+      "Operator director",
+      "intangible",
+      "ideas for new experiences",
+      "intangible",
+      "alliance and visibility"
+     ],
+     [
+      "Guides and operations team",
+      "Client groups and companies",
+      "intangible",
+      "story of the land and care",
+      "intangible",
+      "emotion and reviews"
+     ],
+     [
+      "Operator director",
+      "Guides and operations team",
+      "tangible",
+      "schedule, wages and training",
+      "intangible",
+      "what happens on each trip"
+     ],
+     [
+      "Reselling travel agencies",
+      "Operator director",
+      "tangible",
+      "resale to their clients",
+      "tangible",
+      "catalogue and commission"
+     ],
+     [
+      "Group coach operator",
+      "Operator director",
+      "tangible",
+      "group transport",
+      "tangible",
+      "contract and payment"
+     ],
+     [
+      "District tourism office and town hall",
+      "Operator director",
+      "intangible",
+      "promotion and tourism data",
+      "intangible",
+      "quality tourism in the district"
+     ],
+     [
+      "District tourism office and town hall",
+      "Operator director",
+      "tangible",
+      "operator registration and rules",
+      "tangible",
+      "bond and insurance"
+     ],
+     [
+      "Client groups and companies",
+      "Reselling travel agencies",
+      "intangible",
+      "recommending to other firms",
+      "intangible",
+      "trust in the operator"
+     ]
+    ],
+    "passos": [
+     "Map what each partner gives and gets",
+     "Agree how the price is shared",
+     "Train guides in the story",
+     "Sort out registration, bond and contracts",
+     "After each trip, note what worked"
+    ],
+    "centre": "Operator director",
+    "bona": "Each partner should know what they gain and see it in every group."
    }
   },
   {
@@ -6920,6 +9914,352 @@
     ],
     "centre": "Association board",
     "bona": "Whoever comes as audience should find a door to become a member."
+   }
+  },
+  {
+   "id": "9623_spa_y_circuito_de_aguas",
+   "cnae": "96.23",
+   "classe": "Actividades de spa, sauna y baño de vapor",
+   "estat": "esborrany",
+   "data": "2026-12-04",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧖",
+   "paraules": "spa, circuito, sauna, baño, masaje, relax, bienestar, reservas, circuit, bany, massatge, benestar, reserves, hidroteràpia",
+   "veda": {
+    "clau": [
+     "**Terapeuta → client: cura.** Es torna per qui t'ha tractat, no per la piscina.",
+     "**Hotels i cellers → spa: clients.** L'escapada es ven en paquet amb el territori.",
+     "**Client → amics: regal.** Un val regal és la millor publicitat."
+    ],
+    "falta": [
+     "El control sanitari de l'aigua i qui el porta",
+     "El descans i la formació de les terapeutes"
+    ],
+    "preguntes": [
+     "Quants clients vénen per un val regal?",
+     "Amb quins allotjaments o cellers feu paquets?",
+     "Qui porta el control de l'aigua i quan?"
+    ],
+    "senyals": [
+     "Clients que demanen la mateixa terapeuta",
+     "Vals regal que tornen com a clients",
+     "Inspeccions sense incidències"
+    ]
+   },
+   "es": {
+    "nom": "Spa y circuito de aguas",
+    "diu": "Para un spa urbano o rural pequeño con circuito de aguas, sauna y masajes.",
+    "roles": [
+     "Gerencia del spa",
+     "Terapeutas y equipo de recepción",
+     "Clientes del spa",
+     "Hoteles y bodegas partners",
+     "Proveedores de cosmética y mantenimiento",
+     "Sanidad e inspección",
+     "Cliente que regala y recomienda"
+    ],
+    "pairs": [
+     [
+      "Gerencia del spa",
+      "Clientes del spa",
+      "tangible",
+      "circuito, masaje y reserva",
+      "tangible",
+      "pago de la sesión"
+     ],
+     [
+      "Terapeutas y equipo de recepción",
+      "Clientes del spa",
+      "intangible",
+      "cuidado, escucha y calma",
+      "intangible",
+      "confianza y vuelta"
+     ],
+     [
+      "Gerencia del spa",
+      "Terapeutas y equipo de recepción",
+      "tangible",
+      "salario, turnos y formación",
+      "intangible",
+      "atención y criterio terapéutico"
+     ],
+     [
+      "Hoteles y bodegas partners",
+      "Gerencia del spa",
+      "tangible",
+      "paquetes de escapada",
+      "tangible",
+      "plazas reservadas y comisión"
+     ],
+     [
+      "Hoteles y bodegas partners",
+      "Gerencia del spa",
+      "intangible",
+      "visibilidad en el territorio",
+      "intangible",
+      "valor añadido a su estancia"
+     ],
+     [
+      "Proveedores de cosmética y mantenimiento",
+      "Gerencia del spa",
+      "tangible",
+      "cosmética, química y mantenimiento",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Sanidad e inspección",
+      "Gerencia del spa",
+      "tangible",
+      "autorización sanitaria y control",
+      "tangible",
+      "registros de agua y cumplimiento"
+     ],
+     [
+      "Cliente que regala y recomienda",
+      "Gerencia del spa",
+      "tangible",
+      "compra de bonos regalo",
+      "intangible",
+      "detalle y experiencia para regalar"
+     ],
+     [
+      "Cliente que regala y recomienda",
+      "Clientes del spa",
+      "intangible",
+      "recomendación y difusión en redes",
+      "intangible",
+      "ganas de probarlo"
+     ],
+     [
+      "Terapeutas y equipo de recepción",
+      "Gerencia del spa",
+      "intangible",
+      "lo que piden los clientes",
+      "intangible",
+      "agenda ordenada en la app"
+     ]
+    ],
+    "passos": [
+     "Dibujar quién trae a los clientes",
+     "Ordenar control del agua y permisos",
+     "Cuidar turnos y formación de terapeutas",
+     "Pactar paquetes con hoteles y bodegas",
+     "Medir cuántos bonos regalo vuelven"
+    ],
+    "centre": "Gerencia del spa",
+    "bona": "Que el cliente vuelva por quien le cuidó, no solo por el agua."
+   },
+   "ca": {
+    "nom": "Spa i circuit d'aigües",
+    "diu": "Per a un spa urbà o rural petit amb circuit d'aigües, sauna i massatges.",
+    "roles": [
+     "Gerència del spa",
+     "Terapeutes i equip de recepció",
+     "Clients del spa",
+     "Hotels i cellers partners",
+     "Proveïdors de cosmètica i manteniment",
+     "Sanitat i inspecció",
+     "Client que regala i recomana"
+    ],
+    "pairs": [
+     [
+      "Gerència del spa",
+      "Clients del spa",
+      "tangible",
+      "circuit, massatge i reserva",
+      "tangible",
+      "pagament de la sessió"
+     ],
+     [
+      "Terapeutes i equip de recepció",
+      "Clients del spa",
+      "intangible",
+      "cura, escolta i calma",
+      "intangible",
+      "confiança i tornada"
+     ],
+     [
+      "Gerència del spa",
+      "Terapeutes i equip de recepció",
+      "tangible",
+      "salari, torns i formació",
+      "intangible",
+      "atenció i criteri terapèutic"
+     ],
+     [
+      "Hotels i cellers partners",
+      "Gerència del spa",
+      "tangible",
+      "paquets d'escapada",
+      "tangible",
+      "places reservades i comissió"
+     ],
+     [
+      "Hotels i cellers partners",
+      "Gerència del spa",
+      "intangible",
+      "visibilitat al territori",
+      "intangible",
+      "valor afegit a la seva estada"
+     ],
+     [
+      "Proveïdors de cosmètica i manteniment",
+      "Gerència del spa",
+      "tangible",
+      "cosmètica, química i manteniment",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Sanitat i inspecció",
+      "Gerència del spa",
+      "tangible",
+      "autorització sanitària i control",
+      "tangible",
+      "registres d'aigua i compliment"
+     ],
+     [
+      "Client que regala i recomana",
+      "Gerència del spa",
+      "tangible",
+      "compra de vals regal",
+      "intangible",
+      "detall i experiència per regalar"
+     ],
+     [
+      "Client que regala i recomana",
+      "Clients del spa",
+      "intangible",
+      "recomanació i difusió a xarxes",
+      "intangible",
+      "ganes de provar-ho"
+     ],
+     [
+      "Terapeutes i equip de recepció",
+      "Gerència del spa",
+      "intangible",
+      "el que demanen els clients",
+      "intangible",
+      "agenda ordenada a l'app"
+     ]
+    ],
+    "passos": [
+     "Dibuixar qui porta els clients",
+     "Ordenar control de l'aigua i permisos",
+     "Cuidar torns i formació de les terapeutes",
+     "Pactar paquets amb hotels i cellers",
+     "Mesurar quants vals regal tornen"
+    ],
+    "centre": "Gerència del spa",
+    "bona": "Que el client torni per qui el va cuidar, no només per l'aigua."
+   },
+   "en": {
+    "nom": "Spa and thermal circuit",
+    "diu": "For a small urban or rural spa with a thermal circuit, sauna and massages.",
+    "roles": [
+     "Spa management",
+     "Therapists and front desk",
+     "Spa guests",
+     "Partner hotels and wineries",
+     "Cosmetics and maintenance suppliers",
+     "Health authority and inspection",
+     "Guest who gifts and recommends"
+    ],
+    "pairs": [
+     [
+      "Spa management",
+      "Spa guests",
+      "tangible",
+      "circuit, massage and booking",
+      "tangible",
+      "session payment"
+     ],
+     [
+      "Therapists and front desk",
+      "Spa guests",
+      "intangible",
+      "care, listening and calm",
+      "intangible",
+      "trust and return visits"
+     ],
+     [
+      "Spa management",
+      "Therapists and front desk",
+      "tangible",
+      "wages, shifts and training",
+      "intangible",
+      "service and therapeutic judgement"
+     ],
+     [
+      "Partner hotels and wineries",
+      "Spa management",
+      "tangible",
+      "getaway packages",
+      "tangible",
+      "reserved slots and commission"
+     ],
+     [
+      "Partner hotels and wineries",
+      "Spa management",
+      "intangible",
+      "visibility in the area",
+      "intangible",
+      "added value to their stay"
+     ],
+     [
+      "Cosmetics and maintenance suppliers",
+      "Spa management",
+      "tangible",
+      "cosmetics, chemicals and maintenance",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Health authority and inspection",
+      "Spa management",
+      "tangible",
+      "health permit and checks",
+      "tangible",
+      "water records and compliance"
+     ],
+     [
+      "Guest who gifts and recommends",
+      "Spa management",
+      "tangible",
+      "gift voucher purchase",
+      "intangible",
+      "a special gift experience"
+     ],
+     [
+      "Guest who gifts and recommends",
+      "Spa guests",
+      "intangible",
+      "recommendation and word on social media",
+      "intangible",
+      "wanting to try it"
+     ],
+     [
+      "Therapists and front desk",
+      "Spa management",
+      "intangible",
+      "what guests ask for",
+      "intangible",
+      "tidy schedule in the app"
+     ]
+    ],
+    "passos": [
+     "Map who brings the guests",
+     "Sort out water control and permits",
+     "Look after therapists' shifts and training",
+     "Agree packages with hotels and wineries",
+     "Track how many gift vouchers return"
+    ],
+    "centre": "Spa management",
+    "bona": "Guests should return for who cared for them, not just the water."
    }
   }
  ],
