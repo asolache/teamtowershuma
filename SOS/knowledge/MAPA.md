@@ -13,7 +13,7 @@ La cosa mateixa: el que fa servir la gent. Una sola font de veritat per cada cos
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 650 · 27639 KB |
+| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 650 · 27640 KB |
 | `SOS/atles/` | Dades geogràfiques i institucionals del territori | 5 · 15 KB |
 | `SOS/canal/` | Paquets de canal per tema, xifrats | 2 · 2 KB |
 | `SOS/cervell/` | El motor del cervell de cadascú: el lector del codex, les forces, el 3D per koshas, la vista, l'explorador d'una pàgina sencera i l'exportació (IA, HTML i SCORM). El fan servir `cervell.html` i les webs filles | 12 · 201 KB |
@@ -48,9 +48,9 @@ El que sabem i encara no és obra. Es cita, no es copia.
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 245 · 5272 KB |
+| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 245 · 5273 KB |
 | `SOS/knowledge/cervell/` | El cervell reutilitzable: el model, la plantilla per a un projecte nou i com s'hi instal·la | 19 · 77 KB |
-| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1377 KB |
+| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1378 KB |
 | `SOS/knowledge/for-ai/` | El contracte de treball per a una IA que hi contribueix | 2 · 18 KB |
 | `SOS/knowledge/formacio/` | La formació: la pràctica a la comunitat de cada mòdul, l'evidència i el que en revisa la IA tutora (build-certificacio.js) | 2 · 50 KB |
 | `SOS/knowledge/legal/` | Protecció de dades: els tractaments, el registre d'activitats que en surt i la plantilla d'encàrrec amb cada client (rgpd.js) | 3 · 20 KB |
@@ -95,7 +95,7 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 |---|---|---|---|---|---|---|
 | [`SOS/knowledge/cervell/estructura.md`](cervell/estructura.md) | decisió | sistemes i dades | La casa | vigent | pública | cervell, estructura |
 | [`SOS/knowledge/cervell/README.md`](cervell/README.md) | model | sistemes i dades, direcció i estratègia | La casa | vigent | pública | cervell |
-| [`SOS/knowledge/dev/alta-en-un-toc.md`](dev/alta-en-un-toc.md) | pla | vendes, sistemes i dades | TeamTowers Huma i SOS | vigent | privada | espai-client, pagament |
+| [`SOS/knowledge/dev/alta-en-un-toc.md`](dev/alta-en-un-toc.md) | pla | vendes, sistemes i dades, finances | TeamTowers Huma i SOS | vigent | privada | espai-client, pagament |
 | [`SOS/knowledge/dev/backlog.md`](dev/backlog.md) | pla | sistemes i dades, operacions | TeamTowers Huma i SOS | vigent | privada | backlog |
 | [`SOS/knowledge/dev/guardia.md`](dev/guardia.md) | procés | sistemes i dades, operacions | La casa | vigent | pública | guardia, ia |
 | [`SOS/knowledge/dev/guia-estil-ia.md`](dev/guia-estil-ia.md) | procés | sistemes i dades, comunicació | TeamTowers Huma i SOS | vigent | pública | navegacio |
@@ -125,7 +125,7 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 | [`SOS/knowledge/vision/muntatge-imac-ipad.md`](vision/muntatge-imac-ipad.md) | procés | sistemes i dades | La casa | vigent | pública | muntatge |
 | [`SOS/knowledge/vision/quatre-preguntes.md`](vision/quatre-preguntes.md) | informe | direcció i estratègia | TeamTowers Huma i SOS | vigent | pública | creixement |
 | [`SOS/knowledge/vision/review-ux-flux-de-valor.md`](vision/review-ux-flux-de-valor.md) | informe | sistemes i dades, direcció i estratègia | TeamTowers Huma i SOS | vigent | pública | ux, mapa-de-valor |
-| [`SOS/knowledge/vision/taulers-colla.md`](vision/taulers-colla.md) | proposta | producció, vendes | TeamTowers Huma i SOS | esborrany | pública | taulers |
+| [`SOS/knowledge/vision/taulers-colla.md`](vision/taulers-colla.md) | proposta | producció, vendes, finances | TeamTowers Huma i SOS | esborrany | pública | taulers |
 | [`SOS/knowledge/vision/tokenitzacio-actius.md`](vision/tokenitzacio-actius.md) | pla | finances, legal i compliment | La casa | esborrany | privada | web3 |
 | [`SOS/knowledge/vision/tokenitzacio-leads-publics.md`](vision/tokenitzacio-leads-publics.md) | informe | xarxa i aliances, vendes | TeamTowers Huma i SOS | vigent | privada | web3, sector-public |
 | [`SOS/knowledge/vna/sectors/acollida.md`](vna/sectors/acollida.md) | model | persones, xarxa i aliances, comunicació | La casa | esborrany | pública | veda, mapa-de-valor, acollida |
