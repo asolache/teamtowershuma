@@ -3,7 +3,7 @@ tipo: informe
 de: casa
 rol: [marketing, comunicación]
 fase: crea
-visible: pública
+visible: privada
 estado: vigente
 etiquetas: [portada, marca]
 ---

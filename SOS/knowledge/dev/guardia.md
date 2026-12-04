@@ -45,6 +45,13 @@ l'API ni cap crèdit. Cada ofici passa per `salutOfici` (sota 70 es descarta) i
 entra a `base/oficis-generats.json` com a **esborrany**: una persona el revisa
 abans que el vegi un client.
 
+**Que no pari (l'Álvaro, 02/12/2026).** L'ordre de `pendents` el marquen els
+quatre focus del negoci (`FOCUS` a `build-base-vna.js`): lot A Fent Pinya,
+B Events Penedès, C TeamTowers Humà, D SOS comunitari, E la resta del barri;
+després, la resta del catàleg. Si el PR del lot anterior encara no s'ha
+mergejat, el lot nou **no espera**: surt d'una branca nova feta sobre la del PR
+obert, i el seu PR ho diu («va sobre el #N»). La tanda els entra en ordre.
+
 ## Què no fa mai
 
 - Mergear, tocar producció o Netlify, escriure fora (correus, Zoho, la web
@@ -100,16 +107,21 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
    - [x] Passada del 28/11/2026 (dissabte; la jutgessa no té res a jutjar: el lot 1 encara és al #424): a les 13 pàgines amb `data-pantalla` (menys `cliente/`), les pestanyes de `pantalla.js` feien 40 px d'alt i la creu de l'avís del mòdul (`modul-pantalla.js`) 14 × 16; ara, al dit, 44 × 44. `test-tactil.mjs` ho mesura a l'iPhone 13 (#437)
    - [ ] Falta la barra de navegació (marca, «casa», menú, «Entra», CTA i el CA/ES de `visio.html`: de 23 a 37 px d'alt). És de `build-nav.js`, que toca el #430: tornar-hi quan es mergegi
 14. [ ] Pes: cap pàgina per sobre del seu sostre gzip (portada 67 KB, app 550 KB); avisar si s'hi acosta
+   - [x] Passada del 30/11/2026 (dilluns; la cua D espera el #424 i A–C, el #430): cap pàgina passa el sostre, però dues hi toquen. `check-kiss.js` arrodoneix al KB, i per això falla quan es passa de mig KB: l'app `SOS/index.html` fa 563.707 B gzip (550,50 KB de 550) i en té **5 B** de marge; `premsa.html`, 14.841 B (14,49 de 14), **7 B**. La portada `index.html`, 394 B (75,12 de 75); `cataleg.html`, `qui-som.html`, `avis-legal.html` i `SOS/vna.html`, entre 1,2 i 1,9 KB. Qualsevol línia a l'app o a premsa demana aprimar o pujar el sostre a consciència (#444)
+   - [ ] Sense sostre i de les més pesades: `SOS/vna-suport.html` 214 KB, `SOS/vedes.html` 144, `cliente/index.html` 86, `SOS/blog.html` 79, `SOS/formacio.html` 54. Posar-los sostre amb el pes del dia és a `check-kiss.js`, que toca el #430: tornar-hi quan es mergegi
 
 **D · El cervell de VNA** (`SOS/knowledge/vna/`, veda 186)
 15. [x] Mode sense API a `banc-mapes.mjs`: `oficis --lot 10 --a-ma` escriu les
     peticions del lot a `banc-mapes/resultats/a-ma/`, i `--ingereix <fitxer>`
     fa passar les respostes pel mateix camí (salut, descartats, `build-base-vna.js`).
     Test que ho cobreixi. (#405)
-16. [ ] Lots de 10 en l'ordre de `pendents` (comença per l'hostaleria, 55.x).
+16. [ ] Lots de 10 en l'ordre de `pendents` (des del 02/12/2026, els focus A–E; abans, l'hostaleria 55.x).
     Marca aquí el lot i el PR: «lot N · codis · entrats/descartats (#PR)».
     Cada ofici diu les àrees que li falten (`arees_falten`, de `MapaValor.arees`):
     una àrea crítica que falta va a «falta», o l'ofici no entra.
+    - [x] lot 1 · 55.10 55.30 55.40 55.90 56.12 56.21 56.22 56.40 46.11 46.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#424)
+    - [x] lot 2 · focus A (Fent Pinya) · 93.12 94.99 85.51 85.52 93.29 93.19 90.31 72.20 78.10 94.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #447 (#448)
+    - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
     També mira les dotze àrees: les que falten, ¿són de debò fora de l'ofici?
@@ -170,8 +182,10 @@ per setmana, la volta sencera en sis setmanes)
     portades, embut, disseny web, frontera Molekulon, els dos de Molekulon i
     nou sectors i models del VNA). Hi faltava `negoci/trajectoria.md`, la
     biografia d'on surten la portada, les propostes i la premsa, sense
-    capçalera: ara entra amb màrqueting i comunicació, pública i vigent (diu
-    «el que es pot dir», sense xifres). El seu enllaç a `mapa-web.md` era mort
+    capçalera: ara entra amb màrqueting i comunicació, vigent i **privada**:
+    no porta xifres, però anomena clients que el sedàs atura i no deixa que
+    sigui pública. Si la vols pública, cal treure'n els noms (vegeu «Esperen
+    l'Álvaro»). El seu enllaç a `mapa-web.md` era mort
     (el fitxer va passar a privat amb els quatre de xifres): ara cita
     `Teamtowers-estrategia/negocio-huma/mapa-web.md` (privat), com fa
     `vision/embut-comu.md`. `cervell.js --check` en verd, 55 documents.
@@ -233,5 +247,6 @@ per setmana, la volta sencera en sis setmanes)
 ## Esperen l'Álvaro (el guardià no les toca)
 
 - `mapa-web/`: és de venda; ¿fa de «landing» amb scroll o va en pantalles?
+- `negoci/trajectoria.md`: ¿pública sense els noms de clients que atura el sedàs, o es queda privada? (#439)
 - `SOS/formacio.html`: la porta el fil del catàleg formatiu.
 - `knowledge-base/stakeholders.html` («Stakeholders Dashboard», en anglès, de la generació anterior): publicada, sense cap enllaç que hi porti i sense estils (`styles.css` no existeix). ¿Es retira amb un 301 com les catorze de l'01/10? Fins llavors, `test-enllacos.mjs` la té apartada.

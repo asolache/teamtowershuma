@@ -25,6 +25,10 @@ ok(m.model === 'claude-sonnet-5-5' && m.effort === 'medium', 'el mapa del client
 const d = tria({ projecte: 'no-existeix', tasca: 'inventada' });
 ok(d.projecte === 'matriu' && d.tasca === 'escriu' && d.model === 'claude-sonnet-5-5', 'projecte o tasca desconeguts: la matriu i Sonnet, mai Opus per defecte');
 ok(Object.values(TASQUES).every(t => MODELS[t.model] && 'fallbacks' in MODELS[t.model]), 'cada tasca apunta a un model de la carta');
+const pf = tria({ tasca: 'profundo' });
+ok(pf.model === 'claude-opus-5-5' && pf.effort === 'high', 'pensar a fons → Opus 5.5 fins que el banc demostri que Fable guanya');
+ok(MODELS['claude-fable-5-2'] && MODELS['claude-fable-5-2'].fallbacks === true && MODELS['claude-fable-5-2'].preu.join() === '8,40', 'Fable 5.2 a la carta, amb fallbacks i el seu preu');
+ok(!Object.values(TASQUES).some(t => t.model === 'claude-fable-5-2'), 'cap tasca va a Fable sense haver-ho mesurat');
 ok(Object.values(TASQUES).every(t => ['low', 'medium', 'high', 'xhigh', 'max'].includes(t.effort)), 'cada tasca té un esforç vàlid');
 
 console.log('\n— La petició');
@@ -38,6 +42,10 @@ ok(po.output_config.format.type === 'json_schema' && capcaleres('k', m)['anthrop
 console.log('\n— Reserva i cost');
 ok(Math.abs(reserva(h, 2500, 1000) - ((1000 + 1500) * 0.1 + 1000 * 0.5) / 1e6) < 1e-12, 'Haiku reserva al seu preu (no té a qui caure)');
 ok(Math.abs(reserva(m, 2500, 1000) - ((1000 + 1500) * 5 + 1000 * 25) / 1e6) < 1e-12, 'Opus reserva al preu més car que pot respondre');
+PROJECTES.prova = { nom: 'prova', tasques: { raona: { model: 'claude-fable-5-2' } } };
+const fa = tria({ projecte: 'prova', tasca: 'raona' });
+delete PROJECTES.prova;
+ok(fa.model === 'claude-fable-5-2' && fa.pitjor.join() === '8,40' && Math.abs(reserva(fa, 2500, 1000) - ((1000 + 1500) * 8 + 1000 * 40) / 1e6) < 1e-12, 'Fable reserva al seu preu, més car que el de qualsevol model on pugui caure');
 ok(Math.abs(cost({ model: 'claude-haiku-5-5', usage: { input_tokens: 1e6, output_tokens: 1e6 } }) - 0.6) < 1e-9, 'el cost surt de usage i del preu del model');
 const fb = cost({ model: 'claude-opus-4-8', usage: { iterations: [{ model: 'claude-opus-5-5', input_tokens: 1e6, output_tokens: 0 }, { model: 'claude-opus-4-8', input_tokens: 0, output_tokens: 1e6 }] } });
 ok(Math.abs(fb - (4 + 25)) < 1e-9, 'amb fallback, cada intent al seu preu');
