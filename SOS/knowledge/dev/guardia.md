@@ -45,6 +45,13 @@ l'API ni cap crèdit. Cada ofici passa per `salutOfici` (sota 70 es descarta) i
 entra a `base/oficis-generats.json` com a **esborrany**: una persona el revisa
 abans que el vegi un client.
 
+**Que no pari (l'Álvaro, 02/12/2026).** L'ordre de `pendents` el marquen els
+quatre focus del negoci (`FOCUS` a `build-base-vna.js`): lot A Fent Pinya,
+B Events Penedès, C TeamTowers Humà, D SOS comunitari, E la resta del barri;
+després, la resta del catàleg. Si el PR del lot anterior encara no s'ha
+mergejat, el lot nou **no espera**: surt d'una branca nova feta sobre la del PR
+obert, i el seu PR ho diu («va sobre el #N»). La tanda els entra en ordre.
+
 ## Què no fa mai
 
 - Mergear, tocar producció o Netlify, escriure fora (correus, Zoho, la web
@@ -108,10 +115,13 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     peticions del lot a `banc-mapes/resultats/a-ma/`, i `--ingereix <fitxer>`
     fa passar les respostes pel mateix camí (salut, descartats, `build-base-vna.js`).
     Test que ho cobreixi. (#405)
-16. [ ] Lots de 10 en l'ordre de `pendents` (comença per l'hostaleria, 55.x).
-    Marca aquí el lot i el PR: «lot N · codis · entrats/descartats (#444)».
+16. [ ] Lots de 10 en l'ordre de `pendents` (des del 02/12/2026, els focus A–E; abans, l'hostaleria 55.x).
+    Marca aquí el lot i el PR: «lot N · codis · entrats/descartats (#PR)».
     Cada ofici diu les àrees que li falten (`arees_falten`, de `MapaValor.arees`):
     una àrea crítica que falta va a «falta», o l'ofici no entra.
+    - [x] lot 1 · 55.10 55.30 55.40 55.90 56.12 56.21 56.22 56.40 46.11 46.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#424)
+    - [x] lot 2 · focus A (Fent Pinya) · 93.12 94.99 85.51 85.52 93.29 93.19 90.31 72.20 78.10 94.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #447 (#448)
+    - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
     També mira les dotze àrees: les que falten, ¿són de debò fora de l'ofici?

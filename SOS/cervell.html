@@ -278,6 +278,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
     <button type="button" role="tab" data-v="mapa" aria-selected="false">Mapa</button>
     <button type="button" role="tab" data-v="pinya" aria-selected="false">Pinya</button>
     <button type="button" role="tab" data-v="repo" aria-selected="false">El repositori</button>
+    <button type="button" role="tab" data-v="societat" aria-selected="false">Qui fa què</button>
   </div>
   <p class="vistes-d" id="vistesD"></p>
   <div id="cvTemps" hidden></div>
@@ -286,6 +287,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
   <div id="cv"></div>
   <div id="cvOrg" hidden></div>
   <div id="cvArbre" hidden></div>
+  <div id="cvSoc" hidden></div>
   <h2 id="altre">Mira un altre cervell</h2>
   <p>El cervell d'un projecte té dues parts: <b>la cultura</b> (el codex, el que ha après i com vol treballar) i <b>les àrees</b> de qualsevol organització (vendes, finances, persones…) amb els seus documents. Te l'emportes com a context per a les teves IA i com a paquet per al teu LMS.</p>
 
@@ -379,6 +381,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
 <script src="cervell/exporta.js"></script>
 <script src="cervell/organitzacio.js"></script>
 <script src="cervell/arbre.js"></script>
+<script src="cervell/societat.js"></script>
 <script>
 (function () {
   var CP = window.CodexParse, estat = document.getElementById('estat'), caixa = document.getElementById('cv');
@@ -430,7 +433,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
       peces(f);
       if (!f) {
         estat.textContent = repo + ' encara no té cervell: ni cervell.json ni la cultura escrita (codex). Es crea amb cervell.js --nou, o puja el teu codex.md. El seu repositori sí que el pots veure.';
-        REPO = repo; DOCS = []; mostra('repo'); return;
+        REPO = repo; DOCS = []; mostra(ara === 'societat' ? 'societat' : 'repo'); return;
       }
       REPO = repo; DOCS = [];
       /* El dibuix surt de seguida; els documents (una crida per fitxer) arriben
@@ -491,6 +494,7 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
     capes: 'Les cinc capes, de l\'obra al propòsit, i les vedes en l\'ordre en què es van aprendre.',
     mapa: 'Com un mapa de valor: cada veda és un node i cada cita, un lliurament. El propòsit al centre i l\'obra a fora.',
     repo: 'El repositori com un mapa mental: la carpeta on ets al centre i el que porta al voltant, amb els fills de cada carpeta més petits. Toca una carpeta per entrar-hi i el centre per tornar enrere; la vista d\'àguila de la cantonada és tot el repositori i et diu on ets. Els documents del cervell porten el color de la seva àrea.',
+    societat: 'L\'altra meitat del cervell: qui fa què. Una societat és un gran mapa de valor: els sectors, els oficis de cada sector, els rols de cada ofici i les transaccions de cada rol: el lliurament, tangible o intangible. Es baixa tocant, i la línia de dalt et torna enrere.',
     pinya: 'La pinya vista des de dalt, com una xarxa d\'àrees. Cada àrea és un pilar, i cada veda s\'hi posa segons amb qui parla: les que sostenen la seva àrea, les que la lliguen amb una altra (rosa) i les que van soles (puntejades). Sota, el mateix en barres: com més rosa, més lligada; una àrea sense rosa és un silo.'
   };
   function mostra(v) {
@@ -500,8 +504,15 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
     if (pla) { pla.treu(); pla = null; }
     if (org) { org.treu(); org = null; }
     if (arb) { arb.treu(); arb = null; }
-    var esRepo = v === 'repo';
-    cvArbre.hidden = !esRepo;
+    if (soc) { soc.treu(); soc = null; }
+    var esRepo = v === 'repo', esSoc = v === 'societat';
+    cvArbre.hidden = !esRepo; cvSoc.hidden = !esSoc;
+    if (esSoc) {
+      caixa.hidden = cvOrg.hidden = cvPla.hidden = temps.hidden = true; document.getElementById('cvPinya').hidden = true;
+      if (vista && vista.activa) vista.activa(false);
+      soc = CervellSocietat.munta(cvSoc, { ruta: RUTA_SOC, alCanvi: function (r) { RUTA_SOC = r; posaHash('societat' + (r ? '/' + r : '')); } });
+      posaHash('societat' + (RUTA_SOC ? '/' + RUTA_SOC : '')); return;
+    }
     if (esRepo) {
       caixa.hidden = cvOrg.hidden = cvPla.hidden = temps.hidden = true; document.getElementById('cvPinya').hidden = true;
       if (vista && vista.activa) vista.activa(false);
@@ -524,6 +535,8 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
      els documents del cervell amb el color de la seva àrea. Cada carpeta té el
      seu enllaç: #repo/<ruta>. */
   var arb = null, cvArbre = document.getElementById('cvArbre'), RUTA = '';
+  /* «Qui fa què»: #societat/<sector>/<ofici>/<rol> (societat.js). */
+  var soc = null, cvSoc = document.getElementById('cvSoc'), RUTA_SOC = '';
   function posaHash(h) { try { history.replaceState(null, '', location.pathname + location.search + (h ? '#' + h : '')); } catch (e) {} }
   function pintaArbre() {
     if (!REPO) { cvArbre.innerHTML = '<p>Primer llegeix un repositori.</p>'; return; }
@@ -574,8 +587,11 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
   document.getElementById('repo').value = q;
   /* Cada vista té el seu enllaç (#3d, #castellera…; #repo/<ruta> per al repositori). */
   var hash = /^#repo(?:\/(.*))?$/.exec(location.hash), vh = location.hash.slice(1);
+  var hs = /^#societat(?:\/(.*))?$/.exec(location.hash);
   if (hash) { ara = 'repo'; RUTA = decodeURIComponent(hash[1] || ''); }
+  else if (hs) { ara = 'societat'; RUTA_SOC = hs[1] || ''; }
   else if (DIU[vh]) ara = vh;
+  if (ara === 'societat') mostra('societat');
   llegeix(q);
 })();
 </script>

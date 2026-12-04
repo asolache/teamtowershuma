@@ -13,10 +13,10 @@ La cosa mateixa: el que fa servir la gent. Una sola font de veritat per cada cos
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 642 · 26968 KB |
+| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 649 · 27540 KB |
 | `SOS/atles/` | Dades geogràfiques i institucionals del territori | 5 · 15 KB |
 | `SOS/canal/` | Paquets de canal per tema, xifrats | 2 · 2 KB |
-| `SOS/cervell/` | El motor del cervell de cadascú: el lector del codex, les forces, el 3D per koshas, la vista, l'explorador d'una pàgina sencera i l'exportació (IA, HTML i SCORM). El fan servir `cervell.html` i les webs filles | 11 · 188 KB |
+| `SOS/cervell/` | El motor del cervell de cadascú: el lector del codex, les forces, el 3D per koshas, la vista, l'explorador d'una pàgina sencera i l'exportació (IA, HTML i SCORM). El fan servir `cervell.html` i les webs filles | 12 · 201 KB |
 | `SOS/fonts/` | Les dues fonts de l'app, allotjades aquí perquè arrencar no depengui de ningú de fora | 8 · 93 KB |
 | `SOS/lib/` | El que l'app carrega quan ho fa servir: el mapa de comarques, el codificador de QR i el mapa viu (fluxos vius i xarxa real) | 47 · 932 KB |
 | `SOS/media/` | Imatges i material que serveixen les pàgines | 31 · 11240 KB |
@@ -39,8 +39,8 @@ El que comprova que l'obra compleix la llei. Ha de petar quan toca, i només lla
 | carpeta | què hi entra | fitxers |
 |---|---|---|
 | `.github/` | El CI: quines guardes corren i en quin ordre | 5 · 47 KB |
-| `SOS/tests/` | Playwright contra les pàgines de debò, per `file://` | 158 · 1931 KB |
-| `SOS/tools/` | Les guardes que peten al CI quan una promesa deixa de ser certa | 84 · 1742 KB |
+| `SOS/tests/` | Playwright contra les pàgines de debò, per `file://` | 159 · 1936 KB |
+| `SOS/tools/` | Les guardes que peten al CI quan una promesa deixa de ser certa | 84 · 1746 KB |
 
 ## saber
 
@@ -48,9 +48,9 @@ El que sabem i encara no és obra. Es cita, no es copia.
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 240 · 4722 KB |
+| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 245 · 5272 KB |
 | `SOS/knowledge/cervell/` | El cervell reutilitzable: el model, la plantilla per a un projecte nou i com s'hi instal·la | 19 · 77 KB |
-| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1376 KB |
+| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1377 KB |
 | `SOS/knowledge/for-ai/` | El contracte de treball per a una IA que hi contribueix | 2 · 18 KB |
 | `SOS/knowledge/formacio/` | La formació: la pràctica a la comunitat de cada mòdul, l'evidència i el que en revisa la IA tutora (build-certificacio.js) | 2 · 50 KB |
 | `SOS/knowledge/legal/` | Protecció de dades: els tractaments, el registre d'activitats que en surt i la plantilla d'encàrrec amb cada client (rgpd.js) | 3 · 20 KB |
@@ -59,7 +59,7 @@ El que sabem i encara no és obra. Es cita, no es copia.
 | `SOS/knowledge/negoci/` | Model d'equip gestor, formació i mentoria | 5 · 69 KB |
 | `SOS/knowledge/references/` | Els referents conceptuals, citats i no copiats | 4 · 41 KB |
 | `SOS/knowledge/vision/` | Decisions d'arquitectura vives i auditories fetes | 20 · 209 KB |
-| `SOS/knowledge/vna/` | Els casos de mapa de valor i els patrons que n'han sortit | 66 · 2078 KB |
+| `SOS/knowledge/vna/` | Els casos de mapa de valor i els patrons que n'han sortit | 71 · 2627 KB |
 | `SOS/prompts/` | Un fitxer per intent d'IA: el que se li demana, versionat | 8 · 8 KB |
 
 ## arxiu
