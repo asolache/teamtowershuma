@@ -127,7 +127,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [ ] finances · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
+  [x] finances (#PRNUM) · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -211,6 +211,24 @@ per setmana, la volta sencera en sis setmanes)
     mapa. Per a la cua D: als sectors comunitaris, qui s'hi apunta i com
     (inscripció, quota, adhesió) amb el que dona i rep, o
     `arees.sales: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **finances** (04/12/2026; la ronda de dijous 03/12 no va poder córrer i es fa l'endemà · va sobre el #446):
+  - Documents: 4 del tronc comú porten el rol (fons mentre la xarxa, tokenització
+    d'actius i els sectors energia i habitatge). Hi faltaven dos que parlen de
+    com entren els diners: `vision/taulers-colla.md` (els models de negoci dels
+    taulers: cobraments, fee, descompte, intermediació) i `dev/alta-en-un-toc.md`
+    (el cobrament de l'alta amb Stripe i Apple Pay). Ara porten `finanzas`,
+    sense canviar res més: cap import, els preus segueixen al pla de negoci
+    privat. Cap enllaç relatiu mort als sis; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 35 peces de `base.json` amb intercanvis):
+    31 cobreixen l'àrea (sobretot per «pago», «cuota», «financ»), 4 no:
+    `cura_social`, `ocupacio`, `turisme` i `acollida`. Diuen «apoyo
+    económico», «salario», «comisión» i «tasas», però cap és paraula de l'àrea:
+    «econòmic/económico» no comença per «economia». Es podria afegir «econom»,
+    «salari», «comisi/comissi» i «tasa/taxa» a les paraules de finances
+    (canvi del motor, peça a part). Energia i habitatge, que diuen finances a
+    la capçalera, sí que ho diuen al mapa. Per a la cua D: a cada ofici, qui
+    paga, qui cobra i com (quota, factura, subvenció) amb el que dona i rep.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 

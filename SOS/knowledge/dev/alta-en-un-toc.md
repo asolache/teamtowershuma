@@ -1,7 +1,7 @@
 ---
 tipo: plan
 de: huma
-rol: [ventas, sistemas]
+rol: [ventas, sistemas, finanzas]
 fase: crea
 visible: privada
 estado: vigente
