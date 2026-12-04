@@ -5799,3 +5799,27 @@ escrita a mà en quatre fitxers que es desfasen («Criteri» en un lloc,
 **Guarda:** `node SOS/tools/check-capes.js` (CI): cinc capes amb paraula en
 cada llengua, cap nom sànscrit fora dels llocs que l'expliquen i cap llista de
 paraules de capa fora de `capes.js`.
+
+## Veda 189 — Les vedes es diuen aprenentatges; «veda», només on s'explica l'origen
+
+**Adoptada l'1/12/2026** per l'Álvaro, que va triar «Aprendizajes» d'entre els
+candidats («Me parece muy bien. El aprendizaje»), amb un focus a les
+organitzacions que aprenen.
+
+L'error que evita: en català i en castellà «veda» ja vol dir prohibició
+(«veda de caça»). Qui no coneix els Vedas llegeix «veda 71» com «la prohibició
+número 71», i el que és una regla apresa sembla una norma imposada.
+
+- **A tot arreu, la paraula de tothom:** «aprenentatge» (es «aprendizaje»),
+  «Aprenentatge 71». La pàgina es diu «El que hem après».
+- **L'origen, on s'explica:** *veda* vol dir «saber» en sànscrit, de l'arrel
+  *vid-*, la mateixa que el nostre «veure» i «evidència»: el que se sap perquè
+  s'ha vist. Surt a la capçalera de `/vedes`, al vocabulari «Parlem clar» i al
+  blog. Lliga amb les organitzacions que aprenen (Senge), les lliçons apreses i
+  la millora contínua (Kaizen). És el mateix patró que la veda 188.
+- **Els identificadors no canvien:** `#veda-N`, `/vedes`, `codex.md`, els
+  títols «Veda N —» d'aquest fitxer (els llegeix `build-vedes.js`) i els noms
+  interns del codi. Dins de l'equip i del codex es pot seguir dient veda.
+
+**Guarda:** `node SOS/tools/build-vedes.js --check` i `build-nav.js --check`
+(CI): la pàgina i el menú es generen amb el nom nou.

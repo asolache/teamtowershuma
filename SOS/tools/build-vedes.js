@@ -307,7 +307,7 @@ function build() {
     '<article class="veda" id="' + slug(v) + '">\n' +
     '<div class="vh"><span class="vn">' + v.n + '</span>' +
     '<h2>' + inline(v.title) + '</h2>' +
-    '<a class="perma" href="#' + slug(v) + '" aria-label="Enllaç permanent a la veda ' + v.n + '">#</a></div>\n' +
+    '<a class="perma" href="#' + slug(v) + '" aria-label="Enllaç permanent a l\'aprenentatge ' + v.n + '">#</a></div>\n' +
     mdToHtml(v.body) + '\n</article>').join('\n');
 
   const ctx = context.map(c =>
@@ -319,9 +319,9 @@ function build() {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Els vedes del SOS · les regles que aguanten el sistema</title>
-<meta name="description" content="${vedes.length} vedes: les regles que el SOS s'ha imposat, amb el motiu escrit al costat. Cadascuna surt d'un error real i es pot enllaçar de forma permanent.">
-<meta property="og:title" content="Els vedes del SOS">
+<title>El que hem après · els aprenentatges del SOS</title>
+<meta name="description" content="${vedes.length} aprenentatges: les regles que el SOS s'ha imposat, amb el motiu escrit al costat. Cadascuna surt d'un error real i es pot enllaçar de forma permanent.">
+<meta property="og:title" content="El que hem après · els aprenentatges del SOS">
 <meta property="og:description" content="${vedes.length} regles amb el motiu escrit al costat. Cap surt d'una bona intenció: totes surten d'un error concret.">
 <meta name="robots" content="index,follow">
 <!-- GENERAT per SOS/tools/build-vedes.js des de SOS/knowledge/codex.md.
@@ -330,16 +330,17 @@ function build() {
 <style>${CSS}</style>
 </head>
 <body data-pantalla>
-<a class="skip" href="#llista">Salta a les vedes</a>
+<a class="skip" href="#llista">Salta als aprenentatges</a>
 <header class="top"><div class="wrap">
   <p class="kicker">SOS · Sistema Operatiu Social</p>
-  <h1>Els vedes</h1>
+  <h1>El que hem après</h1>
   <p class="lead">Les regles que aquest sistema s'ha imposat, amb <strong>el motiu escrit al costat</strong>. Cap no surt d'una bona intenció: cadascuna surt d'un error concret que ja s'havia comès, i explica què es va trencar.</p>
-  <p class="meta">${vedes.length} vedes · generades des del <a href="${FONT}">codex</a>, que és l'original. Cada veda té enllaç permanent: <code>/vedes#veda-83</code>.</p>
+  <p class="lead origen"><strong>D'on ve el nom.</strong> Dins de l'equip els diem <em>vedes</em>. En sànscrit, <em>veda</em> vol dir «saber», de l'arrel <em>vid-</em>, la mateixa que el nostre «veure» i «evidència»: el que se sap perquè s'ha vist. Els Vedes de l'Índia van guardar durant segles el que s'havia après perquè no es perdés. Aquí fem el mateix a escala petita, com una colla castellera o qualsevol organització que aprèn: quan una cosa falla, l'escrivim amb el motiu i passa a ser la manera de fer.</p>
+  <p class="meta">${vedes.length} aprenentatges · generats des del <a href="${FONT}">codex</a>, que és l'original. Cada aprenentatge té enllaç permanent: <code>/vedes#veda-83</code>.</p>
 </div></header>
 
 <div class="tools" data-pantalla-fix><div class="wrap">
-  <label class="skip" for="q">Filtra les vedes</label>
+  <label class="skip" for="q">Filtra els aprenentatges</label>
   <input id="q" type="search" placeholder="Filtra per número, títol o contingut…" autocomplete="off">
   <span id="count" aria-live="polite"></span>
 </div></div>
@@ -347,19 +348,19 @@ function build() {
 <main class="wrap" id="vedes">
   <div class="pre">${pre}</div>
   <section id="llista" data-pantalla-nom="Índex">
-    <nav class="idx llisca" tabindex="0" aria-label="Índex de vedes"><h2>Totes les regles, en una llista</h2><ol>${idx}</ol>
-    <p class="empty hidden" id="empty">Cap veda amb aquest text. Prova amb una paraula més curta.</p></nav>
+    <nav class="idx llisca" tabindex="0" aria-label="Índex d'aprenentatges"><h2>Totes les regles, en una llista</h2><ol>${idx}</ol>
+    <p class="empty hidden" id="empty">Cap aprenentatge amb aquest text. Prova amb una paraula més curta.</p></nav>
   </section>
 
-  <section id="regles" data-pantalla-nom="Les vedes">
-    <div class="llisca" tabindex="0" role="region" aria-label="Les vedes, una darrere l'altra">
+  <section id="regles" data-pantalla-nom="Els aprenentatges">
+    <div class="llisca" tabindex="0" role="region" aria-label="Els aprenentatges, un darrere l'altre">
     ${arts}
-    <p class="empty hidden">Cap veda amb aquest text. Prova amb una paraula més curta.</p>
+    <p class="empty hidden">Cap aprenentatge amb aquest text. Prova amb una paraula més curta.</p>
     </div>
   </section>
 
   <section class="ctx" id="context" data-pantalla-nom="Context">
-    <h2>Context: el que no és una veda però la sosté</h2>
+    <h2>Context: el que no és un aprenentatge però el sosté</h2>
     ${ctx}
   </section>
 </main>
