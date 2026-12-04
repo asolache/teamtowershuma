@@ -8,7 +8,11 @@ on:
   workflow_dispatch:
     inputs:
       tasca:
-        description: 'Només una feina (classifica, resumeix, escriu, tradueix, estrategia) o buit per a totes'
+        description: 'Només una feina (classifica, resumeix, escriu, tradueix, estrategia, profundo) o buit per a totes'
+        required: false
+        default: ''
+      models_claude:
+        description: 'banc-ia: els models de Claude a comparar, p. ex. «claude-opus-5-5,claude-fable-5-2» (buit: Haiku, Sonnet i Opus)'
         required: false
         default: ''
       eina:
@@ -96,6 +100,7 @@ jobs:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           DEEPSEEK_API_KEY: ${{ secrets.DEEPSEEK_API_KEY }}
+          BANC_MODEL_CLAUDE: ${{ inputs.models_claude }}
           BANC_MODEL_OPENAI: ${{ vars.BANC_MODEL_OPENAI }}
           BANC_MODEL_GEMINI: ${{ vars.BANC_MODEL_GEMINI }}
           BANC_MODEL_DEEPSEEK: ${{ vars.BANC_MODEL_DEEPSEEK }}

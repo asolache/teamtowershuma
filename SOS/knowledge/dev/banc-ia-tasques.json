@@ -40,6 +40,14 @@
       "system": "Ets consultor en anàlisi de xarxes de valor (Verna Allee). Respon en castellà, amb llistes curtes i sense jerga de consultoria. Si et falta informació, digues què et falta en lloc d'inventar-la.",
       "prompt": "Una cooperativa de productores de vino del Penedès quiere vender más a restaurantes de Barcelona. Dibuja su red de valor: los roles principales, qué se dan entre ellos (tangible e intangible) y los dos o tres siguientes pasos más útiles.",
       "criteri": "Roles concrets i creïbles (cooperativa, restaurants, distribuïdor, sommeliers, etc.). Intercanvis marcats com a tangibles o intangibles. Passos accionables. No inventa xifres de mercat. Diu què li falta saber."
+    },
+    {
+      "id": "profund-ronda",
+      "tasca": "profundo",
+      "max_tokens": 4000,
+      "system": "Ets consultor en anàlisi de xarxes de valor (Verna Allee) i en estratègia de petites empreses. Respon en castellà, amb llistes curtes i sense jerga. Si et falta informació, digues què et falta en lloc d'inventar-la.",
+      "prompt": "Un consultor autónomo tiene tres líneas que comparten clientes y tiempo: talleres de equipo para empresas, una agencia de eventos en una comarca vinícola con cuatro socios, y una app comunitaria gratuita para barrios. Quiere que en dos años las tres se sostengan sin que él trabaje más horas. Dime qué tensiones hay entre las tres, qué orden de pasos propones y qué tendría que medir cada trimestre para saber si va bien. Razona las alternativas que descartas.",
+      "criteri": "Veu tensions reals entre les tres línies (temps, marca, clients compartits, gratuït contra de pagament). Proposa un ordre amb motiu i descarta alternatives amb raons. Les mètriques són concretes i trimestrals. No inventa xifres. Diu què li falta saber."
     }
   ]
 }

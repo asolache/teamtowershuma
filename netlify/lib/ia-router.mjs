@@ -9,6 +9,9 @@
    · Haiku 5.5   classificar, resumir, extreure, etiquetar.
    · Sonnet 5.5  escriure, traduir, atendre (clients, xat).
    · Opus 5.5    raonar, estratègia (el mapa de valor, a Sonnet: banc-mapes).
+   · Fable 5.2   a la carta des del 30/11/2026 (radar de novetats): el més capaç.
+                 Cap tasca hi va fins que el banc demostri que guanya Opus a
+                 `profundo` (SOS/knowledge/dev/radar-claude.md).
    Pujar de model es fa aquí, per tasca o per projecte, i mai a la funció.
 
    · `tria({ projecte, tasca })` → { model, effort, fallbacks, preu, pitjor }.
@@ -19,17 +22,20 @@
      model al mes, sense cap dada personal (magatzem `ia-router`).
 
    Una sola clau: ANTHROPIC_API_KEY a Netlify. Preus en $ per milió de tokens
-   (entrada, sortida), de la taula d'Anthropic del 06/10/2026. */
+   (entrada, sortida), de la taula d'Anthropic del 06/10/2026 (Fable 5.2, de
+   la del 03/11/2026). */
 
 export const MODELS = {
   'claude-haiku-5-5': { nom: 'Haiku 5.5', preu: [0.1, 0.5], fallbacks: false },
   'claude-sonnet-5-5': { nom: 'Sonnet 5.5', preu: [2, 10], fallbacks: true },
   'claude-opus-5-5': { nom: 'Opus 5.5', preu: [4, 20], fallbacks: true },
+  'claude-fable-5-2': { nom: 'Fable 5.2', preu: [8, 40], fallbacks: true },
   /* Només per comptar: els que poden respondre amb `fallbacks: "default"`. */
   'claude-opus-5': { nom: 'Opus 5', preu: [5, 25] },
   'claude-opus-4-8': { nom: 'Opus 4.8', preu: [5, 25] }
 };
-/* El més car que pot respondre una crida amb `fallbacks`: és el que es reserva. */
+/* El més car que pot respondre una crida amb `fallbacks` (un model que cau):
+   es reserva aquest o el del mateix model, el que sigui més car. */
 export const PITJOR = [5, 25];
 
 export const TASQUES = {
@@ -50,7 +56,11 @@ export const TASQUES = {
      mateix que Opus a mig preu; jutja-oficis ho mesura i, si no arriba, es puja aquí. */
   ofici: { model: 'claude-sonnet-5-5', effort: 'medium' },
   /* El jutge a cegues del banc de mapes: Opus, com fins ara. */
-  jutja: { model: 'claude-opus-5-5', effort: 'medium' }
+  jutja: { model: 'claude-opus-5-5', effort: 'medium' },
+  /* Pensament a fons (30/11/2026): estratègia d'un client, la ronda, auditories
+     del cervell. És la plaça de Fable 5.2, però s'hi puja només quan el banc
+     (tasca `profundo`, Opus contra Fable, jutge a cegues) ho demostri. */
+  profundo: { model: 'claude-opus-5-5', effort: 'high' }
 };
 
 /* Els projectes de l'Àlvar. `tasques` canvia una tasca només en aquell projecte. */
@@ -68,7 +78,7 @@ export function tria({ projecte, tasca } = {}) {
   const p = PROJECTES[projecte] ? projecte : 'matriu', k = TASQUES[tasca] ? tasca : 'escriu';
   const t = Object.assign({}, TASQUES[k], (PROJECTES[p].tasques || {})[k]);
   const m = MODELS[t.model];
-  return { projecte: p, tasca: k, model: t.model, effort: t.effort, fallbacks: !!m.fallbacks, preu: m.preu, pitjor: m.fallbacks ? PITJOR : m.preu };
+  return { projecte: p, tasca: k, model: t.model, effort: t.effort, fallbacks: !!m.fallbacks, preu: m.preu, pitjor: m.fallbacks ? PITJOR.map((x, i) => Math.max(x, m.preu[i])) : m.preu };
 }
 
 export function capcaleres(clau, t) {
