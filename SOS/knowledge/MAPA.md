@@ -13,13 +13,13 @@ La cosa mateixa: el que fa servir la gent. Una sola font de veritat per cada cos
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 641 · 26954 KB |
+| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 650 · 27639 KB |
 | `SOS/atles/` | Dades geogràfiques i institucionals del territori | 5 · 15 KB |
 | `SOS/canal/` | Paquets de canal per tema, xifrats | 2 · 2 KB |
-| `SOS/cervell/` | El motor del cervell de cadascú: el lector del codex, les forces, el 3D per koshas, la vista, l'explorador d'una pàgina sencera i l'exportació (IA, HTML i SCORM). El fan servir `cervell.html` i les webs filles | 11 · 188 KB |
+| `SOS/cervell/` | El motor del cervell de cadascú: el lector del codex, les forces, el 3D per koshas, la vista, l'explorador d'una pàgina sencera i l'exportació (IA, HTML i SCORM). El fan servir `cervell.html` i les webs filles | 12 · 201 KB |
 | `SOS/fonts/` | Les dues fonts de l'app, allotjades aquí perquè arrencar no depengui de ningú de fora | 8 · 93 KB |
 | `SOS/lib/` | El que l'app carrega quan ho fa servir: el mapa de comarques, el codificador de QR i el mapa viu (fluxos vius i xarxa real) | 47 · 932 KB |
-| `SOS/media/` | Imatges i material que serveixen les pàgines | 31 · 11240 KB |
+| `SOS/media/` | Imatges i material que serveixen les pàgines | 32 · 11332 KB |
 | `SOS/plantilla-web/` | La plantilla del botó «Deploy to Netlify»: la web del client, a nom seu | 8 · 400 KB |
 | `SOS/registre/` | El registre públic: hashes, totals i altes. Mai files | 2 · 7 KB |
 | `SOS/sql/` | Esquema de la part opcional amb servidor | 1 · 6 KB |
@@ -28,7 +28,7 @@ La cosa mateixa: el que fa servir la gent. Una sola font de veritat per cada cos
 | `cliente/` | Espai de client: el compte, el primer diagnòstic, qui hi ha al voltant i el boceto de la web, en esborrany | 2 · 347 KB |
 | `conecta/` | Prototip de serveis connectables: la pila per rol, el catàleg de serveis i el cost real de l'IA, en esborrany | 1 · 87 KB |
 | `mapa-web/` | Servei «mapa de valor i web en una hora»: la pàgina pública, en esborrany | 2 · 178 KB |
-| `netlify/` | Funcions del web públic: el formulari que entra al CRM (submission-created), el pagament (checkout), l'espai de cada agència (espai-partner) i la IA de /cliente/ amb qui la fa servir (pule-mapa, identitat) el preu de cada client, només per a ell (proposta), i el seu dibuix, guardat amb el seu compte (fitxa), i la seva web d'ara, llegida amb el seu sí (llegeix-web), i el router que tria quin model de Claude fa cada tasca i compta el que gasta cada projecte (ia-router), i els proveïdors del banc de proves de la IA (ia-proveidors) | 22 · 159 KB |
+| `netlify/` | Funcions del web públic: el formulari que entra al CRM (submission-created), el pagament (checkout), l'espai de cada agència (espai-partner) i la IA de /cliente/ amb qui la fa servir (pule-mapa, identitat) el preu de cada client, només per a ell (proposta), i el seu dibuix, guardat amb el seu compte (fitxa), i la seva web d'ara, llegida amb el seu sí (llegeix-web), i el router que tria quin model de Claude fa cada tasca i compta el que gasta cada projecte (ia-router), i els proveïdors del banc de proves de la IA (ia-proveidors) | 22 · 160 KB |
 | `referencias/` | Les referències dels clients sobre l'Àlvaro: escriure-la amb l'enllaç signat que ell envia i llegir-la (una o totes) només si qui la signa ho ha permès | 1 · 15 KB |
 | `visita/` | On porten els botons de la pàgina que rep el lead: el formulari per reservar la visita o dir que el mapa no és així | 1 · 6 KB |
 
@@ -39,8 +39,8 @@ El que comprova que l'obra compleix la llei. Ha de petar quan toca, i només lla
 | carpeta | què hi entra | fitxers |
 |---|---|---|
 | `.github/` | El CI: quines guardes corren i en quin ordre | 5 · 47 KB |
-| `SOS/tests/` | Playwright contra les pàgines de debò, per `file://` | 158 · 1930 KB |
-| `SOS/tools/` | Les guardes que peten al CI quan una promesa deixa de ser certa | 84 · 1742 KB |
+| `SOS/tests/` | Playwright contra les pàgines de debò, per `file://` | 159 · 1936 KB |
+| `SOS/tools/` | Les guardes que peten al CI quan una promesa deixa de ser certa | 84 · 1746 KB |
 
 ## saber
 
@@ -48,9 +48,9 @@ El que sabem i encara no és obra. Es cita, no es copia.
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 239 · 4714 KB |
+| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 245 · 5272 KB |
 | `SOS/knowledge/cervell/` | El cervell reutilitzable: el model, la plantilla per a un projecte nou i com s'hi instal·la | 19 · 77 KB |
-| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 14 · 1369 KB |
+| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1377 KB |
 | `SOS/knowledge/for-ai/` | El contracte de treball per a una IA que hi contribueix | 2 · 18 KB |
 | `SOS/knowledge/formacio/` | La formació: la pràctica a la comunitat de cada mòdul, l'evidència i el que en revisa la IA tutora (build-certificacio.js) | 2 · 50 KB |
 | `SOS/knowledge/legal/` | Protecció de dades: els tractaments, el registre d'activitats que en surt i la plantilla d'encàrrec amb cada client (rgpd.js) | 3 · 20 KB |
@@ -59,7 +59,7 @@ El que sabem i encara no és obra. Es cita, no es copia.
 | `SOS/knowledge/negoci/` | Model d'equip gestor, formació i mentoria | 5 · 69 KB |
 | `SOS/knowledge/references/` | Els referents conceptuals, citats i no copiats | 4 · 41 KB |
 | `SOS/knowledge/vision/` | Decisions d'arquitectura vives i auditories fetes | 20 · 209 KB |
-| `SOS/knowledge/vna/` | Els casos de mapa de valor i els patrons que n'han sortit | 66 · 2078 KB |
+| `SOS/knowledge/vna/` | Els casos de mapa de valor i els patrons que n'han sortit | 71 · 2627 KB |
 | `SOS/prompts/` | Un fitxer per intent d'IA: el que se li demana, versionat | 8 · 8 KB |
 
 ## arxiu
@@ -108,6 +108,7 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 | [`SOS/knowledge/negoci/equip-gestor-v1.md`](negoci/equip-gestor-v1.md) | pla | persones, xarxa i aliances | TeamTowers Huma i SOS | esborrany | pública | territori, equip-gestor, formacio |
 | [`SOS/knowledge/negoci/frontera-molekulon.md`](negoci/frontera-molekulon.md) | decisió | sistemes i dades, màrqueting | La casa | vigent | pública | molekulon, redireccions, menu |
 | [`SOS/knowledge/negoci/mapa-kanban-ia.md`](negoci/mapa-kanban-ia.md) | pla | sistemes i dades, operacions | TeamTowers Huma i SOS | esborrany | pública | kanban, mapa-viu, automatitzacio |
+| [`SOS/knowledge/negoci/trajectoria.md`](negoci/trajectoria.md) | informe | màrqueting, comunicació | La casa | vigent | privada | portada, marca |
 | [`SOS/knowledge/marketing/guia-estil-marca.md`](marketing/guia-estil-marca.md) | procés | comunicació, màrqueting | TeamTowers Huma i SOS | vigent | pública | marca, guia |
 | [`SOS/knowledge/marketing/social-posts.md`](marketing/social-posts.md) | aprenentatge | comunicació, màrqueting | TeamTowers Huma i SOS | esborrany | privada | xarxes, molekulon |
 | [`SOS/knowledge/vision/aigua-escola-sector.md`](vision/aigua-escola-sector.md) | proposta | xarxa i aliances, persones | TeamTowers Huma i SOS | esborrany | privada | boreal, formacio |
@@ -149,7 +150,7 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 | [`SOS/knowledge/vna/sectors/territori.md`](vna/sectors/territori.md) | model | operacions, xarxa i aliances, legal i compliment | La casa | esborrany | pública | veda, mapa-de-valor, territori |
 | [`SOS/knowledge/vna/sectors/turisme.md`](vna/sectors/turisme.md) | model | màrqueting, vendes, xarxa i aliances | La casa | esborrany | pública | veda, mapa-de-valor, turisme |
 
-**Etiquetes i el rol d'on pengen:** acollida → sense rol (1) · alimentacio → sense rol (1) · auditoria → lliure (1) · automatitzacio → sistemes i dades (1) · backlog → sistemes i dades (3) · boreal → xarxa i aliances (2) · certificacio → persones (1) · cervell → sistemes i dades (2) · creixement → direcció i estratègia (1) · crm → vendes (1) · cultura → sense rol (1) · cura-social → sense rol (1) · cures → persones (1) · digitalitzacio → sense rol (1) · dinamitzacio-comercial → sense rol (1) · disseny-web → màrqueting (1) · dossier → persones (1) · economia-circular → sense rol (1) · embut → vendes (2) · energia → sense rol (1) · equip-gestor → persones (1) · espai-client → vendes (1) · estructura → sistemes i dades (1) · fons-cooperatiu → finances (1) · formacio → persones (4) · guardia → sistemes i dades (1) · guia → operacions (2) · habitatge → sense rol (1) · ia → sistemes i dades (1) · joventut → sense rol (1) · kanban → operacions (1) · mapa-de-valor → direcció i estratègia (26) · mapa-viu → sistemes i dades (1) · marca → comunicació (1) · menu → màrqueting (1) · mesura → lliure (1) · mobilitat → sense rol (1) · molekulon → xarxa i aliances (4) · muntatge → sistemes i dades (1) · navegacio → sistemes i dades (1) · negoci → sense rol (1) · noms-oficials → comunicació (1) · ocupacio → sense rol (1) · pagament → vendes (1) · pantalles → sistemes i dades (1) · portada → màrqueting (1) · producte-artesa → sense rol (1) · producte-digital → sense rol (1) · redireccions → sistemes i dades (1) · sector-public → xarxa i aliances (1) · servei-proximitat → sense rol (1) · servei-tecnic → sense rol (1) · taulers → producció (1) · territori → xarxa i aliances (3) · turisme → sense rol (1) · ux → sistemes i dades (1) · veda → sense rol (21) · web3 → sistemes i dades (2) · xarxes → comunicació (1)
+**Etiquetes i el rol d'on pengen:** acollida → sense rol (1) · alimentacio → sense rol (1) · auditoria → lliure (1) · automatitzacio → sistemes i dades (1) · backlog → sistemes i dades (3) · boreal → xarxa i aliances (2) · certificacio → persones (1) · cervell → sistemes i dades (2) · creixement → direcció i estratègia (1) · crm → vendes (1) · cultura → sense rol (1) · cura-social → sense rol (1) · cures → persones (1) · digitalitzacio → sense rol (1) · dinamitzacio-comercial → sense rol (1) · disseny-web → màrqueting (1) · dossier → persones (1) · economia-circular → sense rol (1) · embut → vendes (2) · energia → sense rol (1) · equip-gestor → persones (1) · espai-client → vendes (1) · estructura → sistemes i dades (1) · fons-cooperatiu → finances (1) · formacio → persones (4) · guardia → sistemes i dades (1) · guia → operacions (2) · habitatge → sense rol (1) · ia → sistemes i dades (1) · joventut → sense rol (1) · kanban → operacions (1) · mapa-de-valor → direcció i estratègia (26) · mapa-viu → sistemes i dades (1) · marca → comunicació (2) · menu → màrqueting (1) · mesura → lliure (1) · mobilitat → sense rol (1) · molekulon → xarxa i aliances (4) · muntatge → sistemes i dades (1) · navegacio → sistemes i dades (1) · negoci → sense rol (1) · noms-oficials → comunicació (1) · ocupacio → sense rol (1) · pagament → vendes (1) · pantalles → sistemes i dades (1) · portada → màrqueting (2) · producte-artesa → sense rol (1) · producte-digital → sense rol (1) · redireccions → sistemes i dades (1) · sector-public → xarxa i aliances (1) · servei-proximitat → sense rol (1) · servei-tecnic → sense rol (1) · taulers → producció (1) · territori → xarxa i aliances (3) · turisme → sense rol (1) · ux → sistemes i dades (1) · veda → sense rol (21) · web3 → sistemes i dades (2) · xarxes → comunicació (1)
 
 **Candidates: es repeteixen i no pengen de cap rol. Decideix a la folksonomia si pugen a un rol o queden lliures:** veda
 
