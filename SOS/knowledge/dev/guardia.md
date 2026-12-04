@@ -127,7 +127,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#PRNUM) · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
+  [x] finances (#449) · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -212,7 +212,7 @@ per setmana, la volta sencera en sis setmanes)
     (inscripció, quota, adhesió) amb el que dona i rep, o
     `arees.sales: "no-aplica"` si de debò no n'hi ha.
 
-- Torn de **finances** (04/12/2026; la ronda de dijous 03/12 no va poder córrer i es fa l'endemà · va sobre el #446):
+- Torn de **finances** (04/12/2026; la ronda de dijous 03/12 no va poder córrer i es fa l'endemà · #449, va sobre el #446):
   - Documents: 4 del tronc comú porten el rol (fons mentre la xarxa, tokenització
     d'actius i els sectors energia i habitatge). Hi faltaven dos que parlen de
     com entren els diners: `vision/taulers-colla.md` (els models de negoci dels
