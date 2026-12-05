@@ -346,6 +346,14 @@
     ],
     "centre": "Vineyard owner",
     "bona": "The winery should know which plot each grape comes from, and pay for it."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Junta en un rol al enoturista y al vecino, y falta el pacto de la fecha de vendimia con la bodega."
    }
   },
   {
@@ -668,6 +676,14 @@
     ],
     "centre": "Distillery management",
     "bona": "Every bottle should tell which field and which hands it comes from."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "«Valor para su cultivo» es vago y Hacienda da un control que no se nota; falta la promoción conjunta con el distribuidor."
    }
   },
   {
@@ -1014,6 +1030,14 @@
     ],
     "centre": "Agency management",
     "bona": "An agent is worth what their word is worth on both sides of the deal."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Roles de apoyo genéricos (oficina, agricultor que recomienda) y sin la lonja ni la referencia de precios del mercado."
    }
   },
   {
@@ -1360,6 +1384,14 @@
     ],
     "centre": "Agency management",
     "bona": "Customers buy safety: the product arrives well and someone answers if it fails."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Sirve para cualquier representante comercial; no se ven los metales ni los combustibles (cotización, homologación)."
    }
   },
   {
@@ -1706,6 +1738,14 @@
     ],
     "centre": "Wholesaler management",
     "bona": "Bars should see the wholesaler as an adviser, not a lorry."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Faltan las promociones y rappels de la bodega y los envases retornables como relación propia."
    }
   },
   {
@@ -2052,6 +2092,14 @@
     ],
     "centre": "Wine shop owner",
     "bona": "Every customer should leave knowing why they chose that bottle."
+   },
+   "nota": {
+    "roles": 5,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "El ayuntamiento como rol aporta poco; falta el club de cata o el sumiller que trae clientela."
    }
   },
   {
@@ -2374,6 +2422,14 @@
     ],
     "centre": "Transport company management",
     "bona": "The driver is the face of the company and should be cared for as such."
+   },
+   "nota": {
+    "roles": 3,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 2,
+    "global": 3,
+    "falla": "Mezcla transporte escolar y discrecional sin decidir; la escuela es cliente que paga, no solo quien recomienda."
    }
   },
   {
@@ -2720,6 +2776,14 @@
     ],
     "centre": "Hotel management",
     "bona": "Let guests take the place home, not just the bed."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El huésped que recomienda da «experiencias compartidas», genérico; faltan agencias, touroperadores y empresas de eventos."
    }
   },
   {
@@ -3066,6 +3130,14 @@
     ],
     "centre": "Campsite management",
     "bona": "A campsite grows when families feel the season is theirs."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Nada grave; las familias que repiten y los campistas se solapan como roles."
    }
   },
   {
@@ -3412,6 +3484,14 @@
     ],
     "centre": "Agency management",
     "bona": "Owners trust you when they know what happens at home without asking."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Falta la relación con la comunidad de vecinos del edificio, que es donde salta el conflicto."
    }
   },
   {
@@ -3758,6 +3838,14 @@
     ],
     "centre": "Residence management",
     "bona": "A residence works when residents feel the rules are their own."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Supone una residencia de estudiantes; la clase también cubre albergues y refugios."
    }
   },
   {
@@ -4104,6 +4192,14 @@
     ],
     "centre": "Stall owner",
     "bona": "People come back to the stall for the cook as much as for the dish."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El intercambio entre productores y organizadores sobra, y el cliente que recomienda es genérico."
    }
   },
   {
@@ -4450,6 +4546,14 @@
     ],
     "centre": "Catering management",
     "bona": "The best caterer is the one the client never has to watch."
+   },
+   "nota": {
+    "roles": 5,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Falta la prueba de menú previa con el cliente, que es donde se cierra el encargo."
    }
   },
   {
@@ -4796,6 +4900,14 @@
     ],
     "centre": "Canteen kitchen management",
     "bona": "A canteen earns trust when families know what their child eats and why."
+   },
+   "nota": {
+    "roles": 5,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Nada grave; el comedor escolar se reconoce, pero falta el dietista o nutricionista que firma los menús."
    }
   },
   {
@@ -5142,6 +5254,14 @@
     ],
     "centre": "Cooperative board",
     "bona": "Local delivery wins when restaurants feel the platform is theirs."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Supone una cooperativa de reparto de barrio y deja fuera el caso común (plataforma o central de reservas) y quién fija la comisión."
    }
   },
   {
@@ -5488,6 +5608,14 @@
     ],
     "centre": "Research group lead",
     "bona": "Whoever takes part in a study should get something back."
+   },
+   "nota": {
+    "roles": 5,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Falta el comité de ética y quién usa los resultados en la política pública."
    }
   },
   {
@@ -5810,6 +5938,14 @@
     ],
     "centre": "Photographer and studio owner",
     "bona": "Clients should pay for the eye, not the number of photos."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Falta la cesión de derechos como intercambio propio y la agencia o banco de imágenes."
    }
   },
   {
@@ -6132,6 +6268,14 @@
     ],
     "centre": "Hire company management",
     "bona": "Organisers should forget about the equipment because they know it will be there."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Lo reduce a alquiler para eventos; el cliente principal de la clase (obra, industria, oficinas) no aparece."
    }
   },
   {
@@ -6478,6 +6622,14 @@
     ],
     "centre": "Agency management",
     "bona": "Everyone should leave with a clear next step, even with no job offer today."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Falta el periodo de garantía de la colocación, que es lo que la empresa compra de verdad."
    }
   },
   {
@@ -6800,6 +6952,14 @@
     ],
     "centre": "Agency management",
     "bona": "Travellers should know someone answers if something goes wrong."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Las relaciones con el viajero que recomienda son genéricas; falta el sistema de reservas (GDS) como proveedor."
    }
   },
   {
@@ -7146,6 +7306,14 @@
     ],
     "centre": "Operator director",
     "bona": "Each partner should know what they gain and see it in every group."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "La recomendación de grupos a agencias está al revés de cómo suele llegar la venta."
    }
   },
   {
@@ -7492,6 +7660,14 @@
     ],
     "centre": "School management",
     "bona": "Every family should see the progress, not just pay the fee."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "«Experiencias compartidas» y «trato especial» son genéricos; falta la federación o la titulación de nivel."
    }
   },
   {
@@ -7838,6 +8014,14 @@
     ],
     "centre": "School management",
     "bona": "Every student should have a stage to show what they learn."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "Las relaciones con el público de las audiciones están al revés: el alumnado da la actuación, no la agenda."
    }
   },
   {
@@ -8184,6 +8368,14 @@
     ],
     "centre": "Venue director",
     "bona": "The audience should come back for the venue, not just the bill."
+   },
+   "nota": {
+    "roles": 5,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Falta la distribuidora o la entidad de derechos de autor como rol propio."
    }
   },
   {
@@ -8530,6 +8722,14 @@
     ],
     "centre": "Club board",
     "bona": "Every family should feel the club is theirs, not a service."
+   },
+   "nota": {
+    "roles": 5,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Los deportistas dan «desplazamientos» a las familias, que es al revés; por lo demás se reconoce el club."
    }
   },
   {
@@ -8876,6 +9076,14 @@
     ],
     "centre": "Race director",
     "bona": "The event should be the village's celebration, not just a race."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Supone una carrera popular; la clase también cubre otros organizadores deportivos."
    }
   },
   {
@@ -9222,6 +9430,14 @@
     ],
     "centre": "Leisure company management",
     "bona": "The group should leave with a story to tell, not just an activity."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Podría ser cualquier empresa de experiencias; no se ve qué ocio ofrece (parque, sala de juegos, actividades)."
    }
   },
   {
@@ -9568,6 +9784,14 @@
     ],
     "centre": "Governing board",
     "bona": "Membership should show in everyday work, not just in the fee."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Falta la colegiación obligatoria y el control deontológico como relación con quien se queja."
    }
   },
   {
@@ -9914,6 +10138,14 @@
     ],
     "centre": "Association board",
     "bona": "Whoever comes as audience should find a door to become a member."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Nada grave; la barra de fiestas como intercambio tangible es propia y buena."
    }
   },
   {
@@ -10260,6 +10492,14 @@
     ],
     "centre": "Spa management",
     "bona": "Guests should return for who cared for them, not just the water."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Falta el mantenimiento del agua como rol técnico propio, que es lo que más pesa en un spa."
    }
   }
  ],

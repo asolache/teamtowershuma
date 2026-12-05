@@ -126,6 +126,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
     També mira les dotze àrees: les que falten, ¿són de debò fora de l'ofici?
+    - [x] 05/12/2026 · 30 oficis (lots 1–3): mitjana global 3,77 (23 amb 4, 7 amb 3); cap torna a `pendents`. Els pitjors: 49.39, 46.11, 46.12, 56.40, 77.39, 85.52, 93.29. Es repeteix el rol que recomana genèric (11 de 30) i les classes àmplies reduïdes al focus. Cap `arees_falten`. Informe a `banc-mapes/resultats/jutgessa-2026-12-05/`; va sobre el #452 (#PR)
 18. [ ] Cada 4 lots: la cobertura de `base.json` (exacta / aproximada /
     només sector) en una línia aquí, per veure si el client ha de triar menys.
 19. [ ] Qui decideix (`MapaValor.decideix`, 22/11/2026): a cada ofici i model
