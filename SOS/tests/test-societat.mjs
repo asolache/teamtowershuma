@@ -32,7 +32,19 @@ S.sectors.forEach(s => s.oficis.forEach(o => o.ix.forEach(x => {
 })));
 ok(totsK, 'cada intercanvi porta la capa del que va i del que torna');
 ok(totsRols, 'cada intercanvi va entre dos rols del seu ofici');
-ok(S.ponts.length > 0 && S.ponts.every(p => p[1] >= 3), 'els ponts surten a tres oficis o més');
+/* Pas 2 (06/12/2026): els rols pont i el mòdul de cada rol. */
+const RM = require(join(ARREL, 'SOS/lib/rol-modul.js'));
+ok(S.ponts.length > 0 && S.ponts.every(p => p.oficis >= 2 && p.on.length === p.oficis && S.families[p.id][2]), 'els rols pont són famílies pont que surten a dos oficis o més');
+ok(S.ponts.some(p => p.id === 'recomana' && p.sectors >= 3), 'qui recomana lliga sectors');
+let totsF = true, centreNoPont = true;
+S.sectors.forEach(s => { s.rols.forEach(r => { if (!S.families[r[2]]) totsF = false; }); s.oficis.forEach(o => { if (!o.f || o.f.length !== o.rols.length || o.f.some(f => !S.families[f])) totsF = false; const i = o.rols.indexOf(o.centre); if (i >= 0 && S.families[o.f[i]][2]) centreNoPont = false; }); });
+ok(totsF, 'cada rol té família, i cada família el seu mòdul');
+ok(centreNoPont, 'el centre d\'un mapa no és mai un pont');
+ok(Object.values(S.families).every(f => /^m([1-9]|1\d|2[0-2])$/.test(f[1]) && S.moduls[f[1]]), 'cada família apunta a un mòdul m1–m22 que existeix');
+const FORM = readFileSync(join(ARREL, 'SOS/formacio.html'), 'utf8');
+ok(Object.values(S.families).every(f => FORM.indexOf('id="' + f[1] + '"') >= 0), 'cada mòdul té l\'enllaç estable a formacio.html');
+ok(RM.de('Vecino que recomienda').id === 'recomana' && RM.de('Ayuntamiento y sanidad').id === 'administracio' && RM.de('Responsable de Transformación Digital').id === 'digital', 'la regla tria bé la família');
+ok(RM.de('Cosa estranya', 'pom_de_dalt').id === 'direccio' && RM.de('Cosa estranya').m === 'm22', 'sense paraules, mana el castell; si no, qualsevol rol (m22)');
 
 /* La vista. */
 const fotos = (() => { const i = process.argv.indexOf('--fotos'); return i > 0 ? process.argv[i + 1] : null; })();
@@ -53,7 +65,7 @@ else {
   await p.goto('http://sos.local/SOS/cervell.html#societat');
   await p.waitForSelector('#cvSoc .soc-g button', { timeout: 8000 });
   ok(await p.$eval('[data-v="societat"]', e => e.getAttribute('aria-selected')) === 'true', 'l\'enllaç #societat obre la pestanya «Qui fa què»');
-  ok(await p.$$eval('#cvSoc .soc-g button', bs => bs.length) === 21, 'la societat ensenya els 21 sectors');
+  ok(await p.$$eval('#cvSoc > .soc-g button', bs => bs.length) === 21, 'la societat ensenya els 21 sectors');
   await foto('1-societat');
   await p.click('#cvSoc .soc-g button >> text=Hostelería');
   ok(/#societat\/I$/.test(p.url()), 'el sector té el seu enllaç');
@@ -64,12 +76,24 @@ else {
   await p.click('#cvSoc .soc-g button >> nth=0');
   ok(await p.$$eval('#cvSoc .soc-x', xs => xs.length) === 2, 'el rol diu les transaccions: els lliuraments que dona i els que rep');
   ok(await p.$$eval('#cvSoc .soc-x>span', ls => ls.length > 0 && ls.every(l => /^(tangible|intangible)$/.test(l.querySelector('.soc-e').textContent) && l.querySelector('.soc-k').textContent.trim().length > 0)), 'cada lliurament diu si és tangible o intangible, i la seva capa amb una paraula de tothom');
+  ok(await p.$eval('#cvSoc a.soc-a', a => /\/SOS\/formacio\.html#m\d+$/.test(a.getAttribute('href'))), 'el rol porta l\'enllaç al seu mòdul de formació');
   await foto('4-rol');
   ok(await p.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth), 'sense scroll de costat al mòbil');
   const petits = await p.$$eval('#cvSoc button', bs => bs.filter(x => { const r = x.getBoundingClientRect(); return r.width && r.height < 44; }).length);
   ok(petits === 0, 'tots els botons fan 44 px d\'alt o més');
   await p.click('#cvSoc .soc-mig button >> nth=0');
   ok(/#societat$/.test(p.url()), 'la miga de pan torna a la societat');
+  await p.goto('about:blank'); await p.goto('http://sos.local/SOS/cervell.html#societat');
+  await p.waitForSelector('#cvSoc .soc-g button', { timeout: 8000 });
+  await p.click('#cvSoc .soc-p .soc-g button >> nth=0');
+  ok(/#societat\/pont\/recomana$/.test(p.url()), 'el rol pont té el seu enllaç');
+  ok(await p.$$eval('#cvSoc .soc-g button', bs => bs.length >= 2), 'el pont diu a quins oficis surt');
+  ok(await p.$eval('#cvSoc a.soc-a', a => a.getAttribute('href') === '/SOS/formacio.html#m10'), 'el pont porta el seu mòdul');
+  await foto('5-pont');
+  await p.click('#cvSoc .soc-g button >> nth=0');
+  ok(/#societat\/[A-U]\/[^/]+\/[^/]+$/.test(p.url()) && await p.$eval('#cvSoc', e => e.textContent.indexOf('És un rol pont') >= 0), 'del pont es baixa al rol, que diu que és pont');
+  const petits2 = await p.$$eval('#cvSoc button, #cvSoc a', bs => bs.filter(x => { const r = x.getBoundingClientRect(); return r.width && r.height < 44; }).length);
+  ok(petits2 === 0, 'els botons i enllaços del pont fan 44 px o més');
   await p.goto('about:blank'); await p.goto('http://sos.local/SOS/cervell.html#societat/I/gen_5621_catering_para_eventos');
   await p.waitForSelector('#cvSoc .soc-g button', { timeout: 8000 });
   ok(await p.$eval('#cvSoc .soc-mig', e => e.textContent.indexOf('Catering') >= 0), 'un enllaç a un ofici hi arriba directe');
