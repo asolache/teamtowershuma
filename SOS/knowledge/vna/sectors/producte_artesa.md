@@ -1,7 +1,7 @@
 ---
 tipo: modelo
 de: casa
-rol: [production, sales, marketing]
+rol: [production, logistics, sales, marketing]
 fase: crea
 sector: [private]
 visible: pública

@@ -13,7 +13,7 @@ La cosa mateixa: el que fa servir la gent. Una sola font de veritat per cada cos
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 650 · 27640 KB |
+| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 650 · 27642 KB |
 | `SOS/atles/` | Dades geogràfiques i institucionals del territori | 5 · 15 KB |
 | `SOS/canal/` | Paquets de canal per tema, xifrats | 2 · 2 KB |
 | `SOS/cervell/` | El motor del cervell de cadascú: el lector del codex, les forces, el 3D per koshas, la vista, l'explorador d'una pàgina sencera i l'exportació (IA, HTML i SCORM). El fan servir `cervell.html` i les webs filles | 12 · 201 KB |
@@ -48,9 +48,9 @@ El que sabem i encara no és obra. Es cita, no es copia.
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 245 · 5273 KB |
+| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 245 · 5275 KB |
 | `SOS/knowledge/cervell/` | El cervell reutilitzable: el model, la plantilla per a un projecte nou i com s'hi instal·la | 19 · 77 KB |
-| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1378 KB |
+| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1380 KB |
 | `SOS/knowledge/for-ai/` | El contracte de treball per a una IA que hi contribueix | 2 · 18 KB |
 | `SOS/knowledge/formacio/` | La formació: la pràctica a la comunitat de cada mòdul, l'evidència i el que en revisa la IA tutora (build-certificacio.js) | 2 · 50 KB |
 | `SOS/knowledge/legal/` | Protecció de dades: els tractaments, el registre d'activitats que en surt i la plantilla d'encàrrec amb cada client (rgpd.js) | 3 · 20 KB |
@@ -143,7 +143,7 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 | [`SOS/knowledge/vna/sectors/mobilitat.md`](vna/sectors/mobilitat.md) | model | operacions, logística, xarxa i aliances | La casa | esborrany | pública | veda, mapa-de-valor, mobilitat |
 | [`SOS/knowledge/vna/sectors/negoci.md`](vna/sectors/negoci.md) | model | direcció i estratègia, màrqueting, vendes | La casa | esborrany | pública | veda, mapa-de-valor, negoci |
 | [`SOS/knowledge/vna/sectors/ocupacio.md`](vna/sectors/ocupacio.md) | model | persones, xarxa i aliances, vendes | La casa | esborrany | pública | veda, mapa-de-valor, ocupacio |
-| [`SOS/knowledge/vna/sectors/producte_artesa.md`](vna/sectors/producte_artesa.md) | model | producció, vendes, màrqueting | La casa | esborrany | pública | veda, mapa-de-valor, producte-artesa |
+| [`SOS/knowledge/vna/sectors/producte_artesa.md`](vna/sectors/producte_artesa.md) | model | producció, logística, vendes, màrqueting | La casa | esborrany | pública | veda, mapa-de-valor, producte-artesa |
 | [`SOS/knowledge/vna/sectors/producte_digital.md`](vna/sectors/producte_digital.md) | model | sistemes i dades, màrqueting, operacions | La casa | esborrany | pública | veda, mapa-de-valor, producte-digital |
 | [`SOS/knowledge/vna/sectors/servei_proximitat.md`](vna/sectors/servei_proximitat.md) | model | operacions, màrqueting, persones | La casa | esborrany | pública | veda, mapa-de-valor, servei-proximitat |
 | [`SOS/knowledge/vna/sectors/servei_tecnic.md`](vna/sectors/servei_tecnic.md) | model | vendes, operacions, màrqueting | La casa | esborrany | pública | veda, mapa-de-valor, servei-tecnic |
