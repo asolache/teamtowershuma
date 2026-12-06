@@ -139,7 +139,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#449) · [x] logística (#PRNUM) · [ ] producció · [ ] operacions · [ ] persones ·
+  [x] finances (#449) · [x] logística (#454) · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -244,7 +244,7 @@ per setmana, la volta sencera en sis setmanes)
     la capçalera, sí que ho diuen al mapa. Per a la cua D: a cada ofici, qui
     paga, qui cobra i com (quota, factura, subvenció) amb el que dona i rep.
 
-- Torn de **logística** (06/12/2026, diumenge · #PRNUM):
+- Torn de **logística** (06/12/2026, diumenge · #454):
   - Documents: 3 del tronc comú porten el rol, els tres sectors del VNA
     alimentació, mobilitat i economia circular. Hi faltava
     `vna/sectors/producte_artesa.md`, on «Proveïdors locals» dona i rep en sis
