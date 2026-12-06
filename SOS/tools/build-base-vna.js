@@ -144,6 +144,8 @@ function construeix() {
    capa de cada intercanvi. També compta, per sector, les activitats que encara
    no tenen ofici propi: és la feina que queda al guardià. */
 const SOCIETAT = join(VNA, 'societat.json');
+const MODULS = join(__dirname, '..', 'knowledge', 'formacio', 'moduls.json');
+const RolModul = require('../lib/rol-modul.js');
 const KOSHA = { cos: 'anna', energia: 'prana', ment: 'mano', discerniment: 'vijnana', proposit: 'ananda' };
 function societat(b) {
   const nets = s => String(s || '').trim();
@@ -159,11 +161,31 @@ function societat(b) {
     return { id: sa.id.replace('sec2009_', ''), nom: sa.nom, rols: (sa.rols || []).map(r => [nets(r.nom), r.castell || '']),
       activitats: cls.length, ambOfici: cls.filter(c => c.nivell === 'exacta').length, oficis: of };
   });
-  /* Els ponts: el mateix nom de rol en tres o més oficis. */
-  const compta = {}; oficis.forEach(o => { const vist = {}; (o.rols || []).forEach(r => { const k = nets(r.nom).toLowerCase(); if (!vist[k]) { vist[k] = 1; (compta[k] = compta[k] || { nom: nets(r.nom), n: 0 }).n++; } }); });
-  const ponts = Object.keys(compta).map(k => compta[k]).filter(x => x.n >= 3).sort((a, c) => c.n - a.n || a.nom.localeCompare(c.nom)).map(x => [x.nom, x.n]);
-  return { nota: 'GENERAT per SOS/tools/build-base-vna.js des de base.json. No s\'edita a mà.', activitats: b.classes.length,
-    ambOfici: b.cobertura.exacta, pendents: b.pendents.length, sectors, ponts };
+  /* Pas 2 (06/12/2026): cada rol, la seva família i el seu mòdul de formació
+     (SOS/lib/rol-modul.js, una sola regla). Els ponts són les famílies que no
+     són d'un sol ofici (ajuntament, qui recomana, proveïdors…) quan surten a
+     dos oficis o més: on surten, i quants sectors lliguen. */
+  sectors.forEach(s => {
+    s.rols.forEach(r => r.push(RolModul.de(r[0], r[1]).id));
+    s.oficis.forEach(o => { o.f = o.rols.map(r => RolModul.de(r, '', r === o.centre).id); });
+  });
+  const vist = {}, perFam = {};
+  sectors.forEach(s => s.oficis.forEach(o => {
+    if (vist[o.id]) { o.f.forEach(f => { if (perFam[f] && perFam[f].oficis[o.id]) perFam[f].sectors[s.id] = 1; }); return; }
+    vist[o.id] = 1;
+    o.f.forEach((f, i) => {
+      if (!RolModul.familia(f).pont) return;
+      const p = perFam[f] = perFam[f] || { oficis: {}, sectors: {}, on: [] };
+      if (!p.oficis[o.id]) { p.oficis[o.id] = 1; p.on.push([s.id, o.id, o.rols[i]]); }
+      p.sectors[s.id] = 1;
+    });
+  }));
+  const ponts = Object.keys(perFam).map(f => ({ id: f, oficis: perFam[f].on.length, sectors: Object.keys(perFam[f].sectors).length, on: perFam[f].on }))
+    .filter(x => x.oficis >= 2).sort((a, c) => c.sectors - a.sectors || c.oficis - a.oficis || a.id.localeCompare(c.id));
+  const families = {}; RolModul.families().forEach(f => { families[f.id] = [f.nom, f.m, f.pont, f.motiu]; });
+  const moduls = {}; JSON.parse(readFileSync(MODULS, 'utf8')).moduls.forEach(m => { moduls[m.id] = [m.t.ca, m.rol.ca]; });
+  return { nota: 'GENERAT per SOS/tools/build-base-vna.js des de base.json, SOS/lib/rol-modul.js i SOS/knowledge/formacio/moduls.json. No s\'edita a mà.', activitats: b.classes.length,
+    ambOfici: b.cobertura.exacta, pendents: b.pendents.length, sectors, ponts, families, moduls };
 }
 
 const text = JSON.stringify(construeix(), null, 0).replace(/\},\{"id"/g, '},\n{"id"').replace(/\},\{"codi"/g, '},\n{"codi"') + '\n';
