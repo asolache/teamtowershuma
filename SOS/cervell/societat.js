@@ -9,6 +9,9 @@
  * transacción y entregable, tangible, intangible… eso es nuestro valor añadido».
  * Les dades són SOS/knowledge/vna/societat.json (build-base-vna.js), i cada
  * nivell té el seu enllaç: #societat/<sector>/<ofici>/<rol>.
+ * Pas 2 (06/12/2026): cada rol porta el seu mòdul de formació (m1–m22, amb
+ * l'enllaç estable a formacio.html) i hi ha els rols pont, els que lliguen
+ * sectors: #societat/pont/<família>. La regla és SOS/lib/rol-modul.js.
  *
  *   CervellSocietat.munta(caixa, { url, ruta, alCanvi }) → { treu }
  */
@@ -30,7 +33,10 @@
     '.soc-k{display:inline-block;font-size:.8rem;padding:1px 8px;border-radius:999px;color:#fff;background:var(--c,#888);margin-left:6px;vertical-align:1px}' +
     '.soc-e{display:inline-block;font-size:.8rem;padding:1px 8px;border-radius:999px;border:1px solid var(--s-l);margin-left:6px}' +
     '.soc .soc-v{font:inherit;font-size:.95rem;min-height:44px;padding:6px 14px;margin:6px 6px 0 0;border-radius:999px;border:1px solid var(--s-l);background:var(--s-c);color:var(--s-t);cursor:pointer}' +
-    '.soc button:focus-visible{outline:2px solid #2563eb;outline-offset:2px}';
+    '.soc-a{display:inline-flex;align-items:center;min-height:44px;padding:6px 14px;margin:6px 0 0;border-radius:999px;background:var(--k-vijnana);color:#fff;text-decoration:none;font-weight:600}' +
+    '.soc-f{font-size:.85rem;color:var(--s-m)}' +
+    '.soc li a.soc-f{display:inline-flex;align-items:center;min-height:44px;color:var(--s-t)}' +
+    '.soc button:focus-visible,.soc a:focus-visible{outline:2px solid #2563eb;outline-offset:2px}';
   var CASTELL = { pom_de_dalt: 'pom de dalt', tronc: 'tronc', pinya: 'pinya', folre: 'folre', manilles: 'manilles' };
   var ESTAT = { 'a-ma': 'revisat a mà', esborrany: 'esborrany del guardià', validat: 'certificat' };
   var esc = function (s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); };
@@ -50,6 +56,7 @@
 
     function va(r) { ruta = r; pinta(); if (op.alCanvi) op.alCanvi(r.map(encodeURIComponent).join('/')); caixa.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     function troba() {
+      if (ruta[0] === 'pont') { var f = D.ponts.filter(function (x) { return x.id === ruta[1]; })[0]; return { pont: f || null, ponts: !f }; }
       var s = ruta[0] && D.sectors.filter(function (x) { return x.id === ruta[0]; })[0];
       var o = s && ruta[1] && s.oficis.filter(function (x) { return x.id === ruta[1]; })[0];
       var r = o && ruta[2] && o.rols.indexOf(ruta[2]) >= 0 ? ruta[2] : null;
@@ -57,6 +64,8 @@
     }
     function miga(t) {
       var h = '<nav class="soc-mig" aria-label="On ets">', ps = [['La societat', []]];
+      if (t.ponts || t.pont) ps.push(['Els rols pont', ['pont']]);
+      if (t.pont) ps.push([D.families[t.pont.id][0], ['pont', t.pont.id]]);
       if (t.s) ps.push([t.s.nom, [t.s.id]]);
       if (t.o) ps.push([t.o.nom, [t.s.id, t.o.id]]);
       if (t.r) ps.push([t.r, [t.s.id, t.o.id, t.r]]);
@@ -69,7 +78,9 @@
     function pinta() {
       if (!D) return;
       var t = troba(), h = miga(t);
-      if (!t.s) h += societat();
+      if (t.pont) h += pont(t.pont);
+      else if (t.ponts) h += ponts();
+      else if (!t.s) h += societat();
       else if (!t.o) h += sector(t.s);
       else if (!t.r) h += ofici(t.s, t.o);
       else h += rol(t.s, t.o, t.r);
@@ -83,8 +94,32 @@
         h += '<button type="button" data-r="' + esc(JSON.stringify([s.id])) + '"' + (s.oficis.length ? '' : ' data-buit') + '><b>' + esc(s.nom) + '</b><span>' + pl(s.oficis.length, 'ofici', 'oficis') + ' · ' + s.ambOfici + ' de ' + s.activitats + ' activitats</span><span class="soc-barra" aria-hidden="true"><i style="width:' + pc + '%"></i></span></button>';
       });
       h += '</div>';
-      if (D.ponts.length) h += '<div class="soc-p"><h3>Els ponts</h3><p class="soc-m">Els rols que surten a molts oficis. Són els que lliguen un sector amb un altre quan es junten els mapes d\'un poble.</p><ul>' +
-        D.ponts.map(function (p) { return '<li><b>' + esc(p[0]) + '</b> <span class="soc-m">· a ' + pl(p[1], 'ofici', 'oficis') + '</span></li>'; }).join('') + '</ul></div>';
+      if (D.ponts.length) h += '<div class="soc-p"><h3>Els rols pont</h3><p class="soc-m">' + PONT + '</p>' + targetesPont(D.ponts.slice(0, 6)) +
+        (D.ponts.length > 6 ? '<button type="button" class="soc-v" data-r="' + esc(JSON.stringify(['pont'])) + '">Tots els ' + D.ponts.length + ' rols pont</button>' : '') + '</div>';
+      return h;
+    }
+    var PONT = 'Els rols que no són d\'un sol ofici: el mateix ajuntament, la mateixa gent que recomana, els mateixos proveïdors surten a la fleca, a l\'escola i al càmping. Són els que lliguen un sector amb un altre quan es junten els mapes d\'un poble.';
+    function modul(m) { var x = D.moduls[m]; return x ? 'Mòdul ' + m.slice(1) + ' · ' + x[0] : ''; }
+    function targetesPont(ll) {
+      return '<div class="soc-g">' + ll.map(function (p) {
+        var f = D.families[p.id];
+        return '<button type="button" data-r="' + esc(JSON.stringify(['pont', p.id])) + '"><b>' + esc(f[0]) + '</b><span>lliga ' + pl(p.sectors, 'sector', 'sectors') + ' · a ' + pl(p.oficis, 'ofici', 'oficis') + '</span><span class="soc-f">' + esc(modul(f[1])) + '</span></button>';
+      }).join('') + '</div>';
+    }
+    function ponts() { return '<p class="soc-res">' + PONT + '</p>' + targetesPont(D.ponts); }
+    /* La formació d'una família de rols: el mòdul, per què, i l'enllaç estable. */
+    function formacio(fid) {
+      var f = D.families[fid], x = f && D.moduls[f[1]];
+      if (!x) return '';
+      return '<div class="soc-p"><h3>La seva formació</h3><p><b>' + esc(modul(f[1])) + '</b><br><span class="soc-m">' + esc(x[1]) + '</span></p><p class="soc-m">Per què: ' + esc(f[3]) + '.</p><a class="soc-a" href="/SOS/formacio.html#' + esc(f[1]) + '">Obre el mòdul ' + esc(f[1].slice(1)) + '</a></div>';
+    }
+    function pont(p) {
+      var f = D.families[p.id], sec = {}; D.sectors.forEach(function (s) { sec[s.id] = s; });
+      var h = '<p class="soc-res"><b>' + esc(f[0]) + '</b> lliga ' + pl(p.sectors, 'sector', 'sectors') + ': surt a ' + pl(p.oficis, 'ofici', 'oficis') + '. Toca\'n un per veure què hi dona i què hi rep.</p>' + formacio(p.id);
+      h += '<div class="soc-g">' + p.on.map(function (w) {
+        var s = sec[w[0]], o = s && s.oficis.filter(function (x) { return x.id === w[1]; })[0];
+        return o ? '<button type="button" data-r="' + esc(JSON.stringify(w)) + '"><b>' + esc(w[2]) + '</b><span>' + esc(o.nom) + '</span><span class="soc-f">' + esc(s.nom) + '</span></button>' : '';
+      }).join('') + '</div>';
       return h;
     }
     function sector(s) {
@@ -95,14 +130,15 @@
         }).join('') + '</div>';
       } else h += '<p>Encara no hi ha cap ofici d\'aquest sector. Mentrestant, aquests són els seus rols de sempre.</p>';
       if (s.rols.length) h += '<div class="soc-p"><h3>Els rols de sempre del sector</h3><p class="soc-m">On es posen en un castell: el pom de dalt decideix, el tronc porta, la pinya sosté.</p><ul>' +
-        s.rols.map(function (r) { return '<li>' + esc(r[0]) + (CASTELL[r[1]] ? ' <span class="soc-e">' + CASTELL[r[1]] + '</span>' : '') + '</li>'; }).join('') + '</ul></div>';
+        s.rols.map(function (r) { var f = D.families[r[2]]; return '<li>' + esc(r[0]) + (CASTELL[r[1]] ? ' <span class="soc-e">' + CASTELL[r[1]] + '</span>' : '') + (f ? '<br><a class="soc-f" href="/SOS/formacio.html#' + esc(f[1]) + '">' + esc(modul(f[1])) + '</a>' : '') + '</li>'; }).join('') + '</ul></div>';
       return h;
     }
     function ofici(s, o) {
       var h = '<p class="soc-res"><b>' + esc(o.nom) + '</b> <span class="soc-e">' + esc(ESTAT[o.estat] || o.estat) + '</span>' + (o.centre ? '<br><span class="soc-m">Al centre: ' + esc(o.centre) + '</span>' : '') + '</p><p>Toca un rol per veure les seves transaccions: el que lliura i el que rep.</p><div class="soc-g">';
-      o.rols.forEach(function (r) {
+      o.rols.forEach(function (r, i) {
+        var f = D.families[(o.f || [])[i]];
         var n = 2 * o.ix.filter(function (x) { return x[0] === r || x[1] === r; }).length;
-        h += '<button type="button" data-r="' + esc(JSON.stringify([s.id, o.id, r])) + '"' + (n ? '' : ' data-buit') + '><b>' + esc(r) + '</b><span>' + pl(n, 'transacció', 'transaccions') + (r === o.centre ? ' · al centre' : '') + '</span></button>';
+        h += '<button type="button" data-r="' + esc(JSON.stringify([s.id, o.id, r])) + '"' + (n ? '' : ' data-buit') + '><b>' + esc(r) + '</b><span>' + pl(n, 'transacció', 'transaccions') + (r === o.centre ? ' · al centre' : '') + '</span>' + (f ? '<span class="soc-f">' + (f[2] ? 'Pont · ' : '') + esc(modul(f[1])) + '</span>' : '') + '</button>';
       });
       return h + '</div>';
     }
@@ -118,6 +154,9 @@
       var h = '<p class="soc-res"><b>' + esc(r) + '</b>, a ' + esc(o.nom) + '.</p><p class="soc-m">Cada transacció és un lliurament d\'un rol a un altre. És <b>tangible</b> si es pot reclamar (contracte, diners, producte) i <b>intangible</b> si es dona sense contracte (saber, confiança, recomanació). Veure els intangibles és el que fa diferent un mapa de valor. El color és la capa del lliurament, del cos al propòsit.</p>';
       h += '<div class="soc-p"><h3>Els lliuraments que dona</h3>' + (dona.length ? '<div class="soc-x">' + dona.join('') + '</div>' : '<p class="soc-m">Encara no hi ha cap transacció escrita.</p>') + '</div>';
       h += '<div class="soc-p"><h3>Els lliuraments que rep</h3>' + (rep.length ? '<div class="soc-x">' + rep.join('') + '</div>' : '<p class="soc-m">Encara no hi ha cap transacció escrita.</p>') + '</div>';
+      var fid = (o.f || [])[o.rols.indexOf(r)], pt = D.ponts.filter(function (x) { return x.id === fid; })[0];
+      if (pt) h += '<div class="soc-p"><h3>És un rol pont</h3><p class="soc-m">És de la família <b>' + esc(D.families[fid][0]) + '</b>, que surt a ' + pl(pt.oficis, 'ofici', 'oficis') + ' i lliga ' + pl(pt.sectors, 'sector', 'sectors') + '.</p><button type="button" class="soc-v" data-r="' + esc(JSON.stringify(['pont', fid])) + '">On més surt</button></div>';
+      h += formacio(fid);
       var altres = o.rols.filter(function (x) { return x !== r; });
       if (altres.length) h += '<p class="soc-m">Els altres rols d\'aquest ofici:</p><p>' + altres.map(function (x) { return '<button type="button" class="soc-v" data-r="' + esc(JSON.stringify([s.id, o.id, x])) + '">' + esc(x) + '</button>'; }).join('') + '</p>';
       return h;
