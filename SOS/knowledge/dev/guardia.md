@@ -141,7 +141,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#449) · [ ] logística · [ ] producció · [ ] operacions · [ ] persones ·
+  [x] finances (#449) · [x] logística (#454) · [ ] producció · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -245,6 +245,30 @@ per setmana, la volta sencera en sis setmanes)
     (canvi del motor, peça a part). Energia i habitatge, que diuen finances a
     la capçalera, sí que ho diuen al mapa. Per a la cua D: a cada ofici, qui
     paga, qui cobra i com (quota, factura, subvenció) amb el que dona i rep.
+
+- Torn de **logística** (06/12/2026, diumenge · #454):
+  - Documents: 3 del tronc comú porten el rol, els tres sectors del VNA
+    alimentació, mobilitat i economia circular. Hi faltava
+    `vna/sectors/producte_artesa.md`, on «Proveïdors locals» dona i rep en sis
+    transaccions (matèria primera, estoc i terminis, previsió de demanda): ara
+    porta `logistics`. Cap enllaç relatiu mort als quatre; `cervell.js --check`
+    en verd, 56 documents.
+  - VNA (`MapaValor.arees` sobre les 55 peces de `base.json` amb intercanvis):
+    39 cobreixen l'àrea (sobretot per «proveed», «material», «espacios»), 16
+    no: 4 de 7 models (servei de proximitat, servei tècnic, producte digital,
+    cura social), 7 de 14 sectors (dinamització comercial, ocupació, energia,
+    alimentació, cures, turisme, acollida) i 5 de 34 oficis (productora
+    cultural, escola d'idiomes, casa rural, coworking, salut autònoma).
+    **Alimentació diu logística a la capçalera i el mapa no ho diu**, tot i
+    tenir «Punto de reparto» i «materia prima». Mateix forat de paraules que a
+    finances: «reparto» no comença per «repartidor», «materia» no comença per
+    «material» i «compra» no comença per «compras»; la casa rural compra a
+    «Productores locales», el coworking té «Propiedad del local» i energia,
+    «instalación». Es podria afegir «repart», «materia», «compra», «local» (o
+    «lloguer/alquiler») i «instal·la/instala» a les paraules de logística
+    (canvi del motor, peça a part). Per a la cua D: a cada ofici, qui li porta
+    el material, l'espai o el transport amb el que dona i rep, o
+    `arees.logistics: "no-aplica"` si de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 
