@@ -122,6 +122,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] lot 1 · 55.10 55.30 55.40 55.90 56.12 56.21 56.22 56.40 46.11 46.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#424)
     - [x] lot 2 · focus A (Fent Pinya) · 93.12 94.99 85.51 85.52 93.29 93.19 90.31 72.20 78.10 94.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #447 (#448)
     - [x] lot 3 · focus B (Events Penedès) · 01.21 11.01 46.34 47.25 79.11 79.12 49.39 74.20 96.23 77.39 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#452)
+    - [x] lot 4 · focus C (TeamTowers Humà) · 69.20 69.10 73.11 62.10 62.20 63.10 59.11 18.12 73.20 82.99 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#PR)
     - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
@@ -129,6 +130,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] 05/12/2026 · 30 oficis (lots 1–3): mitjana global 3,77 (23 amb 4, 7 amb 3); cap torna a `pendents`. Els pitjors: 49.39, 46.11, 46.12, 56.40, 77.39, 85.52, 93.29. Es repeteix el rol que recomana genèric (11 de 30) i les classes àmplies reduïdes al focus. Cap `arees_falten`. Informe a `banc-mapes/resultats/jutgessa-2026-12-05/`; va sobre el #452 (#453)
 18. [ ] Cada 4 lots: la cobertura de `base.json` (exacta / aproximada /
     només sector) en una línia aquí, per veure si el client ha de triar menys.
+    - [x] 07/12/2026, després del lot 4: de 651 classes, 59 exactes, 318 aproximades i 274 només sector (cap sense res); 40 oficis generats a la base, tots esborrany (#PR)
 19. [ ] Qui decideix (`MapaValor.decideix`, 22/11/2026): a cada ofici i model
     sense ningú que decideixi, el rol que ho fa (propietària, gerència, junta)
     amb el que dona i rep. `build-base-vna.js` ho compta: avui 33 de 35 peces
