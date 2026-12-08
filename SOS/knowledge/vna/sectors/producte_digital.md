@@ -1,7 +1,7 @@
 ---
 tipo: modelo
 de: casa
-rol: [systems, marketing, operations]
+rol: [systems, production, marketing, operations]
 fase: crea
 sector: [private]
 visible: pública
