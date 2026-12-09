@@ -123,6 +123,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] lot 2 · focus A (Fent Pinya) · 93.12 94.99 85.51 85.52 93.29 93.19 90.31 72.20 78.10 94.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #447 (#448)
     - [x] lot 3 · focus B (Events Penedès) · 01.21 11.01 46.34 47.25 79.11 79.12 49.39 74.20 96.23 77.39 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#452)
     - [x] lot 4 · focus C (TeamTowers Humà) · 69.20 69.10 73.11 62.10 62.20 63.10 59.11 18.12 73.20 82.99 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#457)
+    - [x] lot 5 · focus D (SOS comunitari) · 84.11 88.10 88.91 88.99 87.30 35.14 91.11 10.71 47.21 01.13 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #457 (#PRNUM)
     - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.

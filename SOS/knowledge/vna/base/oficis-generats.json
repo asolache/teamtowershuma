@@ -3,6 +3,329 @@
  "estat": "esborrany",
  "oficis": [
   {
+   "id": "0113_huerta_de_hortalizas",
+   "cnae": "01.13",
+   "classe": "Cultivo de hortalizas, raíces y tubérculos",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🥬",
+   "paraules": "huerta, hortalizas, cultivo, cosecha, temporada, payés, venta directa, horta, hortalisses, cultiu, collita, temporada, pagès",
+   "veda": {
+    "clau": [
+     "**Famílies → horta: compromís.** Una cistella fixa permet sembrar sense por.",
+     "**Botigues → horta: el que demanen.** Diuen què sembrar la temporada que ve.",
+     "**Equip de camp → propietària: ull.** Veu la plaga abans que sigui tard.",
+     "**Cooperativa → horta: coneixement.** El que un pagès sol no pot pagar."
+    ],
+    "falta": [
+     "El relleu de la terra i de l'ofici",
+     "El que es perd al camp sense collir"
+    ],
+    "preguntes": [
+     "Quantes famílies reben cistella cada setmana?",
+     "Què us demanen les botigues que no sembreu?",
+     "Amb quins pagesos compartiu màquines o coneixement?"
+    ],
+    "senyals": [
+     "Famílies que es queden més d'una temporada",
+     "Poca collita perduda",
+     "Botigues que repeteixen comanda"
+    ]
+   },
+   "es": {
+    "nom": "Huerta de hortalizas",
+    "diu": "Para una huerta familiar o pequeña cooperativa que cultiva hortalizas y las vende directa o a tiendas de la zona.",
+    "roles": [
+     "Propietaria de la huerta",
+     "Familias con cesta",
+     "Equipo de campo",
+     "Tiendas, fruterías y restaurantes",
+     "Proveedores de semillas, agua y material",
+     "Cooperativa y red de payeses",
+     "Administración agraria"
+    ],
+    "pairs": [
+     [
+      "Propietaria de la huerta",
+      "Familias con cesta",
+      "tangible",
+      "cesta semanal de temporada",
+      "tangible",
+      "cuota y pago"
+     ],
+     [
+      "Familias con cesta",
+      "Propietaria de la huerta",
+      "intangible",
+      "compromiso y visitas a la huerta",
+      "intangible",
+      "relato del cultivo en redes"
+     ],
+     [
+      "Propietaria de la huerta",
+      "Equipo de campo",
+      "tangible",
+      "contrato, jornal y formación",
+      "intangible",
+      "ojo de campo y cuidado del cultivo"
+     ],
+     [
+      "Propietaria de la huerta",
+      "Tiendas, fruterías y restaurantes",
+      "tangible",
+      "hortalizas y entrega",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Tiendas, fruterías y restaurantes",
+      "Equipo de campo",
+      "intangible",
+      "lo que piden sus clientes",
+      "intangible",
+      "aviso de cosecha"
+     ],
+     [
+      "Proveedores de semillas, agua y material",
+      "Propietaria de la huerta",
+      "tangible",
+      "semillas, riego y material",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Cooperativa y red de payeses",
+      "Propietaria de la huerta",
+      "intangible",
+      "conocimiento, maquinaria compartida y promoción",
+      "intangible",
+      "experiencia y colaboración"
+     ],
+     [
+      "Administración agraria",
+      "Propietaria de la huerta",
+      "tangible",
+      "ayudas y registro sanitario",
+      "tangible",
+      "datos de parcela y cumplimiento"
+     ],
+     [
+      "Cooperativa y red de payeses",
+      "Familias con cesta",
+      "intangible",
+      "confianza en lo de proximidad",
+      "intangible",
+      "recomendación a otras familias"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada familia y tienda",
+     "Planificar la siembra con los pedidos",
+     "Anotar cosecha y sobrantes en una app",
+     "Compartir maquinaria con la cooperativa",
+     "Abrir la huerta a visitas de las familias"
+    ],
+    "centre": "Propietaria de la huerta",
+    "bona": "Que lo que se siembra se decida con quien lo va a comer."
+   },
+   "ca": {
+    "nom": "Horta d'hortalisses",
+    "diu": "Per a una horta familiar o cooperativa petita que cultiva hortalisses i les ven directament o a botigues de la zona.",
+    "roles": [
+     "Propietària de l'horta",
+     "Famílies amb cistella",
+     "Equip de camp",
+     "Botigues, fruiteries i restaurants",
+     "Proveïdors de llavors, aigua i material",
+     "Cooperativa i xarxa de pagesos",
+     "Administració agrària"
+    ],
+    "pairs": [
+     [
+      "Propietària de l'horta",
+      "Famílies amb cistella",
+      "tangible",
+      "cistella setmanal de temporada",
+      "tangible",
+      "quota i pagament"
+     ],
+     [
+      "Famílies amb cistella",
+      "Propietària de l'horta",
+      "intangible",
+      "compromís i visites a l'horta",
+      "intangible",
+      "relat del cultiu a xarxes"
+     ],
+     [
+      "Propietària de l'horta",
+      "Equip de camp",
+      "tangible",
+      "contracte, jornal i formació",
+      "intangible",
+      "ull de camp i cura del cultiu"
+     ],
+     [
+      "Propietària de l'horta",
+      "Botigues, fruiteries i restaurants",
+      "tangible",
+      "hortalisses i entrega",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Botigues, fruiteries i restaurants",
+      "Equip de camp",
+      "intangible",
+      "el que demanen els seus clients",
+      "intangible",
+      "avís de collita"
+     ],
+     [
+      "Proveïdors de llavors, aigua i material",
+      "Propietària de l'horta",
+      "tangible",
+      "llavors, reg i material",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Cooperativa i xarxa de pagesos",
+      "Propietària de l'horta",
+      "intangible",
+      "coneixement, maquinària compartida i promoció",
+      "intangible",
+      "experiència i col·laboració"
+     ],
+     [
+      "Administració agrària",
+      "Propietària de l'horta",
+      "tangible",
+      "ajuts i registre sanitari",
+      "tangible",
+      "dades de parcel·la i compliment"
+     ],
+     [
+      "Cooperativa i xarxa de pagesos",
+      "Famílies amb cistella",
+      "intangible",
+      "confiança en el de proximitat",
+      "intangible",
+      "recomanació a altres famílies"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada família i botiga",
+     "Planificar la sembra amb les comandes",
+     "Apuntar collita i sobrants en una app",
+     "Compartir maquinària amb la cooperativa",
+     "Obrir l'horta a visites de les famílies"
+    ],
+    "centre": "Propietària de l'horta",
+    "bona": "Que el que es sembra es decideixi amb qui ho menjarà."
+   },
+   "en": {
+    "nom": "Vegetable farm",
+    "diu": "For a family vegetable farm or small co-op that grows vegetables and sells them direct or to nearby shops.",
+    "roles": [
+     "Farm owner",
+     "Box-scheme families",
+     "Field team",
+     "Shops, greengrocers and restaurants",
+     "Seed, water and equipment suppliers",
+     "Co-op and farmers' network",
+     "Agricultural administration"
+    ],
+    "pairs": [
+     [
+      "Farm owner",
+      "Box-scheme families",
+      "tangible",
+      "weekly seasonal box",
+      "tangible",
+      "fee and payment"
+     ],
+     [
+      "Box-scheme families",
+      "Farm owner",
+      "intangible",
+      "commitment and farm visits",
+      "intangible",
+      "story of the crop on social media"
+     ],
+     [
+      "Farm owner",
+      "Field team",
+      "tangible",
+      "contract, wages and training",
+      "intangible",
+      "field eye and crop care"
+     ],
+     [
+      "Farm owner",
+      "Shops, greengrocers and restaurants",
+      "tangible",
+      "vegetables and delivery",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Shops, greengrocers and restaurants",
+      "Field team",
+      "intangible",
+      "what their customers ask for",
+      "intangible",
+      "harvest heads-up"
+     ],
+     [
+      "Seed, water and equipment suppliers",
+      "Farm owner",
+      "tangible",
+      "seeds, irrigation and equipment",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Co-op and farmers' network",
+      "Farm owner",
+      "intangible",
+      "know-how, shared machinery and promotion",
+      "intangible",
+      "experience and cooperation"
+     ],
+     [
+      "Agricultural administration",
+      "Farm owner",
+      "tangible",
+      "grants and health register",
+      "tangible",
+      "plot data and compliance"
+     ],
+     [
+      "Co-op and farmers' network",
+      "Box-scheme families",
+      "intangible",
+      "trust in local produce",
+      "intangible",
+      "recommendation to other families"
+     ]
+    ],
+    "passos": [
+     "Map what each family and shop gives and gets",
+     "Plan sowing with the orders",
+     "Record harvest and surplus in an app",
+     "Share machinery with the co-op",
+     "Open the farm to family visits"
+    ],
+    "centre": "Farm owner",
+    "bona": "What gets planted should be decided with those who will eat it."
+   }
+  },
+  {
    "id": "0121_viticultor_de_finca_familiar",
    "cnae": "01.21",
    "classe": "Cultivo de la vid",
@@ -354,6 +677,329 @@
     "especificitat": 5,
     "global": 4,
     "falla": "Junta en un rol al enoturista y al vecino, y falta el pacto de la fecha de vendimia con la bodega."
+   }
+  },
+  {
+   "id": "1071_panaderia_con_obrador",
+   "cnae": "10.71",
+   "classe": "Fabricación de pan y de productos frescos de panadería y pastelería",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🥖",
+   "paraules": "panadería, obrador, masa madre, horno, pan, pastelería, encargos, fleca, obrador, massa mare, forn, pa, pastisseria",
+   "veda": {
+    "clau": [
+     "**Clients → botiga: el que s'esgota.** És la millor previsió de la fornada de demà.",
+     "**Molí → obrador: consell de farines.** Del molí ve la meitat del pa bo.",
+     "**Equip → propietària: ofici.** Els forners de matinada saben quan una massa no va.",
+     "**Client → barri: recomanació.** El pa es tria per costum i pel que diu el veí."
+    ],
+    "falta": [
+     "El pa que sobra i on va",
+     "El relleu de l'ofici de forner"
+    ],
+    "preguntes": [
+     "Què se us acaba abans de l'hora de tancar?",
+     "Quin bar o botiga us compra cada dia?",
+     "Qui us ensenya a millorar la massa?"
+    ],
+    "senyals": [
+     "Poc pa sobrant al tancar",
+     "Encàrrecs que es repeteixen cada setmana",
+     "Equip que vol aprendre l'ofici"
+    ]
+   },
+   "es": {
+    "nom": "Panadería con obrador",
+    "diu": "Para una panadería o pastelería de barrio que elabora cada día su pan y sus dulces en el obrador y los vende en tienda.",
+    "roles": [
+     "Propietaria del obrador",
+     "Clientes del barrio",
+     "Equipo de obrador y tienda",
+     "Molino y proveedores de harina",
+     "Bares, restaurantes y tiendas",
+     "Gremio de panaderos",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Propietaria del obrador",
+      "Clientes del barrio",
+      "tangible",
+      "pan, bollería y encargos",
+      "tangible",
+      "pago en tienda"
+     ],
+     [
+      "Equipo de obrador y tienda",
+      "Clientes del barrio",
+      "intangible",
+      "trato y consejo de cada pan",
+      "intangible",
+      "gustos y lo que se agota"
+     ],
+     [
+      "Propietaria del obrador",
+      "Equipo de obrador y tienda",
+      "tangible",
+      "contrato, sueldo y turnos de madrugada",
+      "intangible",
+      "oficio y calidad de cada hornada"
+     ],
+     [
+      "Molino y proveedores de harina",
+      "Propietaria del obrador",
+      "tangible",
+      "harina y suministro semanal",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Propietaria del obrador",
+      "Bares, restaurantes y tiendas",
+      "tangible",
+      "pan elaborado y entrega diaria",
+      "tangible",
+      "factura mensual"
+     ],
+     [
+      "Gremio de panaderos",
+      "Propietaria del obrador",
+      "intangible",
+      "formación, normativa e inspección sanitaria",
+      "tangible",
+      "cuota de socia"
+     ],
+     [
+      "Molino y proveedores de harina",
+      "Equipo de obrador y tienda",
+      "intangible",
+      "consejo sobre harinas y masa madre",
+      "intangible",
+      "pruebas y mejora del producto"
+     ],
+     [
+      "Cliente que recomienda",
+      "Propietaria del obrador",
+      "intangible",
+      "recomendación y reseñas en redes",
+      "intangible",
+      "pan de siempre y cercanía"
+     ],
+     [
+      "Clientes del barrio",
+      "Propietaria del obrador",
+      "intangible",
+      "encargos por app y datos de compra",
+      "intangible",
+      "aviso de novedades"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada cliente",
+     "Anotar cada día lo que sobra y lo que falta",
+     "Acordar con el molino harinas y plazos",
+     "Abrir encargos por app o por mensaje",
+     "Formar al equipo en masa madre"
+    ],
+    "centre": "Propietaria del obrador",
+    "bona": "Que el pan de mañana se decida con lo que se vendió hoy."
+   },
+   "ca": {
+    "nom": "Fleca amb obrador",
+    "diu": "Per a una fleca o pastisseria de barri que elabora cada dia el seu pa i els seus dolços a l'obrador i els ven a la botiga.",
+    "roles": [
+     "Propietària de l'obrador",
+     "Clients del barri",
+     "Equip d'obrador i botiga",
+     "Molí i proveïdors de farina",
+     "Bars, restaurants i botigues",
+     "Gremi de flequers",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Propietària de l'obrador",
+      "Clients del barri",
+      "tangible",
+      "pa, brioixeria i encàrrecs",
+      "tangible",
+      "pagament a la botiga"
+     ],
+     [
+      "Equip d'obrador i botiga",
+      "Clients del barri",
+      "intangible",
+      "tracte i consell de cada pa",
+      "intangible",
+      "gustos i el que s'esgota"
+     ],
+     [
+      "Propietària de l'obrador",
+      "Equip d'obrador i botiga",
+      "tangible",
+      "contracte, sou i torns de matinada",
+      "intangible",
+      "ofici i qualitat de cada fornada"
+     ],
+     [
+      "Molí i proveïdors de farina",
+      "Propietària de l'obrador",
+      "tangible",
+      "farina i subministrament setmanal",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Propietària de l'obrador",
+      "Bars, restaurants i botigues",
+      "tangible",
+      "pa elaborat i entrega diària",
+      "tangible",
+      "factura mensual"
+     ],
+     [
+      "Gremi de flequers",
+      "Propietària de l'obrador",
+      "intangible",
+      "formació, normativa i inspecció sanitària",
+      "tangible",
+      "quota de sòcia"
+     ],
+     [
+      "Molí i proveïdors de farina",
+      "Equip d'obrador i botiga",
+      "intangible",
+      "consell sobre farines i massa mare",
+      "intangible",
+      "proves i millora del producte"
+     ],
+     [
+      "Client que recomana",
+      "Propietària de l'obrador",
+      "intangible",
+      "recomanació i ressenyes a xarxes",
+      "intangible",
+      "pa de sempre i proximitat"
+     ],
+     [
+      "Clients del barri",
+      "Propietària de l'obrador",
+      "intangible",
+      "encàrrecs per app i dades de compra",
+      "intangible",
+      "avís de novetats"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada client",
+     "Apuntar cada dia el que sobra i el que falta",
+     "Acordar amb el molí farines i terminis",
+     "Obrir encàrrecs per app o per missatge",
+     "Formar l'equip en massa mare"
+    ],
+    "centre": "Propietària de l'obrador",
+    "bona": "Que el pa de demà es decideixi amb el que s'ha venut avui."
+   },
+   "en": {
+    "nom": "Bakery with its own kitchen",
+    "diu": "For a neighbourhood bakery that makes its bread and pastries daily in its own kitchen and sells them in its shop.",
+    "roles": [
+     "Bakery owner",
+     "Local customers",
+     "Bakery and shop team",
+     "Mill and flour suppliers",
+     "Bars, restaurants and shops",
+     "Bakers' guild",
+     "Customer who recommends"
+    ],
+    "pairs": [
+     [
+      "Bakery owner",
+      "Local customers",
+      "tangible",
+      "bread, pastries and orders",
+      "tangible",
+      "payment in shop"
+     ],
+     [
+      "Bakery and shop team",
+      "Local customers",
+      "intangible",
+      "service and advice on each loaf",
+      "intangible",
+      "tastes and what sells out"
+     ],
+     [
+      "Bakery owner",
+      "Bakery and shop team",
+      "tangible",
+      "contract, salary and early shifts",
+      "intangible",
+      "craft and quality of each batch"
+     ],
+     [
+      "Mill and flour suppliers",
+      "Bakery owner",
+      "tangible",
+      "flour and weekly supply",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Bakery owner",
+      "Bars, restaurants and shops",
+      "tangible",
+      "baked bread and daily delivery",
+      "tangible",
+      "monthly invoice"
+     ],
+     [
+      "Bakers' guild",
+      "Bakery owner",
+      "intangible",
+      "training, rules and health inspection",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Mill and flour suppliers",
+      "Bakery and shop team",
+      "intangible",
+      "advice on flours and sourdough",
+      "intangible",
+      "trials and product improvement"
+     ],
+     [
+      "Customer who recommends",
+      "Bakery owner",
+      "intangible",
+      "recommendation and online reviews",
+      "intangible",
+      "reliable bread and closeness"
+     ],
+     [
+      "Local customers",
+      "Bakery owner",
+      "intangible",
+      "orders by app and purchase data",
+      "intangible",
+      "news of new products"
+     ]
+    ],
+    "passos": [
+     "Map what each customer gives and gets",
+     "Record each day what is left and what runs out",
+     "Agree flours and lead times with the mill",
+     "Open orders by app or message",
+     "Train the team in sourdough"
+    ],
+    "centre": "Bakery owner",
+    "bona": "Tomorrow's bread should be decided by what sold today."
    }
   },
   {
@@ -1007,6 +1653,329 @@
     ],
     "centre": "Print shop owner",
     "bona": "Clients should leave knowing which paper suits them and when it will be ready."
+   }
+  },
+  {
+   "id": "3514_distribuidora_electrica_local",
+   "cnae": "35.14",
+   "classe": "Distribución de energía eléctrica",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "⚡",
+   "paraules": "distribuidora, red eléctrica, suministro, averías, contadores, socios, cooperativa, distribuïdora, xarxa elèctrica, subministrament, avaries, comptadors, socis",
+   "veda": {
+    "clau": [
+     "**Abonats → equip tècnic: avisos.** Són els primers a veure una avaria; si se'ls escolta, la xarxa aguanta.",
+     "**Equip → direcció: coneixement de la xarxa.** El que diu on fallarà abans que falli.",
+     "**Socis → consell: veu.** En una cooperativa, la xarxa és de qui hi viu.",
+     "**Veí → poble: recomanació.** L'autoconsum s'escampa per l'exemple del veí."
+    ],
+    "falta": [
+     "Qui fa la comunitat energètica del poble",
+     "El relleu de l'equip tècnic quan es jubila"
+    ],
+    "preguntes": [
+     "Com us arriba l'avís d'una avaria?",
+     "Quants veïns tenen autoconsum o en volen?",
+     "Què diu el veïnat a l'assemblea?"
+    ],
+    "senyals": [
+     "Pocs talls i avisats abans",
+     "Socis que vénen a l'assemblea",
+     "Autoconsum que creix al poble"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora eléctrica local",
+    "diu": "Para una distribuidora eléctrica pequeña o cooperativa de pueblo que mantiene la red local y lleva la luz a cada casa.",
+    "roles": [
+     "Gerencia y consejo rector",
+     "Abonados y socios de la cooperativa",
+     "Equipo técnico de red",
+     "Comercializadoras",
+     "Regulador y administración",
+     "Proveedores de material y autoconsumo",
+     "Vecino que difunde"
+    ],
+    "pairs": [
+     [
+      "Gerencia y consejo rector",
+      "Abonados y socios de la cooperativa",
+      "tangible",
+      "suministro, conexión y lectura de contadores",
+      "tangible",
+      "peaje de acceso y cuota"
+     ],
+     [
+      "Equipo técnico de red",
+      "Abonados y socios de la cooperativa",
+      "intangible",
+      "atención rápida de averías",
+      "intangible",
+      "avisos y confianza"
+     ],
+     [
+      "Gerencia y consejo rector",
+      "Equipo técnico de red",
+      "tangible",
+      "contrato, sueldo y formación",
+      "intangible",
+      "conocimiento de la red y mantenimiento"
+     ],
+     [
+      "Comercializadoras",
+      "Gerencia y consejo rector",
+      "tangible",
+      "pago de peajes y datos de clientes",
+      "tangible",
+      "datos de consumo por plataforma"
+     ],
+     [
+      "Regulador y administración",
+      "Gerencia y consejo rector",
+      "intangible",
+      "normativa y retribución regulada",
+      "tangible",
+      "informes y cumplimiento"
+     ],
+     [
+      "Proveedores de material y autoconsumo",
+      "Equipo técnico de red",
+      "tangible",
+      "transformadores, cable y material",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Abonados y socios de la cooperativa",
+      "Gerencia y consejo rector",
+      "intangible",
+      "voz en asamblea y propuestas",
+      "intangible",
+      "rendición de cuentas y estrategia"
+     ],
+     [
+      "Abonados y socios de la cooperativa",
+      "Proveedores de material y autoconsumo",
+      "intangible",
+      "interés por el autoconsumo",
+      "tangible",
+      "placas para producción propia"
+     ],
+     [
+      "Vecino que difunde",
+      "Gerencia y consejo rector",
+      "intangible",
+      "difusión y reseñas en el pueblo",
+      "intangible",
+      "comunicación de cortes y novedades"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada abonado",
+     "Ordenar el mapa de la red y los contadores digitales",
+     "Avisar de cada corte antes de que pase",
+     "Abrir la red al autoconsumo y a la comunidad energética",
+     "Rendir cuentas en la asamblea anual"
+    ],
+    "centre": "Gerencia y consejo rector",
+    "bona": "Que una avería se arregle antes de que el vecino tenga que llamar dos veces."
+   },
+   "ca": {
+    "nom": "Distribuïdora elèctrica local",
+    "diu": "Per a una distribuïdora elèctrica petita o cooperativa de poble que manté la xarxa local i porta la llum a cada casa.",
+    "roles": [
+     "Gerència i consell rector",
+     "Abonats i socis de la cooperativa",
+     "Equip tècnic de xarxa",
+     "Comercialitzadores",
+     "Regulador i administració",
+     "Proveïdors de material i autoconsum",
+     "Veí que difon"
+    ],
+    "pairs": [
+     [
+      "Gerència i consell rector",
+      "Abonats i socis de la cooperativa",
+      "tangible",
+      "subministrament, connexió i lectura de comptadors",
+      "tangible",
+      "peatge d'accés i quota"
+     ],
+     [
+      "Equip tècnic de xarxa",
+      "Abonats i socis de la cooperativa",
+      "intangible",
+      "atenció ràpida d'avaries",
+      "intangible",
+      "avisos i confiança"
+     ],
+     [
+      "Gerència i consell rector",
+      "Equip tècnic de xarxa",
+      "tangible",
+      "contracte, sou i formació",
+      "intangible",
+      "coneixement de la xarxa i manteniment"
+     ],
+     [
+      "Comercialitzadores",
+      "Gerència i consell rector",
+      "tangible",
+      "pagament de peatges i dades de clients",
+      "tangible",
+      "dades de consum per plataforma"
+     ],
+     [
+      "Regulador i administració",
+      "Gerència i consell rector",
+      "intangible",
+      "normativa i retribució regulada",
+      "tangible",
+      "informes i compliment"
+     ],
+     [
+      "Proveïdors de material i autoconsum",
+      "Equip tècnic de xarxa",
+      "tangible",
+      "transformadors, cable i material",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Abonats i socis de la cooperativa",
+      "Gerència i consell rector",
+      "intangible",
+      "veu a l'assemblea i propostes",
+      "intangible",
+      "rendició de comptes i estratègia"
+     ],
+     [
+      "Abonats i socis de la cooperativa",
+      "Proveïdors de material i autoconsum",
+      "intangible",
+      "interès per l'autoconsum",
+      "tangible",
+      "plaques per a producció pròpia"
+     ],
+     [
+      "Veí que difon",
+      "Gerència i consell rector",
+      "intangible",
+      "difusió i ressenyes al poble",
+      "intangible",
+      "comunicació de talls i novetats"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada abonat",
+     "Endreçar el mapa de la xarxa i els comptadors digitals",
+     "Avisar de cada tall abans que passi",
+     "Obrir la xarxa a l'autoconsum i a la comunitat energètica",
+     "Rendir comptes a l'assemblea anual"
+    ],
+    "centre": "Gerència i consell rector",
+    "bona": "Que una avaria s'arregli abans que el veí hagi de trucar dues vegades."
+   },
+   "en": {
+    "nom": "Local electricity distributor",
+    "diu": "For a small or cooperative village distributor that maintains the local grid and brings power to every home.",
+    "roles": [
+     "Management and board",
+     "Customers and co-op members",
+     "Grid technical team",
+     "Energy retailers",
+     "Regulator and public administration",
+     "Equipment and self-generation suppliers",
+     "Resident who spreads the word"
+    ],
+    "pairs": [
+     [
+      "Management and board",
+      "Customers and co-op members",
+      "tangible",
+      "supply, connection and meter reading",
+      "tangible",
+      "access charge and fee"
+     ],
+     [
+      "Grid technical team",
+      "Customers and co-op members",
+      "intangible",
+      "fast fault response",
+      "intangible",
+      "alerts and trust"
+     ],
+     [
+      "Management and board",
+      "Grid technical team",
+      "tangible",
+      "contract, salary and training",
+      "intangible",
+      "grid knowledge and maintenance"
+     ],
+     [
+      "Energy retailers",
+      "Management and board",
+      "tangible",
+      "access-charge payments and customer data",
+      "tangible",
+      "consumption data via platform"
+     ],
+     [
+      "Regulator and public administration",
+      "Management and board",
+      "intangible",
+      "rules and regulated income",
+      "tangible",
+      "reports and compliance"
+     ],
+     [
+      "Equipment and self-generation suppliers",
+      "Grid technical team",
+      "tangible",
+      "transformers, cable and equipment",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Customers and co-op members",
+      "Management and board",
+      "intangible",
+      "a voice in assembly and proposals",
+      "intangible",
+      "accountability and strategy"
+     ],
+     [
+      "Customers and co-op members",
+      "Equipment and self-generation suppliers",
+      "intangible",
+      "interest in self-generation",
+      "tangible",
+      "panels for own generation"
+     ],
+     [
+      "Resident who spreads the word",
+      "Management and board",
+      "intangible",
+      "word of mouth and reviews in the village",
+      "intangible",
+      "outage and news updates"
+     ]
+    ],
+    "passos": [
+     "Map what each customer gives and gets",
+     "Tidy up the grid map and smart meters",
+     "Warn of every outage before it happens",
+     "Open the grid to self-generation and the energy community",
+     "Report back at the annual assembly"
+    ],
+    "centre": "Management and board",
+    "bona": "A fault should be fixed before a resident has to call twice."
    }
   },
   {
@@ -2069,6 +3038,329 @@
     "especificitat": 4,
     "global": 4,
     "falla": "Faltan las promociones y rappels de la bodega y los envases retornables como relación propia."
+   }
+  },
+  {
+   "id": "4721_fruteria_de_barrio",
+   "cnae": "47.21",
+   "classe": "Comercio al por menor de frutas y verduras",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🍎",
+   "paraules": "frutería, fruta, verdura, temporada, mercado, proximidad, payés, fruiteria, fruita, verdura, temporada, mercat, proximitat",
+   "veda": {
+    "clau": [
+     "**Botiga → client: consell de punt.** Saber què és bo avui val més que el preu.",
+     "**Clients → botiga: el que demanen.** Diu què encarregar al pagès la setmana vinent.",
+     "**Pagès → botiga: avís del que ve.** Permet vendre la collita abans que arribi.",
+     "**Client → barri: recomanació.** La fruiteria es tria pel tracte i per la confiança."
+    ],
+    "falta": [
+     "El gènere que es fa malbé i on va",
+     "La relació directa del client amb el pagès"
+    ],
+    "preguntes": [
+     "Quin pagès us porta més producte de la zona?",
+     "Què us demanen els clients que no teniu?",
+     "Quant gènere es fa malbé cada setmana?"
+    ],
+    "senyals": [
+     "Poc gènere llençat",
+     "Pagesos que repeteixen temporada rere temporada",
+     "Clients que demanen per nom de la fruita i del pagès"
+    ]
+   },
+   "es": {
+    "nom": "Frutería de barrio",
+    "diu": "Para una frutería de barrio o de mercado que vende fruta y verdura de temporada, a menudo de proximidad.",
+    "roles": [
+     "Propietaria de la frutería",
+     "Clientes del barrio",
+     "Equipo de tienda",
+     "Payeses y cooperativas de la zona",
+     "Mercado central y mayoristas",
+     "Asociación de comerciantes del mercado",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Propietaria de la frutería",
+      "Clientes del barrio",
+      "tangible",
+      "fruta y verdura de temporada",
+      "tangible",
+      "pago y pedidos a domicilio"
+     ],
+     [
+      "Equipo de tienda",
+      "Clientes del barrio",
+      "intangible",
+      "consejo de punto y receta",
+      "intangible",
+      "confianza y gustos"
+     ],
+     [
+      "Propietaria de la frutería",
+      "Equipo de tienda",
+      "tangible",
+      "contrato, sueldo y horario",
+      "intangible",
+      "atención y cuidado del género"
+     ],
+     [
+      "Payeses y cooperativas de la zona",
+      "Propietaria de la frutería",
+      "tangible",
+      "cosecha de proximidad",
+      "tangible",
+      "pago justo y pedido estable"
+     ],
+     [
+      "Equipo de tienda",
+      "Payeses y cooperativas de la zona",
+      "intangible",
+      "lo que piden los clientes",
+      "intangible",
+      "aviso de lo que viene"
+     ],
+     [
+      "Mercado central y mayoristas",
+      "Propietaria de la frutería",
+      "tangible",
+      "género y transporte de madrugada",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Asociación de comerciantes del mercado",
+      "Propietaria de la frutería",
+      "intangible",
+      "promoción del mercado y normativa",
+      "tangible",
+      "cuota y colaboración"
+     ],
+     [
+      "Cliente que recomienda",
+      "Propietaria de la frutería",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "trato cercano y producto de calidad"
+     ],
+     [
+      "Clientes del barrio",
+      "Propietaria de la frutería",
+      "intangible",
+      "pedidos por app y datos de compra",
+      "intangible",
+      "avisos de temporada en redes"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada cliente",
+     "Acordar con los payeses qué traen cada temporada",
+     "Anotar lo que sobra y lo que falta",
+     "Abrir pedidos a domicilio",
+     "Avisar de la temporada en redes"
+    ],
+    "centre": "Propietaria de la frutería",
+    "bona": "Que el cliente sepa qué está en su punto hoy sin tener que preguntarlo."
+   },
+   "ca": {
+    "nom": "Fruiteria de barri",
+    "diu": "Per a una fruiteria de barri o de mercat que ven fruita i verdura de temporada, sovint de proximitat.",
+    "roles": [
+     "Propietària de la fruiteria",
+     "Clients del barri",
+     "Equip de botiga",
+     "Pagesos i cooperatives de la zona",
+     "Mercat central i majoristes",
+     "Associació de comerciants del mercat",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Propietària de la fruiteria",
+      "Clients del barri",
+      "tangible",
+      "fruita i verdura de temporada",
+      "tangible",
+      "pagament i comandes a domicili"
+     ],
+     [
+      "Equip de botiga",
+      "Clients del barri",
+      "intangible",
+      "consell de punt i recepta",
+      "intangible",
+      "confiança i gustos"
+     ],
+     [
+      "Propietària de la fruiteria",
+      "Equip de botiga",
+      "tangible",
+      "contracte, sou i horari",
+      "intangible",
+      "atenció i cura del gènere"
+     ],
+     [
+      "Pagesos i cooperatives de la zona",
+      "Propietària de la fruiteria",
+      "tangible",
+      "collita de proximitat",
+      "tangible",
+      "pagament just i comanda estable"
+     ],
+     [
+      "Equip de botiga",
+      "Pagesos i cooperatives de la zona",
+      "intangible",
+      "el que demanen els clients",
+      "intangible",
+      "avís del que ve"
+     ],
+     [
+      "Mercat central i majoristes",
+      "Propietària de la fruiteria",
+      "tangible",
+      "gènere i transport de matinada",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Associació de comerciants del mercat",
+      "Propietària de la fruiteria",
+      "intangible",
+      "promoció del mercat i normativa",
+      "tangible",
+      "quota i col·laboració"
+     ],
+     [
+      "Client que recomana",
+      "Propietària de la fruiteria",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "tracte proper i producte de qualitat"
+     ],
+     [
+      "Clients del barri",
+      "Propietària de la fruiteria",
+      "intangible",
+      "comandes per app i dades de compra",
+      "intangible",
+      "avisos de temporada a xarxes"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada client",
+     "Acordar amb els pagesos què porten cada temporada",
+     "Apuntar el que sobra i el que falta",
+     "Obrir comandes a domicili",
+     "Avisar de la temporada a xarxes"
+    ],
+    "centre": "Propietària de la fruiteria",
+    "bona": "Que el client sàpiga què està al punt avui sense haver de preguntar-ho."
+   },
+   "en": {
+    "nom": "Neighbourhood greengrocer",
+    "diu": "For a neighbourhood or market greengrocer selling seasonal, often local, fruit and vegetables.",
+    "roles": [
+     "Shop owner",
+     "Local customers",
+     "Shop team",
+     "Local farmers and co-ops",
+     "Wholesale market",
+     "Market traders' association",
+     "Customer who recommends"
+    ],
+    "pairs": [
+     [
+      "Shop owner",
+      "Local customers",
+      "tangible",
+      "seasonal fruit and vegetables",
+      "tangible",
+      "payment and home delivery orders"
+     ],
+     [
+      "Shop team",
+      "Local customers",
+      "intangible",
+      "ripeness tips and recipes",
+      "intangible",
+      "trust and preferences"
+     ],
+     [
+      "Shop owner",
+      "Shop team",
+      "tangible",
+      "contract, salary and hours",
+      "intangible",
+      "service and care of produce"
+     ],
+     [
+      "Local farmers and co-ops",
+      "Shop owner",
+      "tangible",
+      "local harvest",
+      "tangible",
+      "fair payment and steady orders"
+     ],
+     [
+      "Shop team",
+      "Local farmers and co-ops",
+      "intangible",
+      "what customers ask for",
+      "intangible",
+      "heads-up on what is coming"
+     ],
+     [
+      "Wholesale market",
+      "Shop owner",
+      "tangible",
+      "produce and early transport",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Market traders' association",
+      "Shop owner",
+      "intangible",
+      "market promotion and rules",
+      "tangible",
+      "fee and cooperation"
+     ],
+     [
+      "Customer who recommends",
+      "Shop owner",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "friendly service and quality produce"
+     ],
+     [
+      "Local customers",
+      "Shop owner",
+      "intangible",
+      "orders by app and purchase data",
+      "intangible",
+      "seasonal updates on social media"
+     ]
+    ],
+    "passos": [
+     "Map what each customer gives and gets",
+     "Agree with farmers what they bring each season",
+     "Record what is left and what runs out",
+     "Open home delivery orders",
+     "Post seasonal updates online"
+    ],
+    "centre": "Shop owner",
+    "bona": "Customers should know what is at its best today without having to ask."
    }
   },
   {
@@ -10544,6 +11836,329 @@
    }
   },
   {
+   "id": "8411_ayuntamiento_pequeno",
+   "cnae": "84.11",
+   "classe": "Actividades generales de la administración pública",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🏛️",
+   "paraules": "ayuntamiento, pleno, padrón, trámite, vecinos, presupuesto, licencia, servicios, ajuntament, ple, padró, tràmit, veïns, pressupost, llicència",
+   "veda": {
+    "clau": [
+     "**Veïnat → ajuntament: avisos d'incidències.** Són els ulls del poble; si no se'ls contesta, deixen d'avisar.",
+     "**Entitats → ajuntament: vida comunitària.** Fan el poble viu amb molt poc, i esperen espais i reconeixement.",
+     "**Equip tècnic → alcaldia: criteri.** Diu què es pot fer i què no abans que sigui un problema.",
+     "**Diputació → ajuntament: assistència tècnica.** Sense ella, un poble petit no arriba a la normativa."
+    ],
+    "falta": [
+     "El temps que el veïnat perd tornant a preguntar",
+     "Qui porta les dades del poble i les comparteix"
+    ],
+    "preguntes": [
+     "Quin és el tràmit que més us demanen?",
+     "Per on us arriben els avisos del veïnat?",
+     "Quina entitat us ajuda més a fer poble?"
+    ],
+    "senyals": [
+     "Els tràmits es tanquen sense tornar a preguntar",
+     "Les entitats proposen i no només demanen",
+     "El veïnat avisa d'incidències i veu la resposta"
+    ]
+   },
+   "es": {
+    "nom": "Ayuntamiento pequeño",
+    "diu": "Para un ayuntamiento de pueblo o una administración local pequeña que atiende trámites y servicios a su vecindario.",
+    "roles": [
+     "Alcaldía y junta de gobierno",
+     "Vecinos y vecinas",
+     "Equipo técnico y administrativo",
+     "Diputación y consejo comarcal",
+     "Empresas proveedoras y contratistas",
+     "Entidades y asociaciones del pueblo",
+     "Vecino que difunde"
+    ],
+    "pairs": [
+     [
+      "Alcaldía y junta de gobierno",
+      "Vecinos y vecinas",
+      "tangible",
+      "servicios, licencias y padrón",
+      "tangible",
+      "tasas e impuestos municipales"
+     ],
+     [
+      "Alcaldía y junta de gobierno",
+      "Vecinos y vecinas",
+      "intangible",
+      "escucha y rendición de cuentas",
+      "intangible",
+      "confianza y propuestas de mejora"
+     ],
+     [
+      "Equipo técnico y administrativo",
+      "Vecinos y vecinas",
+      "intangible",
+      "atención y trámites claros",
+      "intangible",
+      "dudas y avisos de incidencias"
+     ],
+     [
+      "Alcaldía y junta de gobierno",
+      "Equipo técnico y administrativo",
+      "tangible",
+      "contrato, sueldo y presupuesto",
+      "intangible",
+      "criterio técnico y cumplimiento normativa"
+     ],
+     [
+      "Diputación y consejo comarcal",
+      "Alcaldía y junta de gobierno",
+      "tangible",
+      "asistencia técnica y subvenciones",
+      "intangible",
+      "datos del territorio y desarrollo de proyectos"
+     ],
+     [
+      "Alcaldía y junta de gobierno",
+      "Empresas proveedoras y contratistas",
+      "tangible",
+      "contratos públicos y pago",
+      "tangible",
+      "obras, suministros y mantenimiento"
+     ],
+     [
+      "Entidades y asociaciones del pueblo",
+      "Alcaldía y junta de gobierno",
+      "intangible",
+      "actividad y vida comunitaria",
+      "tangible",
+      "espacios y ayudas a proyectos"
+     ],
+     [
+      "Equipo técnico y administrativo",
+      "Entidades y asociaciones del pueblo",
+      "intangible",
+      "orientación y plataforma digital de trámites",
+      "intangible",
+      "colaboración y redes del pueblo"
+     ],
+     [
+      "Vecino que difunde",
+      "Alcaldía y junta de gobierno",
+      "intangible",
+      "difusión de bandos y reseñas",
+      "intangible",
+      "comunicación cercana y respuesta"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada vecino",
+     "Ordenar los trámites más pedidos",
+     "Abrir un canal digital y uno presencial",
+     "Sentar a las entidades una vez al trimestre",
+     "Explicar en qué se gasta el presupuesto"
+    ],
+    "centre": "Alcaldía y junta de gobierno",
+    "bona": "Que cada vecino sepa en qué punto está su trámite sin tener que volver a preguntar."
+   },
+   "ca": {
+    "nom": "Ajuntament petit",
+    "diu": "Per a un ajuntament de poble o una administració local petita que atén tràmits i serveis al seu veïnat.",
+    "roles": [
+     "Alcaldia i junta de govern",
+     "Veïns i veïnes",
+     "Equip tècnic i administratiu",
+     "Diputació i consell comarcal",
+     "Empreses proveïdores i contractistes",
+     "Entitats i associacions del poble",
+     "Veí que difon"
+    ],
+    "pairs": [
+     [
+      "Alcaldia i junta de govern",
+      "Veïns i veïnes",
+      "tangible",
+      "serveis, llicències i padró",
+      "tangible",
+      "taxes i impostos municipals"
+     ],
+     [
+      "Alcaldia i junta de govern",
+      "Veïns i veïnes",
+      "intangible",
+      "escolta i rendició de comptes",
+      "intangible",
+      "confiança i propostes de millora"
+     ],
+     [
+      "Equip tècnic i administratiu",
+      "Veïns i veïnes",
+      "intangible",
+      "atenció i tràmits clars",
+      "intangible",
+      "dubtes i avisos d'incidències"
+     ],
+     [
+      "Alcaldia i junta de govern",
+      "Equip tècnic i administratiu",
+      "tangible",
+      "contracte, sou i pressupost",
+      "intangible",
+      "criteri tècnic i compliment normativa"
+     ],
+     [
+      "Diputació i consell comarcal",
+      "Alcaldia i junta de govern",
+      "tangible",
+      "assistència tècnica i subvencions",
+      "intangible",
+      "dades del territori i desenvolupament de projectes"
+     ],
+     [
+      "Alcaldia i junta de govern",
+      "Empreses proveïdores i contractistes",
+      "tangible",
+      "contractes públics i pagament",
+      "tangible",
+      "obres, subministraments i manteniment"
+     ],
+     [
+      "Entitats i associacions del poble",
+      "Alcaldia i junta de govern",
+      "intangible",
+      "activitat i vida comunitària",
+      "tangible",
+      "espais i ajuts a projectes"
+     ],
+     [
+      "Equip tècnic i administratiu",
+      "Entitats i associacions del poble",
+      "intangible",
+      "orientació i plataforma digital de tràmits",
+      "intangible",
+      "col·laboració i xarxes del poble"
+     ],
+     [
+      "Veí que difon",
+      "Alcaldia i junta de govern",
+      "intangible",
+      "difusió de bans i ressenyes",
+      "intangible",
+      "comunicació propera i resposta"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada veí",
+     "Endreçar els tràmits més demanats",
+     "Obrir un canal digital i un de presencial",
+     "Asseure les entitats un cop al trimestre",
+     "Explicar en què es gasta el pressupost"
+    ],
+    "centre": "Alcaldia i junta de govern",
+    "bona": "Que cada veí sàpiga en quin punt és el seu tràmit sense haver de tornar a preguntar."
+   },
+   "en": {
+    "nom": "Small town council",
+    "diu": "For a village council or small local administration that handles procedures and services for its residents.",
+    "roles": [
+     "Mayor and governing board",
+     "Residents",
+     "Technical and admin staff",
+     "Provincial and county councils",
+     "Suppliers and contractors",
+     "Local groups and associations",
+     "Resident who spreads the word"
+    ],
+    "pairs": [
+     [
+      "Mayor and governing board",
+      "Residents",
+      "tangible",
+      "services, licences and register",
+      "tangible",
+      "municipal fees and taxes"
+     ],
+     [
+      "Mayor and governing board",
+      "Residents",
+      "intangible",
+      "listening and accountability",
+      "intangible",
+      "trust and improvement ideas"
+     ],
+     [
+      "Technical and admin staff",
+      "Residents",
+      "intangible",
+      "care and clear procedures",
+      "intangible",
+      "questions and incident reports"
+     ],
+     [
+      "Mayor and governing board",
+      "Technical and admin staff",
+      "tangible",
+      "contract, salary and budget",
+      "intangible",
+      "technical judgement and compliance"
+     ],
+     [
+      "Provincial and county councils",
+      "Mayor and governing board",
+      "tangible",
+      "technical help and grants",
+      "intangible",
+      "local data and project development"
+     ],
+     [
+      "Mayor and governing board",
+      "Suppliers and contractors",
+      "tangible",
+      "public contracts and payment",
+      "tangible",
+      "works, supplies and maintenance"
+     ],
+     [
+      "Local groups and associations",
+      "Mayor and governing board",
+      "intangible",
+      "activity and community life",
+      "tangible",
+      "spaces and project grants"
+     ],
+     [
+      "Technical and admin staff",
+      "Local groups and associations",
+      "intangible",
+      "guidance and digital procedures platform",
+      "intangible",
+      "cooperation and village networks"
+     ],
+     [
+      "Resident who spreads the word",
+      "Mayor and governing board",
+      "intangible",
+      "spreading notices and reviews",
+      "intangible",
+      "close communication and replies"
+     ]
+    ],
+    "passos": [
+     "Map what each resident gives and gets",
+     "Sort out the most requested procedures",
+     "Open a digital and a face-to-face channel",
+     "Meet local groups every quarter",
+     "Explain what the budget is spent on"
+    ],
+    "centre": "Mayor and governing board",
+    "bona": "Every resident should know where their request stands without having to ask again."
+   }
+  },
+  {
    "id": "8551_escuela_deportiva_y_recreativa",
    "cnae": "85.51",
    "classe": "Educación deportiva y recreativa",
@@ -11252,6 +12867,1298 @@
    }
   },
   {
+   "id": "8730_residencia_pequena_para_mayores",
+   "cnae": "87.30",
+   "classe": "Asistencia en establecimientos residenciales para personas mayores o con discapacidad física",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🏡",
+   "paraules": "residencia, residentes, familias, cuidados, gerocultoras, enfermería, plaza, residència, residents, famílies, cures, gerocultores, infermeria",
+   "veda": {
+    "clau": [
+     "**Família → equip: història de vida.** Saber qui era la persona canvia com se la cuida.",
+     "**Equip → família: notícies del dia.** Una trucada a temps evita la queixa de després.",
+     "**Residents → direcció: preferències.** Si tenen veu, la residència deixa de ser un hospital.",
+     "**Família → altres famílies: recomanació.** Una plaça es tria per confiança, no per catàleg."
+    ],
+    "falta": [
+     "El desgast i la rotació de l'equip",
+     "La relació de la residència amb el barri"
+    ],
+    "preguntes": [
+     "Què sabeu de la vida de cada resident abans que entri?",
+     "Com s'assabenta una família d'un canvi?",
+     "Què fa que una gerocultora es quedi?"
+    ],
+    "senyals": [
+     "Les famílies venen i es queden a dinar",
+     "Pocs canvis d'equip",
+     "Els residents trien activitats i menús"
+    ]
+   },
+   "es": {
+    "nom": "Residencia pequeña para mayores",
+    "diu": "Para una residencia pequeña que acoge a personas mayores o con discapacidad física y les da cuidados y hogar.",
+    "roles": [
+     "Dirección de la residencia",
+     "Residentes",
+     "Familias",
+     "Equipo de gerocultoras y enfermería",
+     "Departamento de derechos sociales e inspección",
+     "Proveedores de cocina, farmacia y limpieza",
+     "Familia que recomienda"
+    ],
+    "pairs": [
+     [
+      "Dirección de la residencia",
+      "Familias",
+      "tangible",
+      "plaza, cuidados y comidas",
+      "tangible",
+      "cuota mensual y pago"
+     ],
+     [
+      "Equipo de gerocultoras y enfermería",
+      "Residentes",
+      "tangible",
+      "higiene, medicación y atención",
+      "intangible",
+      "confianza y su manera de vivir"
+     ],
+     [
+      "Equipo de gerocultoras y enfermería",
+      "Familias",
+      "intangible",
+      "noticias del día y avisos",
+      "intangible",
+      "historia de vida y visitas"
+     ],
+     [
+      "Dirección de la residencia",
+      "Equipo de gerocultoras y enfermería",
+      "tangible",
+      "contrato, turnos y formación",
+      "intangible",
+      "observaciones y calidad del trato"
+     ],
+     [
+      "Departamento de derechos sociales e inspección",
+      "Dirección de la residencia",
+      "tangible",
+      "acreditación, plazas concertadas e inspección",
+      "tangible",
+      "datos, registros y cumplimiento normativa"
+     ],
+     [
+      "Proveedores de cocina, farmacia y limpieza",
+      "Dirección de la residencia",
+      "tangible",
+      "suministros, cocina y limpieza",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Familias",
+      "Dirección de la residencia",
+      "intangible",
+      "sugerencias y quejas",
+      "intangible",
+      "escucha y comunicación clara"
+     ],
+     [
+      "Residentes",
+      "Dirección de la residencia",
+      "intangible",
+      "preferencias y voz en el consejo",
+      "intangible",
+      "respeto y vida en comunidad"
+     ],
+     [
+      "Familia que recomienda",
+      "Dirección de la residencia",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "puertas abiertas y cercanía"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada residente",
+     "Escribir la historia de vida al ingresar",
+     "Ordenar turnos y registros en una sola herramienta digital",
+     "Abrir un consejo de residentes y familias",
+     "Revisar acreditación y protocolos cada año"
+    ],
+    "centre": "Dirección de la residencia",
+    "bona": "Que la residencia se parezca más a una casa que a un hospital."
+   },
+   "ca": {
+    "nom": "Residència petita per a gent gran",
+    "diu": "Per a una residència petita que acull persones grans o amb discapacitat física i els dona cures i llar.",
+    "roles": [
+     "Direcció de la residència",
+     "Residents",
+     "Famílies",
+     "Equip de gerocultores i infermeria",
+     "Departament de drets socials i inspecció",
+     "Proveïdors de cuina, farmàcia i neteja",
+     "Família que recomana"
+    ],
+    "pairs": [
+     [
+      "Direcció de la residència",
+      "Famílies",
+      "tangible",
+      "plaça, cures i menjars",
+      "tangible",
+      "quota mensual i pagament"
+     ],
+     [
+      "Equip de gerocultores i infermeria",
+      "Residents",
+      "tangible",
+      "higiene, medicació i atenció",
+      "intangible",
+      "confiança i la seva manera de viure"
+     ],
+     [
+      "Equip de gerocultores i infermeria",
+      "Famílies",
+      "intangible",
+      "notícies del dia i avisos",
+      "intangible",
+      "història de vida i visites"
+     ],
+     [
+      "Direcció de la residència",
+      "Equip de gerocultores i infermeria",
+      "tangible",
+      "contracte, torns i formació",
+      "intangible",
+      "observacions i qualitat del tracte"
+     ],
+     [
+      "Departament de drets socials i inspecció",
+      "Direcció de la residència",
+      "tangible",
+      "acreditació, places concertades i inspecció",
+      "tangible",
+      "dades, registres i compliment normativa"
+     ],
+     [
+      "Proveïdors de cuina, farmàcia i neteja",
+      "Direcció de la residència",
+      "tangible",
+      "subministraments, cuina i neteja",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Famílies",
+      "Direcció de la residència",
+      "intangible",
+      "suggeriments i queixes",
+      "intangible",
+      "escolta i comunicació clara"
+     ],
+     [
+      "Residents",
+      "Direcció de la residència",
+      "intangible",
+      "preferències i veu al consell",
+      "intangible",
+      "respecte i vida en comunitat"
+     ],
+     [
+      "Família que recomana",
+      "Direcció de la residència",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "portes obertes i proximitat"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada resident",
+     "Escriure la història de vida en entrar",
+     "Endreçar torns i registres en una sola eina digital",
+     "Obrir un consell de residents i famílies",
+     "Revisar acreditació i protocols cada any"
+    ],
+    "centre": "Direcció de la residència",
+    "bona": "Que la residència s'assembli més a una casa que a un hospital."
+   },
+   "en": {
+    "nom": "Small care home for older people",
+    "diu": "For a small residential home that houses and cares for older or physically disabled people.",
+    "roles": [
+     "Home management",
+     "Residents",
+     "Families",
+     "Care and nursing team",
+     "Social rights department and inspection",
+     "Kitchen, pharmacy and cleaning providers",
+     "Family who recommends"
+    ],
+    "pairs": [
+     [
+      "Home management",
+      "Families",
+      "tangible",
+      "place, care and meals",
+      "tangible",
+      "monthly fee and payment"
+     ],
+     [
+      "Care and nursing team",
+      "Residents",
+      "tangible",
+      "hygiene, medication and care",
+      "intangible",
+      "trust and way of life"
+     ],
+     [
+      "Care and nursing team",
+      "Families",
+      "intangible",
+      "daily news and alerts",
+      "intangible",
+      "life story and visits"
+     ],
+     [
+      "Home management",
+      "Care and nursing team",
+      "tangible",
+      "contract, shifts and training",
+      "intangible",
+      "observations and quality of care"
+     ],
+     [
+      "Social rights department and inspection",
+      "Home management",
+      "tangible",
+      "accreditation, funded places and inspection",
+      "tangible",
+      "data, records and compliance"
+     ],
+     [
+      "Kitchen, pharmacy and cleaning providers",
+      "Home management",
+      "tangible",
+      "supplies, kitchen and cleaning",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Families",
+      "Home management",
+      "intangible",
+      "suggestions and complaints",
+      "intangible",
+      "listening and clear communication"
+     ],
+     [
+      "Residents",
+      "Home management",
+      "intangible",
+      "preferences and a voice on the council",
+      "intangible",
+      "respect and community life"
+     ],
+     [
+      "Family who recommends",
+      "Home management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "open doors and closeness"
+     ]
+    ],
+    "passos": [
+     "Map what each resident gives and gets",
+     "Write the life story on arrival",
+     "Put shifts and records into one digital tool",
+     "Open a residents and families council",
+     "Review accreditation and protocols yearly"
+    ],
+    "centre": "Home management",
+    "bona": "The home should feel more like a house than a hospital."
+   }
+  },
+  {
+   "id": "8810_servicio_de_atencion_a_mayores_y_personas_con_di",
+   "cnae": "88.10",
+   "classe": "Actividades de servicios sociales sin alojamiento para personas mayores o con discapacidad",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🤝",
+   "paraules": "cuidados, domicilio, centro de día, autonomía, familias, dependencia, cuidadoras, cures, domicili, centre de dia, autonomia, famílies, dependència",
+   "veda": {
+    "clau": [
+     "**Família → equip: hàbits i senyals.** Qui millor coneix la persona avisa abans que res es torci.",
+     "**Equip → família: respir.** El que de debò es valora és poder descansar tranquil.",
+     "**Voluntariat → persones usuàries: companyia.** El que cap contracte paga i més allarga la vida.",
+     "**Persona usuària → equip: la seva història.** Sense ella, la cura és tècnica però no és bona."
+    ],
+    "falta": [
+     "El desgast de l'equip de cuidadores",
+     "Qui cuida la família cuidadora"
+    ],
+    "preguntes": [
+     "Què us explica una família quan arriba per primer cop?",
+     "Qui us deriva més persones?",
+     "Què fa que una cuidadora es quedi?"
+    ],
+    "senyals": [
+     "Les famílies avisen de canvis abans de la crisi",
+     "L'equip es queda d'un any a l'altre",
+     "Les persones usuàries trien activitats"
+    ]
+   },
+   "es": {
+    "nom": "Servicio de atención a mayores y personas con discapacidad",
+    "diu": "Para una entidad o pyme que cuida a domicilio o en centro de día a personas mayores o con discapacidad, sin alojamiento.",
+    "roles": [
+     "Dirección del servicio",
+     "Personas usuarias",
+     "Familias cuidadoras",
+     "Equipo de cuidadoras y profesionales",
+     "Servicios sociales del ayuntamiento",
+     "Red de voluntariado y asociaciones",
+     "Familia que recomienda"
+    ],
+    "pairs": [
+     [
+      "Equipo de cuidadoras y profesionales",
+      "Personas usuarias",
+      "tangible",
+      "cuidados y apoyo diario",
+      "intangible",
+      "confianza y su historia de vida"
+     ],
+     [
+      "Dirección del servicio",
+      "Familias cuidadoras",
+      "tangible",
+      "plan de atención elaborado y agenda",
+      "tangible",
+      "cuota y pago del servicio"
+     ],
+     [
+      "Familias cuidadoras",
+      "Equipo de cuidadoras y profesionales",
+      "intangible",
+      "hábitos y señales de alarma",
+      "intangible",
+      "respiro y tranquilidad"
+     ],
+     [
+      "Dirección del servicio",
+      "Equipo de cuidadoras y profesionales",
+      "tangible",
+      "contrato, sueldo y formación",
+      "intangible",
+      "observaciones y calidad del trato"
+     ],
+     [
+      "Servicios sociales del ayuntamiento",
+      "Dirección del servicio",
+      "tangible",
+      "derivaciones y ayudas de dependencia",
+      "tangible",
+      "informes, datos y cumplimiento normativa"
+     ],
+     [
+      "Red de voluntariado y asociaciones",
+      "Personas usuarias",
+      "intangible",
+      "compañía y actividades",
+      "intangible",
+      "vínculo y ganas de participar"
+     ],
+     [
+      "Dirección del servicio",
+      "Red de voluntariado y asociaciones",
+      "intangible",
+      "espacios y coordinación",
+      "intangible",
+      "red comunitaria y difusión"
+     ],
+     [
+      "Familia que recomienda",
+      "Dirección del servicio",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "trato digno y escucha"
+     ],
+     [
+      "Dirección del servicio",
+      "Personas usuarias",
+      "tangible",
+      "transporte y material adaptado",
+      "intangible",
+      "autonomía y bienestar"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada persona usuaria",
+     "Escribir el plan de atención con la familia",
+     "Formar al equipo en trato y autonomía",
+     "Coordinarse con servicios sociales",
+     "Abrir el centro al voluntariado del barrio"
+    ],
+    "centre": "Dirección del servicio",
+    "bona": "Que la persona cuidada decida todo lo que pueda sobre su día."
+   },
+   "ca": {
+    "nom": "Servei d'atenció a gent gran i persones amb discapacitat",
+    "diu": "Per a una entitat o pime que cuida a domicili o en centre de dia persones grans o amb discapacitat, sense allotjament.",
+    "roles": [
+     "Direcció del servei",
+     "Persones usuàries",
+     "Famílies cuidadores",
+     "Equip de cuidadores i professionals",
+     "Serveis socials de l'ajuntament",
+     "Xarxa de voluntariat i associacions",
+     "Família que recomana"
+    ],
+    "pairs": [
+     [
+      "Equip de cuidadores i professionals",
+      "Persones usuàries",
+      "tangible",
+      "cures i suport diari",
+      "intangible",
+      "confiança i la seva història de vida"
+     ],
+     [
+      "Direcció del servei",
+      "Famílies cuidadores",
+      "tangible",
+      "pla d'atenció elaborat i agenda",
+      "tangible",
+      "quota i pagament del servei"
+     ],
+     [
+      "Famílies cuidadores",
+      "Equip de cuidadores i professionals",
+      "intangible",
+      "hàbits i senyals d'alarma",
+      "intangible",
+      "respir i tranquil·litat"
+     ],
+     [
+      "Direcció del servei",
+      "Equip de cuidadores i professionals",
+      "tangible",
+      "contracte, sou i formació",
+      "intangible",
+      "observacions i qualitat del tracte"
+     ],
+     [
+      "Serveis socials de l'ajuntament",
+      "Direcció del servei",
+      "tangible",
+      "derivacions i ajuts de dependència",
+      "tangible",
+      "informes, dades i compliment normativa"
+     ],
+     [
+      "Xarxa de voluntariat i associacions",
+      "Persones usuàries",
+      "intangible",
+      "companyia i activitats",
+      "intangible",
+      "vincle i ganes de participar"
+     ],
+     [
+      "Direcció del servei",
+      "Xarxa de voluntariat i associacions",
+      "intangible",
+      "espais i coordinació",
+      "intangible",
+      "xarxa comunitària i difusió"
+     ],
+     [
+      "Família que recomana",
+      "Direcció del servei",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "tracte digne i escolta"
+     ],
+     [
+      "Direcció del servei",
+      "Persones usuàries",
+      "tangible",
+      "transport i material adaptat",
+      "intangible",
+      "autonomia i benestar"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada persona usuària",
+     "Escriure el pla d'atenció amb la família",
+     "Formar l'equip en tracte i autonomia",
+     "Coordinar-se amb serveis socials",
+     "Obrir el centre al voluntariat del barri"
+    ],
+    "centre": "Direcció del servei",
+    "bona": "Que la persona cuidada decideixi tot el que pugui sobre el seu dia."
+   },
+   "en": {
+    "nom": "Care service for older and disabled people",
+    "diu": "For a small organisation that cares for older or disabled people at home or in a day centre, without lodging.",
+    "roles": [
+     "Service management",
+     "Service users",
+     "Family carers",
+     "Carers and professionals team",
+     "Council social services",
+     "Volunteer and association network",
+     "Family who recommends"
+    ],
+    "pairs": [
+     [
+      "Carers and professionals team",
+      "Service users",
+      "tangible",
+      "care and daily support",
+      "intangible",
+      "trust and life story"
+     ],
+     [
+      "Service management",
+      "Family carers",
+      "tangible",
+      "tailored care plan and schedule",
+      "tangible",
+      "fee and service payment"
+     ],
+     [
+      "Family carers",
+      "Carers and professionals team",
+      "intangible",
+      "habits and warning signs",
+      "intangible",
+      "respite and peace of mind"
+     ],
+     [
+      "Service management",
+      "Carers and professionals team",
+      "tangible",
+      "contract, salary and training",
+      "intangible",
+      "observations and quality of care"
+     ],
+     [
+      "Council social services",
+      "Service management",
+      "tangible",
+      "referrals and dependency grants",
+      "tangible",
+      "reports, data and compliance"
+     ],
+     [
+      "Volunteer and association network",
+      "Service users",
+      "intangible",
+      "company and activities",
+      "intangible",
+      "bond and will to take part"
+     ],
+     [
+      "Service management",
+      "Volunteer and association network",
+      "intangible",
+      "spaces and coordination",
+      "intangible",
+      "community network and outreach"
+     ],
+     [
+      "Family who recommends",
+      "Service management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "dignified care and listening"
+     ],
+     [
+      "Service management",
+      "Service users",
+      "tangible",
+      "transport and adapted equipment",
+      "intangible",
+      "autonomy and wellbeing"
+     ]
+    ],
+    "passos": [
+     "Map what each user gives and gets",
+     "Write the care plan with the family",
+     "Train the team in care and autonomy",
+     "Coordinate with social services",
+     "Open the centre to neighbourhood volunteers"
+    ],
+    "centre": "Service management",
+    "bona": "The person cared for should decide as much as they can about their own day."
+   }
+  },
+  {
+   "id": "8891_escoleta_o_guarderia",
+   "cnae": "88.91",
+   "classe": "Actividades de cuidado diurno de niños",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧸",
+   "paraules": "escoleta, guardería, criatura, familias, educadoras, adaptación, cuidado, llar d'infants, infants, famílies, educadores, adaptació, cura",
+   "veda": {
+    "clau": [
+     "**Família → educadores: hàbits de casa.** Com dorm, què menja, què el calma: sense això, l'adaptació costa el doble.",
+     "**Educadores → família: el relat del dia.** Una foto i dues línies valen més que qualsevol informe.",
+     "**Infants → educadores: senyals.** Diuen el que encara no saben dir amb paraules.",
+     "**Família → altres famílies: recomanació.** Gairebé totes les places noves vénen pel parc."
+    ],
+    "falta": [
+     "Qui cuida l'equip quan una educadora falta",
+     "El que les famílies es diuen entre elles"
+    ],
+    "preguntes": [
+     "Com expliqueu a les famílies com ha anat el dia?",
+     "Què us demanen les famílies a la primera visita?",
+     "Què us fa més difícil l'adaptació?"
+    ],
+    "senyals": [
+     "Les famílies es queden a parlar a la porta",
+     "La llista d'espera ve per recomanació",
+     "L'equip repeteix curs"
+    ]
+   },
+   "es": {
+    "nom": "Escoleta o guardería",
+    "diu": "Para una escoleta o guardería pequeña que cuida y acompaña de día a niños y niñas de cero a tres años.",
+    "roles": [
+     "Dirección de la escoleta",
+     "Familias",
+     "Niños y niñas",
+     "Equipo de educadoras",
+     "Ayuntamiento y departamento de educación",
+     "Proveedores de comidas y material",
+     "Familia que recomienda"
+    ],
+    "pairs": [
+     [
+      "Dirección de la escoleta",
+      "Familias",
+      "tangible",
+      "plaza, horario y servicio de comedor",
+      "tangible",
+      "cuota mensual y matrícula"
+     ],
+     [
+      "Equipo de educadoras",
+      "Niños y niñas",
+      "intangible",
+      "cuidado, juego y vínculo",
+      "intangible",
+      "descubrimientos y señales de cada día"
+     ],
+     [
+      "Equipo de educadoras",
+      "Familias",
+      "intangible",
+      "agenda del día y fotos por app",
+      "intangible",
+      "hábitos de casa y confianza"
+     ],
+     [
+      "Dirección de la escoleta",
+      "Equipo de educadoras",
+      "tangible",
+      "contrato, sueldo y formación",
+      "intangible",
+      "criterio pedagógico y observaciones"
+     ],
+     [
+      "Ayuntamiento y departamento de educación",
+      "Dirección de la escoleta",
+      "tangible",
+      "licencia, inspección y ayudas",
+      "tangible",
+      "datos de plazas y cumplimiento ratios"
+     ],
+     [
+      "Proveedores de comidas y material",
+      "Dirección de la escoleta",
+      "tangible",
+      "comidas elaboradas y material",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Familias",
+      "Dirección de la escoleta",
+      "intangible",
+      "participación en la comunidad educativa",
+      "intangible",
+      "escucha y reuniones de familias"
+     ],
+     [
+      "Familia que recomienda",
+      "Dirección de la escoleta",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "jornada de puertas abiertas y redes"
+     ],
+     [
+      "Dirección de la escoleta",
+      "Niños y niñas",
+      "tangible",
+      "espacios seguros y limpieza",
+      "intangible",
+      "alegría y crecimiento"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada familia",
+     "Preparar la adaptación de septiembre",
+     "Acordar con el equipo cómo se cuenta el día",
+     "Revisar licencia, ratios y menús",
+     "Abrir puertas a las familias que preguntan"
+    ],
+    "centre": "Dirección de la escoleta",
+    "bona": "Que cada familia salga por la mañana tranquila y vuelva por la tarde sabiendo cómo ha ido el día."
+   },
+   "ca": {
+    "nom": "Escoleta o llar d'infants",
+    "diu": "Per a una escoleta o llar d'infants petita que cuida i acompanya de dia infants de zero a tres anys.",
+    "roles": [
+     "Direcció de l'escoleta",
+     "Famílies",
+     "Infants",
+     "Equip d'educadores",
+     "Ajuntament i departament d'educació",
+     "Proveïdors de menjar i material",
+     "Família que recomana"
+    ],
+    "pairs": [
+     [
+      "Direcció de l'escoleta",
+      "Famílies",
+      "tangible",
+      "plaça, horari i servei de menjador",
+      "tangible",
+      "quota mensual i matrícula"
+     ],
+     [
+      "Equip d'educadores",
+      "Infants",
+      "intangible",
+      "cura, joc i vincle",
+      "intangible",
+      "descobertes i senyals de cada dia"
+     ],
+     [
+      "Equip d'educadores",
+      "Famílies",
+      "intangible",
+      "agenda del dia i fotos per app",
+      "intangible",
+      "hàbits de casa i confiança"
+     ],
+     [
+      "Direcció de l'escoleta",
+      "Equip d'educadores",
+      "tangible",
+      "contracte, sou i formació",
+      "intangible",
+      "criteri pedagògic i observacions"
+     ],
+     [
+      "Ajuntament i departament d'educació",
+      "Direcció de l'escoleta",
+      "tangible",
+      "llicència, inspecció i ajuts",
+      "tangible",
+      "dades de places i compliment ràtios"
+     ],
+     [
+      "Proveïdors de menjar i material",
+      "Direcció de l'escoleta",
+      "tangible",
+      "menjars elaborats i material",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Famílies",
+      "Direcció de l'escoleta",
+      "intangible",
+      "participació en la comunitat educativa",
+      "intangible",
+      "escolta i reunions de famílies"
+     ],
+     [
+      "Família que recomana",
+      "Direcció de l'escoleta",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "jornada de portes obertes i xarxes"
+     ],
+     [
+      "Direcció de l'escoleta",
+      "Infants",
+      "tangible",
+      "espais segurs i neteja",
+      "intangible",
+      "alegria i creixement"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada família",
+     "Preparar l'adaptació de setembre",
+     "Acordar amb l'equip com s'explica el dia",
+     "Revisar llicència, ràtios i menús",
+     "Obrir portes a les famílies que pregunten"
+    ],
+    "centre": "Direcció de l'escoleta",
+    "bona": "Que cada família marxi al matí tranquil·la i torni a la tarda sabent com ha anat el dia."
+   },
+   "en": {
+    "nom": "Nursery and childcare",
+    "diu": "For a small nursery that cares for and accompanies children from birth to three during the day.",
+    "roles": [
+     "Nursery management",
+     "Families",
+     "Children",
+     "Educators team",
+     "Council and education department",
+     "Food and supplies providers",
+     "Family who recommends"
+    ],
+    "pairs": [
+     [
+      "Nursery management",
+      "Families",
+      "tangible",
+      "place, timetable and meal service",
+      "tangible",
+      "monthly fee and enrolment"
+     ],
+     [
+      "Educators team",
+      "Children",
+      "intangible",
+      "care, play and bond",
+      "intangible",
+      "discoveries and daily signals"
+     ],
+     [
+      "Educators team",
+      "Families",
+      "intangible",
+      "daily log and photos by app",
+      "intangible",
+      "home habits and trust"
+     ],
+     [
+      "Nursery management",
+      "Educators team",
+      "tangible",
+      "contract, salary and training",
+      "intangible",
+      "teaching judgement and observations"
+     ],
+     [
+      "Council and education department",
+      "Nursery management",
+      "tangible",
+      "licence, inspection and grants",
+      "tangible",
+      "place data and ratio compliance"
+     ],
+     [
+      "Food and supplies providers",
+      "Nursery management",
+      "tangible",
+      "prepared meals and supplies",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Families",
+      "Nursery management",
+      "intangible",
+      "involvement in the school community",
+      "intangible",
+      "listening and family meetings"
+     ],
+     [
+      "Family who recommends",
+      "Nursery management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "open day and social media"
+     ],
+     [
+      "Nursery management",
+      "Children",
+      "tangible",
+      "safe spaces and cleaning",
+      "intangible",
+      "joy and growth"
+     ]
+    ],
+    "passos": [
+     "Map what each family gives and gets",
+     "Prepare the September settling-in",
+     "Agree with the team how the day is reported",
+     "Check licence, ratios and menus",
+     "Open doors to enquiring families"
+    ],
+    "centre": "Nursery management",
+    "bona": "Each family should leave calm in the morning and come back knowing how the day went."
+   }
+  },
+  {
+   "id": "8899_entidad_social_de_barrio",
+   "cnae": "88.99",
+   "classe": "Otras actividades de servicios sociales sin alojamiento n.c.o.p.",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🫶",
+   "paraules": "entidad, acompañamiento, barrio, inclusión, proyectos, voluntariado, subvención, entitat, acompanyament, barri, inclusió, projectes, voluntariat",
+   "veda": {
+    "clau": [
+     "**Participants → equip: les seves necessitats.** Si no les diuen ells, el projecte respon a una altra pregunta.",
+     "**Voluntariat → participants: temps.** El que cap subvenció paga i més es nota.",
+     "**Xarxa del barri → entitat: derivacions.** Les persones arriben per la botiga, l'escola o el CAP.",
+     "**Entitat → finançadors: aprenentatges.** El que s'aprèn val tant com el que es justifica."
+    ],
+    "falta": [
+     "El temps que l'equip perd justificant en lloc d'acompanyar",
+     "Qui decideix quan un projecte s'acaba"
+    ],
+    "preguntes": [
+     "Per on us arriben les persones que acompanyeu?",
+     "Quina participant ara ajuda a d'altres?",
+     "Quina justificació us costa més cada any?"
+    ],
+    "senyals": [
+     "Participants que tornen com a voluntaris",
+     "Finançament de més d'una font",
+     "Entitats del barri que deriven i reben"
+    ]
+   },
+   "es": {
+    "nom": "Entidad social de barrio",
+    "diu": "Para una asociación o entidad pequeña que acompaña a personas y familias del barrio con proyectos de inclusión, sin alojamiento.",
+    "roles": [
+     "Junta de la entidad",
+     "Personas participantes",
+     "Equipo técnico",
+     "Voluntariado",
+     "Administración y financiadores",
+     "Red de entidades y comercios del barrio",
+     "Socia que difunde"
+    ],
+    "pairs": [
+     [
+      "Equipo técnico",
+      "Personas participantes",
+      "intangible",
+      "servicio de acompañamiento y orientación",
+      "intangible",
+      "confianza y sus necesidades"
+     ],
+     [
+      "Junta de la entidad",
+      "Equipo técnico",
+      "tangible",
+      "contrato, sueldo y plan de proyecto",
+      "intangible",
+      "datos de impacto y aprendizajes"
+     ],
+     [
+      "Voluntariado",
+      "Personas participantes",
+      "intangible",
+      "tiempo, compañía y sesiones de taller",
+      "intangible",
+      "vínculo y sentido"
+     ],
+     [
+      "Junta de la entidad",
+      "Voluntariado",
+      "intangible",
+      "formación y reconocimiento",
+      "intangible",
+      "compromiso y horas"
+     ],
+     [
+      "Administración y financiadores",
+      "Junta de la entidad",
+      "tangible",
+      "subvenciones y convenios",
+      "tangible",
+      "justificación, facturas y cumplimiento"
+     ],
+     [
+      "Red de entidades y comercios del barrio",
+      "Equipo técnico",
+      "intangible",
+      "derivaciones y espacios cedidos",
+      "intangible",
+      "colaboración y conocimiento del barrio"
+     ],
+     [
+      "Red de entidades y comercios del barrio",
+      "Personas participantes",
+      "tangible",
+      "alimentos, material y oportunidades de empleo",
+      "intangible",
+      "participación y vida vecinal"
+     ],
+     [
+      "Socia que difunde",
+      "Junta de la entidad",
+      "tangible",
+      "cuota de socia",
+      "intangible",
+      "boletín y relato del impacto"
+     ],
+     [
+      "Socia que difunde",
+      "Red de entidades y comercios del barrio",
+      "intangible",
+      "difusión en redes y web",
+      "intangible",
+      "visibilidad y nuevas alianzas"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada persona participante",
+     "Ordenar los datos de cada proyecto en una herramienta común",
+     "Sentarse con las entidades del barrio",
+     "Cuidar y formar al voluntariado",
+     "Contar el impacto a socias y financiadores"
+    ],
+    "centre": "Junta de la entidad",
+    "bona": "Que la persona acompañada acabe acompañando a otra."
+   },
+   "ca": {
+    "nom": "Entitat social de barri",
+    "diu": "Per a una associació o entitat petita que acompanya persones i famílies del barri amb projectes d'inclusió, sense allotjament.",
+    "roles": [
+     "Junta de l'entitat",
+     "Persones participants",
+     "Equip tècnic",
+     "Voluntariat",
+     "Administració i finançadors",
+     "Xarxa d'entitats i comerços del barri",
+     "Sòcia que difon"
+    ],
+    "pairs": [
+     [
+      "Equip tècnic",
+      "Persones participants",
+      "intangible",
+      "servei d'acompanyament i orientació",
+      "intangible",
+      "confiança i les seves necessitats"
+     ],
+     [
+      "Junta de l'entitat",
+      "Equip tècnic",
+      "tangible",
+      "contracte, sou i pla de projecte",
+      "intangible",
+      "dades d'impacte i aprenentatges"
+     ],
+     [
+      "Voluntariat",
+      "Persones participants",
+      "intangible",
+      "temps, companyia i sessions de taller",
+      "intangible",
+      "vincle i sentit"
+     ],
+     [
+      "Junta de l'entitat",
+      "Voluntariat",
+      "intangible",
+      "formació i reconeixement",
+      "intangible",
+      "compromís i hores"
+     ],
+     [
+      "Administració i finançadors",
+      "Junta de l'entitat",
+      "tangible",
+      "subvencions i convenis",
+      "tangible",
+      "justificació, factures i compliment"
+     ],
+     [
+      "Xarxa d'entitats i comerços del barri",
+      "Equip tècnic",
+      "intangible",
+      "derivacions i espais cedits",
+      "intangible",
+      "col·laboració i coneixement del barri"
+     ],
+     [
+      "Xarxa d'entitats i comerços del barri",
+      "Persones participants",
+      "tangible",
+      "aliments, material i oportunitats de feina",
+      "intangible",
+      "participació i vida veïnal"
+     ],
+     [
+      "Sòcia que difon",
+      "Junta de l'entitat",
+      "tangible",
+      "quota de sòcia",
+      "intangible",
+      "butlletí i relat de l'impacte"
+     ],
+     [
+      "Sòcia que difon",
+      "Xarxa d'entitats i comerços del barri",
+      "intangible",
+      "difusió a xarxes i web",
+      "intangible",
+      "visibilitat i noves aliances"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada persona participant",
+     "Endreçar les dades de cada projecte en una eina comuna",
+     "Asseure's amb les entitats del barri",
+     "Cuidar i formar el voluntariat",
+     "Explicar l'impacte a sòcies i finançadors"
+    ],
+    "centre": "Junta de l'entitat",
+    "bona": "Que la persona acompanyada acabi acompanyant-ne una altra."
+   },
+   "en": {
+    "nom": "Neighbourhood social organisation",
+    "diu": "For a small association that supports local people and families with inclusion projects, without lodging.",
+    "roles": [
+     "Board",
+     "Participants",
+     "Staff team",
+     "Volunteers",
+     "Public bodies and funders",
+     "Network of local groups and shops",
+     "Member who spreads the word"
+    ],
+    "pairs": [
+     [
+      "Staff team",
+      "Participants",
+      "intangible",
+      "support and guidance service",
+      "intangible",
+      "trust and their needs"
+     ],
+     [
+      "Board",
+      "Staff team",
+      "tangible",
+      "contract, salary and project plan",
+      "intangible",
+      "impact data and lessons"
+     ],
+     [
+      "Volunteers",
+      "Participants",
+      "intangible",
+      "time, company and workshop sessions",
+      "intangible",
+      "bond and meaning"
+     ],
+     [
+      "Board",
+      "Volunteers",
+      "intangible",
+      "training and recognition",
+      "intangible",
+      "commitment and hours"
+     ],
+     [
+      "Public bodies and funders",
+      "Board",
+      "tangible",
+      "grants and agreements",
+      "tangible",
+      "reports, invoices and compliance"
+     ],
+     [
+      "Network of local groups and shops",
+      "Staff team",
+      "intangible",
+      "referrals and lent spaces",
+      "intangible",
+      "cooperation and local knowledge"
+     ],
+     [
+      "Network of local groups and shops",
+      "Participants",
+      "tangible",
+      "food, supplies and job openings",
+      "intangible",
+      "involvement and neighbourhood life"
+     ],
+     [
+      "Member who spreads the word",
+      "Board",
+      "tangible",
+      "membership fee",
+      "intangible",
+      "newsletter and impact story"
+     ],
+     [
+      "Member who spreads the word",
+      "Network of local groups and shops",
+      "intangible",
+      "spreading on social media and web",
+      "intangible",
+      "visibility and new alliances"
+     ]
+    ],
+    "passos": [
+     "Map what each participant gives and gets",
+     "Put each project's data in one shared tool",
+     "Sit down with local organisations",
+     "Look after and train volunteers",
+     "Tell members and funders about the impact"
+    ],
+    "centre": "Board",
+    "bona": "The person supported should end up supporting someone else."
+   }
+  },
+  {
    "id": "9031_sala_de_artes_escenicas_y_musica",
    "cnae": "90.31",
    "classe": "Explotación de instalaciones y lugares artísticos",
@@ -11603,6 +14510,329 @@
     "especificitat": 5,
     "global": 4,
     "falla": "Falta la distribuidora o la entidad de derechos de autor como rol propio."
+   }
+  },
+  {
+   "id": "9111_biblioteca_de_barrio_o_de_pueblo",
+   "cnae": "91.11",
+   "classe": "Actividades de bibliotecas",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "📚",
+   "paraules": "biblioteca, lectores, préstamo, club de lectura, actividades, fondo, carné, biblioteca, lectors, préstec, club de lectura, activitats, fons",
+   "veda": {
+    "clau": [
+     "**Lectors → equip: desiderates.** Diuen què comprar millor que cap estadística.",
+     "**Equip → lectors: recomanació.** El tracte de qui coneix el fons fa tornar.",
+     "**Escoles → biblioteca: grups.** Porten el públic de demà i la seva família.",
+     "**Lector → barri: ressenyes.** El club de lectura creix pel boca-orella."
+    ],
+    "falta": [
+     "La biblioteca com a lloc on el barri es troba, més enllà del préstec",
+     "Qui escolta els que no hi entren mai"
+    ],
+    "preguntes": [
+     "Quina activitat us omple més la sala?",
+     "Qui us demana llibres que no teniu?",
+     "Quina entitat del barri encara no hi ve?"
+    ],
+    "senyals": [
+     "Lectors que proposen activitats",
+     "Escoles que hi tornen cada any",
+     "Peticions que es compren i es presten"
+    ]
+   },
+   "es": {
+    "nom": "Biblioteca de barrio o de pueblo",
+    "diu": "Para una biblioteca pública pequeña o de entidad que presta libros y abre un espacio de lectura y actividades al barrio.",
+    "roles": [
+     "Dirección de la biblioteca",
+     "Usuarios y lectores",
+     "Equipo bibliotecario",
+     "Ayuntamiento y red de bibliotecas",
+     "Escuelas y entidades del barrio",
+     "Editoriales, librerías y distribuidoras",
+     "Lector que recomienda"
+    ],
+    "pairs": [
+     [
+      "Equipo bibliotecario",
+      "Usuarios y lectores",
+      "tangible",
+      "préstamo, carné y contenidos digitales",
+      "intangible",
+      "peticiones y desideratas"
+     ],
+     [
+      "Equipo bibliotecario",
+      "Usuarios y lectores",
+      "intangible",
+      "recomendaciones y acogida",
+      "intangible",
+      "fidelidad y comunidad lectora"
+     ],
+     [
+      "Dirección de la biblioteca",
+      "Equipo bibliotecario",
+      "tangible",
+      "contrato, sueldo y formación",
+      "intangible",
+      "criterio y conocimiento del público"
+     ],
+     [
+      "Ayuntamiento y red de bibliotecas",
+      "Dirección de la biblioteca",
+      "tangible",
+      "presupuesto, catálogo común y sistema",
+      "tangible",
+      "datos de uso y cumplimiento"
+     ],
+     [
+      "Dirección de la biblioteca",
+      "Editoriales, librerías y distribuidoras",
+      "tangible",
+      "pedido de compra",
+      "tangible",
+      "libros y distribución"
+     ],
+     [
+      "Escuelas y entidades del barrio",
+      "Dirección de la biblioteca",
+      "intangible",
+      "grupos y propuestas de actividades",
+      "intangible",
+      "espacios y colaboración"
+     ],
+     [
+      "Dirección de la biblioteca",
+      "Usuarios y lectores",
+      "intangible",
+      "agenda de actividades y club de lectura",
+      "intangible",
+      "participación y ideas"
+     ],
+     [
+      "Lector que recomienda",
+      "Dirección de la biblioteca",
+      "intangible",
+      "recomendación y reseñas en redes",
+      "intangible",
+      "reconocimiento y difusión"
+     ],
+     [
+      "Editoriales, librerías y distribuidoras",
+      "Equipo bibliotecario",
+      "intangible",
+      "novedades y encuentros con autores",
+      "intangible",
+      "visibilidad y promoción"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada lector",
+     "Revisar el fondo con las peticiones",
+     "Sentarse con escuelas y entidades",
+     "Programar actividades con quien las pide",
+     "Contar al ayuntamiento lo que pasa en sala"
+    ],
+    "centre": "Dirección de la biblioteca",
+    "bona": "Que quien entra a buscar un libro salga con ganas de volver."
+   },
+   "ca": {
+    "nom": "Biblioteca de barri o de poble",
+    "diu": "Per a una biblioteca pública petita o d'entitat que presta llibres i obre un espai de lectura i activitats al barri.",
+    "roles": [
+     "Direcció de la biblioteca",
+     "Usuaris i lectors",
+     "Equip bibliotecari",
+     "Ajuntament i xarxa de biblioteques",
+     "Escoles i entitats del barri",
+     "Editorials, llibreries i distribuïdores",
+     "Lector que recomana"
+    ],
+    "pairs": [
+     [
+      "Equip bibliotecari",
+      "Usuaris i lectors",
+      "tangible",
+      "préstec, carnet i continguts digitals",
+      "intangible",
+      "peticions i desiderates"
+     ],
+     [
+      "Equip bibliotecari",
+      "Usuaris i lectors",
+      "intangible",
+      "recomanacions i acollida",
+      "intangible",
+      "fidelitat i comunitat lectora"
+     ],
+     [
+      "Direcció de la biblioteca",
+      "Equip bibliotecari",
+      "tangible",
+      "contracte, sou i formació",
+      "intangible",
+      "criteri i coneixement del públic"
+     ],
+     [
+      "Ajuntament i xarxa de biblioteques",
+      "Direcció de la biblioteca",
+      "tangible",
+      "pressupost, catàleg comú i sistema",
+      "tangible",
+      "dades d'ús i compliment"
+     ],
+     [
+      "Direcció de la biblioteca",
+      "Editorials, llibreries i distribuïdores",
+      "tangible",
+      "comanda de compra",
+      "tangible",
+      "llibres i distribució"
+     ],
+     [
+      "Escoles i entitats del barri",
+      "Direcció de la biblioteca",
+      "intangible",
+      "grups i propostes d'activitats",
+      "intangible",
+      "espais i col·laboració"
+     ],
+     [
+      "Direcció de la biblioteca",
+      "Usuaris i lectors",
+      "intangible",
+      "agenda d'activitats i club de lectura",
+      "intangible",
+      "participació i idees"
+     ],
+     [
+      "Lector que recomana",
+      "Direcció de la biblioteca",
+      "intangible",
+      "recomanació i ressenyes a xarxes",
+      "intangible",
+      "reconeixement i difusió"
+     ],
+     [
+      "Editorials, llibreries i distribuïdores",
+      "Equip bibliotecari",
+      "intangible",
+      "novetats i trobades amb autors",
+      "intangible",
+      "visibilitat i promoció"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada lector",
+     "Revisar el fons amb les peticions",
+     "Asseure's amb escoles i entitats",
+     "Programar activitats amb qui les demana",
+     "Explicar a l'ajuntament el que passa a la sala"
+    ],
+    "centre": "Direcció de la biblioteca",
+    "bona": "Que qui entra a buscar un llibre en surti amb ganes de tornar."
+   },
+   "en": {
+    "nom": "Neighbourhood or village library",
+    "diu": "For a small public or community library that lends books and opens a reading and activity space to the neighbourhood.",
+    "roles": [
+     "Library management",
+     "Users and readers",
+     "Library staff",
+     "Council and library network",
+     "Schools and local groups",
+     "Publishers, bookshops and distributors",
+     "Reader who recommends"
+    ],
+    "pairs": [
+     [
+      "Library staff",
+      "Users and readers",
+      "tangible",
+      "loans, card and digital content",
+      "intangible",
+      "requests and wish lists"
+     ],
+     [
+      "Library staff",
+      "Users and readers",
+      "intangible",
+      "recommendations and welcome",
+      "intangible",
+      "loyalty and reading community"
+     ],
+     [
+      "Library management",
+      "Library staff",
+      "tangible",
+      "contract, salary and training",
+      "intangible",
+      "judgement and audience knowledge"
+     ],
+     [
+      "Council and library network",
+      "Library management",
+      "tangible",
+      "budget, shared catalogue and system",
+      "tangible",
+      "usage data and compliance"
+     ],
+     [
+      "Library management",
+      "Publishers, bookshops and distributors",
+      "tangible",
+      "purchase order",
+      "tangible",
+      "books and distribution"
+     ],
+     [
+      "Schools and local groups",
+      "Library management",
+      "intangible",
+      "groups and activity ideas",
+      "intangible",
+      "spaces and cooperation"
+     ],
+     [
+      "Library management",
+      "Users and readers",
+      "intangible",
+      "activity programme and book club",
+      "intangible",
+      "participation and ideas"
+     ],
+     [
+      "Reader who recommends",
+      "Library management",
+      "intangible",
+      "recommendation and online reviews",
+      "intangible",
+      "recognition and publicity"
+     ],
+     [
+      "Publishers, bookshops and distributors",
+      "Library staff",
+      "intangible",
+      "new titles and author talks",
+      "intangible",
+      "visibility and promotion"
+     ]
+    ],
+    "passos": [
+     "Map what each reader gives and gets",
+     "Review the collection against requests",
+     "Sit down with schools and local groups",
+     "Plan activities with those who ask for them",
+     "Tell the council what happens in the room"
+    ],
+    "centre": "Library management",
+    "bona": "Whoever comes in for a book should leave wanting to come back."
    }
   },
   {
