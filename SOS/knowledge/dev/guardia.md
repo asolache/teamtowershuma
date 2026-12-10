@@ -144,7 +144,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#449) · [x] logística (#454) · [ ] producció · [ ] operacions · [ ] persones ·
+  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [ ] operacions · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -272,6 +272,36 @@ per setmana, la volta sencera en sis setmanes)
     (canvi del motor, peça a part). Per a la cua D: a cada ofici, qui li porta
     el material, l'espai o el transport amb el que dona i rep, o
     `arees.logistics: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **producció** (08/12/2026, dimarts; la cua A–C torna a no tenir res
+  a fer: A6, A8, B11 i C12–C14 esperen el #430, i els tests vermells de
+  `run.mjs` són de l'app, la portada, `vna.html`, `formacio.html` o `cliente/`
+  · #458, va sobre el #457):
+  - Documents: 6 del tronc comú porten el rol (els sectors alimentació,
+    economia circular, energia i producte artesà, `vision/taulers-colla.md` i
+    `vision/aigua-solar-xarxa.md`). Hi faltaven dos: `vna/sectors/producte_digital.md`,
+    on l'«Equip producte» fa la funcionalitat (desenvolupament, que és
+    producció al tronc comú), i `vision/aigua-escola-sector.md`, la germana
+    d'`aigua-solar-xarxa.md`, que diu que cada planta és la llavor d'un sector
+    (qui fabrica, qui conrea, qui en treu un producte). Ara porten `production`
+    / `producción`, sense canviar res més. Cap enllaç relatiu mort als vuit;
+    `cervell.js --check` en verd, 56 documents.
+  - VNA (`MapaValor.arees` sobre les 75 peces de `base.json` amb transaccions,
+    lot 4 inclòs): 56 cobreixen l'àrea (sobretot per «produc», «elabor»,
+    «diseño», «bodega»), 19 no: 3 de 7 models (servei de proximitat, servei
+    tècnic, cura social), 9 de 14 sectors (ocupació, habitatge, energia, cures,
+    cultura, digitalització, joventut, mobilitat, acollida) i 7 oficis (escola
+    d'idiomes, formació de professionals, coworking, experiències
+    turístiques, esdeveniments, salut autònoma, serveis professionals).
+    **Energia diu producció a la capçalera i el mapa no ho diu**, tot i tenir
+    «energía», «instalación» i «puesta en marcha». En els oficis de serveis la
+    cosa que es fa té un altre nom: «entregable especializado» (servei
+    tècnic), «evento listo» (esdeveniments), «obra y ensayo» i «programación»
+    (cultura). Es podria afegir «entregable», «obra», «programaci»,
+    «generaci» i «energi» a les paraules de producció (canvi del motor, peça a
+    part). Per a la cua D: a cada ofici, qui fa la cosa que es ven (el servei,
+    la sessió, l'esdeveniment) amb el que dona i rep, o
+    `arees.production: "no-aplica"` si de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 
