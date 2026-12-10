@@ -144,7 +144,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#PR) · [ ] persones ·
+  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -303,7 +303,7 @@ per setmana, la volta sencera en sis setmanes)
     la sessió, l'esdeveniment) amb el que dona i rep, o
     `arees.production: "no-aplica"` si de debò no n'hi ha.
 
-- Torn d'**operacions** (10/12/2026, dijous · #PR, va sobre el #459 i el #458):
+- Torn d'**operacions** (10/12/2026, dijous · #460, va sobre el #459 i el #458):
   - Documents: 12 del tronc comú porten el rol (el backlog, el guardià, el
     kanban amb IA, el backlog beta, la guia del flux de valor i set sectors del
     VNA: cura social, cures, mobilitat, producte digital, servei de proximitat,
