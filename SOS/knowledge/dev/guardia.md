@@ -144,7 +144,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [ ] operacions · [ ] persones ·
+  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -302,6 +302,33 @@ per setmana, la volta sencera en sis setmanes)
     part). Per a la cua D: a cada ofici, qui fa la cosa que es ven (el servei,
     la sessió, l'esdeveniment) amb el que dona i rep, o
     `arees.production: "no-aplica"` si de debò no n'hi ha.
+
+- Torn d'**operacions** (10/12/2026, dijous · #460, va sobre el #459 i el #458):
+  - Documents: 12 del tronc comú porten el rol (el backlog, el guardià, el
+    kanban amb IA, el backlog beta, la guia del flux de valor i set sectors del
+    VNA: cura social, cures, mobilitat, producte digital, servei de proximitat,
+    servei tècnic i territori). Hi faltava `vna/sectors/turisme.md`, on els
+    guies fan l'experiència i porten «reserves i grups», i els allotjaments
+    acullen el visitant cada dia: ara porta `operations`, sense canviar res
+    més. Cap enllaç relatiu mort als tretze; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 85 peces de `base.json` amb transaccions,
+    lots 4 i 5 inclosos): 69 cobreixen l'àrea (sobretot per «atención»,
+    «entrega», «calidad», «mantenimiento»), 16 no: 3 de 7 models (negoci,
+    producte artesà, producte digital), 10 de 14 sectors (dinamització
+    comercial, ocupació, habitatge, cures, cultura, economia circular,
+    digitalització, joventut, mobilitat, acollida) i 3 de 64 oficis (formació
+    de professionals, restaurant, serveis professionals). Els oficis gairebé
+    hi són tots; el forat és als sectors comunitaris. **Cures, mobilitat i
+    producte digital diuen operacions a la capçalera i el mapa no ho diu**, tot
+    i tenir «acompañamiento», «frecuencia y cobertura» i «servidores». El
+    restaurant té «comida y bebida servidas», l'economia circular
+    «reparación» i la digitalització «incidencias» i «servicios mantenidos»
+    (que no casa amb «mantenim»). Es podria afegir «servid/servit», «acompa»,
+    «repara», «incidenc», «freqüènc/frecuenc» i «manten» a les paraules
+    d'operacions (canvi del motor, peça a part). Per a la cua D: a cada
+    ofici, qui fa que funcioni cada dia (atenció, entrega, manteniment,
+    incidències) amb el que dona i rep, o `arees.operations: "no-aplica"` si
+    de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 
