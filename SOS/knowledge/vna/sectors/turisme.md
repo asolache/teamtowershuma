@@ -1,7 +1,7 @@
 ---
 tipo: modelo
 de: casa
-rol: [marketing, sales, network]
+rol: [marketing, sales, network, operations]
 fase: crea
 sector: [private, public]
 visible: pública

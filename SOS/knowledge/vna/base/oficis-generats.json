@@ -3,6 +3,329 @@
  "estat": "esborrany",
  "oficis": [
   {
+   "id": "0113_huerta_de_hortalizas",
+   "cnae": "01.13",
+   "classe": "Cultivo de hortalizas, raíces y tubérculos",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🥬",
+   "paraules": "huerta, hortalizas, cultivo, cosecha, temporada, payés, venta directa, horta, hortalisses, cultiu, collita, temporada, pagès",
+   "veda": {
+    "clau": [
+     "**Famílies → horta: compromís.** Una cistella fixa permet sembrar sense por.",
+     "**Botigues → horta: el que demanen.** Diuen què sembrar la temporada que ve.",
+     "**Equip de camp → propietària: ull.** Veu la plaga abans que sigui tard.",
+     "**Cooperativa → horta: coneixement.** El que un pagès sol no pot pagar."
+    ],
+    "falta": [
+     "El relleu de la terra i de l'ofici",
+     "El que es perd al camp sense collir"
+    ],
+    "preguntes": [
+     "Quantes famílies reben cistella cada setmana?",
+     "Què us demanen les botigues que no sembreu?",
+     "Amb quins pagesos compartiu màquines o coneixement?"
+    ],
+    "senyals": [
+     "Famílies que es queden més d'una temporada",
+     "Poca collita perduda",
+     "Botigues que repeteixen comanda"
+    ]
+   },
+   "es": {
+    "nom": "Huerta de hortalizas",
+    "diu": "Para una huerta familiar o pequeña cooperativa que cultiva hortalizas y las vende directa o a tiendas de la zona.",
+    "roles": [
+     "Propietaria de la huerta",
+     "Familias con cesta",
+     "Equipo de campo",
+     "Tiendas, fruterías y restaurantes",
+     "Proveedores de semillas, agua y material",
+     "Cooperativa y red de payeses",
+     "Administración agraria"
+    ],
+    "pairs": [
+     [
+      "Propietaria de la huerta",
+      "Familias con cesta",
+      "tangible",
+      "cesta semanal de temporada",
+      "tangible",
+      "cuota y pago"
+     ],
+     [
+      "Familias con cesta",
+      "Propietaria de la huerta",
+      "intangible",
+      "compromiso y visitas a la huerta",
+      "intangible",
+      "relato del cultivo en redes"
+     ],
+     [
+      "Propietaria de la huerta",
+      "Equipo de campo",
+      "tangible",
+      "contrato, jornal y formación",
+      "intangible",
+      "ojo de campo y cuidado del cultivo"
+     ],
+     [
+      "Propietaria de la huerta",
+      "Tiendas, fruterías y restaurantes",
+      "tangible",
+      "hortalizas y entrega",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Tiendas, fruterías y restaurantes",
+      "Equipo de campo",
+      "intangible",
+      "lo que piden sus clientes",
+      "intangible",
+      "aviso de cosecha"
+     ],
+     [
+      "Proveedores de semillas, agua y material",
+      "Propietaria de la huerta",
+      "tangible",
+      "semillas, riego y material",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Cooperativa y red de payeses",
+      "Propietaria de la huerta",
+      "intangible",
+      "conocimiento, maquinaria compartida y promoción",
+      "intangible",
+      "experiencia y colaboración"
+     ],
+     [
+      "Administración agraria",
+      "Propietaria de la huerta",
+      "tangible",
+      "ayudas y registro sanitario",
+      "tangible",
+      "datos de parcela y cumplimiento"
+     ],
+     [
+      "Cooperativa y red de payeses",
+      "Familias con cesta",
+      "intangible",
+      "confianza en lo de proximidad",
+      "intangible",
+      "recomendación a otras familias"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada familia y tienda",
+     "Planificar la siembra con los pedidos",
+     "Anotar cosecha y sobrantes en una app",
+     "Compartir maquinaria con la cooperativa",
+     "Abrir la huerta a visitas de las familias"
+    ],
+    "centre": "Propietaria de la huerta",
+    "bona": "Que lo que se siembra se decida con quien lo va a comer."
+   },
+   "ca": {
+    "nom": "Horta d'hortalisses",
+    "diu": "Per a una horta familiar o cooperativa petita que cultiva hortalisses i les ven directament o a botigues de la zona.",
+    "roles": [
+     "Propietària de l'horta",
+     "Famílies amb cistella",
+     "Equip de camp",
+     "Botigues, fruiteries i restaurants",
+     "Proveïdors de llavors, aigua i material",
+     "Cooperativa i xarxa de pagesos",
+     "Administració agrària"
+    ],
+    "pairs": [
+     [
+      "Propietària de l'horta",
+      "Famílies amb cistella",
+      "tangible",
+      "cistella setmanal de temporada",
+      "tangible",
+      "quota i pagament"
+     ],
+     [
+      "Famílies amb cistella",
+      "Propietària de l'horta",
+      "intangible",
+      "compromís i visites a l'horta",
+      "intangible",
+      "relat del cultiu a xarxes"
+     ],
+     [
+      "Propietària de l'horta",
+      "Equip de camp",
+      "tangible",
+      "contracte, jornal i formació",
+      "intangible",
+      "ull de camp i cura del cultiu"
+     ],
+     [
+      "Propietària de l'horta",
+      "Botigues, fruiteries i restaurants",
+      "tangible",
+      "hortalisses i entrega",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Botigues, fruiteries i restaurants",
+      "Equip de camp",
+      "intangible",
+      "el que demanen els seus clients",
+      "intangible",
+      "avís de collita"
+     ],
+     [
+      "Proveïdors de llavors, aigua i material",
+      "Propietària de l'horta",
+      "tangible",
+      "llavors, reg i material",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Cooperativa i xarxa de pagesos",
+      "Propietària de l'horta",
+      "intangible",
+      "coneixement, maquinària compartida i promoció",
+      "intangible",
+      "experiència i col·laboració"
+     ],
+     [
+      "Administració agrària",
+      "Propietària de l'horta",
+      "tangible",
+      "ajuts i registre sanitari",
+      "tangible",
+      "dades de parcel·la i compliment"
+     ],
+     [
+      "Cooperativa i xarxa de pagesos",
+      "Famílies amb cistella",
+      "intangible",
+      "confiança en el de proximitat",
+      "intangible",
+      "recomanació a altres famílies"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada família i botiga",
+     "Planificar la sembra amb les comandes",
+     "Apuntar collita i sobrants en una app",
+     "Compartir maquinària amb la cooperativa",
+     "Obrir l'horta a visites de les famílies"
+    ],
+    "centre": "Propietària de l'horta",
+    "bona": "Que el que es sembra es decideixi amb qui ho menjarà."
+   },
+   "en": {
+    "nom": "Vegetable farm",
+    "diu": "For a family vegetable farm or small co-op that grows vegetables and sells them direct or to nearby shops.",
+    "roles": [
+     "Farm owner",
+     "Box-scheme families",
+     "Field team",
+     "Shops, greengrocers and restaurants",
+     "Seed, water and equipment suppliers",
+     "Co-op and farmers' network",
+     "Agricultural administration"
+    ],
+    "pairs": [
+     [
+      "Farm owner",
+      "Box-scheme families",
+      "tangible",
+      "weekly seasonal box",
+      "tangible",
+      "fee and payment"
+     ],
+     [
+      "Box-scheme families",
+      "Farm owner",
+      "intangible",
+      "commitment and farm visits",
+      "intangible",
+      "story of the crop on social media"
+     ],
+     [
+      "Farm owner",
+      "Field team",
+      "tangible",
+      "contract, wages and training",
+      "intangible",
+      "field eye and crop care"
+     ],
+     [
+      "Farm owner",
+      "Shops, greengrocers and restaurants",
+      "tangible",
+      "vegetables and delivery",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Shops, greengrocers and restaurants",
+      "Field team",
+      "intangible",
+      "what their customers ask for",
+      "intangible",
+      "harvest heads-up"
+     ],
+     [
+      "Seed, water and equipment suppliers",
+      "Farm owner",
+      "tangible",
+      "seeds, irrigation and equipment",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Co-op and farmers' network",
+      "Farm owner",
+      "intangible",
+      "know-how, shared machinery and promotion",
+      "intangible",
+      "experience and cooperation"
+     ],
+     [
+      "Agricultural administration",
+      "Farm owner",
+      "tangible",
+      "grants and health register",
+      "tangible",
+      "plot data and compliance"
+     ],
+     [
+      "Co-op and farmers' network",
+      "Box-scheme families",
+      "intangible",
+      "trust in local produce",
+      "intangible",
+      "recommendation to other families"
+     ]
+    ],
+    "passos": [
+     "Map what each family and shop gives and gets",
+     "Plan sowing with the orders",
+     "Record harvest and surplus in an app",
+     "Share machinery with the co-op",
+     "Open the farm to family visits"
+    ],
+    "centre": "Farm owner",
+    "bona": "What gets planted should be decided with those who will eat it."
+   }
+  },
+  {
    "id": "0121_viticultor_de_finca_familiar",
    "cnae": "01.21",
    "classe": "Cultivo de la vid",
@@ -357,6 +680,329 @@
    }
   },
   {
+   "id": "1071_panaderia_con_obrador",
+   "cnae": "10.71",
+   "classe": "Fabricación de pan y de productos frescos de panadería y pastelería",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🥖",
+   "paraules": "panadería, obrador, masa madre, horno, pan, pastelería, encargos, fleca, obrador, massa mare, forn, pa, pastisseria",
+   "veda": {
+    "clau": [
+     "**Clients → botiga: el que s'esgota.** És la millor previsió de la fornada de demà.",
+     "**Molí → obrador: consell de farines.** Del molí ve la meitat del pa bo.",
+     "**Equip → propietària: ofici.** Els forners de matinada saben quan una massa no va.",
+     "**Client → barri: recomanació.** El pa es tria per costum i pel que diu el veí."
+    ],
+    "falta": [
+     "El pa que sobra i on va",
+     "El relleu de l'ofici de forner"
+    ],
+    "preguntes": [
+     "Què se us acaba abans de l'hora de tancar?",
+     "Quin bar o botiga us compra cada dia?",
+     "Qui us ensenya a millorar la massa?"
+    ],
+    "senyals": [
+     "Poc pa sobrant al tancar",
+     "Encàrrecs que es repeteixen cada setmana",
+     "Equip que vol aprendre l'ofici"
+    ]
+   },
+   "es": {
+    "nom": "Panadería con obrador",
+    "diu": "Para una panadería o pastelería de barrio que elabora cada día su pan y sus dulces en el obrador y los vende en tienda.",
+    "roles": [
+     "Propietaria del obrador",
+     "Clientes del barrio",
+     "Equipo de obrador y tienda",
+     "Molino y proveedores de harina",
+     "Bares, restaurantes y tiendas",
+     "Gremio de panaderos",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Propietaria del obrador",
+      "Clientes del barrio",
+      "tangible",
+      "pan, bollería y encargos",
+      "tangible",
+      "pago en tienda"
+     ],
+     [
+      "Equipo de obrador y tienda",
+      "Clientes del barrio",
+      "intangible",
+      "trato y consejo de cada pan",
+      "intangible",
+      "gustos y lo que se agota"
+     ],
+     [
+      "Propietaria del obrador",
+      "Equipo de obrador y tienda",
+      "tangible",
+      "contrato, sueldo y turnos de madrugada",
+      "intangible",
+      "oficio y calidad de cada hornada"
+     ],
+     [
+      "Molino y proveedores de harina",
+      "Propietaria del obrador",
+      "tangible",
+      "harina y suministro semanal",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Propietaria del obrador",
+      "Bares, restaurantes y tiendas",
+      "tangible",
+      "pan elaborado y entrega diaria",
+      "tangible",
+      "factura mensual"
+     ],
+     [
+      "Gremio de panaderos",
+      "Propietaria del obrador",
+      "intangible",
+      "formación, normativa e inspección sanitaria",
+      "tangible",
+      "cuota de socia"
+     ],
+     [
+      "Molino y proveedores de harina",
+      "Equipo de obrador y tienda",
+      "intangible",
+      "consejo sobre harinas y masa madre",
+      "intangible",
+      "pruebas y mejora del producto"
+     ],
+     [
+      "Cliente que recomienda",
+      "Propietaria del obrador",
+      "intangible",
+      "recomendación y reseñas en redes",
+      "intangible",
+      "pan de siempre y cercanía"
+     ],
+     [
+      "Clientes del barrio",
+      "Propietaria del obrador",
+      "intangible",
+      "encargos por app y datos de compra",
+      "intangible",
+      "aviso de novedades"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada cliente",
+     "Anotar cada día lo que sobra y lo que falta",
+     "Acordar con el molino harinas y plazos",
+     "Abrir encargos por app o por mensaje",
+     "Formar al equipo en masa madre"
+    ],
+    "centre": "Propietaria del obrador",
+    "bona": "Que el pan de mañana se decida con lo que se vendió hoy."
+   },
+   "ca": {
+    "nom": "Fleca amb obrador",
+    "diu": "Per a una fleca o pastisseria de barri que elabora cada dia el seu pa i els seus dolços a l'obrador i els ven a la botiga.",
+    "roles": [
+     "Propietària de l'obrador",
+     "Clients del barri",
+     "Equip d'obrador i botiga",
+     "Molí i proveïdors de farina",
+     "Bars, restaurants i botigues",
+     "Gremi de flequers",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Propietària de l'obrador",
+      "Clients del barri",
+      "tangible",
+      "pa, brioixeria i encàrrecs",
+      "tangible",
+      "pagament a la botiga"
+     ],
+     [
+      "Equip d'obrador i botiga",
+      "Clients del barri",
+      "intangible",
+      "tracte i consell de cada pa",
+      "intangible",
+      "gustos i el que s'esgota"
+     ],
+     [
+      "Propietària de l'obrador",
+      "Equip d'obrador i botiga",
+      "tangible",
+      "contracte, sou i torns de matinada",
+      "intangible",
+      "ofici i qualitat de cada fornada"
+     ],
+     [
+      "Molí i proveïdors de farina",
+      "Propietària de l'obrador",
+      "tangible",
+      "farina i subministrament setmanal",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Propietària de l'obrador",
+      "Bars, restaurants i botigues",
+      "tangible",
+      "pa elaborat i entrega diària",
+      "tangible",
+      "factura mensual"
+     ],
+     [
+      "Gremi de flequers",
+      "Propietària de l'obrador",
+      "intangible",
+      "formació, normativa i inspecció sanitària",
+      "tangible",
+      "quota de sòcia"
+     ],
+     [
+      "Molí i proveïdors de farina",
+      "Equip d'obrador i botiga",
+      "intangible",
+      "consell sobre farines i massa mare",
+      "intangible",
+      "proves i millora del producte"
+     ],
+     [
+      "Client que recomana",
+      "Propietària de l'obrador",
+      "intangible",
+      "recomanació i ressenyes a xarxes",
+      "intangible",
+      "pa de sempre i proximitat"
+     ],
+     [
+      "Clients del barri",
+      "Propietària de l'obrador",
+      "intangible",
+      "encàrrecs per app i dades de compra",
+      "intangible",
+      "avís de novetats"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada client",
+     "Apuntar cada dia el que sobra i el que falta",
+     "Acordar amb el molí farines i terminis",
+     "Obrir encàrrecs per app o per missatge",
+     "Formar l'equip en massa mare"
+    ],
+    "centre": "Propietària de l'obrador",
+    "bona": "Que el pa de demà es decideixi amb el que s'ha venut avui."
+   },
+   "en": {
+    "nom": "Bakery with its own kitchen",
+    "diu": "For a neighbourhood bakery that makes its bread and pastries daily in its own kitchen and sells them in its shop.",
+    "roles": [
+     "Bakery owner",
+     "Local customers",
+     "Bakery and shop team",
+     "Mill and flour suppliers",
+     "Bars, restaurants and shops",
+     "Bakers' guild",
+     "Customer who recommends"
+    ],
+    "pairs": [
+     [
+      "Bakery owner",
+      "Local customers",
+      "tangible",
+      "bread, pastries and orders",
+      "tangible",
+      "payment in shop"
+     ],
+     [
+      "Bakery and shop team",
+      "Local customers",
+      "intangible",
+      "service and advice on each loaf",
+      "intangible",
+      "tastes and what sells out"
+     ],
+     [
+      "Bakery owner",
+      "Bakery and shop team",
+      "tangible",
+      "contract, salary and early shifts",
+      "intangible",
+      "craft and quality of each batch"
+     ],
+     [
+      "Mill and flour suppliers",
+      "Bakery owner",
+      "tangible",
+      "flour and weekly supply",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Bakery owner",
+      "Bars, restaurants and shops",
+      "tangible",
+      "baked bread and daily delivery",
+      "tangible",
+      "monthly invoice"
+     ],
+     [
+      "Bakers' guild",
+      "Bakery owner",
+      "intangible",
+      "training, rules and health inspection",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Mill and flour suppliers",
+      "Bakery and shop team",
+      "intangible",
+      "advice on flours and sourdough",
+      "intangible",
+      "trials and product improvement"
+     ],
+     [
+      "Customer who recommends",
+      "Bakery owner",
+      "intangible",
+      "recommendation and online reviews",
+      "intangible",
+      "reliable bread and closeness"
+     ],
+     [
+      "Local customers",
+      "Bakery owner",
+      "intangible",
+      "orders by app and purchase data",
+      "intangible",
+      "news of new products"
+     ]
+    ],
+    "passos": [
+     "Map what each customer gives and gets",
+     "Record each day what is left and what runs out",
+     "Agree flours and lead times with the mill",
+     "Open orders by app or message",
+     "Train the team in sourdough"
+    ],
+    "centre": "Bakery owner",
+    "bona": "Tomorrow's bread should be decided by what sold today."
+   }
+  },
+  {
    "id": "1101_destileria_artesana",
    "cnae": "11.01",
    "classe": "Destilación, rectificación y mezcla de bebidas alcohólicas",
@@ -684,6 +1330,652 @@
     "especificitat": 4,
     "global": 4,
     "falla": "«Valor para su cultivo» es vago y Hacienda da un control que no se nota; falta la promoción conjunta con el distribuidor."
+   }
+  },
+  {
+   "id": "1812_imprenta_de_barrio",
+   "cnae": "18.12",
+   "classe": "Otras actividades de impresión y artes gráficas",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🖨️",
+   "paraules": "imprenta, impresión, papel, tarjetas, carteles, folletos, acabado, impremta, impressió, paper, targetes, cartells, fulletons",
+   "veda": {
+    "clau": [
+     "**Impremta → client: consell.** Triar bé el paper i l'acabat és el que no fa una impremta en línia.",
+     "**Equip de taller → propietària: avisos de qualitat.** Qui és a la màquina veu el color que falla.",
+     "**Dissenyadors → impremta: encàrrecs.** Són la porta de molts clients.",
+     "**Client → barri: recomanació.** El comerç del costat pregunta on s'han fet els cartells."
+    ],
+    "falta": [
+     "El relleu de l'ofici al taller",
+     "Què es fa amb el paper sobrant"
+    ],
+    "preguntes": [
+     "Quins clients repeteixen més i per què?",
+     "Amb quins dissenyadors treballeu sovint?",
+     "Qui us avisa quan una màquina comença a fallar?"
+    ],
+    "senyals": [
+     "Comandes que repeteixen",
+     "Dissenyadors que us envien feina",
+     "Poques reimpressions per error"
+    ]
+   },
+   "es": {
+    "nom": "Imprenta de barrio",
+    "diu": "Para una imprenta pequeña que imprime tarjetas, carteles, libros y material para comercios, entidades y particulares.",
+    "roles": [
+     "Propietaria de la imprenta",
+     "Clientes: comercios, entidades y particulares",
+     "Equipo de taller e impresión",
+     "Proveedores de papel, tinta y máquinas",
+     "Diseñadores y agencias que encargan",
+     "Gremio de artes gráficas",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Clientes: comercios, entidades y particulares",
+      "Propietaria de la imprenta",
+      "tangible",
+      "pedido, archivo digital y pago",
+      "tangible",
+      "impresos entregados a tiempo"
+     ],
+     [
+      "Propietaria de la imprenta",
+      "Clientes: comercios, entidades y particulares",
+      "intangible",
+      "consejo de papel y acabado",
+      "intangible",
+      "confianza y repetición"
+     ],
+     [
+      "Propietaria de la imprenta",
+      "Equipo de taller e impresión",
+      "tangible",
+      "contrato, sueldo y máquinas a punto",
+      "intangible",
+      "oficio y cuidado del color"
+     ],
+     [
+      "Equipo de taller e impresión",
+      "Propietaria de la imprenta",
+      "intangible",
+      "avisos de calidad y mantenimiento",
+      "intangible",
+      "formación en nuevas máquinas"
+     ],
+     [
+      "Proveedores de papel, tinta y máquinas",
+      "Propietaria de la imprenta",
+      "tangible",
+      "papel, tinta y suministro",
+      "tangible",
+      "pedido y factura pagada"
+     ],
+     [
+      "Diseñadores y agencias que encargan",
+      "Equipo de taller e impresión",
+      "tangible",
+      "diseños listos para imprimir",
+      "intangible",
+      "pruebas de color y criterio"
+     ],
+     [
+      "Gremio de artes gráficas",
+      "Equipo de taller e impresión",
+      "intangible",
+      "normativa, formación y red del oficio",
+      "intangible",
+      "oficio y relevo"
+     ],
+     [
+      "Cliente que recomienda",
+      "Propietaria de la imprenta",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "trato cercano en el barrio"
+     ],
+     [
+      "Propietaria de la imprenta",
+      "Clientes: comercios, entidades y particulares",
+      "tangible",
+      "presupuesto y plazo claros",
+      "intangible",
+      "fotos para la web y redes"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué clientes repiten y por qué",
+     "Dar presupuesto y plazo en el día",
+     "Cuidar el mantenimiento de las máquinas",
+     "Trabajar de la mano con diseñadores",
+     "Enseñar los trabajos en la web"
+    ],
+    "centre": "Propietaria de la imprenta",
+    "bona": "Que el cliente salga sabiendo qué papel le conviene y cuándo lo tendrá."
+   },
+   "ca": {
+    "nom": "Impremta de barri",
+    "diu": "Per a una impremta petita que imprimeix targetes, cartells, llibres i material per a comerços, entitats i particulars.",
+    "roles": [
+     "Propietària de la impremta",
+     "Clients: comerços, entitats i particulars",
+     "Equip de taller i impressió",
+     "Proveïdors de paper, tinta i màquines",
+     "Dissenyadors i agències que encarreguen",
+     "Gremi d'arts gràfiques",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Clients: comerços, entitats i particulars",
+      "Propietària de la impremta",
+      "tangible",
+      "comanda, arxiu digital i pagament",
+      "tangible",
+      "impresos entregats a temps"
+     ],
+     [
+      "Propietària de la impremta",
+      "Clients: comerços, entitats i particulars",
+      "intangible",
+      "consell de paper i acabat",
+      "intangible",
+      "confiança i repetició"
+     ],
+     [
+      "Propietària de la impremta",
+      "Equip de taller i impressió",
+      "tangible",
+      "contracte, sou i màquines a punt",
+      "intangible",
+      "ofici i cura del color"
+     ],
+     [
+      "Equip de taller i impressió",
+      "Propietària de la impremta",
+      "intangible",
+      "avisos de qualitat i manteniment",
+      "intangible",
+      "formació en màquines noves"
+     ],
+     [
+      "Proveïdors de paper, tinta i màquines",
+      "Propietària de la impremta",
+      "tangible",
+      "paper, tinta i subministrament",
+      "tangible",
+      "comanda i factura pagada"
+     ],
+     [
+      "Dissenyadors i agències que encarreguen",
+      "Equip de taller i impressió",
+      "tangible",
+      "dissenys a punt per imprimir",
+      "intangible",
+      "proves de color i criteri"
+     ],
+     [
+      "Gremi d'arts gràfiques",
+      "Equip de taller i impressió",
+      "intangible",
+      "normativa, formació i xarxa de l'ofici",
+      "intangible",
+      "ofici i relleu"
+     ],
+     [
+      "Client que recomana",
+      "Propietària de la impremta",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "tracte proper al barri"
+     ],
+     [
+      "Propietària de la impremta",
+      "Clients: comerços, entitats i particulars",
+      "tangible",
+      "pressupost i termini clars",
+      "intangible",
+      "fotos per a la web i les xarxes"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quins clients repeteixen i per què",
+     "Donar pressupost i termini el mateix dia",
+     "Cuidar el manteniment de les màquines",
+     "Treballar de la mà amb dissenyadors",
+     "Ensenyar les feines a la web"
+    ],
+    "centre": "Propietària de la impremta",
+    "bona": "Que el client surti sabent quin paper li convé i quan el tindrà."
+   },
+   "en": {
+    "nom": "Neighbourhood print shop",
+    "diu": "For a small print shop producing cards, posters, books and materials for shops, associations and individuals.",
+    "roles": [
+     "Print shop owner",
+     "Clients: shops, associations and individuals",
+     "Workshop and press team",
+     "Paper, ink and machine suppliers",
+     "Designers and agencies who order",
+     "Graphic arts guild",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "Clients: shops, associations and individuals",
+      "Print shop owner",
+      "tangible",
+      "order, digital file and payment",
+      "tangible",
+      "print delivered on time"
+     ],
+     [
+      "Print shop owner",
+      "Clients: shops, associations and individuals",
+      "intangible",
+      "advice on paper and finish",
+      "intangible",
+      "trust and repeat orders"
+     ],
+     [
+      "Print shop owner",
+      "Workshop and press team",
+      "tangible",
+      "contract, salary and machines ready",
+      "intangible",
+      "craft and colour care"
+     ],
+     [
+      "Workshop and press team",
+      "Print shop owner",
+      "intangible",
+      "quality and maintenance alerts",
+      "intangible",
+      "training on new machines"
+     ],
+     [
+      "Paper, ink and machine suppliers",
+      "Print shop owner",
+      "tangible",
+      "paper, ink and supply",
+      "tangible",
+      "order and paid invoice"
+     ],
+     [
+      "Designers and agencies who order",
+      "Workshop and press team",
+      "tangible",
+      "print-ready designs",
+      "intangible",
+      "colour proofs and advice"
+     ],
+     [
+      "Graphic arts guild",
+      "Workshop and press team",
+      "intangible",
+      "rules, training and trade network",
+      "intangible",
+      "craft and succession"
+     ],
+     [
+      "Client who recommends",
+      "Print shop owner",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "close local service"
+     ],
+     [
+      "Print shop owner",
+      "Clients: shops, associations and individuals",
+      "tangible",
+      "clear quote and deadline",
+      "intangible",
+      "photos for the website and social media"
+     ]
+    ],
+    "passos": [
+     "Map which clients reorder and why",
+     "Quote price and deadline the same day",
+     "Look after machine maintenance",
+     "Work hand in hand with designers",
+     "Show the work on the website"
+    ],
+    "centre": "Print shop owner",
+    "bona": "Clients should leave knowing which paper suits them and when it will be ready."
+   }
+  },
+  {
+   "id": "3514_distribuidora_electrica_local",
+   "cnae": "35.14",
+   "classe": "Distribución de energía eléctrica",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "⚡",
+   "paraules": "distribuidora, red eléctrica, suministro, averías, contadores, socios, cooperativa, distribuïdora, xarxa elèctrica, subministrament, avaries, comptadors, socis",
+   "veda": {
+    "clau": [
+     "**Abonats → equip tècnic: avisos.** Són els primers a veure una avaria; si se'ls escolta, la xarxa aguanta.",
+     "**Equip → direcció: coneixement de la xarxa.** El que diu on fallarà abans que falli.",
+     "**Socis → consell: veu.** En una cooperativa, la xarxa és de qui hi viu.",
+     "**Veí → poble: recomanació.** L'autoconsum s'escampa per l'exemple del veí."
+    ],
+    "falta": [
+     "Qui fa la comunitat energètica del poble",
+     "El relleu de l'equip tècnic quan es jubila"
+    ],
+    "preguntes": [
+     "Com us arriba l'avís d'una avaria?",
+     "Quants veïns tenen autoconsum o en volen?",
+     "Què diu el veïnat a l'assemblea?"
+    ],
+    "senyals": [
+     "Pocs talls i avisats abans",
+     "Socis que vénen a l'assemblea",
+     "Autoconsum que creix al poble"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora eléctrica local",
+    "diu": "Para una distribuidora eléctrica pequeña o cooperativa de pueblo que mantiene la red local y lleva la luz a cada casa.",
+    "roles": [
+     "Gerencia y consejo rector",
+     "Abonados y socios de la cooperativa",
+     "Equipo técnico de red",
+     "Comercializadoras",
+     "Regulador y administración",
+     "Proveedores de material y autoconsumo",
+     "Vecino que difunde"
+    ],
+    "pairs": [
+     [
+      "Gerencia y consejo rector",
+      "Abonados y socios de la cooperativa",
+      "tangible",
+      "suministro, conexión y lectura de contadores",
+      "tangible",
+      "peaje de acceso y cuota"
+     ],
+     [
+      "Equipo técnico de red",
+      "Abonados y socios de la cooperativa",
+      "intangible",
+      "atención rápida de averías",
+      "intangible",
+      "avisos y confianza"
+     ],
+     [
+      "Gerencia y consejo rector",
+      "Equipo técnico de red",
+      "tangible",
+      "contrato, sueldo y formación",
+      "intangible",
+      "conocimiento de la red y mantenimiento"
+     ],
+     [
+      "Comercializadoras",
+      "Gerencia y consejo rector",
+      "tangible",
+      "pago de peajes y datos de clientes",
+      "tangible",
+      "datos de consumo por plataforma"
+     ],
+     [
+      "Regulador y administración",
+      "Gerencia y consejo rector",
+      "intangible",
+      "normativa y retribución regulada",
+      "tangible",
+      "informes y cumplimiento"
+     ],
+     [
+      "Proveedores de material y autoconsumo",
+      "Equipo técnico de red",
+      "tangible",
+      "transformadores, cable y material",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Abonados y socios de la cooperativa",
+      "Gerencia y consejo rector",
+      "intangible",
+      "voz en asamblea y propuestas",
+      "intangible",
+      "rendición de cuentas y estrategia"
+     ],
+     [
+      "Abonados y socios de la cooperativa",
+      "Proveedores de material y autoconsumo",
+      "intangible",
+      "interés por el autoconsumo",
+      "tangible",
+      "placas para producción propia"
+     ],
+     [
+      "Vecino que difunde",
+      "Gerencia y consejo rector",
+      "intangible",
+      "difusión y reseñas en el pueblo",
+      "intangible",
+      "comunicación de cortes y novedades"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada abonado",
+     "Ordenar el mapa de la red y los contadores digitales",
+     "Avisar de cada corte antes de que pase",
+     "Abrir la red al autoconsumo y a la comunidad energética",
+     "Rendir cuentas en la asamblea anual"
+    ],
+    "centre": "Gerencia y consejo rector",
+    "bona": "Que una avería se arregle antes de que el vecino tenga que llamar dos veces."
+   },
+   "ca": {
+    "nom": "Distribuïdora elèctrica local",
+    "diu": "Per a una distribuïdora elèctrica petita o cooperativa de poble que manté la xarxa local i porta la llum a cada casa.",
+    "roles": [
+     "Gerència i consell rector",
+     "Abonats i socis de la cooperativa",
+     "Equip tècnic de xarxa",
+     "Comercialitzadores",
+     "Regulador i administració",
+     "Proveïdors de material i autoconsum",
+     "Veí que difon"
+    ],
+    "pairs": [
+     [
+      "Gerència i consell rector",
+      "Abonats i socis de la cooperativa",
+      "tangible",
+      "subministrament, connexió i lectura de comptadors",
+      "tangible",
+      "peatge d'accés i quota"
+     ],
+     [
+      "Equip tècnic de xarxa",
+      "Abonats i socis de la cooperativa",
+      "intangible",
+      "atenció ràpida d'avaries",
+      "intangible",
+      "avisos i confiança"
+     ],
+     [
+      "Gerència i consell rector",
+      "Equip tècnic de xarxa",
+      "tangible",
+      "contracte, sou i formació",
+      "intangible",
+      "coneixement de la xarxa i manteniment"
+     ],
+     [
+      "Comercialitzadores",
+      "Gerència i consell rector",
+      "tangible",
+      "pagament de peatges i dades de clients",
+      "tangible",
+      "dades de consum per plataforma"
+     ],
+     [
+      "Regulador i administració",
+      "Gerència i consell rector",
+      "intangible",
+      "normativa i retribució regulada",
+      "tangible",
+      "informes i compliment"
+     ],
+     [
+      "Proveïdors de material i autoconsum",
+      "Equip tècnic de xarxa",
+      "tangible",
+      "transformadors, cable i material",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Abonats i socis de la cooperativa",
+      "Gerència i consell rector",
+      "intangible",
+      "veu a l'assemblea i propostes",
+      "intangible",
+      "rendició de comptes i estratègia"
+     ],
+     [
+      "Abonats i socis de la cooperativa",
+      "Proveïdors de material i autoconsum",
+      "intangible",
+      "interès per l'autoconsum",
+      "tangible",
+      "plaques per a producció pròpia"
+     ],
+     [
+      "Veí que difon",
+      "Gerència i consell rector",
+      "intangible",
+      "difusió i ressenyes al poble",
+      "intangible",
+      "comunicació de talls i novetats"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada abonat",
+     "Endreçar el mapa de la xarxa i els comptadors digitals",
+     "Avisar de cada tall abans que passi",
+     "Obrir la xarxa a l'autoconsum i a la comunitat energètica",
+     "Rendir comptes a l'assemblea anual"
+    ],
+    "centre": "Gerència i consell rector",
+    "bona": "Que una avaria s'arregli abans que el veí hagi de trucar dues vegades."
+   },
+   "en": {
+    "nom": "Local electricity distributor",
+    "diu": "For a small or cooperative village distributor that maintains the local grid and brings power to every home.",
+    "roles": [
+     "Management and board",
+     "Customers and co-op members",
+     "Grid technical team",
+     "Energy retailers",
+     "Regulator and public administration",
+     "Equipment and self-generation suppliers",
+     "Resident who spreads the word"
+    ],
+    "pairs": [
+     [
+      "Management and board",
+      "Customers and co-op members",
+      "tangible",
+      "supply, connection and meter reading",
+      "tangible",
+      "access charge and fee"
+     ],
+     [
+      "Grid technical team",
+      "Customers and co-op members",
+      "intangible",
+      "fast fault response",
+      "intangible",
+      "alerts and trust"
+     ],
+     [
+      "Management and board",
+      "Grid technical team",
+      "tangible",
+      "contract, salary and training",
+      "intangible",
+      "grid knowledge and maintenance"
+     ],
+     [
+      "Energy retailers",
+      "Management and board",
+      "tangible",
+      "access-charge payments and customer data",
+      "tangible",
+      "consumption data via platform"
+     ],
+     [
+      "Regulator and public administration",
+      "Management and board",
+      "intangible",
+      "rules and regulated income",
+      "tangible",
+      "reports and compliance"
+     ],
+     [
+      "Equipment and self-generation suppliers",
+      "Grid technical team",
+      "tangible",
+      "transformers, cable and equipment",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Customers and co-op members",
+      "Management and board",
+      "intangible",
+      "a voice in assembly and proposals",
+      "intangible",
+      "accountability and strategy"
+     ],
+     [
+      "Customers and co-op members",
+      "Equipment and self-generation suppliers",
+      "intangible",
+      "interest in self-generation",
+      "tangible",
+      "panels for own generation"
+     ],
+     [
+      "Resident who spreads the word",
+      "Management and board",
+      "intangible",
+      "word of mouth and reviews in the village",
+      "intangible",
+      "outage and news updates"
+     ]
+    ],
+    "passos": [
+     "Map what each customer gives and gets",
+     "Tidy up the grid map and smart meters",
+     "Warn of every outage before it happens",
+     "Open the grid to self-generation and the energy community",
+     "Report back at the annual assembly"
+    ],
+    "centre": "Management and board",
+    "bona": "A fault should be fixed before a resident has to call twice."
    }
   },
   {
@@ -1746,6 +3038,329 @@
     "especificitat": 4,
     "global": 4,
     "falla": "Faltan las promociones y rappels de la bodega y los envases retornables como relación propia."
+   }
+  },
+  {
+   "id": "4721_fruteria_de_barrio",
+   "cnae": "47.21",
+   "classe": "Comercio al por menor de frutas y verduras",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🍎",
+   "paraules": "frutería, fruta, verdura, temporada, mercado, proximidad, payés, fruiteria, fruita, verdura, temporada, mercat, proximitat",
+   "veda": {
+    "clau": [
+     "**Botiga → client: consell de punt.** Saber què és bo avui val més que el preu.",
+     "**Clients → botiga: el que demanen.** Diu què encarregar al pagès la setmana vinent.",
+     "**Pagès → botiga: avís del que ve.** Permet vendre la collita abans que arribi.",
+     "**Client → barri: recomanació.** La fruiteria es tria pel tracte i per la confiança."
+    ],
+    "falta": [
+     "El gènere que es fa malbé i on va",
+     "La relació directa del client amb el pagès"
+    ],
+    "preguntes": [
+     "Quin pagès us porta més producte de la zona?",
+     "Què us demanen els clients que no teniu?",
+     "Quant gènere es fa malbé cada setmana?"
+    ],
+    "senyals": [
+     "Poc gènere llençat",
+     "Pagesos que repeteixen temporada rere temporada",
+     "Clients que demanen per nom de la fruita i del pagès"
+    ]
+   },
+   "es": {
+    "nom": "Frutería de barrio",
+    "diu": "Para una frutería de barrio o de mercado que vende fruta y verdura de temporada, a menudo de proximidad.",
+    "roles": [
+     "Propietaria de la frutería",
+     "Clientes del barrio",
+     "Equipo de tienda",
+     "Payeses y cooperativas de la zona",
+     "Mercado central y mayoristas",
+     "Asociación de comerciantes del mercado",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Propietaria de la frutería",
+      "Clientes del barrio",
+      "tangible",
+      "fruta y verdura de temporada",
+      "tangible",
+      "pago y pedidos a domicilio"
+     ],
+     [
+      "Equipo de tienda",
+      "Clientes del barrio",
+      "intangible",
+      "consejo de punto y receta",
+      "intangible",
+      "confianza y gustos"
+     ],
+     [
+      "Propietaria de la frutería",
+      "Equipo de tienda",
+      "tangible",
+      "contrato, sueldo y horario",
+      "intangible",
+      "atención y cuidado del género"
+     ],
+     [
+      "Payeses y cooperativas de la zona",
+      "Propietaria de la frutería",
+      "tangible",
+      "cosecha de proximidad",
+      "tangible",
+      "pago justo y pedido estable"
+     ],
+     [
+      "Equipo de tienda",
+      "Payeses y cooperativas de la zona",
+      "intangible",
+      "lo que piden los clientes",
+      "intangible",
+      "aviso de lo que viene"
+     ],
+     [
+      "Mercado central y mayoristas",
+      "Propietaria de la frutería",
+      "tangible",
+      "género y transporte de madrugada",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Asociación de comerciantes del mercado",
+      "Propietaria de la frutería",
+      "intangible",
+      "promoción del mercado y normativa",
+      "tangible",
+      "cuota y colaboración"
+     ],
+     [
+      "Cliente que recomienda",
+      "Propietaria de la frutería",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "trato cercano y producto de calidad"
+     ],
+     [
+      "Clientes del barrio",
+      "Propietaria de la frutería",
+      "intangible",
+      "pedidos por app y datos de compra",
+      "intangible",
+      "avisos de temporada en redes"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada cliente",
+     "Acordar con los payeses qué traen cada temporada",
+     "Anotar lo que sobra y lo que falta",
+     "Abrir pedidos a domicilio",
+     "Avisar de la temporada en redes"
+    ],
+    "centre": "Propietaria de la frutería",
+    "bona": "Que el cliente sepa qué está en su punto hoy sin tener que preguntarlo."
+   },
+   "ca": {
+    "nom": "Fruiteria de barri",
+    "diu": "Per a una fruiteria de barri o de mercat que ven fruita i verdura de temporada, sovint de proximitat.",
+    "roles": [
+     "Propietària de la fruiteria",
+     "Clients del barri",
+     "Equip de botiga",
+     "Pagesos i cooperatives de la zona",
+     "Mercat central i majoristes",
+     "Associació de comerciants del mercat",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Propietària de la fruiteria",
+      "Clients del barri",
+      "tangible",
+      "fruita i verdura de temporada",
+      "tangible",
+      "pagament i comandes a domicili"
+     ],
+     [
+      "Equip de botiga",
+      "Clients del barri",
+      "intangible",
+      "consell de punt i recepta",
+      "intangible",
+      "confiança i gustos"
+     ],
+     [
+      "Propietària de la fruiteria",
+      "Equip de botiga",
+      "tangible",
+      "contracte, sou i horari",
+      "intangible",
+      "atenció i cura del gènere"
+     ],
+     [
+      "Pagesos i cooperatives de la zona",
+      "Propietària de la fruiteria",
+      "tangible",
+      "collita de proximitat",
+      "tangible",
+      "pagament just i comanda estable"
+     ],
+     [
+      "Equip de botiga",
+      "Pagesos i cooperatives de la zona",
+      "intangible",
+      "el que demanen els clients",
+      "intangible",
+      "avís del que ve"
+     ],
+     [
+      "Mercat central i majoristes",
+      "Propietària de la fruiteria",
+      "tangible",
+      "gènere i transport de matinada",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Associació de comerciants del mercat",
+      "Propietària de la fruiteria",
+      "intangible",
+      "promoció del mercat i normativa",
+      "tangible",
+      "quota i col·laboració"
+     ],
+     [
+      "Client que recomana",
+      "Propietària de la fruiteria",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "tracte proper i producte de qualitat"
+     ],
+     [
+      "Clients del barri",
+      "Propietària de la fruiteria",
+      "intangible",
+      "comandes per app i dades de compra",
+      "intangible",
+      "avisos de temporada a xarxes"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada client",
+     "Acordar amb els pagesos què porten cada temporada",
+     "Apuntar el que sobra i el que falta",
+     "Obrir comandes a domicili",
+     "Avisar de la temporada a xarxes"
+    ],
+    "centre": "Propietària de la fruiteria",
+    "bona": "Que el client sàpiga què està al punt avui sense haver de preguntar-ho."
+   },
+   "en": {
+    "nom": "Neighbourhood greengrocer",
+    "diu": "For a neighbourhood or market greengrocer selling seasonal, often local, fruit and vegetables.",
+    "roles": [
+     "Shop owner",
+     "Local customers",
+     "Shop team",
+     "Local farmers and co-ops",
+     "Wholesale market",
+     "Market traders' association",
+     "Customer who recommends"
+    ],
+    "pairs": [
+     [
+      "Shop owner",
+      "Local customers",
+      "tangible",
+      "seasonal fruit and vegetables",
+      "tangible",
+      "payment and home delivery orders"
+     ],
+     [
+      "Shop team",
+      "Local customers",
+      "intangible",
+      "ripeness tips and recipes",
+      "intangible",
+      "trust and preferences"
+     ],
+     [
+      "Shop owner",
+      "Shop team",
+      "tangible",
+      "contract, salary and hours",
+      "intangible",
+      "service and care of produce"
+     ],
+     [
+      "Local farmers and co-ops",
+      "Shop owner",
+      "tangible",
+      "local harvest",
+      "tangible",
+      "fair payment and steady orders"
+     ],
+     [
+      "Shop team",
+      "Local farmers and co-ops",
+      "intangible",
+      "what customers ask for",
+      "intangible",
+      "heads-up on what is coming"
+     ],
+     [
+      "Wholesale market",
+      "Shop owner",
+      "tangible",
+      "produce and early transport",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Market traders' association",
+      "Shop owner",
+      "intangible",
+      "market promotion and rules",
+      "tangible",
+      "fee and cooperation"
+     ],
+     [
+      "Customer who recommends",
+      "Shop owner",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "friendly service and quality produce"
+     ],
+     [
+      "Local customers",
+      "Shop owner",
+      "intangible",
+      "orders by app and purchase data",
+      "intangible",
+      "seasonal updates on social media"
+     ]
+    ],
+    "passos": [
+     "Map what each customer gives and gets",
+     "Agree with farmers what they bring each season",
+     "Record what is left and what runs out",
+     "Open home delivery orders",
+     "Post seasonal updates online"
+    ],
+    "centre": "Shop owner",
+    "bona": "Customers should know what is at its best today without having to ask."
    }
   },
   {
@@ -5265,6 +6880,1944 @@
    }
   },
   {
+   "id": "5911_productora_audiovisual_pequena",
+   "cnae": "59.11",
+   "classe": "Actividades de producción cinematográficas, de vídeo y de programas de televisión",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🎬",
+   "paraules": "productora, vídeo, rodaje, montaje, guion, cámara, documental, vídeo, rodatge, muntatge, guió, càmera, spot",
+   "veda": {
+    "clau": [
+     "**Productora → client: mirada.** El client no sap explicar-se en imatges; per això encarrega.",
+     "**Client → productora: accés a la història.** Sense confiança, el vídeo queda de cartró.",
+     "**Equip → direcció: idees al muntatge.** Molt del bo surt a la sala d'edició.",
+     "**Espectador → client: emoció i comentaris.** És el que fa que el vídeo es comparteixi."
+    ],
+    "falta": [
+     "Què passa amb el vídeo després de l'entrega",
+     "Els drets de música i imatge ben escrits"
+    ],
+    "preguntes": [
+     "Qui veu els vídeos que feu i on?",
+     "Amb quin equip repetiu sempre?",
+     "Com demaneu els permisos de rodatge?"
+    ],
+    "senyals": [
+     "Clients que tornen per a la peça següent",
+     "Peces que es comparteixen sense pagar difusió",
+     "El mateix equip, any rere any"
+    ]
+   },
+   "es": {
+    "nom": "Productora audiovisual pequeña",
+    "diu": "Para una productora pequeña o un realizador autónomo que hace vídeos para empresas, entidades y plataformas.",
+    "roles": [
+     "Dirección de la productora",
+     "Clientes que encargan vídeos",
+     "Equipo de rodaje y montaje",
+     "Alquiler de material y localizaciones",
+     "Plataformas, televisiones y festivales",
+     "Ayuntamiento y permisos de rodaje",
+     "Espectador o cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Clientes que encargan vídeos",
+      "Dirección de la productora",
+      "tangible",
+      "encargo, guion y pago",
+      "tangible",
+      "vídeo producido y entregado"
+     ],
+     [
+      "Dirección de la productora",
+      "Clientes que encargan vídeos",
+      "intangible",
+      "mirada y relato propio",
+      "intangible",
+      "confianza y acceso a su historia"
+     ],
+     [
+      "Dirección de la productora",
+      "Equipo de rodaje y montaje",
+      "tangible",
+      "contrato, jornada y plan de rodaje",
+      "intangible",
+      "oficio y creatividad"
+     ],
+     [
+      "Equipo de rodaje y montaje",
+      "Dirección de la productora",
+      "intangible",
+      "ideas en el montaje",
+      "intangible",
+      "formación y colaboración en nuevos proyectos"
+     ],
+     [
+      "Alquiler de material y localizaciones",
+      "Dirección de la productora",
+      "tangible",
+      "cámaras, luces y espacios",
+      "tangible",
+      "alquiler pagado"
+     ],
+     [
+      "Dirección de la productora",
+      "Plataformas, televisiones y festivales",
+      "tangible",
+      "obra terminada y derechos",
+      "tangible",
+      "licencia y difusión"
+     ],
+     [
+      "Dirección de la productora",
+      "Ayuntamiento y permisos de rodaje",
+      "tangible",
+      "solicitud y seguro de rodaje",
+      "tangible",
+      "permiso y normativa"
+     ],
+     [
+      "Espectador o cliente que recomienda",
+      "Clientes que encargan vídeos",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "historias que emocionan"
+     ],
+     [
+      "Plataformas, televisiones y festivales",
+      "Espectador o cliente que recomienda",
+      "intangible",
+      "visibilidad del trabajo",
+      "intangible",
+      "audiencia y comentarios en redes"
+     ]
+    ],
+    "passos": [
+     "Dibujar quién encarga, quién ve y quién difunde",
+     "Cerrar guion y presupuesto antes de rodar",
+     "Pedir permisos con tiempo",
+     "Cuidar al mismo equipo de rodaje",
+     "Mover cada pieza en festivales y redes"
+    ],
+    "centre": "Dirección de la productora",
+    "bona": "Que el cliente se reconozca en la historia y quiera enseñarla."
+   },
+   "ca": {
+    "nom": "Productora audiovisual petita",
+    "diu": "Per a una productora petita o un realitzador autònom que fa vídeos per a empreses, entitats i plataformes.",
+    "roles": [
+     "Direcció de la productora",
+     "Clients que encarreguen vídeos",
+     "Equip de rodatge i muntatge",
+     "Lloguer de material i localitzacions",
+     "Plataformes, televisions i festivals",
+     "Ajuntament i permisos de rodatge",
+     "Espectador o client que recomana"
+    ],
+    "pairs": [
+     [
+      "Clients que encarreguen vídeos",
+      "Direcció de la productora",
+      "tangible",
+      "encàrrec, guió i pagament",
+      "tangible",
+      "vídeo produït i entregat"
+     ],
+     [
+      "Direcció de la productora",
+      "Clients que encarreguen vídeos",
+      "intangible",
+      "mirada i relat propi",
+      "intangible",
+      "confiança i accés a la seva història"
+     ],
+     [
+      "Direcció de la productora",
+      "Equip de rodatge i muntatge",
+      "tangible",
+      "contracte, jornada i pla de rodatge",
+      "intangible",
+      "ofici i creativitat"
+     ],
+     [
+      "Equip de rodatge i muntatge",
+      "Direcció de la productora",
+      "intangible",
+      "idees al muntatge",
+      "intangible",
+      "formació i col·laboració en nous projectes"
+     ],
+     [
+      "Lloguer de material i localitzacions",
+      "Direcció de la productora",
+      "tangible",
+      "càmeres, llums i espais",
+      "tangible",
+      "lloguer pagat"
+     ],
+     [
+      "Direcció de la productora",
+      "Plataformes, televisions i festivals",
+      "tangible",
+      "obra acabada i drets",
+      "tangible",
+      "llicència i difusió"
+     ],
+     [
+      "Direcció de la productora",
+      "Ajuntament i permisos de rodatge",
+      "tangible",
+      "sol·licitud i assegurança de rodatge",
+      "tangible",
+      "permís i normativa"
+     ],
+     [
+      "Espectador o client que recomana",
+      "Clients que encarreguen vídeos",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "històries que emocionen"
+     ],
+     [
+      "Plataformes, televisions i festivals",
+      "Espectador o client que recomana",
+      "intangible",
+      "visibilitat de la feina",
+      "intangible",
+      "audiència i comentaris a les xarxes"
+     ]
+    ],
+    "passos": [
+     "Dibuixar qui encarrega, qui mira i qui difon",
+     "Tancar guió i pressupost abans de rodar",
+     "Demanar permisos amb temps",
+     "Cuidar el mateix equip de rodatge",
+     "Moure cada peça a festivals i xarxes"
+    ],
+    "centre": "Direcció de la productora",
+    "bona": "Que el client es reconegui en la història i la vulgui ensenyar."
+   },
+   "en": {
+    "nom": "Small video production company",
+    "diu": "For a small production company or freelance director making videos for businesses, organisations and platforms.",
+    "roles": [
+     "Production company director",
+     "Clients commissioning videos",
+     "Shooting and editing crew",
+     "Gear rental and locations",
+     "Platforms, broadcasters and festivals",
+     "Town hall and filming permits",
+     "Viewer or client who recommends"
+    ],
+    "pairs": [
+     [
+      "Clients commissioning videos",
+      "Production company director",
+      "tangible",
+      "brief, script and payment",
+      "tangible",
+      "video produced and delivered"
+     ],
+     [
+      "Production company director",
+      "Clients commissioning videos",
+      "intangible",
+      "own eye and storytelling",
+      "intangible",
+      "trust and access to their story"
+     ],
+     [
+      "Production company director",
+      "Shooting and editing crew",
+      "tangible",
+      "contract, day rate and shooting plan",
+      "intangible",
+      "craft and creativity"
+     ],
+     [
+      "Shooting and editing crew",
+      "Production company director",
+      "intangible",
+      "ideas in the edit",
+      "intangible",
+      "training and collaboration on new projects"
+     ],
+     [
+      "Gear rental and locations",
+      "Production company director",
+      "tangible",
+      "cameras, lights and spaces",
+      "tangible",
+      "paid rental"
+     ],
+     [
+      "Production company director",
+      "Platforms, broadcasters and festivals",
+      "tangible",
+      "finished work and rights",
+      "tangible",
+      "licence and distribution"
+     ],
+     [
+      "Production company director",
+      "Town hall and filming permits",
+      "tangible",
+      "application and filming insurance",
+      "tangible",
+      "permit and rules"
+     ],
+     [
+      "Viewer or client who recommends",
+      "Clients commissioning videos",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "stories that move people"
+     ],
+     [
+      "Platforms, broadcasters and festivals",
+      "Viewer or client who recommends",
+      "intangible",
+      "visibility of the work",
+      "intangible",
+      "audience and social comments"
+     ]
+    ],
+    "passos": [
+     "Map who commissions, who watches and who distributes",
+     "Lock script and budget before shooting",
+     "Request permits early",
+     "Keep the same crew together",
+     "Push each piece to festivals and social media"
+    ],
+    "centre": "Production company director",
+    "bona": "Clients should recognise themselves in the story and want to show it."
+   }
+  },
+  {
+   "id": "6210_estudio_de_programacion_a_medida",
+   "cnae": "62.10",
+   "classe": "Actividades de programación informática",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "💻",
+   "paraules": "programación, software, aplicación, desarrollo, código, web, app, programació, programari, aplicació, desenvolupament, codi, mantenimiento",
+   "veda": {
+    "clau": [
+     "**Estudi → client: traducció.** Convertir el que el negoci necessita en programari és el valor de debò.",
+     "**Usuaris → client: errors i ús real.** Diuen què cal millorar abans que ningú.",
+     "**Equip → gerència: deute tècnic.** Si no es diu, el manteniment es menja els beneficis.",
+     "**Comunitat → equip: llibreries i respostes.** Gairebé tot el que es fa s'aguanta sobre feina oberta."
+    ],
+    "falta": [
+     "Qui parla amb els usuaris finals, no només amb qui paga",
+     "El manteniment després del llançament"
+    ],
+    "preguntes": [
+     "Qui fa servir de debò el que programeu?",
+     "Com s'acorda el manteniment?",
+     "Què torneu a la comunitat de codi obert?"
+    ],
+    "senyals": [
+     "Lliuraments curts i sense sorpreses",
+     "Contractes de manteniment que es renoven",
+     "Usuaris que demanen millores, no que es queixen"
+    ]
+   },
+   "es": {
+    "nom": "Estudio de programación a medida",
+    "diu": "Para un estudio pequeño o un programador autónomo que desarrolla aplicaciones y webs a medida para empresas.",
+    "roles": [
+     "Gerencia del estudio de software",
+     "Empresas clientes",
+     "Equipo de desarrollo",
+     "Proveedores de nube y licencias",
+     "Usuarios finales de la aplicación",
+     "Comunidad de código abierto",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Gerencia del estudio de software",
+      "Empresas clientes",
+      "tangible",
+      "aplicación desarrollada y entregada",
+      "tangible",
+      "presupuesto aceptado y pago por fases"
+     ],
+     [
+      "Gerencia del estudio de software",
+      "Empresas clientes",
+      "intangible",
+      "traducir la necesidad en software",
+      "intangible",
+      "conocimiento del negocio y confianza"
+     ],
+     [
+      "Gerencia del estudio de software",
+      "Equipo de desarrollo",
+      "tangible",
+      "contrato, sueldo y herramientas",
+      "intangible",
+      "código de calidad y criterio técnico"
+     ],
+     [
+      "Equipo de desarrollo",
+      "Gerencia del estudio de software",
+      "intangible",
+      "deuda técnica a la vista",
+      "intangible",
+      "formación y tiempo para aprender"
+     ],
+     [
+      "Proveedores de nube y licencias",
+      "Gerencia del estudio de software",
+      "tangible",
+      "servidores y licencias",
+      "tangible",
+      "suscripción y pago mensual"
+     ],
+     [
+      "Usuarios finales de la aplicación",
+      "Empresas clientes",
+      "intangible",
+      "uso real y errores detectados",
+      "intangible",
+      "soporte y mejoras"
+     ],
+     [
+      "Comunidad de código abierto",
+      "Equipo de desarrollo",
+      "intangible",
+      "librerías y respuestas",
+      "intangible",
+      "contribuciones y colaboración"
+     ],
+     [
+      "Cliente que recomienda",
+      "Gerencia del estudio de software",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "casos publicados en el blog"
+     ],
+     [
+      "Gerencia del estudio de software",
+      "Empresas clientes",
+      "tangible",
+      "contrato de mantenimiento y RGPD",
+      "tangible",
+      "cuota de mantenimiento"
+     ]
+    ],
+    "passos": [
+     "Dibujar quién usará la aplicación y qué gana",
+     "Entregar por fases cortas",
+     "Escuchar a los usuarios finales",
+     "Acordar el mantenimiento desde el principio",
+     "Devolver a la comunidad lo que se usa"
+    ],
+    "centre": "Gerencia del estudio de software",
+    "bona": "Que el cliente vea algo funcionando cada pocas semanas y no solo al final."
+   },
+   "ca": {
+    "nom": "Estudi de programació a mida",
+    "diu": "Per a un estudi petit o un programador autònom que desenvolupa aplicacions i webs a mida per a empreses.",
+    "roles": [
+     "Gerència de l'estudi de programari",
+     "Empreses clientes",
+     "Equip de desenvolupament",
+     "Proveïdors de núvol i llicències",
+     "Usuaris finals de l'aplicació",
+     "Comunitat de codi obert",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Gerència de l'estudi de programari",
+      "Empreses clientes",
+      "tangible",
+      "aplicació desenvolupada i entregada",
+      "tangible",
+      "pressupost acceptat i pagament per fases"
+     ],
+     [
+      "Gerència de l'estudi de programari",
+      "Empreses clientes",
+      "intangible",
+      "traduir la necessitat en programari",
+      "intangible",
+      "coneixement del negoci i confiança"
+     ],
+     [
+      "Gerència de l'estudi de programari",
+      "Equip de desenvolupament",
+      "tangible",
+      "contracte, sou i eines",
+      "intangible",
+      "codi de qualitat i criteri tècnic"
+     ],
+     [
+      "Equip de desenvolupament",
+      "Gerència de l'estudi de programari",
+      "intangible",
+      "deute tècnic a la vista",
+      "intangible",
+      "formació i temps per aprendre"
+     ],
+     [
+      "Proveïdors de núvol i llicències",
+      "Gerència de l'estudi de programari",
+      "tangible",
+      "servidors i llicències",
+      "tangible",
+      "subscripció i pagament mensual"
+     ],
+     [
+      "Usuaris finals de l'aplicació",
+      "Empreses clientes",
+      "intangible",
+      "ús real i errors detectats",
+      "intangible",
+      "suport i millores"
+     ],
+     [
+      "Comunitat de codi obert",
+      "Equip de desenvolupament",
+      "intangible",
+      "llibreries i respostes",
+      "intangible",
+      "contribucions i col·laboració"
+     ],
+     [
+      "Client que recomana",
+      "Gerència de l'estudi de programari",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "casos publicats al blog"
+     ],
+     [
+      "Gerència de l'estudi de programari",
+      "Empreses clientes",
+      "tangible",
+      "contracte de manteniment i RGPD",
+      "tangible",
+      "quota de manteniment"
+     ]
+    ],
+    "passos": [
+     "Dibuixar qui farà servir l'aplicació i què hi guanya",
+     "Entregar per fases curtes",
+     "Escoltar els usuaris finals",
+     "Acordar el manteniment des del principi",
+     "Retornar a la comunitat el que es fa servir"
+    ],
+    "centre": "Gerència de l'estudi de programari",
+    "bona": "Que el client vegi alguna cosa funcionant cada poques setmanes i no només al final."
+   },
+   "en": {
+    "nom": "Custom software studio",
+    "diu": "For a small studio or freelance developer who builds custom apps and websites for businesses.",
+    "roles": [
+     "Software studio management",
+     "Client companies",
+     "Development team",
+     "Cloud and licence providers",
+     "App end users",
+     "Open-source community",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "Software studio management",
+      "Client companies",
+      "tangible",
+      "app built and delivered",
+      "tangible",
+      "accepted quote and staged payment"
+     ],
+     [
+      "Software studio management",
+      "Client companies",
+      "intangible",
+      "turning needs into software",
+      "intangible",
+      "business knowledge and trust"
+     ],
+     [
+      "Software studio management",
+      "Development team",
+      "tangible",
+      "contract, salary and tools",
+      "intangible",
+      "quality code and technical judgement"
+     ],
+     [
+      "Development team",
+      "Software studio management",
+      "intangible",
+      "visible technical debt",
+      "intangible",
+      "training and time to learn"
+     ],
+     [
+      "Cloud and licence providers",
+      "Software studio management",
+      "tangible",
+      "servers and licences",
+      "tangible",
+      "subscription and monthly payment"
+     ],
+     [
+      "App end users",
+      "Client companies",
+      "intangible",
+      "real use and bugs found",
+      "intangible",
+      "support and improvements"
+     ],
+     [
+      "Open-source community",
+      "Development team",
+      "intangible",
+      "libraries and answers",
+      "intangible",
+      "contributions and collaboration"
+     ],
+     [
+      "Client who recommends",
+      "Software studio management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "case studies on the blog"
+     ],
+     [
+      "Software studio management",
+      "Client companies",
+      "tangible",
+      "maintenance contract and GDPR",
+      "tangible",
+      "maintenance fee"
+     ]
+    ],
+    "passos": [
+     "Map who will use the app and what they gain",
+     "Deliver in short stages",
+     "Listen to end users",
+     "Agree maintenance from the start",
+     "Give back to the community you rely on"
+    ],
+    "centre": "Software studio management",
+    "bona": "Clients should see something working every few weeks, not only at the end."
+   }
+  },
+  {
+   "id": "6220_consultoria_informatica_y_soporte",
+   "cnae": "62.20",
+   "classe": "Actividades de consultoría informática y gestión de instalaciones informáticas",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🛠️",
+   "paraules": "informática, soporte, sistemas, redes, ordenadores, copias, seguridad, informàtica, suport, sistemes, xarxes, ordinadors, incidencias",
+   "veda": {
+    "clau": [
+     "**Consultora → pime: consell honest.** Dir què no cal comprar fa més confiança que vendre.",
+     "**Personal de la pime → tècnic: avisos.** Qui fa servir l'ordinador cada dia veu la fallada primer.",
+     "**Partners → consultora: clients derivats.** La xarxa porta projectes que sola no faria.",
+     "**Client → altres pimes: recomanació.** «Ens ho arreglen el mateix dia» ven més que cap anunci."
+    ],
+    "falta": [
+     "La formació del personal del client en seguretat",
+     "Un pla de què passa si cau el sistema"
+    ],
+    "preguntes": [
+     "Quina incidència es repeteix més als vostres clients?",
+     "Qui revisa les còpies de seguretat i cada quant?",
+     "Amb quins partners compteu per al que no feu?"
+    ],
+    "senyals": [
+     "Menys incidències cada mes",
+     "Clients amb quota en lloc d'avisos solts",
+     "Personal del client que pregunta abans de clicar"
+    ]
+   },
+   "es": {
+    "nom": "Consultoría informática y soporte",
+    "diu": "Para una consultora pequeña o un técnico autónomo que mantiene los ordenadores, las redes y la seguridad de las pymes.",
+    "roles": [
+     "Dirección de la consultora",
+     "Pymes clientes",
+     "Técnicos de sistemas y soporte",
+     "Fabricantes y mayoristas de tecnología",
+     "Personal de la pyme cliente",
+     "Red de partners tecnológicos",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Pymes clientes",
+      "Dirección de la consultora",
+      "tangible",
+      "cuota de soporte y proyectos",
+      "tangible",
+      "diseño e instalación de la red"
+     ],
+     [
+      "Dirección de la consultora",
+      "Pymes clientes",
+      "intangible",
+      "consejo tecnológico honesto",
+      "intangible",
+      "confianza y acceso a sus sistemas"
+     ],
+     [
+      "Dirección de la consultora",
+      "Técnicos de sistemas y soporte",
+      "tangible",
+      "contrato, sueldo y formación certificada",
+      "intangible",
+      "resolución rápida de incidencias"
+     ],
+     [
+      "Fabricantes y mayoristas de tecnología",
+      "Dirección de la consultora",
+      "tangible",
+      "equipos, licencias y suministro",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Técnicos de sistemas y soporte",
+      "Personal de la pyme cliente",
+      "intangible",
+      "atención cercana y paciencia",
+      "intangible",
+      "avisos de lo que falla"
+     ],
+     [
+      "Red de partners tecnológicos",
+      "Dirección de la consultora",
+      "intangible",
+      "colaboración en proyectos grandes",
+      "intangible",
+      "clientes derivados"
+     ],
+     [
+      "Dirección de la consultora",
+      "Pymes clientes",
+      "tangible",
+      "copias de seguridad y protección de datos",
+      "intangible",
+      "cumplimiento normativo tranquilo"
+     ],
+     [
+      "Cliente que recomienda",
+      "Dirección de la consultora",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "respuesta en el día"
+     ],
+     [
+      "Red de partners tecnológicos",
+      "Técnicos de sistemas y soporte",
+      "intangible",
+      "boletín con consejos de seguridad",
+      "intangible",
+      "dudas y casos reales"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué sistemas sostienen cada pyme",
+     "Pasar de apagar fuegos a cuota de mantenimiento",
+     "Revisar copias y seguridad cada mes",
+     "Formar al personal del cliente",
+     "Tener partners para lo que no hacemos"
+    ],
+    "centre": "Dirección de la consultora",
+    "bona": "Que el cliente no note la informática porque simplemente funciona."
+   },
+   "ca": {
+    "nom": "Consultoria informàtica i suport",
+    "diu": "Per a una consultora petita o un tècnic autònom que manté els ordinadors, les xarxes i la seguretat de les pimes.",
+    "roles": [
+     "Direcció de la consultora",
+     "Pimes clientes",
+     "Tècnics de sistemes i suport",
+     "Fabricants i majoristes de tecnologia",
+     "Personal de la pime clienta",
+     "Xarxa de partners tecnològics",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Pimes clientes",
+      "Direcció de la consultora",
+      "tangible",
+      "quota de suport i projectes",
+      "tangible",
+      "disseny i instal·lació de la xarxa"
+     ],
+     [
+      "Direcció de la consultora",
+      "Pimes clientes",
+      "intangible",
+      "consell tecnològic honest",
+      "intangible",
+      "confiança i accés als seus sistemes"
+     ],
+     [
+      "Direcció de la consultora",
+      "Tècnics de sistemes i suport",
+      "tangible",
+      "contracte, sou i formació certificada",
+      "intangible",
+      "resolució ràpida d'incidències"
+     ],
+     [
+      "Fabricants i majoristes de tecnologia",
+      "Direcció de la consultora",
+      "tangible",
+      "equips, llicències i subministrament",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Tècnics de sistemes i suport",
+      "Personal de la pime clienta",
+      "intangible",
+      "atenció propera i paciència",
+      "intangible",
+      "avisos del que falla"
+     ],
+     [
+      "Xarxa de partners tecnològics",
+      "Direcció de la consultora",
+      "intangible",
+      "col·laboració en projectes grans",
+      "intangible",
+      "clients derivats"
+     ],
+     [
+      "Direcció de la consultora",
+      "Pimes clientes",
+      "tangible",
+      "còpies de seguretat i protecció de dades",
+      "intangible",
+      "compliment normatiu tranquil"
+     ],
+     [
+      "Client que recomana",
+      "Direcció de la consultora",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "resposta el mateix dia"
+     ],
+     [
+      "Xarxa de partners tecnològics",
+      "Tècnics de sistemes i suport",
+      "intangible",
+      "butlletí amb consells de seguretat",
+      "intangible",
+      "dubtes i casos reals"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quins sistemes sostenen cada pime",
+     "Passar d'apagar focs a quota de manteniment",
+     "Revisar còpies i seguretat cada mes",
+     "Formar el personal del client",
+     "Tenir partners per al que no fem"
+    ],
+    "centre": "Direcció de la consultora",
+    "bona": "Que el client no noti la informàtica perquè simplement funciona."
+   },
+   "en": {
+    "nom": "IT consultancy and support",
+    "diu": "For a small consultancy or freelance technician who looks after SMEs' computers, networks and security.",
+    "roles": [
+     "Consultancy director",
+     "SME clients",
+     "Systems and support technicians",
+     "Technology vendors and wholesalers",
+     "Client SME staff",
+     "Tech partner network",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "SME clients",
+      "Consultancy director",
+      "tangible",
+      "support fee and projects",
+      "tangible",
+      "network design and installation"
+     ],
+     [
+      "Consultancy director",
+      "SME clients",
+      "intangible",
+      "honest technology advice",
+      "intangible",
+      "trust and access to their systems"
+     ],
+     [
+      "Consultancy director",
+      "Systems and support technicians",
+      "tangible",
+      "contract, salary and certified training",
+      "intangible",
+      "quick incident fixing"
+     ],
+     [
+      "Technology vendors and wholesalers",
+      "Consultancy director",
+      "tangible",
+      "hardware, licences and supply",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Systems and support technicians",
+      "Client SME staff",
+      "intangible",
+      "friendly, patient help",
+      "intangible",
+      "reports of what fails"
+     ],
+     [
+      "Tech partner network",
+      "Consultancy director",
+      "intangible",
+      "collaboration on big projects",
+      "intangible",
+      "referred clients"
+     ],
+     [
+      "Consultancy director",
+      "SME clients",
+      "tangible",
+      "backups and data protection",
+      "intangible",
+      "peace of mind on compliance"
+     ],
+     [
+      "Client who recommends",
+      "Consultancy director",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "same-day response"
+     ],
+     [
+      "Tech partner network",
+      "Systems and support technicians",
+      "intangible",
+      "security tips bulletin",
+      "intangible",
+      "questions and real cases"
+     ]
+    ],
+    "passos": [
+     "Map which systems keep each SME running",
+     "Move from firefighting to a maintenance fee",
+     "Check backups and security monthly",
+     "Train the client's staff",
+     "Have partners for what we don't do"
+    ],
+    "centre": "Consultancy director",
+    "bona": "Clients shouldn't notice IT because it simply works."
+   }
+  },
+  {
+   "id": "6310_alojamiento_web_y_de_datos",
+   "cnae": "63.10",
+   "classe": "Infraestructura informática, tratamiento de datos, alojamiento de datos y actividades relacionadas",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🗄️",
+   "paraules": "alojamiento, hosting, servidor, dominio, correo, copias, datos, allotjament, servidor, domini, correu, dades, nube",
+   "veda": {
+    "clau": [
+     "**Proveïdor → client: tranquil·litat.** El client paga perquè no hagi de pensar en el servidor.",
+     "**Equip de guàrdia → client: avisos clars.** Una caiguda ben explicada no fa perdre el client.",
+     "**Agències → proveïdor: clients nous.** Gran part del negoci arriba per qui fa les webs.",
+     "**Client → altres: recomanació.** Una migració sense perdre res es recorda."
+    ],
+    "falta": [
+     "La prova real de recuperar una còpia",
+     "Qui avisa el client quan el domini caduca"
+    ],
+    "preguntes": [
+     "Quan vau provar per última vegada de recuperar una còpia?",
+     "Com s'assabenten els clients d'una caiguda?",
+     "Quantes agències us porten clients?"
+    ],
+    "senyals": [
+     "Caigudes curtes i explicades",
+     "Agències que hi porten clients nous",
+     "Clients que hi són any rere any"
+    ]
+   },
+   "es": {
+    "nom": "Alojamiento web y de datos",
+    "diu": "Para un proveedor pequeño que aloja webs, correo y datos de negocios y les da soporte cercano.",
+    "roles": [
+     "Gerencia del proveedor de alojamiento",
+     "Clientes con web y datos alojados",
+     "Equipo técnico de guardia",
+     "Centro de datos y proveedores de red",
+     "Agencias y desarrolladores revendedores",
+     "Autoridad de protección de datos",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Gerencia del proveedor de alojamiento",
+      "Clientes con web y datos alojados",
+      "tangible",
+      "alojamiento, correo y copias",
+      "tangible",
+      "cuota mensual o anual"
+     ],
+     [
+      "Gerencia del proveedor de alojamiento",
+      "Clientes con web y datos alojados",
+      "intangible",
+      "tranquilidad: la web siempre arriba",
+      "intangible",
+      "confianza y paciencia en incidencias"
+     ],
+     [
+      "Gerencia del proveedor de alojamiento",
+      "Equipo técnico de guardia",
+      "tangible",
+      "contrato, sueldo y turnos",
+      "intangible",
+      "vigilancia de servidores en producción"
+     ],
+     [
+      "Equipo técnico de guardia",
+      "Clientes con web y datos alojados",
+      "intangible",
+      "avisos de estado y comunicación clara",
+      "intangible",
+      "avisos y datos de uso"
+     ],
+     [
+      "Centro de datos y proveedores de red",
+      "Gerencia del proveedor de alojamiento",
+      "tangible",
+      "servidores, energía y conexión",
+      "tangible",
+      "pago del suministro"
+     ],
+     [
+      "Agencias y desarrolladores revendedores",
+      "Gerencia del proveedor de alojamiento",
+      "tangible",
+      "clientes nuevos de sus webs",
+      "intangible",
+      "precio de socio y formación"
+     ],
+     [
+      "Gerencia del proveedor de alojamiento",
+      "Autoridad de protección de datos",
+      "tangible",
+      "registro y cumplimiento del RGPD",
+      "intangible",
+      "normativa y criterio"
+     ],
+     [
+      "Cliente que recomienda",
+      "Gerencia del proveedor de alojamiento",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "migración sin perder nada"
+     ],
+     [
+      "Equipo técnico de guardia",
+      "Agencias y desarrolladores revendedores",
+      "intangible",
+      "documentación y soporte técnico",
+      "intangible",
+      "colaboración y mejoras"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué depende de cada servidor",
+     "Probar las copias, no solo hacerlas",
+     "Tener guardia y avisos de estado",
+     "Cuidar a las agencias que revenden",
+     "Dejar escrito el cumplimiento del RGPD"
+    ],
+    "centre": "Gerencia del proveedor de alojamiento",
+    "bona": "Que el cliente sepa qué pasa antes de preguntarlo cuando algo cae."
+   },
+   "ca": {
+    "nom": "Allotjament web i de dades",
+    "diu": "Per a un proveïdor petit que allotja webs, correu i dades de negocis i els dona suport proper.",
+    "roles": [
+     "Gerència del proveïdor d'allotjament",
+     "Clients amb web i dades allotjades",
+     "Equip tècnic de guàrdia",
+     "Centre de dades i proveïdors de xarxa",
+     "Agències i desenvolupadors revenedors",
+     "Autoritat de protecció de dades",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Gerència del proveïdor d'allotjament",
+      "Clients amb web i dades allotjades",
+      "tangible",
+      "allotjament, correu i còpies",
+      "tangible",
+      "quota mensual o anual"
+     ],
+     [
+      "Gerència del proveïdor d'allotjament",
+      "Clients amb web i dades allotjades",
+      "intangible",
+      "tranquil·litat: la web sempre en marxa",
+      "intangible",
+      "confiança i paciència en incidències"
+     ],
+     [
+      "Gerència del proveïdor d'allotjament",
+      "Equip tècnic de guàrdia",
+      "tangible",
+      "contracte, sou i torns",
+      "intangible",
+      "vigilància de servidors en producció"
+     ],
+     [
+      "Equip tècnic de guàrdia",
+      "Clients amb web i dades allotjades",
+      "intangible",
+      "avisos d'estat i comunicació clara",
+      "intangible",
+      "avisos i dades d'ús"
+     ],
+     [
+      "Centre de dades i proveïdors de xarxa",
+      "Gerència del proveïdor d'allotjament",
+      "tangible",
+      "servidors, energia i connexió",
+      "tangible",
+      "pagament del subministrament"
+     ],
+     [
+      "Agències i desenvolupadors revenedors",
+      "Gerència del proveïdor d'allotjament",
+      "tangible",
+      "clients nous de les seves webs",
+      "intangible",
+      "preu de soci i formació"
+     ],
+     [
+      "Gerència del proveïdor d'allotjament",
+      "Autoritat de protecció de dades",
+      "tangible",
+      "registre i compliment del RGPD",
+      "intangible",
+      "normativa i criteri"
+     ],
+     [
+      "Client que recomana",
+      "Gerència del proveïdor d'allotjament",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "migració sense perdre res"
+     ],
+     [
+      "Equip tècnic de guàrdia",
+      "Agències i desenvolupadors revenedors",
+      "intangible",
+      "documentació i suport tècnic",
+      "intangible",
+      "col·laboració i millores"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què depèn de cada servidor",
+     "Provar les còpies, no només fer-les",
+     "Tenir guàrdia i avisos d'estat",
+     "Cuidar les agències que revenen",
+     "Deixar escrit el compliment del RGPD"
+    ],
+    "centre": "Gerència del proveïdor d'allotjament",
+    "bona": "Que el client sàpiga què passa abans de preguntar-ho quan alguna cosa cau."
+   },
+   "en": {
+    "nom": "Web and data hosting",
+    "diu": "For a small provider hosting websites, email and data for businesses with close support.",
+    "roles": [
+     "Hosting company management",
+     "Clients with hosted sites and data",
+     "On-call technical team",
+     "Data centre and network providers",
+     "Reseller agencies and developers",
+     "Data protection authority",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "Hosting company management",
+      "Clients with hosted sites and data",
+      "tangible",
+      "hosting, email and backups",
+      "tangible",
+      "monthly or yearly fee"
+     ],
+     [
+      "Hosting company management",
+      "Clients with hosted sites and data",
+      "intangible",
+      "peace of mind: the site stays up",
+      "intangible",
+      "trust and patience during incidents"
+     ],
+     [
+      "Hosting company management",
+      "On-call technical team",
+      "tangible",
+      "contract, salary and shifts",
+      "intangible",
+      "watch over production servers"
+     ],
+     [
+      "On-call technical team",
+      "Clients with hosted sites and data",
+      "intangible",
+      "status alerts and clear communication",
+      "intangible",
+      "alerts and usage data"
+     ],
+     [
+      "Data centre and network providers",
+      "Hosting company management",
+      "tangible",
+      "servers, power and connectivity",
+      "tangible",
+      "supply payment"
+     ],
+     [
+      "Reseller agencies and developers",
+      "Hosting company management",
+      "tangible",
+      "new clients from their sites",
+      "intangible",
+      "partner price and training"
+     ],
+     [
+      "Hosting company management",
+      "Data protection authority",
+      "tangible",
+      "records and GDPR compliance",
+      "intangible",
+      "rules and guidance"
+     ],
+     [
+      "Client who recommends",
+      "Hosting company management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "migration with nothing lost"
+     ],
+     [
+      "On-call technical team",
+      "Reseller agencies and developers",
+      "intangible",
+      "documentation and technical support",
+      "intangible",
+      "collaboration and improvements"
+     ]
+    ],
+    "passos": [
+     "Map what depends on each server",
+     "Test backups, not just take them",
+     "Run on-call and status alerts",
+     "Look after reseller agencies",
+     "Write down GDPR compliance"
+    ],
+    "centre": "Hosting company management",
+    "bona": "When something goes down, clients should know what's happening before they ask."
+   }
+  },
+  {
+   "id": "6910_despacho_de_abogados",
+   "cnae": "69.10",
+   "classe": "Actividades jurídicas",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "⚖️",
+   "paraules": "abogado, despacho, juicio, contrato, demanda, herencia, laboral, advocat, despatx, judici, contracte, herència, plet",
+   "veda": {
+    "clau": [
+     "**Advocada → client: claredat.** Saber què pot passar val tant com guanyar.",
+     "**Client → despatx: informació completa.** Un cas es perd sovint pel paper que no va arribar.",
+     "**Procurador → despatx: avís de terminis.** És la xarxa que evita el pitjor error.",
+     "**Client → coneguts: recomanació.** El despatx petit viu del boca-orella."
+    ],
+    "falta": [
+     "El temps no cobrat d'escoltar el client",
+     "El coneixement dels casos guanyats que no queda escrit"
+    ],
+    "preguntes": [
+     "D'on us arriben la majoria de casos?",
+     "Qui us avisa d'un termini que s'acaba?",
+     "Què expliqueu al client el primer dia sobre el cost?"
+    ],
+    "senyals": [
+     "Cap termini perdut",
+     "Clients que tornen per a un altre tema",
+     "Casos que arriben recomanats per altres professionals"
+    ]
+   },
+   "es": {
+    "nom": "Despacho de abogados",
+    "diu": "Para un despacho pequeño o una abogada autónoma que defiende y asesora a particulares y empresas.",
+    "roles": [
+     "Socia directora del despacho",
+     "Clientes particulares y empresas",
+     "Equipo de abogados y administración",
+     "Juzgados y administración pública",
+     "Procuradores y peritos colaboradores",
+     "Colegio de la abogacía",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Socia directora del despacho",
+      "Clientes particulares y empresas",
+      "tangible",
+      "defensa y escritos elaborados",
+      "tangible",
+      "provisión de fondos y pago"
+     ],
+     [
+      "Socia directora del despacho",
+      "Clientes particulares y empresas",
+      "intangible",
+      "claridad sobre el caso",
+      "intangible",
+      "confianza y toda la información"
+     ],
+     [
+      "Socia directora del despacho",
+      "Equipo de abogados y administración",
+      "tangible",
+      "contrato, sueldo y material",
+      "intangible",
+      "estudio y criterio jurídico"
+     ],
+     [
+      "Procuradores y peritos colaboradores",
+      "Equipo de abogados y administración",
+      "intangible",
+      "alertas de plazos y agenda",
+      "intangible",
+      "expedientes ordenados y confianza"
+     ],
+     [
+      "Socia directora del despacho",
+      "Juzgados y administración pública",
+      "tangible",
+      "demandas por plataforma digital",
+      "tangible",
+      "resoluciones y notificaciones"
+     ],
+     [
+      "Procuradores y peritos colaboradores",
+      "Juzgados y administración pública",
+      "tangible",
+      "informes periciales y representación",
+      "tangible",
+      "notificaciones y señalamientos"
+     ],
+     [
+      "Colegio de la abogacía",
+      "Socia directora del despacho",
+      "intangible",
+      "normativa deontológica y turno de oficio",
+      "tangible",
+      "cuota colegial"
+     ],
+     [
+      "Cliente que recomienda",
+      "Socia directora del despacho",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "trato honesto y resultado"
+     ],
+     [
+      "Socia directora del despacho",
+      "Cliente que recomienda",
+      "intangible",
+      "difusión en redes y prensa local",
+      "intangible",
+      "nuevos casos derivados"
+     ]
+    ],
+    "passos": [
+     "Dibujar de dónde vienen los casos",
+     "Explicar honorarios y riesgos desde el primer día",
+     "Llevar plazos y agenda en una sola herramienta",
+     "Cuidar a procuradores y peritos",
+     "Contar en abierto lo que el despacho sabe"
+    ],
+    "centre": "Socia directora del despacho",
+    "bona": "Que el cliente entienda su caso y sepa cuánto le puede costar antes de empezar."
+   },
+   "ca": {
+    "nom": "Despatx d'advocats",
+    "diu": "Per a un despatx petit o una advocada autònoma que defensa i assessora particulars i empreses.",
+    "roles": [
+     "Sòcia directora del despatx",
+     "Clients particulars i empreses",
+     "Equip d'advocats i administració",
+     "Jutjats i administració pública",
+     "Procuradors i perits col·laboradors",
+     "Col·legi de l'advocacia",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Sòcia directora del despatx",
+      "Clients particulars i empreses",
+      "tangible",
+      "defensa i escrits elaborats",
+      "tangible",
+      "provisió de fons i pagament"
+     ],
+     [
+      "Sòcia directora del despatx",
+      "Clients particulars i empreses",
+      "intangible",
+      "claredat sobre el cas",
+      "intangible",
+      "confiança i tota la informació"
+     ],
+     [
+      "Sòcia directora del despatx",
+      "Equip d'advocats i administració",
+      "tangible",
+      "contracte, sou i material",
+      "intangible",
+      "estudi i criteri jurídic"
+     ],
+     [
+      "Procuradors i perits col·laboradors",
+      "Equip d'advocats i administració",
+      "intangible",
+      "alertes de terminis i agenda",
+      "intangible",
+      "expedients endreçats i confiança"
+     ],
+     [
+      "Sòcia directora del despatx",
+      "Jutjats i administració pública",
+      "tangible",
+      "demandes per plataforma digital",
+      "tangible",
+      "resolucions i notificacions"
+     ],
+     [
+      "Procuradors i perits col·laboradors",
+      "Jutjats i administració pública",
+      "tangible",
+      "informes pericials i representació",
+      "tangible",
+      "notificacions i assenyalaments"
+     ],
+     [
+      "Col·legi de l'advocacia",
+      "Sòcia directora del despatx",
+      "intangible",
+      "normativa deontològica i torn d'ofici",
+      "tangible",
+      "quota col·legial"
+     ],
+     [
+      "Client que recomana",
+      "Sòcia directora del despatx",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "tracte honest i resultat"
+     ],
+     [
+      "Sòcia directora del despatx",
+      "Client que recomana",
+      "intangible",
+      "difusió a xarxes i premsa local",
+      "intangible",
+      "nous casos derivats"
+     ]
+    ],
+    "passos": [
+     "Dibuixar d'on vénen els casos",
+     "Explicar honoraris i riscos des del primer dia",
+     "Portar terminis i agenda en una sola eina",
+     "Cuidar procuradors i perits",
+     "Explicar en obert el que el despatx sap"
+    ],
+    "centre": "Sòcia directora del despatx",
+    "bona": "Que el client entengui el seu cas i sàpiga quant li pot costar abans de començar."
+   },
+   "en": {
+    "nom": "Law practice",
+    "diu": "For a small practice or self-employed lawyer who advises and defends individuals and businesses.",
+    "roles": [
+     "Managing partner",
+     "Private and business clients",
+     "Lawyers and admin team",
+     "Courts and public administration",
+     "Collaborating court agents and experts",
+     "Bar association",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "Managing partner",
+      "Private and business clients",
+      "tangible",
+      "defence and drafted briefs",
+      "tangible",
+      "retainer and payment"
+     ],
+     [
+      "Managing partner",
+      "Private and business clients",
+      "intangible",
+      "clarity about the case",
+      "intangible",
+      "trust and full information"
+     ],
+     [
+      "Managing partner",
+      "Lawyers and admin team",
+      "tangible",
+      "contract, salary and materials",
+      "intangible",
+      "research and legal judgement"
+     ],
+     [
+      "Collaborating court agents and experts",
+      "Lawyers and admin team",
+      "intangible",
+      "deadline alerts and diary",
+      "intangible",
+      "tidy case files and trust"
+     ],
+     [
+      "Managing partner",
+      "Courts and public administration",
+      "tangible",
+      "claims filed through the digital platform",
+      "tangible",
+      "rulings and notices"
+     ],
+     [
+      "Collaborating court agents and experts",
+      "Courts and public administration",
+      "tangible",
+      "expert reports and court representation",
+      "tangible",
+      "notices and hearing dates"
+     ],
+     [
+      "Bar association",
+      "Managing partner",
+      "intangible",
+      "ethics rules and legal aid rota",
+      "tangible",
+      "bar fee"
+     ],
+     [
+      "Client who recommends",
+      "Managing partner",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "honest dealing and results"
+     ],
+     [
+      "Managing partner",
+      "Client who recommends",
+      "intangible",
+      "outreach on social media and local press",
+      "intangible",
+      "new referred cases"
+     ]
+    ],
+    "passos": [
+     "Map where cases come from",
+     "Explain fees and risks from day one",
+     "Keep deadlines and diary in one tool",
+     "Look after court agents and experts",
+     "Share in the open what the practice knows"
+    ],
+    "centre": "Managing partner",
+    "bona": "Clients should understand their case and the likely cost before it starts."
+   }
+  },
+  {
+   "id": "6920_asesoria_contable_y_fiscal",
+   "cnae": "69.20",
+   "classe": "Actividades de contabilidad, teneduría de libros, auditoría y asesoría fiscal",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧾",
+   "paraules": "asesoría, gestoría, contabilidad, impuestos, nóminas, cierre, trimestre, assessoria, gestoria, comptabilitat, impostos, nòmines, tancament",
+   "veda": {
+    "clau": [
+     "**Assessoria → client: tranquil·litat.** El que es paga de debò és dormir sense por d'una carta d'Hisenda.",
+     "**Client → assessoria: dades a temps.** Sense els papers del trimestre ordenats, no hi ha bon assessorament.",
+     "**Equip → direcció: casos que es repeteixen.** Diuen on cal una guia o una eina.",
+     "**Client → altres autònoms: recomanació.** Gairebé tots els clients nous arriben per boca-orella."
+    ],
+    "falta": [
+     "El consell de negoci que l'assessoria veu però no cobra",
+     "Qui porta la relació amb el banc del client"
+    ],
+    "preguntes": [
+     "Com us arriben els papers dels clients cada trimestre?",
+     "Quin client us ha portat més clients nous?",
+     "Quin canvi de normativa us ha costat més aquest any?"
+    ],
+    "senyals": [
+     "Els clients envien els papers abans del termini",
+     "Pocs requeriments i cap recàrrec",
+     "Clients nous que arriben recomanats"
+    ]
+   },
+   "es": {
+    "nom": "Asesoría contable y fiscal",
+    "diu": "Para una asesoría o gestoría pequeña que lleva la contabilidad, los impuestos y las nóminas de autónomos y pymes.",
+    "roles": [
+     "Dirección de la asesoría",
+     "Clientes autónomos y pymes",
+     "Equipo de asesores y administrativos",
+     "Hacienda y Seguridad social",
+     "Proveedores de software contable y banco",
+     "Colegio y red de asesores",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Dirección de la asesoría",
+      "Clientes autónomos y pymes",
+      "tangible",
+      "contabilidad, impuestos y nóminas",
+      "tangible",
+      "cuota mensual y facturas"
+     ],
+     [
+      "Dirección de la asesoría",
+      "Clientes autónomos y pymes",
+      "intangible",
+      "tranquilidad y aviso a tiempo",
+      "intangible",
+      "confianza y datos ordenados"
+     ],
+     [
+      "Equipo de asesores y administrativos",
+      "Clientes autónomos y pymes",
+      "intangible",
+      "boletín de novedades fiscales",
+      "intangible",
+      "preguntas del día a día"
+     ],
+     [
+      "Dirección de la asesoría",
+      "Equipo de asesores y administrativos",
+      "tangible",
+      "contrato, sueldo y agenda fiscal",
+      "intangible",
+      "criterio y trato con cada cliente"
+     ],
+     [
+      "Colegio y red de asesores",
+      "Equipo de asesores y administrativos",
+      "intangible",
+      "formación en normativa nueva",
+      "intangible",
+      "cierres elaborados y casos repetidos"
+     ],
+     [
+      "Dirección de la asesoría",
+      "Hacienda y Seguridad social",
+      "tangible",
+      "declaraciones y modelos entregados",
+      "intangible",
+      "requerimientos y cambios de normativa"
+     ],
+     [
+      "Proveedores de software contable y banco",
+      "Dirección de la asesoría",
+      "tangible",
+      "plataforma digital y datos bancarios",
+      "tangible",
+      "licencia y pago del servicio"
+     ],
+     [
+      "Colegio y red de asesores",
+      "Dirección de la asesoría",
+      "intangible",
+      "criterio compartido y formación",
+      "intangible",
+      "casos y colaboración"
+     ],
+     [
+      "Cliente que recomienda",
+      "Dirección de la asesoría",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "trato cercano y respuestas claras"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada cliente",
+     "Ordenar la agenda fiscal del año",
+     "Conectar bancos y software contable",
+     "Formar al equipo en cada cambio de normativa",
+     "Avisar antes de cada trimestre"
+    ],
+    "centre": "Dirección de la asesoría",
+    "bona": "Que el cliente se entere antes por su asesoría que por Hacienda."
+   },
+   "ca": {
+    "nom": "Assessoria comptable i fiscal",
+    "diu": "Per a una assessoria o gestoria petita que porta la comptabilitat, els impostos i les nòmines d'autònoms i pimes.",
+    "roles": [
+     "Direcció de l'assessoria",
+     "Clients autònoms i pimes",
+     "Equip d'assessors i administratius",
+     "Hisenda i Seguretat social",
+     "Proveïdors de programari comptable i banc",
+     "Col·legi i xarxa d'assessors",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Direcció de l'assessoria",
+      "Clients autònoms i pimes",
+      "tangible",
+      "comptabilitat, impostos i nòmines",
+      "tangible",
+      "quota mensual i factures"
+     ],
+     [
+      "Direcció de l'assessoria",
+      "Clients autònoms i pimes",
+      "intangible",
+      "tranquil·litat i avís a temps",
+      "intangible",
+      "confiança i dades endreçades"
+     ],
+     [
+      "Equip d'assessors i administratius",
+      "Clients autònoms i pimes",
+      "intangible",
+      "butlletí de novetats fiscals",
+      "intangible",
+      "preguntes del dia a dia"
+     ],
+     [
+      "Direcció de l'assessoria",
+      "Equip d'assessors i administratius",
+      "tangible",
+      "contracte, sou i agenda fiscal",
+      "intangible",
+      "criteri i tracte amb cada client"
+     ],
+     [
+      "Col·legi i xarxa d'assessors",
+      "Equip d'assessors i administratius",
+      "intangible",
+      "formació en normativa nova",
+      "intangible",
+      "tancaments elaborats i casos repetits"
+     ],
+     [
+      "Direcció de l'assessoria",
+      "Hisenda i Seguretat social",
+      "tangible",
+      "declaracions i models entregats",
+      "intangible",
+      "requeriments i canvis de normativa"
+     ],
+     [
+      "Proveïdors de programari comptable i banc",
+      "Direcció de l'assessoria",
+      "tangible",
+      "plataforma digital i dades bancàries",
+      "tangible",
+      "llicència i pagament del servei"
+     ],
+     [
+      "Col·legi i xarxa d'assessors",
+      "Direcció de l'assessoria",
+      "intangible",
+      "criteri compartit i formació",
+      "intangible",
+      "casos i col·laboració"
+     ],
+     [
+      "Client que recomana",
+      "Direcció de l'assessoria",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "tracte proper i respostes clares"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada client",
+     "Endreçar l'agenda fiscal de l'any",
+     "Connectar bancs i programari comptable",
+     "Formar l'equip en cada canvi de normativa",
+     "Avisar abans de cada trimestre"
+    ],
+    "centre": "Direcció de l'assessoria",
+    "bona": "Que el client se n'assabenti abans per la seva assessoria que per Hisenda."
+   },
+   "en": {
+    "nom": "Accounting and tax advisory",
+    "diu": "For a small advisory firm that keeps the books, taxes and payroll of self-employed people and SMEs.",
+    "roles": [
+     "Firm management",
+     "Self-employed and SME clients",
+     "Advisors and clerks team",
+     "Tax agency and social security",
+     "Accounting software providers and bank",
+     "Professional body and advisor network",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "Firm management",
+      "Self-employed and SME clients",
+      "tangible",
+      "books, taxes and payroll",
+      "tangible",
+      "monthly fee and invoices"
+     ],
+     [
+      "Firm management",
+      "Self-employed and SME clients",
+      "intangible",
+      "peace of mind and early warnings",
+      "intangible",
+      "trust and tidy data"
+     ],
+     [
+      "Advisors and clerks team",
+      "Self-employed and SME clients",
+      "intangible",
+      "tax news bulletin",
+      "intangible",
+      "everyday questions"
+     ],
+     [
+      "Firm management",
+      "Advisors and clerks team",
+      "tangible",
+      "contract, salary and tax calendar",
+      "intangible",
+      "judgement and care with each client"
+     ],
+     [
+      "Professional body and advisor network",
+      "Advisors and clerks team",
+      "intangible",
+      "training on new rules",
+      "intangible",
+      "prepared closings and recurring cases"
+     ],
+     [
+      "Firm management",
+      "Tax agency and social security",
+      "tangible",
+      "returns and forms filed",
+      "intangible",
+      "notices and rule changes"
+     ],
+     [
+      "Accounting software providers and bank",
+      "Firm management",
+      "tangible",
+      "digital platform and bank data",
+      "tangible",
+      "licence and service payment"
+     ],
+     [
+      "Professional body and advisor network",
+      "Firm management",
+      "intangible",
+      "shared judgement and training",
+      "intangible",
+      "cases and collaboration"
+     ],
+     [
+      "Client who recommends",
+      "Firm management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "close care and clear answers"
+     ]
+    ],
+    "passos": [
+     "Map what each client gives and gets",
+     "Set out the year's tax calendar",
+     "Connect banks and accounting software",
+     "Train the team on every rule change",
+     "Warn clients before each quarter"
+    ],
+    "centre": "Firm management",
+    "bona": "Clients should hear it from their advisor before they hear it from the tax agency."
+   }
+  },
+  {
    "id": "7220_grupo_de_investigacion_social",
    "cnae": "72.20",
    "classe": "Investigación y desarrollo experimental en ciencias sociales y humanidades",
@@ -5616,6 +9169,649 @@
     "especificitat": 5,
     "global": 4,
     "falla": "Falta el comité de ética y quién usa los resultados en la política pública."
+   }
+  },
+  {
+   "id": "7311_agencia_de_publicidad_pequena",
+   "cnae": "73.11",
+   "classe": "Actividades de las agencias de publicidad",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "📣",
+   "paraules": "publicidad, campaña, anuncio, creatividad, marca, medios, cliente, publicitat, campanya, anunci, creativitat, mitjans, agència",
+   "veda": {
+    "clau": [
+     "**Agència → anunciant: mirada de fora.** El negoci no es veu a si mateix com el veu el públic.",
+     "**Anunciant → agència: dades i confiança.** Sense saber què ven de debò, la idea queda bonica però buida.",
+     "**Equip creatiu → direcció: aprenentatges.** Cada campanya ensenya què funciona al barri.",
+     "**Públic → anunciant: reaccions.** Els comentaris diuen més que l'abast."
+    ],
+    "falta": [
+     "Què ha passat a les vendes després de la campanya",
+     "El coneixement dels col·laboradors externs"
+    ],
+    "preguntes": [
+     "Com sabeu si una campanya ha funcionat?",
+     "Quins col·laboradors repetiu sempre?",
+     "Quin client us ha portat més clients?"
+    ],
+    "senyals": [
+     "Clients que repeteixen any rere any",
+     "Campanyes amb resultat mesurat",
+     "Col·laboradors que hi volen tornar"
+    ]
+   },
+   "es": {
+    "nom": "Agencia de publicidad pequeña",
+    "diu": "Para una agencia pequeña o un creativo autónomo que idea y lanza campañas para negocios de su zona.",
+    "roles": [
+     "Dirección de la agencia",
+     "Anunciantes clientes",
+     "Equipo creativo y de cuentas",
+     "Medios y plataformas digitales",
+     "Fotógrafos, imprentas y freelances colaboradores",
+     "Público al que llega la campaña",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Anunciantes clientes",
+      "Dirección de la agencia",
+      "tangible",
+      "encargo y pago de la campaña",
+      "tangible",
+      "campaña creada y entregada"
+     ],
+     [
+      "Dirección de la agencia",
+      "Anunciantes clientes",
+      "intangible",
+      "lectura del mercado y la marca",
+      "intangible",
+      "confianza y datos del negocio"
+     ],
+     [
+      "Dirección de la agencia",
+      "Equipo creativo y de cuentas",
+      "tangible",
+      "contrato, sueldo y herramientas",
+      "intangible",
+      "ideas y diseño de campañas"
+     ],
+     [
+      "Equipo creativo y de cuentas",
+      "Anunciantes clientes",
+      "intangible",
+      "ideas pensadas para su público",
+      "intangible",
+      "aprobación y voz de la marca"
+     ],
+     [
+      "Dirección de la agencia",
+      "Medios y plataformas digitales",
+      "tangible",
+      "compra de espacios y anuncios",
+      "tangible",
+      "difusión y datos de audiencia"
+     ],
+     [
+      "Fotógrafos, imprentas y freelances colaboradores",
+      "Dirección de la agencia",
+      "tangible",
+      "fotos, impresos y material",
+      "tangible",
+      "encargo y factura pagada"
+     ],
+     [
+      "Medios y plataformas digitales",
+      "Público al que llega la campaña",
+      "intangible",
+      "anuncio visible",
+      "intangible",
+      "atención y reacciones en redes"
+     ],
+     [
+      "Cliente que recomienda",
+      "Dirección de la agencia",
+      "intangible",
+      "recomendación a otras empresas",
+      "intangible",
+      "resultados medibles"
+     ],
+     [
+      "Dirección de la agencia",
+      "Anunciantes clientes",
+      "tangible",
+      "contrato y normativa publicitaria cumplida",
+      "intangible",
+      "confianza en cumplir la ley"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué espera cada anunciante",
+     "Acordar objetivo y medida antes de crear",
+     "Tener una red fija de colaboradores",
+     "Medir y contar el resultado al cliente"
+    ],
+    "centre": "Dirección de la agencia",
+    "bona": "Que cada campaña empiece con un objetivo medible y acabe contando qué ha pasado."
+   },
+   "ca": {
+    "nom": "Agència de publicitat petita",
+    "diu": "Per a una agència petita o un creatiu autònom que idea i llança campanyes per a negocis de la seva zona.",
+    "roles": [
+     "Direcció de l'agència",
+     "Anunciants clients",
+     "Equip creatiu i de comptes",
+     "Mitjans i plataformes digitals",
+     "Fotògrafs, impremtes i freelances col·laboradors",
+     "Públic a qui arriba la campanya",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Anunciants clients",
+      "Direcció de l'agència",
+      "tangible",
+      "encàrrec i pagament de la campanya",
+      "tangible",
+      "campanya creada i entregada"
+     ],
+     [
+      "Direcció de l'agència",
+      "Anunciants clients",
+      "intangible",
+      "lectura del mercat i la marca",
+      "intangible",
+      "confiança i dades del negoci"
+     ],
+     [
+      "Direcció de l'agència",
+      "Equip creatiu i de comptes",
+      "tangible",
+      "contracte, sou i eines",
+      "intangible",
+      "idees i disseny de campanyes"
+     ],
+     [
+      "Equip creatiu i de comptes",
+      "Anunciants clients",
+      "intangible",
+      "idees pensades per al seu públic",
+      "intangible",
+      "aprovació i veu de la marca"
+     ],
+     [
+      "Direcció de l'agència",
+      "Mitjans i plataformes digitals",
+      "tangible",
+      "compra d'espais i anuncis",
+      "tangible",
+      "difusió i dades d'audiència"
+     ],
+     [
+      "Fotògrafs, impremtes i freelances col·laboradors",
+      "Direcció de l'agència",
+      "tangible",
+      "fotos, impresos i material",
+      "tangible",
+      "encàrrec i factura pagada"
+     ],
+     [
+      "Mitjans i plataformes digitals",
+      "Públic a qui arriba la campanya",
+      "intangible",
+      "anunci visible",
+      "intangible",
+      "atenció i reaccions a les xarxes"
+     ],
+     [
+      "Client que recomana",
+      "Direcció de l'agència",
+      "intangible",
+      "recomanació a altres empreses",
+      "intangible",
+      "resultats mesurables"
+     ],
+     [
+      "Direcció de l'agència",
+      "Anunciants clients",
+      "tangible",
+      "contracte i normativa publicitària complerta",
+      "intangible",
+      "confiança en complir la llei"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què espera cada anunciant",
+     "Acordar objectiu i mesura abans de crear",
+     "Tenir una xarxa fixa de col·laboradors",
+     "Mesurar i explicar el resultat al client"
+    ],
+    "centre": "Direcció de l'agència",
+    "bona": "Que cada campanya comenci amb un objectiu mesurable i acabi explicant què ha passat."
+   },
+   "en": {
+    "nom": "Small advertising agency",
+    "diu": "For a small agency or freelance creative who designs and runs campaigns for local businesses.",
+    "roles": [
+     "Agency director",
+     "Advertiser clients",
+     "Creative and account team",
+     "Media and digital platforms",
+     "Collaborating photographers, printers and freelancers",
+     "Audience the campaign reaches",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "Advertiser clients",
+      "Agency director",
+      "tangible",
+      "brief and campaign payment",
+      "tangible",
+      "campaign made and delivered"
+     ],
+     [
+      "Agency director",
+      "Advertiser clients",
+      "intangible",
+      "reading of market and brand",
+      "intangible",
+      "trust and business data"
+     ],
+     [
+      "Agency director",
+      "Creative and account team",
+      "tangible",
+      "contract, salary and tools",
+      "intangible",
+      "ideas and campaign design"
+     ],
+     [
+      "Creative and account team",
+      "Advertiser clients",
+      "intangible",
+      "ideas shaped for their audience",
+      "intangible",
+      "sign-off and brand voice"
+     ],
+     [
+      "Agency director",
+      "Media and digital platforms",
+      "tangible",
+      "media and ad buying",
+      "tangible",
+      "reach and audience data"
+     ],
+     [
+      "Collaborating photographers, printers and freelancers",
+      "Agency director",
+      "tangible",
+      "photos, print and materials",
+      "tangible",
+      "order and paid invoice"
+     ],
+     [
+      "Media and digital platforms",
+      "Audience the campaign reaches",
+      "intangible",
+      "visible ad",
+      "intangible",
+      "attention and social reactions"
+     ],
+     [
+      "Client who recommends",
+      "Agency director",
+      "intangible",
+      "recommendation to other firms",
+      "intangible",
+      "measurable results"
+     ],
+     [
+      "Agency director",
+      "Advertiser clients",
+      "tangible",
+      "contract and advertising rules met",
+      "intangible",
+      "confidence in staying legal"
+     ]
+    ],
+    "passos": [
+     "Map what each advertiser expects",
+     "Agree goal and measure before creating",
+     "Keep a steady network of collaborators",
+     "Measure and report results to the client"
+    ],
+    "centre": "Agency director",
+    "bona": "Every campaign should start with a measurable goal and end by reporting what happened."
+   }
+  },
+  {
+   "id": "7320_estudios_de_mercado_y_encuestas",
+   "cnae": "73.20",
+   "classe": "Estudios de mercado y realización de encuestas de opinión pública",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "📊",
+   "paraules": "encuestas, estudio de mercado, panel, entrevistas, informe, muestra, opinión, enquestes, estudi de mercat, entrevistes, informe, mostra, opinió",
+   "veda": {
+    "clau": [
+     "**Institut → client: lectura honesta.** El valor és dir el que el client no vol sentir.",
+     "**Persones enquestades → equip: opinió i temps.** Sense respecte, no hi ha dades bones.",
+     "**Client → institut: la pregunta de negoci.** Si no és clara, l'estudi no serveix.",
+     "**Associació → institut: codi ètic.** Dona confiança a qui respon i a qui encarrega."
+    ],
+    "falta": [
+     "Què va decidir el client amb l'estudi",
+     "El retorn a les persones que van respondre"
+    ],
+    "preguntes": [
+     "Quina decisió va prendre l'últim client amb el vostre estudi?",
+     "Com cuideu les persones que responen?",
+     "Quins proveïdors de panell feu servir?"
+    ],
+    "senyals": [
+     "Clients que tornen per a la segona onada",
+     "Bona taxa de resposta",
+     "Conclusions citades a les decisions del client"
+    ]
+   },
+   "es": {
+    "nom": "Estudios de mercado y encuestas",
+    "diu": "Para un instituto pequeño o una investigadora autónoma que hace encuestas y estudios para empresas y administraciones.",
+    "roles": [
+     "Dirección del instituto de estudios",
+     "Empresas y administraciones que encargan",
+     "Equipo de analistas y encuestadores",
+     "Personas encuestadas",
+     "Proveedores de paneles y software",
+     "Asociación del sector de investigación",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Empresas y administraciones que encargan",
+      "Dirección del instituto de estudios",
+      "tangible",
+      "encargo y pago del estudio",
+      "tangible",
+      "informe y datos entregados"
+     ],
+     [
+      "Dirección del instituto de estudios",
+      "Empresas y administraciones que encargan",
+      "intangible",
+      "lectura honesta del mercado",
+      "intangible",
+      "preguntas de negocio claras"
+     ],
+     [
+      "Dirección del instituto de estudios",
+      "Equipo de analistas y encuestadores",
+      "tangible",
+      "contrato, sueldo y diseño del cuestionario",
+      "intangible",
+      "rigor en el campo"
+     ],
+     [
+      "Equipo de analistas y encuestadores",
+      "Personas encuestadas",
+      "intangible",
+      "escucha y anonimato",
+      "intangible",
+      "opinión sincera y tiempo"
+     ],
+     [
+      "Dirección del instituto de estudios",
+      "Personas encuestadas",
+      "tangible",
+      "pequeño incentivo",
+      "intangible",
+      "participación"
+     ],
+     [
+      "Proveedores de paneles y software",
+      "Dirección del instituto de estudios",
+      "tangible",
+      "panel y plataforma de encuestas",
+      "tangible",
+      "licencia y pago"
+     ],
+     [
+      "Asociación del sector de investigación",
+      "Equipo de analistas y encuestadores",
+      "intangible",
+      "código ético y normativa",
+      "intangible",
+      "colaboración y formación"
+     ],
+     [
+      "Cliente que recomienda",
+      "Dirección del instituto de estudios",
+      "intangible",
+      "recomendación a otras empresas",
+      "intangible",
+      "conclusiones útiles"
+     ],
+     [
+      "Dirección del instituto de estudios",
+      "Empresas y administraciones que encargan",
+      "tangible",
+      "confidencialidad y RGPD por contrato",
+      "intangible",
+      "difusión de resultados en prensa"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué decisión depende del estudio",
+     "Diseñar la muestra y el cuestionario con el cliente",
+     "Cuidar a quien responde",
+     "Entregar conclusiones, no solo tablas",
+     "Volver a ver qué se decidió"
+    ],
+    "centre": "Dirección del instituto de estudios",
+    "bona": "Que cada estudio acabe en una decisión que el cliente sabe tomar."
+   },
+   "ca": {
+    "nom": "Estudis de mercat i enquestes",
+    "diu": "Per a un institut petit o una investigadora autònoma que fa enquestes i estudis per a empreses i administracions.",
+    "roles": [
+     "Direcció de l'institut d'estudis",
+     "Empreses i administracions que encarreguen",
+     "Equip d'analistes i enquestadors",
+     "Persones enquestades",
+     "Proveïdors de panells i programari",
+     "Associació del sector de la investigació",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Empreses i administracions que encarreguen",
+      "Direcció de l'institut d'estudis",
+      "tangible",
+      "encàrrec i pagament de l'estudi",
+      "tangible",
+      "informe i dades entregades"
+     ],
+     [
+      "Direcció de l'institut d'estudis",
+      "Empreses i administracions que encarreguen",
+      "intangible",
+      "lectura honesta del mercat",
+      "intangible",
+      "preguntes de negoci clares"
+     ],
+     [
+      "Direcció de l'institut d'estudis",
+      "Equip d'analistes i enquestadors",
+      "tangible",
+      "contracte, sou i disseny del qüestionari",
+      "intangible",
+      "rigor al camp"
+     ],
+     [
+      "Equip d'analistes i enquestadors",
+      "Persones enquestades",
+      "intangible",
+      "escolta i anonimat",
+      "intangible",
+      "opinió sincera i temps"
+     ],
+     [
+      "Direcció de l'institut d'estudis",
+      "Persones enquestades",
+      "tangible",
+      "petit incentiu",
+      "intangible",
+      "participació"
+     ],
+     [
+      "Proveïdors de panells i programari",
+      "Direcció de l'institut d'estudis",
+      "tangible",
+      "panell i plataforma d'enquestes",
+      "tangible",
+      "llicència i pagament"
+     ],
+     [
+      "Associació del sector de la investigació",
+      "Equip d'analistes i enquestadors",
+      "intangible",
+      "codi ètic i normativa",
+      "intangible",
+      "col·laboració i formació"
+     ],
+     [
+      "Client que recomana",
+      "Direcció de l'institut d'estudis",
+      "intangible",
+      "recomanació a altres empreses",
+      "intangible",
+      "conclusions útils"
+     ],
+     [
+      "Direcció de l'institut d'estudis",
+      "Empreses i administracions que encarreguen",
+      "tangible",
+      "confidencialitat i RGPD per contracte",
+      "intangible",
+      "difusió de resultats a la premsa"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quina decisió depèn de l'estudi",
+     "Dissenyar la mostra i el qüestionari amb el client",
+     "Cuidar qui respon",
+     "Entregar conclusions, no només taules",
+     "Tornar a veure què es va decidir"
+    ],
+    "centre": "Direcció de l'institut d'estudis",
+    "bona": "Que cada estudi acabi en una decisió que el client sap prendre."
+   },
+   "en": {
+    "nom": "Market research and surveys",
+    "diu": "For a small research firm or freelance researcher running surveys and studies for businesses and public bodies.",
+    "roles": [
+     "Research firm director",
+     "Commissioning companies and public bodies",
+     "Analysts and interviewers team",
+     "Survey respondents",
+     "Panel and software providers",
+     "Market research association",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "Commissioning companies and public bodies",
+      "Research firm director",
+      "tangible",
+      "brief and study payment",
+      "tangible",
+      "report and data delivered"
+     ],
+     [
+      "Research firm director",
+      "Commissioning companies and public bodies",
+      "intangible",
+      "honest reading of the market",
+      "intangible",
+      "clear business questions"
+     ],
+     [
+      "Research firm director",
+      "Analysts and interviewers team",
+      "tangible",
+      "contract, salary and questionnaire design",
+      "intangible",
+      "rigour in the field"
+     ],
+     [
+      "Analysts and interviewers team",
+      "Survey respondents",
+      "intangible",
+      "listening and anonymity",
+      "intangible",
+      "honest opinion and time"
+     ],
+     [
+      "Research firm director",
+      "Survey respondents",
+      "tangible",
+      "small incentive",
+      "intangible",
+      "participation"
+     ],
+     [
+      "Panel and software providers",
+      "Research firm director",
+      "tangible",
+      "panel and survey platform",
+      "tangible",
+      "licence and payment"
+     ],
+     [
+      "Market research association",
+      "Analysts and interviewers team",
+      "intangible",
+      "code of ethics and rules",
+      "intangible",
+      "collaboration and training"
+     ],
+     [
+      "Client who recommends",
+      "Research firm director",
+      "intangible",
+      "recommendation to other firms",
+      "intangible",
+      "useful conclusions"
+     ],
+     [
+      "Research firm director",
+      "Commissioning companies and public bodies",
+      "tangible",
+      "confidentiality and GDPR by contract",
+      "intangible",
+      "press coverage of results"
+     ]
+    ],
+    "passos": [
+     "Map which decision depends on the study",
+     "Design sample and questionnaire with the client",
+     "Look after respondents",
+     "Deliver conclusions, not just tables",
+     "Follow up on what was decided"
+    ],
+    "centre": "Research firm director",
+    "bona": "Every study should end in a decision the client knows how to make."
    }
   },
   {
@@ -7317,6 +11513,652 @@
    }
   },
   {
+   "id": "8299_servicios_de_apoyo_a_empresas",
+   "cnae": "82.99",
+   "classe": "Otras actividades de apoyo a las empresas n.c.o.p.",
+   "estat": "esborrany",
+   "data": "2026-12-07",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🗂️",
+   "paraules": "gestiones, trámites, oficina, apoyo, empresas, documentos, servicios, gestions, tràmits, oficina, suport, empreses, documents",
+   "veda": {
+    "clau": [
+     "**Oficina → client: temps.** El que es compra és poder dedicar-se al seu negoci.",
+     "**Equip → gerència: millores de procés.** Qui fa el tràmit cada dia sap on es perd temps.",
+     "**Assessories → oficina: clients derivats.** Elles fan el consell, l'oficina fa la gestió.",
+     "**Client → altres: recomanació.** «M'ho resolen sense que hi pensi» és el millor anunci."
+    ],
+    "falta": [
+     "Els processos escrits perquè no depenguin d'una sola persona",
+     "El seguiment de cada tràmit visible per al client"
+    ],
+    "preguntes": [
+     "Quin tràmit us demanen més?",
+     "Amb quines assessories col·laboreu?",
+     "Com sap el client en quin punt és el seu tràmit?"
+    ],
+    "senyals": [
+     "Clients amb quota que es queden",
+     "Tràmits que no tornen enrere",
+     "Assessories que us deriven feina"
+    ]
+   },
+   "es": {
+    "nom": "Servicios de apoyo a empresas",
+    "diu": "Para una oficina pequeña que hace trámites, gestiones y tareas administrativas que las empresas y los autónomos no quieren hacer.",
+    "roles": [
+     "Gerencia del servicio de apoyo",
+     "Empresas y autónomos clientes",
+     "Equipo de gestión y atención",
+     "Administraciones y registros",
+     "Proveedores de mensajería y software",
+     "Asesorías colaboradoras",
+     "Cliente que recomienda"
+    ],
+    "pairs": [
+     [
+      "Empresas y autónomos clientes",
+      "Gerencia del servicio de apoyo",
+      "tangible",
+      "encargo y cuota mensual",
+      "tangible",
+      "trámites y gestiones resueltos"
+     ],
+     [
+      "Gerencia del servicio de apoyo",
+      "Empresas y autónomos clientes",
+      "intangible",
+      "tiempo libre para su negocio",
+      "intangible",
+      "confianza y documentos a tiempo"
+     ],
+     [
+      "Gerencia del servicio de apoyo",
+      "Equipo de gestión y atención",
+      "tangible",
+      "contrato, sueldo y agenda",
+      "intangible",
+      "atención amable y ordenada"
+     ],
+     [
+      "Equipo de gestión y atención",
+      "Gerencia del servicio de apoyo",
+      "intangible",
+      "mejoras en los procesos",
+      "intangible",
+      "formación y autonomía"
+     ],
+     [
+      "Gerencia del servicio de apoyo",
+      "Administraciones y registros",
+      "tangible",
+      "solicitudes y documentación presentadas",
+      "tangible",
+      "licencias, certificados y normativa"
+     ],
+     [
+      "Proveedores de mensajería y software",
+      "Gerencia del servicio de apoyo",
+      "tangible",
+      "envíos y plataforma digital",
+      "tangible",
+      "pago del servicio"
+     ],
+     [
+      "Asesorías colaboradoras",
+      "Empresas y autónomos clientes",
+      "intangible",
+      "consejo fiscal y laboral",
+      "intangible",
+      "confianza y colaboración"
+     ],
+     [
+      "Cliente que recomienda",
+      "Gerencia del servicio de apoyo",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "respuesta rápida"
+     ],
+     [
+      "Equipo de gestión y atención",
+      "Empresas y autónomos clientes",
+      "intangible",
+      "boletín y guías elaboradas",
+      "intangible",
+      "sugerencias de servicios nuevos"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué tareas quita a cada cliente",
+     "Ordenar la agenda de trámites del mes",
+     "Escribir cada proceso una vez",
+     "Aliarse con asesorías",
+     "Contar a los clientes lo que se ha resuelto"
+    ],
+    "centre": "Gerencia del servicio de apoyo",
+    "bona": "Que el cliente sepa en todo momento en qué punto está su trámite."
+   },
+   "ca": {
+    "nom": "Serveis de suport a empreses",
+    "diu": "Per a una oficina petita que fa tràmits, gestions i tasques administratives que les empreses i els autònoms no volen fer.",
+    "roles": [
+     "Gerència del servei de suport",
+     "Empreses i autònoms clients",
+     "Equip de gestió i atenció",
+     "Administracions i registres",
+     "Proveïdors de missatgeria i programari",
+     "Assessories col·laboradores",
+     "Client que recomana"
+    ],
+    "pairs": [
+     [
+      "Empreses i autònoms clients",
+      "Gerència del servei de suport",
+      "tangible",
+      "encàrrec i quota mensual",
+      "tangible",
+      "tràmits i gestions resolts"
+     ],
+     [
+      "Gerència del servei de suport",
+      "Empreses i autònoms clients",
+      "intangible",
+      "temps lliure per al seu negoci",
+      "intangible",
+      "confiança i documents a temps"
+     ],
+     [
+      "Gerència del servei de suport",
+      "Equip de gestió i atenció",
+      "tangible",
+      "contracte, sou i agenda",
+      "intangible",
+      "atenció amable i endreçada"
+     ],
+     [
+      "Equip de gestió i atenció",
+      "Gerència del servei de suport",
+      "intangible",
+      "millores en els processos",
+      "intangible",
+      "formació i autonomia"
+     ],
+     [
+      "Gerència del servei de suport",
+      "Administracions i registres",
+      "tangible",
+      "sol·licituds i documentació presentades",
+      "tangible",
+      "llicències, certificats i normativa"
+     ],
+     [
+      "Proveïdors de missatgeria i programari",
+      "Gerència del servei de suport",
+      "tangible",
+      "enviaments i plataforma digital",
+      "tangible",
+      "pagament del servei"
+     ],
+     [
+      "Assessories col·laboradores",
+      "Empreses i autònoms clients",
+      "intangible",
+      "consell fiscal i laboral",
+      "intangible",
+      "confiança i col·laboració"
+     ],
+     [
+      "Client que recomana",
+      "Gerència del servei de suport",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "resposta ràpida"
+     ],
+     [
+      "Equip de gestió i atenció",
+      "Empreses i autònoms clients",
+      "intangible",
+      "butlletí i guies elaborades",
+      "intangible",
+      "suggeriments de serveis nous"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quines tasques treu a cada client",
+     "Endreçar l'agenda de tràmits del mes",
+     "Escriure cada procés una vegada",
+     "Aliar-se amb assessories",
+     "Explicar als clients el que s'ha resolt"
+    ],
+    "centre": "Gerència del servei de suport",
+    "bona": "Que el client sàpiga en tot moment en quin punt és el seu tràmit."
+   },
+   "en": {
+    "nom": "Business support services",
+    "diu": "For a small office handling paperwork, errands and admin tasks that businesses and freelancers prefer not to do.",
+    "roles": [
+     "Support service manager",
+     "Business and self-employed clients",
+     "Admin and front-desk team",
+     "Public bodies and registries",
+     "Courier and software providers",
+     "Partner advisory firms",
+     "Client who recommends"
+    ],
+    "pairs": [
+     [
+      "Business and self-employed clients",
+      "Support service manager",
+      "tangible",
+      "order and monthly fee",
+      "tangible",
+      "paperwork and errands done"
+     ],
+     [
+      "Support service manager",
+      "Business and self-employed clients",
+      "intangible",
+      "time freed for their business",
+      "intangible",
+      "trust and timely documents"
+     ],
+     [
+      "Support service manager",
+      "Admin and front-desk team",
+      "tangible",
+      "contract, salary and schedule",
+      "intangible",
+      "kind, orderly service"
+     ],
+     [
+      "Admin and front-desk team",
+      "Support service manager",
+      "intangible",
+      "process improvements",
+      "intangible",
+      "training and autonomy"
+     ],
+     [
+      "Support service manager",
+      "Public bodies and registries",
+      "tangible",
+      "applications and documents filed",
+      "tangible",
+      "licences, certificates and rules"
+     ],
+     [
+      "Courier and software providers",
+      "Support service manager",
+      "tangible",
+      "deliveries and digital platform",
+      "tangible",
+      "service payment"
+     ],
+     [
+      "Partner advisory firms",
+      "Business and self-employed clients",
+      "intangible",
+      "tax and labour advice",
+      "intangible",
+      "trust and collaboration"
+     ],
+     [
+      "Client who recommends",
+      "Support service manager",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "quick response"
+     ],
+     [
+      "Admin and front-desk team",
+      "Business and self-employed clients",
+      "intangible",
+      "bulletin and prepared guides",
+      "intangible",
+      "ideas for new services"
+     ]
+    ],
+    "passos": [
+     "Map which tasks it takes off each client",
+     "Plan the month's paperwork",
+     "Write each process down once",
+     "Partner with advisory firms",
+     "Tell clients what has been done"
+    ],
+    "centre": "Support service manager",
+    "bona": "Clients should always know where their paperwork stands."
+   }
+  },
+  {
+   "id": "8411_ayuntamiento_pequeno",
+   "cnae": "84.11",
+   "classe": "Actividades generales de la administración pública",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🏛️",
+   "paraules": "ayuntamiento, pleno, padrón, trámite, vecinos, presupuesto, licencia, servicios, ajuntament, ple, padró, tràmit, veïns, pressupost, llicència",
+   "veda": {
+    "clau": [
+     "**Veïnat → ajuntament: avisos d'incidències.** Són els ulls del poble; si no se'ls contesta, deixen d'avisar.",
+     "**Entitats → ajuntament: vida comunitària.** Fan el poble viu amb molt poc, i esperen espais i reconeixement.",
+     "**Equip tècnic → alcaldia: criteri.** Diu què es pot fer i què no abans que sigui un problema.",
+     "**Diputació → ajuntament: assistència tècnica.** Sense ella, un poble petit no arriba a la normativa."
+    ],
+    "falta": [
+     "El temps que el veïnat perd tornant a preguntar",
+     "Qui porta les dades del poble i les comparteix"
+    ],
+    "preguntes": [
+     "Quin és el tràmit que més us demanen?",
+     "Per on us arriben els avisos del veïnat?",
+     "Quina entitat us ajuda més a fer poble?"
+    ],
+    "senyals": [
+     "Els tràmits es tanquen sense tornar a preguntar",
+     "Les entitats proposen i no només demanen",
+     "El veïnat avisa d'incidències i veu la resposta"
+    ]
+   },
+   "es": {
+    "nom": "Ayuntamiento pequeño",
+    "diu": "Para un ayuntamiento de pueblo o una administración local pequeña que atiende trámites y servicios a su vecindario.",
+    "roles": [
+     "Alcaldía y junta de gobierno",
+     "Vecinos y vecinas",
+     "Equipo técnico y administrativo",
+     "Diputación y consejo comarcal",
+     "Empresas proveedoras y contratistas",
+     "Entidades y asociaciones del pueblo",
+     "Vecino que difunde"
+    ],
+    "pairs": [
+     [
+      "Alcaldía y junta de gobierno",
+      "Vecinos y vecinas",
+      "tangible",
+      "servicios, licencias y padrón",
+      "tangible",
+      "tasas e impuestos municipales"
+     ],
+     [
+      "Alcaldía y junta de gobierno",
+      "Vecinos y vecinas",
+      "intangible",
+      "escucha y rendición de cuentas",
+      "intangible",
+      "confianza y propuestas de mejora"
+     ],
+     [
+      "Equipo técnico y administrativo",
+      "Vecinos y vecinas",
+      "intangible",
+      "atención y trámites claros",
+      "intangible",
+      "dudas y avisos de incidencias"
+     ],
+     [
+      "Alcaldía y junta de gobierno",
+      "Equipo técnico y administrativo",
+      "tangible",
+      "contrato, sueldo y presupuesto",
+      "intangible",
+      "criterio técnico y cumplimiento normativa"
+     ],
+     [
+      "Diputación y consejo comarcal",
+      "Alcaldía y junta de gobierno",
+      "tangible",
+      "asistencia técnica y subvenciones",
+      "intangible",
+      "datos del territorio y desarrollo de proyectos"
+     ],
+     [
+      "Alcaldía y junta de gobierno",
+      "Empresas proveedoras y contratistas",
+      "tangible",
+      "contratos públicos y pago",
+      "tangible",
+      "obras, suministros y mantenimiento"
+     ],
+     [
+      "Entidades y asociaciones del pueblo",
+      "Alcaldía y junta de gobierno",
+      "intangible",
+      "actividad y vida comunitaria",
+      "tangible",
+      "espacios y ayudas a proyectos"
+     ],
+     [
+      "Equipo técnico y administrativo",
+      "Entidades y asociaciones del pueblo",
+      "intangible",
+      "orientación y plataforma digital de trámites",
+      "intangible",
+      "colaboración y redes del pueblo"
+     ],
+     [
+      "Vecino que difunde",
+      "Alcaldía y junta de gobierno",
+      "intangible",
+      "difusión de bandos y reseñas",
+      "intangible",
+      "comunicación cercana y respuesta"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada vecino",
+     "Ordenar los trámites más pedidos",
+     "Abrir un canal digital y uno presencial",
+     "Sentar a las entidades una vez al trimestre",
+     "Explicar en qué se gasta el presupuesto"
+    ],
+    "centre": "Alcaldía y junta de gobierno",
+    "bona": "Que cada vecino sepa en qué punto está su trámite sin tener que volver a preguntar."
+   },
+   "ca": {
+    "nom": "Ajuntament petit",
+    "diu": "Per a un ajuntament de poble o una administració local petita que atén tràmits i serveis al seu veïnat.",
+    "roles": [
+     "Alcaldia i junta de govern",
+     "Veïns i veïnes",
+     "Equip tècnic i administratiu",
+     "Diputació i consell comarcal",
+     "Empreses proveïdores i contractistes",
+     "Entitats i associacions del poble",
+     "Veí que difon"
+    ],
+    "pairs": [
+     [
+      "Alcaldia i junta de govern",
+      "Veïns i veïnes",
+      "tangible",
+      "serveis, llicències i padró",
+      "tangible",
+      "taxes i impostos municipals"
+     ],
+     [
+      "Alcaldia i junta de govern",
+      "Veïns i veïnes",
+      "intangible",
+      "escolta i rendició de comptes",
+      "intangible",
+      "confiança i propostes de millora"
+     ],
+     [
+      "Equip tècnic i administratiu",
+      "Veïns i veïnes",
+      "intangible",
+      "atenció i tràmits clars",
+      "intangible",
+      "dubtes i avisos d'incidències"
+     ],
+     [
+      "Alcaldia i junta de govern",
+      "Equip tècnic i administratiu",
+      "tangible",
+      "contracte, sou i pressupost",
+      "intangible",
+      "criteri tècnic i compliment normativa"
+     ],
+     [
+      "Diputació i consell comarcal",
+      "Alcaldia i junta de govern",
+      "tangible",
+      "assistència tècnica i subvencions",
+      "intangible",
+      "dades del territori i desenvolupament de projectes"
+     ],
+     [
+      "Alcaldia i junta de govern",
+      "Empreses proveïdores i contractistes",
+      "tangible",
+      "contractes públics i pagament",
+      "tangible",
+      "obres, subministraments i manteniment"
+     ],
+     [
+      "Entitats i associacions del poble",
+      "Alcaldia i junta de govern",
+      "intangible",
+      "activitat i vida comunitària",
+      "tangible",
+      "espais i ajuts a projectes"
+     ],
+     [
+      "Equip tècnic i administratiu",
+      "Entitats i associacions del poble",
+      "intangible",
+      "orientació i plataforma digital de tràmits",
+      "intangible",
+      "col·laboració i xarxes del poble"
+     ],
+     [
+      "Veí que difon",
+      "Alcaldia i junta de govern",
+      "intangible",
+      "difusió de bans i ressenyes",
+      "intangible",
+      "comunicació propera i resposta"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada veí",
+     "Endreçar els tràmits més demanats",
+     "Obrir un canal digital i un de presencial",
+     "Asseure les entitats un cop al trimestre",
+     "Explicar en què es gasta el pressupost"
+    ],
+    "centre": "Alcaldia i junta de govern",
+    "bona": "Que cada veí sàpiga en quin punt és el seu tràmit sense haver de tornar a preguntar."
+   },
+   "en": {
+    "nom": "Small town council",
+    "diu": "For a village council or small local administration that handles procedures and services for its residents.",
+    "roles": [
+     "Mayor and governing board",
+     "Residents",
+     "Technical and admin staff",
+     "Provincial and county councils",
+     "Suppliers and contractors",
+     "Local groups and associations",
+     "Resident who spreads the word"
+    ],
+    "pairs": [
+     [
+      "Mayor and governing board",
+      "Residents",
+      "tangible",
+      "services, licences and register",
+      "tangible",
+      "municipal fees and taxes"
+     ],
+     [
+      "Mayor and governing board",
+      "Residents",
+      "intangible",
+      "listening and accountability",
+      "intangible",
+      "trust and improvement ideas"
+     ],
+     [
+      "Technical and admin staff",
+      "Residents",
+      "intangible",
+      "care and clear procedures",
+      "intangible",
+      "questions and incident reports"
+     ],
+     [
+      "Mayor and governing board",
+      "Technical and admin staff",
+      "tangible",
+      "contract, salary and budget",
+      "intangible",
+      "technical judgement and compliance"
+     ],
+     [
+      "Provincial and county councils",
+      "Mayor and governing board",
+      "tangible",
+      "technical help and grants",
+      "intangible",
+      "local data and project development"
+     ],
+     [
+      "Mayor and governing board",
+      "Suppliers and contractors",
+      "tangible",
+      "public contracts and payment",
+      "tangible",
+      "works, supplies and maintenance"
+     ],
+     [
+      "Local groups and associations",
+      "Mayor and governing board",
+      "intangible",
+      "activity and community life",
+      "tangible",
+      "spaces and project grants"
+     ],
+     [
+      "Technical and admin staff",
+      "Local groups and associations",
+      "intangible",
+      "guidance and digital procedures platform",
+      "intangible",
+      "cooperation and village networks"
+     ],
+     [
+      "Resident who spreads the word",
+      "Mayor and governing board",
+      "intangible",
+      "spreading notices and reviews",
+      "intangible",
+      "close communication and replies"
+     ]
+    ],
+    "passos": [
+     "Map what each resident gives and gets",
+     "Sort out the most requested procedures",
+     "Open a digital and a face-to-face channel",
+     "Meet local groups every quarter",
+     "Explain what the budget is spent on"
+    ],
+    "centre": "Mayor and governing board",
+    "bona": "Every resident should know where their request stands without having to ask again."
+   }
+  },
+  {
    "id": "8551_escuela_deportiva_y_recreativa",
    "cnae": "85.51",
    "classe": "Educación deportiva y recreativa",
@@ -8025,6 +12867,1298 @@
    }
   },
   {
+   "id": "8730_residencia_pequena_para_mayores",
+   "cnae": "87.30",
+   "classe": "Asistencia en establecimientos residenciales para personas mayores o con discapacidad física",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🏡",
+   "paraules": "residencia, residentes, familias, cuidados, gerocultoras, enfermería, plaza, residència, residents, famílies, cures, gerocultores, infermeria",
+   "veda": {
+    "clau": [
+     "**Família → equip: història de vida.** Saber qui era la persona canvia com se la cuida.",
+     "**Equip → família: notícies del dia.** Una trucada a temps evita la queixa de després.",
+     "**Residents → direcció: preferències.** Si tenen veu, la residència deixa de ser un hospital.",
+     "**Família → altres famílies: recomanació.** Una plaça es tria per confiança, no per catàleg."
+    ],
+    "falta": [
+     "El desgast i la rotació de l'equip",
+     "La relació de la residència amb el barri"
+    ],
+    "preguntes": [
+     "Què sabeu de la vida de cada resident abans que entri?",
+     "Com s'assabenta una família d'un canvi?",
+     "Què fa que una gerocultora es quedi?"
+    ],
+    "senyals": [
+     "Les famílies venen i es queden a dinar",
+     "Pocs canvis d'equip",
+     "Els residents trien activitats i menús"
+    ]
+   },
+   "es": {
+    "nom": "Residencia pequeña para mayores",
+    "diu": "Para una residencia pequeña que acoge a personas mayores o con discapacidad física y les da cuidados y hogar.",
+    "roles": [
+     "Dirección de la residencia",
+     "Residentes",
+     "Familias",
+     "Equipo de gerocultoras y enfermería",
+     "Departamento de derechos sociales e inspección",
+     "Proveedores de cocina, farmacia y limpieza",
+     "Familia que recomienda"
+    ],
+    "pairs": [
+     [
+      "Dirección de la residencia",
+      "Familias",
+      "tangible",
+      "plaza, cuidados y comidas",
+      "tangible",
+      "cuota mensual y pago"
+     ],
+     [
+      "Equipo de gerocultoras y enfermería",
+      "Residentes",
+      "tangible",
+      "higiene, medicación y atención",
+      "intangible",
+      "confianza y su manera de vivir"
+     ],
+     [
+      "Equipo de gerocultoras y enfermería",
+      "Familias",
+      "intangible",
+      "noticias del día y avisos",
+      "intangible",
+      "historia de vida y visitas"
+     ],
+     [
+      "Dirección de la residencia",
+      "Equipo de gerocultoras y enfermería",
+      "tangible",
+      "contrato, turnos y formación",
+      "intangible",
+      "observaciones y calidad del trato"
+     ],
+     [
+      "Departamento de derechos sociales e inspección",
+      "Dirección de la residencia",
+      "tangible",
+      "acreditación, plazas concertadas e inspección",
+      "tangible",
+      "datos, registros y cumplimiento normativa"
+     ],
+     [
+      "Proveedores de cocina, farmacia y limpieza",
+      "Dirección de la residencia",
+      "tangible",
+      "suministros, cocina y limpieza",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Familias",
+      "Dirección de la residencia",
+      "intangible",
+      "sugerencias y quejas",
+      "intangible",
+      "escucha y comunicación clara"
+     ],
+     [
+      "Residentes",
+      "Dirección de la residencia",
+      "intangible",
+      "preferencias y voz en el consejo",
+      "intangible",
+      "respeto y vida en comunidad"
+     ],
+     [
+      "Familia que recomienda",
+      "Dirección de la residencia",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "puertas abiertas y cercanía"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada residente",
+     "Escribir la historia de vida al ingresar",
+     "Ordenar turnos y registros en una sola herramienta digital",
+     "Abrir un consejo de residentes y familias",
+     "Revisar acreditación y protocolos cada año"
+    ],
+    "centre": "Dirección de la residencia",
+    "bona": "Que la residencia se parezca más a una casa que a un hospital."
+   },
+   "ca": {
+    "nom": "Residència petita per a gent gran",
+    "diu": "Per a una residència petita que acull persones grans o amb discapacitat física i els dona cures i llar.",
+    "roles": [
+     "Direcció de la residència",
+     "Residents",
+     "Famílies",
+     "Equip de gerocultores i infermeria",
+     "Departament de drets socials i inspecció",
+     "Proveïdors de cuina, farmàcia i neteja",
+     "Família que recomana"
+    ],
+    "pairs": [
+     [
+      "Direcció de la residència",
+      "Famílies",
+      "tangible",
+      "plaça, cures i menjars",
+      "tangible",
+      "quota mensual i pagament"
+     ],
+     [
+      "Equip de gerocultores i infermeria",
+      "Residents",
+      "tangible",
+      "higiene, medicació i atenció",
+      "intangible",
+      "confiança i la seva manera de viure"
+     ],
+     [
+      "Equip de gerocultores i infermeria",
+      "Famílies",
+      "intangible",
+      "notícies del dia i avisos",
+      "intangible",
+      "història de vida i visites"
+     ],
+     [
+      "Direcció de la residència",
+      "Equip de gerocultores i infermeria",
+      "tangible",
+      "contracte, torns i formació",
+      "intangible",
+      "observacions i qualitat del tracte"
+     ],
+     [
+      "Departament de drets socials i inspecció",
+      "Direcció de la residència",
+      "tangible",
+      "acreditació, places concertades i inspecció",
+      "tangible",
+      "dades, registres i compliment normativa"
+     ],
+     [
+      "Proveïdors de cuina, farmàcia i neteja",
+      "Direcció de la residència",
+      "tangible",
+      "subministraments, cuina i neteja",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Famílies",
+      "Direcció de la residència",
+      "intangible",
+      "suggeriments i queixes",
+      "intangible",
+      "escolta i comunicació clara"
+     ],
+     [
+      "Residents",
+      "Direcció de la residència",
+      "intangible",
+      "preferències i veu al consell",
+      "intangible",
+      "respecte i vida en comunitat"
+     ],
+     [
+      "Família que recomana",
+      "Direcció de la residència",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "portes obertes i proximitat"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada resident",
+     "Escriure la història de vida en entrar",
+     "Endreçar torns i registres en una sola eina digital",
+     "Obrir un consell de residents i famílies",
+     "Revisar acreditació i protocols cada any"
+    ],
+    "centre": "Direcció de la residència",
+    "bona": "Que la residència s'assembli més a una casa que a un hospital."
+   },
+   "en": {
+    "nom": "Small care home for older people",
+    "diu": "For a small residential home that houses and cares for older or physically disabled people.",
+    "roles": [
+     "Home management",
+     "Residents",
+     "Families",
+     "Care and nursing team",
+     "Social rights department and inspection",
+     "Kitchen, pharmacy and cleaning providers",
+     "Family who recommends"
+    ],
+    "pairs": [
+     [
+      "Home management",
+      "Families",
+      "tangible",
+      "place, care and meals",
+      "tangible",
+      "monthly fee and payment"
+     ],
+     [
+      "Care and nursing team",
+      "Residents",
+      "tangible",
+      "hygiene, medication and care",
+      "intangible",
+      "trust and way of life"
+     ],
+     [
+      "Care and nursing team",
+      "Families",
+      "intangible",
+      "daily news and alerts",
+      "intangible",
+      "life story and visits"
+     ],
+     [
+      "Home management",
+      "Care and nursing team",
+      "tangible",
+      "contract, shifts and training",
+      "intangible",
+      "observations and quality of care"
+     ],
+     [
+      "Social rights department and inspection",
+      "Home management",
+      "tangible",
+      "accreditation, funded places and inspection",
+      "tangible",
+      "data, records and compliance"
+     ],
+     [
+      "Kitchen, pharmacy and cleaning providers",
+      "Home management",
+      "tangible",
+      "supplies, kitchen and cleaning",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Families",
+      "Home management",
+      "intangible",
+      "suggestions and complaints",
+      "intangible",
+      "listening and clear communication"
+     ],
+     [
+      "Residents",
+      "Home management",
+      "intangible",
+      "preferences and a voice on the council",
+      "intangible",
+      "respect and community life"
+     ],
+     [
+      "Family who recommends",
+      "Home management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "open doors and closeness"
+     ]
+    ],
+    "passos": [
+     "Map what each resident gives and gets",
+     "Write the life story on arrival",
+     "Put shifts and records into one digital tool",
+     "Open a residents and families council",
+     "Review accreditation and protocols yearly"
+    ],
+    "centre": "Home management",
+    "bona": "The home should feel more like a house than a hospital."
+   }
+  },
+  {
+   "id": "8810_servicio_de_atencion_a_mayores_y_personas_con_di",
+   "cnae": "88.10",
+   "classe": "Actividades de servicios sociales sin alojamiento para personas mayores o con discapacidad",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🤝",
+   "paraules": "cuidados, domicilio, centro de día, autonomía, familias, dependencia, cuidadoras, cures, domicili, centre de dia, autonomia, famílies, dependència",
+   "veda": {
+    "clau": [
+     "**Família → equip: hàbits i senyals.** Qui millor coneix la persona avisa abans que res es torci.",
+     "**Equip → família: respir.** El que de debò es valora és poder descansar tranquil.",
+     "**Voluntariat → persones usuàries: companyia.** El que cap contracte paga i més allarga la vida.",
+     "**Persona usuària → equip: la seva història.** Sense ella, la cura és tècnica però no és bona."
+    ],
+    "falta": [
+     "El desgast de l'equip de cuidadores",
+     "Qui cuida la família cuidadora"
+    ],
+    "preguntes": [
+     "Què us explica una família quan arriba per primer cop?",
+     "Qui us deriva més persones?",
+     "Què fa que una cuidadora es quedi?"
+    ],
+    "senyals": [
+     "Les famílies avisen de canvis abans de la crisi",
+     "L'equip es queda d'un any a l'altre",
+     "Les persones usuàries trien activitats"
+    ]
+   },
+   "es": {
+    "nom": "Servicio de atención a mayores y personas con discapacidad",
+    "diu": "Para una entidad o pyme que cuida a domicilio o en centro de día a personas mayores o con discapacidad, sin alojamiento.",
+    "roles": [
+     "Dirección del servicio",
+     "Personas usuarias",
+     "Familias cuidadoras",
+     "Equipo de cuidadoras y profesionales",
+     "Servicios sociales del ayuntamiento",
+     "Red de voluntariado y asociaciones",
+     "Familia que recomienda"
+    ],
+    "pairs": [
+     [
+      "Equipo de cuidadoras y profesionales",
+      "Personas usuarias",
+      "tangible",
+      "cuidados y apoyo diario",
+      "intangible",
+      "confianza y su historia de vida"
+     ],
+     [
+      "Dirección del servicio",
+      "Familias cuidadoras",
+      "tangible",
+      "plan de atención elaborado y agenda",
+      "tangible",
+      "cuota y pago del servicio"
+     ],
+     [
+      "Familias cuidadoras",
+      "Equipo de cuidadoras y profesionales",
+      "intangible",
+      "hábitos y señales de alarma",
+      "intangible",
+      "respiro y tranquilidad"
+     ],
+     [
+      "Dirección del servicio",
+      "Equipo de cuidadoras y profesionales",
+      "tangible",
+      "contrato, sueldo y formación",
+      "intangible",
+      "observaciones y calidad del trato"
+     ],
+     [
+      "Servicios sociales del ayuntamiento",
+      "Dirección del servicio",
+      "tangible",
+      "derivaciones y ayudas de dependencia",
+      "tangible",
+      "informes, datos y cumplimiento normativa"
+     ],
+     [
+      "Red de voluntariado y asociaciones",
+      "Personas usuarias",
+      "intangible",
+      "compañía y actividades",
+      "intangible",
+      "vínculo y ganas de participar"
+     ],
+     [
+      "Dirección del servicio",
+      "Red de voluntariado y asociaciones",
+      "intangible",
+      "espacios y coordinación",
+      "intangible",
+      "red comunitaria y difusión"
+     ],
+     [
+      "Familia que recomienda",
+      "Dirección del servicio",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "trato digno y escucha"
+     ],
+     [
+      "Dirección del servicio",
+      "Personas usuarias",
+      "tangible",
+      "transporte y material adaptado",
+      "intangible",
+      "autonomía y bienestar"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada persona usuaria",
+     "Escribir el plan de atención con la familia",
+     "Formar al equipo en trato y autonomía",
+     "Coordinarse con servicios sociales",
+     "Abrir el centro al voluntariado del barrio"
+    ],
+    "centre": "Dirección del servicio",
+    "bona": "Que la persona cuidada decida todo lo que pueda sobre su día."
+   },
+   "ca": {
+    "nom": "Servei d'atenció a gent gran i persones amb discapacitat",
+    "diu": "Per a una entitat o pime que cuida a domicili o en centre de dia persones grans o amb discapacitat, sense allotjament.",
+    "roles": [
+     "Direcció del servei",
+     "Persones usuàries",
+     "Famílies cuidadores",
+     "Equip de cuidadores i professionals",
+     "Serveis socials de l'ajuntament",
+     "Xarxa de voluntariat i associacions",
+     "Família que recomana"
+    ],
+    "pairs": [
+     [
+      "Equip de cuidadores i professionals",
+      "Persones usuàries",
+      "tangible",
+      "cures i suport diari",
+      "intangible",
+      "confiança i la seva història de vida"
+     ],
+     [
+      "Direcció del servei",
+      "Famílies cuidadores",
+      "tangible",
+      "pla d'atenció elaborat i agenda",
+      "tangible",
+      "quota i pagament del servei"
+     ],
+     [
+      "Famílies cuidadores",
+      "Equip de cuidadores i professionals",
+      "intangible",
+      "hàbits i senyals d'alarma",
+      "intangible",
+      "respir i tranquil·litat"
+     ],
+     [
+      "Direcció del servei",
+      "Equip de cuidadores i professionals",
+      "tangible",
+      "contracte, sou i formació",
+      "intangible",
+      "observacions i qualitat del tracte"
+     ],
+     [
+      "Serveis socials de l'ajuntament",
+      "Direcció del servei",
+      "tangible",
+      "derivacions i ajuts de dependència",
+      "tangible",
+      "informes, dades i compliment normativa"
+     ],
+     [
+      "Xarxa de voluntariat i associacions",
+      "Persones usuàries",
+      "intangible",
+      "companyia i activitats",
+      "intangible",
+      "vincle i ganes de participar"
+     ],
+     [
+      "Direcció del servei",
+      "Xarxa de voluntariat i associacions",
+      "intangible",
+      "espais i coordinació",
+      "intangible",
+      "xarxa comunitària i difusió"
+     ],
+     [
+      "Família que recomana",
+      "Direcció del servei",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "tracte digne i escolta"
+     ],
+     [
+      "Direcció del servei",
+      "Persones usuàries",
+      "tangible",
+      "transport i material adaptat",
+      "intangible",
+      "autonomia i benestar"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada persona usuària",
+     "Escriure el pla d'atenció amb la família",
+     "Formar l'equip en tracte i autonomia",
+     "Coordinar-se amb serveis socials",
+     "Obrir el centre al voluntariat del barri"
+    ],
+    "centre": "Direcció del servei",
+    "bona": "Que la persona cuidada decideixi tot el que pugui sobre el seu dia."
+   },
+   "en": {
+    "nom": "Care service for older and disabled people",
+    "diu": "For a small organisation that cares for older or disabled people at home or in a day centre, without lodging.",
+    "roles": [
+     "Service management",
+     "Service users",
+     "Family carers",
+     "Carers and professionals team",
+     "Council social services",
+     "Volunteer and association network",
+     "Family who recommends"
+    ],
+    "pairs": [
+     [
+      "Carers and professionals team",
+      "Service users",
+      "tangible",
+      "care and daily support",
+      "intangible",
+      "trust and life story"
+     ],
+     [
+      "Service management",
+      "Family carers",
+      "tangible",
+      "tailored care plan and schedule",
+      "tangible",
+      "fee and service payment"
+     ],
+     [
+      "Family carers",
+      "Carers and professionals team",
+      "intangible",
+      "habits and warning signs",
+      "intangible",
+      "respite and peace of mind"
+     ],
+     [
+      "Service management",
+      "Carers and professionals team",
+      "tangible",
+      "contract, salary and training",
+      "intangible",
+      "observations and quality of care"
+     ],
+     [
+      "Council social services",
+      "Service management",
+      "tangible",
+      "referrals and dependency grants",
+      "tangible",
+      "reports, data and compliance"
+     ],
+     [
+      "Volunteer and association network",
+      "Service users",
+      "intangible",
+      "company and activities",
+      "intangible",
+      "bond and will to take part"
+     ],
+     [
+      "Service management",
+      "Volunteer and association network",
+      "intangible",
+      "spaces and coordination",
+      "intangible",
+      "community network and outreach"
+     ],
+     [
+      "Family who recommends",
+      "Service management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "dignified care and listening"
+     ],
+     [
+      "Service management",
+      "Service users",
+      "tangible",
+      "transport and adapted equipment",
+      "intangible",
+      "autonomy and wellbeing"
+     ]
+    ],
+    "passos": [
+     "Map what each user gives and gets",
+     "Write the care plan with the family",
+     "Train the team in care and autonomy",
+     "Coordinate with social services",
+     "Open the centre to neighbourhood volunteers"
+    ],
+    "centre": "Service management",
+    "bona": "The person cared for should decide as much as they can about their own day."
+   }
+  },
+  {
+   "id": "8891_escoleta_o_guarderia",
+   "cnae": "88.91",
+   "classe": "Actividades de cuidado diurno de niños",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧸",
+   "paraules": "escoleta, guardería, criatura, familias, educadoras, adaptación, cuidado, llar d'infants, infants, famílies, educadores, adaptació, cura",
+   "veda": {
+    "clau": [
+     "**Família → educadores: hàbits de casa.** Com dorm, què menja, què el calma: sense això, l'adaptació costa el doble.",
+     "**Educadores → família: el relat del dia.** Una foto i dues línies valen més que qualsevol informe.",
+     "**Infants → educadores: senyals.** Diuen el que encara no saben dir amb paraules.",
+     "**Família → altres famílies: recomanació.** Gairebé totes les places noves vénen pel parc."
+    ],
+    "falta": [
+     "Qui cuida l'equip quan una educadora falta",
+     "El que les famílies es diuen entre elles"
+    ],
+    "preguntes": [
+     "Com expliqueu a les famílies com ha anat el dia?",
+     "Què us demanen les famílies a la primera visita?",
+     "Què us fa més difícil l'adaptació?"
+    ],
+    "senyals": [
+     "Les famílies es queden a parlar a la porta",
+     "La llista d'espera ve per recomanació",
+     "L'equip repeteix curs"
+    ]
+   },
+   "es": {
+    "nom": "Escoleta o guardería",
+    "diu": "Para una escoleta o guardería pequeña que cuida y acompaña de día a niños y niñas de cero a tres años.",
+    "roles": [
+     "Dirección de la escoleta",
+     "Familias",
+     "Niños y niñas",
+     "Equipo de educadoras",
+     "Ayuntamiento y departamento de educación",
+     "Proveedores de comidas y material",
+     "Familia que recomienda"
+    ],
+    "pairs": [
+     [
+      "Dirección de la escoleta",
+      "Familias",
+      "tangible",
+      "plaza, horario y servicio de comedor",
+      "tangible",
+      "cuota mensual y matrícula"
+     ],
+     [
+      "Equipo de educadoras",
+      "Niños y niñas",
+      "intangible",
+      "cuidado, juego y vínculo",
+      "intangible",
+      "descubrimientos y señales de cada día"
+     ],
+     [
+      "Equipo de educadoras",
+      "Familias",
+      "intangible",
+      "agenda del día y fotos por app",
+      "intangible",
+      "hábitos de casa y confianza"
+     ],
+     [
+      "Dirección de la escoleta",
+      "Equipo de educadoras",
+      "tangible",
+      "contrato, sueldo y formación",
+      "intangible",
+      "criterio pedagógico y observaciones"
+     ],
+     [
+      "Ayuntamiento y departamento de educación",
+      "Dirección de la escoleta",
+      "tangible",
+      "licencia, inspección y ayudas",
+      "tangible",
+      "datos de plazas y cumplimiento ratios"
+     ],
+     [
+      "Proveedores de comidas y material",
+      "Dirección de la escoleta",
+      "tangible",
+      "comidas elaboradas y material",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Familias",
+      "Dirección de la escoleta",
+      "intangible",
+      "participación en la comunidad educativa",
+      "intangible",
+      "escucha y reuniones de familias"
+     ],
+     [
+      "Familia que recomienda",
+      "Dirección de la escoleta",
+      "intangible",
+      "recomendación y reseñas",
+      "intangible",
+      "jornada de puertas abiertas y redes"
+     ],
+     [
+      "Dirección de la escoleta",
+      "Niños y niñas",
+      "tangible",
+      "espacios seguros y limpieza",
+      "intangible",
+      "alegría y crecimiento"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada familia",
+     "Preparar la adaptación de septiembre",
+     "Acordar con el equipo cómo se cuenta el día",
+     "Revisar licencia, ratios y menús",
+     "Abrir puertas a las familias que preguntan"
+    ],
+    "centre": "Dirección de la escoleta",
+    "bona": "Que cada familia salga por la mañana tranquila y vuelva por la tarde sabiendo cómo ha ido el día."
+   },
+   "ca": {
+    "nom": "Escoleta o llar d'infants",
+    "diu": "Per a una escoleta o llar d'infants petita que cuida i acompanya de dia infants de zero a tres anys.",
+    "roles": [
+     "Direcció de l'escoleta",
+     "Famílies",
+     "Infants",
+     "Equip d'educadores",
+     "Ajuntament i departament d'educació",
+     "Proveïdors de menjar i material",
+     "Família que recomana"
+    ],
+    "pairs": [
+     [
+      "Direcció de l'escoleta",
+      "Famílies",
+      "tangible",
+      "plaça, horari i servei de menjador",
+      "tangible",
+      "quota mensual i matrícula"
+     ],
+     [
+      "Equip d'educadores",
+      "Infants",
+      "intangible",
+      "cura, joc i vincle",
+      "intangible",
+      "descobertes i senyals de cada dia"
+     ],
+     [
+      "Equip d'educadores",
+      "Famílies",
+      "intangible",
+      "agenda del dia i fotos per app",
+      "intangible",
+      "hàbits de casa i confiança"
+     ],
+     [
+      "Direcció de l'escoleta",
+      "Equip d'educadores",
+      "tangible",
+      "contracte, sou i formació",
+      "intangible",
+      "criteri pedagògic i observacions"
+     ],
+     [
+      "Ajuntament i departament d'educació",
+      "Direcció de l'escoleta",
+      "tangible",
+      "llicència, inspecció i ajuts",
+      "tangible",
+      "dades de places i compliment ràtios"
+     ],
+     [
+      "Proveïdors de menjar i material",
+      "Direcció de l'escoleta",
+      "tangible",
+      "menjars elaborats i material",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Famílies",
+      "Direcció de l'escoleta",
+      "intangible",
+      "participació en la comunitat educativa",
+      "intangible",
+      "escolta i reunions de famílies"
+     ],
+     [
+      "Família que recomana",
+      "Direcció de l'escoleta",
+      "intangible",
+      "recomanació i ressenyes",
+      "intangible",
+      "jornada de portes obertes i xarxes"
+     ],
+     [
+      "Direcció de l'escoleta",
+      "Infants",
+      "tangible",
+      "espais segurs i neteja",
+      "intangible",
+      "alegria i creixement"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada família",
+     "Preparar l'adaptació de setembre",
+     "Acordar amb l'equip com s'explica el dia",
+     "Revisar llicència, ràtios i menús",
+     "Obrir portes a les famílies que pregunten"
+    ],
+    "centre": "Direcció de l'escoleta",
+    "bona": "Que cada família marxi al matí tranquil·la i torni a la tarda sabent com ha anat el dia."
+   },
+   "en": {
+    "nom": "Nursery and childcare",
+    "diu": "For a small nursery that cares for and accompanies children from birth to three during the day.",
+    "roles": [
+     "Nursery management",
+     "Families",
+     "Children",
+     "Educators team",
+     "Council and education department",
+     "Food and supplies providers",
+     "Family who recommends"
+    ],
+    "pairs": [
+     [
+      "Nursery management",
+      "Families",
+      "tangible",
+      "place, timetable and meal service",
+      "tangible",
+      "monthly fee and enrolment"
+     ],
+     [
+      "Educators team",
+      "Children",
+      "intangible",
+      "care, play and bond",
+      "intangible",
+      "discoveries and daily signals"
+     ],
+     [
+      "Educators team",
+      "Families",
+      "intangible",
+      "daily log and photos by app",
+      "intangible",
+      "home habits and trust"
+     ],
+     [
+      "Nursery management",
+      "Educators team",
+      "tangible",
+      "contract, salary and training",
+      "intangible",
+      "teaching judgement and observations"
+     ],
+     [
+      "Council and education department",
+      "Nursery management",
+      "tangible",
+      "licence, inspection and grants",
+      "tangible",
+      "place data and ratio compliance"
+     ],
+     [
+      "Food and supplies providers",
+      "Nursery management",
+      "tangible",
+      "prepared meals and supplies",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Families",
+      "Nursery management",
+      "intangible",
+      "involvement in the school community",
+      "intangible",
+      "listening and family meetings"
+     ],
+     [
+      "Family who recommends",
+      "Nursery management",
+      "intangible",
+      "recommendation and reviews",
+      "intangible",
+      "open day and social media"
+     ],
+     [
+      "Nursery management",
+      "Children",
+      "tangible",
+      "safe spaces and cleaning",
+      "intangible",
+      "joy and growth"
+     ]
+    ],
+    "passos": [
+     "Map what each family gives and gets",
+     "Prepare the September settling-in",
+     "Agree with the team how the day is reported",
+     "Check licence, ratios and menus",
+     "Open doors to enquiring families"
+    ],
+    "centre": "Nursery management",
+    "bona": "Each family should leave calm in the morning and come back knowing how the day went."
+   }
+  },
+  {
+   "id": "8899_entidad_social_de_barrio",
+   "cnae": "88.99",
+   "classe": "Otras actividades de servicios sociales sin alojamiento n.c.o.p.",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🫶",
+   "paraules": "entidad, acompañamiento, barrio, inclusión, proyectos, voluntariado, subvención, entitat, acompanyament, barri, inclusió, projectes, voluntariat",
+   "veda": {
+    "clau": [
+     "**Participants → equip: les seves necessitats.** Si no les diuen ells, el projecte respon a una altra pregunta.",
+     "**Voluntariat → participants: temps.** El que cap subvenció paga i més es nota.",
+     "**Xarxa del barri → entitat: derivacions.** Les persones arriben per la botiga, l'escola o el CAP.",
+     "**Entitat → finançadors: aprenentatges.** El que s'aprèn val tant com el que es justifica."
+    ],
+    "falta": [
+     "El temps que l'equip perd justificant en lloc d'acompanyar",
+     "Qui decideix quan un projecte s'acaba"
+    ],
+    "preguntes": [
+     "Per on us arriben les persones que acompanyeu?",
+     "Quina participant ara ajuda a d'altres?",
+     "Quina justificació us costa més cada any?"
+    ],
+    "senyals": [
+     "Participants que tornen com a voluntaris",
+     "Finançament de més d'una font",
+     "Entitats del barri que deriven i reben"
+    ]
+   },
+   "es": {
+    "nom": "Entidad social de barrio",
+    "diu": "Para una asociación o entidad pequeña que acompaña a personas y familias del barrio con proyectos de inclusión, sin alojamiento.",
+    "roles": [
+     "Junta de la entidad",
+     "Personas participantes",
+     "Equipo técnico",
+     "Voluntariado",
+     "Administración y financiadores",
+     "Red de entidades y comercios del barrio",
+     "Socia que difunde"
+    ],
+    "pairs": [
+     [
+      "Equipo técnico",
+      "Personas participantes",
+      "intangible",
+      "servicio de acompañamiento y orientación",
+      "intangible",
+      "confianza y sus necesidades"
+     ],
+     [
+      "Junta de la entidad",
+      "Equipo técnico",
+      "tangible",
+      "contrato, sueldo y plan de proyecto",
+      "intangible",
+      "datos de impacto y aprendizajes"
+     ],
+     [
+      "Voluntariado",
+      "Personas participantes",
+      "intangible",
+      "tiempo, compañía y sesiones de taller",
+      "intangible",
+      "vínculo y sentido"
+     ],
+     [
+      "Junta de la entidad",
+      "Voluntariado",
+      "intangible",
+      "formación y reconocimiento",
+      "intangible",
+      "compromiso y horas"
+     ],
+     [
+      "Administración y financiadores",
+      "Junta de la entidad",
+      "tangible",
+      "subvenciones y convenios",
+      "tangible",
+      "justificación, facturas y cumplimiento"
+     ],
+     [
+      "Red de entidades y comercios del barrio",
+      "Equipo técnico",
+      "intangible",
+      "derivaciones y espacios cedidos",
+      "intangible",
+      "colaboración y conocimiento del barrio"
+     ],
+     [
+      "Red de entidades y comercios del barrio",
+      "Personas participantes",
+      "tangible",
+      "alimentos, material y oportunidades de empleo",
+      "intangible",
+      "participación y vida vecinal"
+     ],
+     [
+      "Socia que difunde",
+      "Junta de la entidad",
+      "tangible",
+      "cuota de socia",
+      "intangible",
+      "boletín y relato del impacto"
+     ],
+     [
+      "Socia que difunde",
+      "Red de entidades y comercios del barrio",
+      "intangible",
+      "difusión en redes y web",
+      "intangible",
+      "visibilidad y nuevas alianzas"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada persona participante",
+     "Ordenar los datos de cada proyecto en una herramienta común",
+     "Sentarse con las entidades del barrio",
+     "Cuidar y formar al voluntariado",
+     "Contar el impacto a socias y financiadores"
+    ],
+    "centre": "Junta de la entidad",
+    "bona": "Que la persona acompañada acabe acompañando a otra."
+   },
+   "ca": {
+    "nom": "Entitat social de barri",
+    "diu": "Per a una associació o entitat petita que acompanya persones i famílies del barri amb projectes d'inclusió, sense allotjament.",
+    "roles": [
+     "Junta de l'entitat",
+     "Persones participants",
+     "Equip tècnic",
+     "Voluntariat",
+     "Administració i finançadors",
+     "Xarxa d'entitats i comerços del barri",
+     "Sòcia que difon"
+    ],
+    "pairs": [
+     [
+      "Equip tècnic",
+      "Persones participants",
+      "intangible",
+      "servei d'acompanyament i orientació",
+      "intangible",
+      "confiança i les seves necessitats"
+     ],
+     [
+      "Junta de l'entitat",
+      "Equip tècnic",
+      "tangible",
+      "contracte, sou i pla de projecte",
+      "intangible",
+      "dades d'impacte i aprenentatges"
+     ],
+     [
+      "Voluntariat",
+      "Persones participants",
+      "intangible",
+      "temps, companyia i sessions de taller",
+      "intangible",
+      "vincle i sentit"
+     ],
+     [
+      "Junta de l'entitat",
+      "Voluntariat",
+      "intangible",
+      "formació i reconeixement",
+      "intangible",
+      "compromís i hores"
+     ],
+     [
+      "Administració i finançadors",
+      "Junta de l'entitat",
+      "tangible",
+      "subvencions i convenis",
+      "tangible",
+      "justificació, factures i compliment"
+     ],
+     [
+      "Xarxa d'entitats i comerços del barri",
+      "Equip tècnic",
+      "intangible",
+      "derivacions i espais cedits",
+      "intangible",
+      "col·laboració i coneixement del barri"
+     ],
+     [
+      "Xarxa d'entitats i comerços del barri",
+      "Persones participants",
+      "tangible",
+      "aliments, material i oportunitats de feina",
+      "intangible",
+      "participació i vida veïnal"
+     ],
+     [
+      "Sòcia que difon",
+      "Junta de l'entitat",
+      "tangible",
+      "quota de sòcia",
+      "intangible",
+      "butlletí i relat de l'impacte"
+     ],
+     [
+      "Sòcia que difon",
+      "Xarxa d'entitats i comerços del barri",
+      "intangible",
+      "difusió a xarxes i web",
+      "intangible",
+      "visibilitat i noves aliances"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada persona participant",
+     "Endreçar les dades de cada projecte en una eina comuna",
+     "Asseure's amb les entitats del barri",
+     "Cuidar i formar el voluntariat",
+     "Explicar l'impacte a sòcies i finançadors"
+    ],
+    "centre": "Junta de l'entitat",
+    "bona": "Que la persona acompanyada acabi acompanyant-ne una altra."
+   },
+   "en": {
+    "nom": "Neighbourhood social organisation",
+    "diu": "For a small association that supports local people and families with inclusion projects, without lodging.",
+    "roles": [
+     "Board",
+     "Participants",
+     "Staff team",
+     "Volunteers",
+     "Public bodies and funders",
+     "Network of local groups and shops",
+     "Member who spreads the word"
+    ],
+    "pairs": [
+     [
+      "Staff team",
+      "Participants",
+      "intangible",
+      "support and guidance service",
+      "intangible",
+      "trust and their needs"
+     ],
+     [
+      "Board",
+      "Staff team",
+      "tangible",
+      "contract, salary and project plan",
+      "intangible",
+      "impact data and lessons"
+     ],
+     [
+      "Volunteers",
+      "Participants",
+      "intangible",
+      "time, company and workshop sessions",
+      "intangible",
+      "bond and meaning"
+     ],
+     [
+      "Board",
+      "Volunteers",
+      "intangible",
+      "training and recognition",
+      "intangible",
+      "commitment and hours"
+     ],
+     [
+      "Public bodies and funders",
+      "Board",
+      "tangible",
+      "grants and agreements",
+      "tangible",
+      "reports, invoices and compliance"
+     ],
+     [
+      "Network of local groups and shops",
+      "Staff team",
+      "intangible",
+      "referrals and lent spaces",
+      "intangible",
+      "cooperation and local knowledge"
+     ],
+     [
+      "Network of local groups and shops",
+      "Participants",
+      "tangible",
+      "food, supplies and job openings",
+      "intangible",
+      "involvement and neighbourhood life"
+     ],
+     [
+      "Member who spreads the word",
+      "Board",
+      "tangible",
+      "membership fee",
+      "intangible",
+      "newsletter and impact story"
+     ],
+     [
+      "Member who spreads the word",
+      "Network of local groups and shops",
+      "intangible",
+      "spreading on social media and web",
+      "intangible",
+      "visibility and new alliances"
+     ]
+    ],
+    "passos": [
+     "Map what each participant gives and gets",
+     "Put each project's data in one shared tool",
+     "Sit down with local organisations",
+     "Look after and train volunteers",
+     "Tell members and funders about the impact"
+    ],
+    "centre": "Board",
+    "bona": "The person supported should end up supporting someone else."
+   }
+  },
+  {
    "id": "9031_sala_de_artes_escenicas_y_musica",
    "cnae": "90.31",
    "classe": "Explotación de instalaciones y lugares artísticos",
@@ -8376,6 +14510,329 @@
     "especificitat": 5,
     "global": 4,
     "falla": "Falta la distribuidora o la entidad de derechos de autor como rol propio."
+   }
+  },
+  {
+   "id": "9111_biblioteca_de_barrio_o_de_pueblo",
+   "cnae": "91.11",
+   "classe": "Actividades de bibliotecas",
+   "estat": "esborrany",
+   "data": "2026-12-09",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "📚",
+   "paraules": "biblioteca, lectores, préstamo, club de lectura, actividades, fondo, carné, biblioteca, lectors, préstec, club de lectura, activitats, fons",
+   "veda": {
+    "clau": [
+     "**Lectors → equip: desiderates.** Diuen què comprar millor que cap estadística.",
+     "**Equip → lectors: recomanació.** El tracte de qui coneix el fons fa tornar.",
+     "**Escoles → biblioteca: grups.** Porten el públic de demà i la seva família.",
+     "**Lector → barri: ressenyes.** El club de lectura creix pel boca-orella."
+    ],
+    "falta": [
+     "La biblioteca com a lloc on el barri es troba, més enllà del préstec",
+     "Qui escolta els que no hi entren mai"
+    ],
+    "preguntes": [
+     "Quina activitat us omple més la sala?",
+     "Qui us demana llibres que no teniu?",
+     "Quina entitat del barri encara no hi ve?"
+    ],
+    "senyals": [
+     "Lectors que proposen activitats",
+     "Escoles que hi tornen cada any",
+     "Peticions que es compren i es presten"
+    ]
+   },
+   "es": {
+    "nom": "Biblioteca de barrio o de pueblo",
+    "diu": "Para una biblioteca pública pequeña o de entidad que presta libros y abre un espacio de lectura y actividades al barrio.",
+    "roles": [
+     "Dirección de la biblioteca",
+     "Usuarios y lectores",
+     "Equipo bibliotecario",
+     "Ayuntamiento y red de bibliotecas",
+     "Escuelas y entidades del barrio",
+     "Editoriales, librerías y distribuidoras",
+     "Lector que recomienda"
+    ],
+    "pairs": [
+     [
+      "Equipo bibliotecario",
+      "Usuarios y lectores",
+      "tangible",
+      "préstamo, carné y contenidos digitales",
+      "intangible",
+      "peticiones y desideratas"
+     ],
+     [
+      "Equipo bibliotecario",
+      "Usuarios y lectores",
+      "intangible",
+      "recomendaciones y acogida",
+      "intangible",
+      "fidelidad y comunidad lectora"
+     ],
+     [
+      "Dirección de la biblioteca",
+      "Equipo bibliotecario",
+      "tangible",
+      "contrato, sueldo y formación",
+      "intangible",
+      "criterio y conocimiento del público"
+     ],
+     [
+      "Ayuntamiento y red de bibliotecas",
+      "Dirección de la biblioteca",
+      "tangible",
+      "presupuesto, catálogo común y sistema",
+      "tangible",
+      "datos de uso y cumplimiento"
+     ],
+     [
+      "Dirección de la biblioteca",
+      "Editoriales, librerías y distribuidoras",
+      "tangible",
+      "pedido de compra",
+      "tangible",
+      "libros y distribución"
+     ],
+     [
+      "Escuelas y entidades del barrio",
+      "Dirección de la biblioteca",
+      "intangible",
+      "grupos y propuestas de actividades",
+      "intangible",
+      "espacios y colaboración"
+     ],
+     [
+      "Dirección de la biblioteca",
+      "Usuarios y lectores",
+      "intangible",
+      "agenda de actividades y club de lectura",
+      "intangible",
+      "participación y ideas"
+     ],
+     [
+      "Lector que recomienda",
+      "Dirección de la biblioteca",
+      "intangible",
+      "recomendación y reseñas en redes",
+      "intangible",
+      "reconocimiento y difusión"
+     ],
+     [
+      "Editoriales, librerías y distribuidoras",
+      "Equipo bibliotecario",
+      "intangible",
+      "novedades y encuentros con autores",
+      "intangible",
+      "visibilidad y promoción"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué da y qué recibe cada lector",
+     "Revisar el fondo con las peticiones",
+     "Sentarse con escuelas y entidades",
+     "Programar actividades con quien las pide",
+     "Contar al ayuntamiento lo que pasa en sala"
+    ],
+    "centre": "Dirección de la biblioteca",
+    "bona": "Que quien entra a buscar un libro salga con ganas de volver."
+   },
+   "ca": {
+    "nom": "Biblioteca de barri o de poble",
+    "diu": "Per a una biblioteca pública petita o d'entitat que presta llibres i obre un espai de lectura i activitats al barri.",
+    "roles": [
+     "Direcció de la biblioteca",
+     "Usuaris i lectors",
+     "Equip bibliotecari",
+     "Ajuntament i xarxa de biblioteques",
+     "Escoles i entitats del barri",
+     "Editorials, llibreries i distribuïdores",
+     "Lector que recomana"
+    ],
+    "pairs": [
+     [
+      "Equip bibliotecari",
+      "Usuaris i lectors",
+      "tangible",
+      "préstec, carnet i continguts digitals",
+      "intangible",
+      "peticions i desiderates"
+     ],
+     [
+      "Equip bibliotecari",
+      "Usuaris i lectors",
+      "intangible",
+      "recomanacions i acollida",
+      "intangible",
+      "fidelitat i comunitat lectora"
+     ],
+     [
+      "Direcció de la biblioteca",
+      "Equip bibliotecari",
+      "tangible",
+      "contracte, sou i formació",
+      "intangible",
+      "criteri i coneixement del públic"
+     ],
+     [
+      "Ajuntament i xarxa de biblioteques",
+      "Direcció de la biblioteca",
+      "tangible",
+      "pressupost, catàleg comú i sistema",
+      "tangible",
+      "dades d'ús i compliment"
+     ],
+     [
+      "Direcció de la biblioteca",
+      "Editorials, llibreries i distribuïdores",
+      "tangible",
+      "comanda de compra",
+      "tangible",
+      "llibres i distribució"
+     ],
+     [
+      "Escoles i entitats del barri",
+      "Direcció de la biblioteca",
+      "intangible",
+      "grups i propostes d'activitats",
+      "intangible",
+      "espais i col·laboració"
+     ],
+     [
+      "Direcció de la biblioteca",
+      "Usuaris i lectors",
+      "intangible",
+      "agenda d'activitats i club de lectura",
+      "intangible",
+      "participació i idees"
+     ],
+     [
+      "Lector que recomana",
+      "Direcció de la biblioteca",
+      "intangible",
+      "recomanació i ressenyes a xarxes",
+      "intangible",
+      "reconeixement i difusió"
+     ],
+     [
+      "Editorials, llibreries i distribuïdores",
+      "Equip bibliotecari",
+      "intangible",
+      "novetats i trobades amb autors",
+      "intangible",
+      "visibilitat i promoció"
+     ]
+    ],
+    "passos": [
+     "Dibuixar què dona i què rep cada lector",
+     "Revisar el fons amb les peticions",
+     "Asseure's amb escoles i entitats",
+     "Programar activitats amb qui les demana",
+     "Explicar a l'ajuntament el que passa a la sala"
+    ],
+    "centre": "Direcció de la biblioteca",
+    "bona": "Que qui entra a buscar un llibre en surti amb ganes de tornar."
+   },
+   "en": {
+    "nom": "Neighbourhood or village library",
+    "diu": "For a small public or community library that lends books and opens a reading and activity space to the neighbourhood.",
+    "roles": [
+     "Library management",
+     "Users and readers",
+     "Library staff",
+     "Council and library network",
+     "Schools and local groups",
+     "Publishers, bookshops and distributors",
+     "Reader who recommends"
+    ],
+    "pairs": [
+     [
+      "Library staff",
+      "Users and readers",
+      "tangible",
+      "loans, card and digital content",
+      "intangible",
+      "requests and wish lists"
+     ],
+     [
+      "Library staff",
+      "Users and readers",
+      "intangible",
+      "recommendations and welcome",
+      "intangible",
+      "loyalty and reading community"
+     ],
+     [
+      "Library management",
+      "Library staff",
+      "tangible",
+      "contract, salary and training",
+      "intangible",
+      "judgement and audience knowledge"
+     ],
+     [
+      "Council and library network",
+      "Library management",
+      "tangible",
+      "budget, shared catalogue and system",
+      "tangible",
+      "usage data and compliance"
+     ],
+     [
+      "Library management",
+      "Publishers, bookshops and distributors",
+      "tangible",
+      "purchase order",
+      "tangible",
+      "books and distribution"
+     ],
+     [
+      "Schools and local groups",
+      "Library management",
+      "intangible",
+      "groups and activity ideas",
+      "intangible",
+      "spaces and cooperation"
+     ],
+     [
+      "Library management",
+      "Users and readers",
+      "intangible",
+      "activity programme and book club",
+      "intangible",
+      "participation and ideas"
+     ],
+     [
+      "Reader who recommends",
+      "Library management",
+      "intangible",
+      "recommendation and online reviews",
+      "intangible",
+      "recognition and publicity"
+     ],
+     [
+      "Publishers, bookshops and distributors",
+      "Library staff",
+      "intangible",
+      "new titles and author talks",
+      "intangible",
+      "visibility and promotion"
+     ]
+    ],
+    "passos": [
+     "Map what each reader gives and gets",
+     "Review the collection against requests",
+     "Sit down with schools and local groups",
+     "Plan activities with those who ask for them",
+     "Tell the council what happens in the room"
+    ],
+    "centre": "Library management",
+    "bona": "Whoever comes in for a book should leave wanting to come back."
    }
   },
   {

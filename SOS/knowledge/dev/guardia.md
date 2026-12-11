@@ -116,12 +116,14 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     fa passar les respostes pel mateix camí (salut, descartats, `build-base-vna.js`).
     Test que ho cobreixi. (#405)
 16. [ ] Lots de 10 en l'ordre de `pendents` (des del 02/12/2026, els focus A–E; abans, l'hostaleria 55.x).
-    Marca aquí el lot i el PR: «lot N · codis · entrats/descartats (#PR)».
+    Marca aquí el lot i el PR: «lot N · codis · entrats/descartats (#457)».
     Cada ofici diu les àrees que li falten (`arees_falten`, de `MapaValor.arees`):
     una àrea crítica que falta va a «falta», o l'ofici no entra.
     - [x] lot 1 · 55.10 55.30 55.40 55.90 56.12 56.21 56.22 56.40 46.11 46.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#424)
     - [x] lot 2 · focus A (Fent Pinya) · 93.12 94.99 85.51 85.52 93.29 93.19 90.31 72.20 78.10 94.12 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #447 (#448)
     - [x] lot 3 · focus B (Events Penedès) · 01.21 11.01 46.34 47.25 79.11 79.12 49.39 74.20 96.23 77.39 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#452)
+    - [x] lot 4 · focus C (TeamTowers Humà) · 69.20 69.10 73.11 62.10 62.20 63.10 59.11 18.12 73.20 82.99 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#457)
+    - [x] lot 5 · focus D (SOS comunitari) · 84.11 88.10 88.91 88.99 87.30 35.14 91.11 10.71 47.21 01.13 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #457 (#459)
     - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
@@ -129,6 +131,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] 05/12/2026 · 30 oficis (lots 1–3): mitjana global 3,77 (23 amb 4, 7 amb 3); cap torna a `pendents`. Els pitjors: 49.39, 46.11, 46.12, 56.40, 77.39, 85.52, 93.29. Es repeteix el rol que recomana genèric (11 de 30) i les classes àmplies reduïdes al focus. Cap `arees_falten`. Informe a `banc-mapes/resultats/jutgessa-2026-12-05/`; va sobre el #452 (#453)
 18. [ ] Cada 4 lots: la cobertura de `base.json` (exacta / aproximada /
     només sector) en una línia aquí, per veure si el client ha de triar menys.
+    - [x] 07/12/2026, després del lot 4: de 651 classes, 59 exactes, 318 aproximades i 274 només sector (cap sense res); 40 oficis generats a la base, tots esborrany (#457)
 19. [ ] Qui decideix (`MapaValor.decideix`, 22/11/2026): a cada ofici i model
     sense ningú que decideixi, el rol que ho fa (propietària, gerència, junta)
     amb el que dona i rep. `build-base-vna.js` ho compta: avui 33 de 35 peces
@@ -141,7 +144,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#449) · [x] logística (#454) · [ ] producció · [ ] operacions · [ ] persones ·
+  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [ ] persones ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -269,6 +272,63 @@ per setmana, la volta sencera en sis setmanes)
     (canvi del motor, peça a part). Per a la cua D: a cada ofici, qui li porta
     el material, l'espai o el transport amb el que dona i rep, o
     `arees.logistics: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **producció** (08/12/2026, dimarts; la cua A–C torna a no tenir res
+  a fer: A6, A8, B11 i C12–C14 esperen el #430, i els tests vermells de
+  `run.mjs` són de l'app, la portada, `vna.html`, `formacio.html` o `cliente/`
+  · #458, va sobre el #457):
+  - Documents: 6 del tronc comú porten el rol (els sectors alimentació,
+    economia circular, energia i producte artesà, `vision/taulers-colla.md` i
+    `vision/aigua-solar-xarxa.md`). Hi faltaven dos: `vna/sectors/producte_digital.md`,
+    on l'«Equip producte» fa la funcionalitat (desenvolupament, que és
+    producció al tronc comú), i `vision/aigua-escola-sector.md`, la germana
+    d'`aigua-solar-xarxa.md`, que diu que cada planta és la llavor d'un sector
+    (qui fabrica, qui conrea, qui en treu un producte). Ara porten `production`
+    / `producción`, sense canviar res més. Cap enllaç relatiu mort als vuit;
+    `cervell.js --check` en verd, 56 documents.
+  - VNA (`MapaValor.arees` sobre les 75 peces de `base.json` amb transaccions,
+    lot 4 inclòs): 56 cobreixen l'àrea (sobretot per «produc», «elabor»,
+    «diseño», «bodega»), 19 no: 3 de 7 models (servei de proximitat, servei
+    tècnic, cura social), 9 de 14 sectors (ocupació, habitatge, energia, cures,
+    cultura, digitalització, joventut, mobilitat, acollida) i 7 oficis (escola
+    d'idiomes, formació de professionals, coworking, experiències
+    turístiques, esdeveniments, salut autònoma, serveis professionals).
+    **Energia diu producció a la capçalera i el mapa no ho diu**, tot i tenir
+    «energía», «instalación» i «puesta en marcha». En els oficis de serveis la
+    cosa que es fa té un altre nom: «entregable especializado» (servei
+    tècnic), «evento listo» (esdeveniments), «obra y ensayo» i «programación»
+    (cultura). Es podria afegir «entregable», «obra», «programaci»,
+    «generaci» i «energi» a les paraules de producció (canvi del motor, peça a
+    part). Per a la cua D: a cada ofici, qui fa la cosa que es ven (el servei,
+    la sessió, l'esdeveniment) amb el que dona i rep, o
+    `arees.production: "no-aplica"` si de debò no n'hi ha.
+
+- Torn d'**operacions** (10/12/2026, dijous · #460, va sobre el #459 i el #458):
+  - Documents: 12 del tronc comú porten el rol (el backlog, el guardià, el
+    kanban amb IA, el backlog beta, la guia del flux de valor i set sectors del
+    VNA: cura social, cures, mobilitat, producte digital, servei de proximitat,
+    servei tècnic i territori). Hi faltava `vna/sectors/turisme.md`, on els
+    guies fan l'experiència i porten «reserves i grups», i els allotjaments
+    acullen el visitant cada dia: ara porta `operations`, sense canviar res
+    més. Cap enllaç relatiu mort als tretze; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 85 peces de `base.json` amb transaccions,
+    lots 4 i 5 inclosos): 69 cobreixen l'àrea (sobretot per «atención»,
+    «entrega», «calidad», «mantenimiento»), 16 no: 3 de 7 models (negoci,
+    producte artesà, producte digital), 10 de 14 sectors (dinamització
+    comercial, ocupació, habitatge, cures, cultura, economia circular,
+    digitalització, joventut, mobilitat, acollida) i 3 de 64 oficis (formació
+    de professionals, restaurant, serveis professionals). Els oficis gairebé
+    hi són tots; el forat és als sectors comunitaris. **Cures, mobilitat i
+    producte digital diuen operacions a la capçalera i el mapa no ho diu**, tot
+    i tenir «acompañamiento», «frecuencia y cobertura» i «servidores». El
+    restaurant té «comida y bebida servidas», l'economia circular
+    «reparación» i la digitalització «incidencias» i «servicios mantenidos»
+    (que no casa amb «mantenim»). Es podria afegir «servid/servit», «acompa»,
+    «repara», «incidenc», «freqüènc/frecuenc» i «manten» a les paraules
+    d'operacions (canvi del motor, peça a part). Per a la cua D: a cada
+    ofici, qui fa que funcioni cada dia (atenció, entrega, manteniment,
+    incidències) amb el que dona i rep, o `arees.operations: "no-aplica"` si
+    de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 

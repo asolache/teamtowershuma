@@ -1,7 +1,7 @@
 ---
 tipo: propuesta
 de: huma
-rol: [red, personas]
+rol: [red, personas, producción]
 fase: crea
 visible: privada
 estado: borrador
