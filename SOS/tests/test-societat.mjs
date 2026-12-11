@@ -85,7 +85,8 @@ else {
   ok(/#societat$/.test(p.url()), 'la miga de pan torna a la societat');
   await p.goto('about:blank'); await p.goto('http://sos.local/SOS/cervell.html#societat');
   await p.waitForSelector('#cvSoc .soc-g button', { timeout: 8000 });
-  await p.click('#cvSoc .soc-p .soc-g button >> nth=0');
+  // qui recomana, pel seu nom: l'ordre dels ponts (per sectors) canvia amb cada lot d'oficis
+  await p.click('#cvSoc .soc-p .soc-g button[data-r=\'["pont","recomana"]\']');
   ok(/#societat\/pont\/recomana$/.test(p.url()), 'el rol pont té el seu enllaç');
   ok(await p.$$eval('#cvSoc .soc-g button', bs => bs.length >= 2), 'el pont diu a quins oficis surt');
   ok(await p.$eval('#cvSoc a.soc-a', a => a.getAttribute('href') === '/SOS/formacio.html#m10'), 'el pont porta el seu mòdul');
