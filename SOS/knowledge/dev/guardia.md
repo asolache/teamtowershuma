@@ -129,6 +129,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
     També mira les dotze àrees: les que falten, ¿són de debò fora de l'ofici?
     - [x] 05/12/2026 · 30 oficis (lots 1–3): mitjana global 3,77 (23 amb 4, 7 amb 3); cap torna a `pendents`. Els pitjors: 49.39, 46.11, 46.12, 56.40, 77.39, 85.52, 93.29. Es repeteix el rol que recomana genèric (11 de 30) i les classes àmplies reduïdes al focus. Cap `arees_falten`. Informe a `banc-mapes/resultats/jutgessa-2026-12-05/`; va sobre el #452 (#453)
+    - [x] 12/12/2026 · 20 oficis (lots 4–5): mitjana global 3,90 (18 amb 4, 2 amb 3); cap torna a `pendents`. Els pitjors: 35.14 (el peatge el cobra la comercialitzadora) i 82.99 (classe calaix). Reciprocitat, la més baixa (3,55): l'última transacció sovint no torna amb sentit. Encara genèric el rol que recomana (14 de 20) i no es veu qui paga quan paga l'administració. Cap `arees_falten`. Informe a `banc-mapes/resultats/jutgessa-2026-12-12/` (#463)
 18. [ ] Cada 4 lots: la cobertura de `base.json` (exacta / aproximada /
     només sector) en una línia aquí, per veure si el client ha de triar menys.
     - [x] 07/12/2026, després del lot 4: de 651 classes, 59 exactes, 318 aproximades i 274 només sector (cap sense res); 40 oficis generats a la base, tots esborrany (#457)
