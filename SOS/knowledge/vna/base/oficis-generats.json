@@ -323,6 +323,14 @@
     ],
     "centre": "Farm owner",
     "bona": "What gets planted should be decided with those who will eat it."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "La cooperativa da «confianza en lo de proximidad» a las familias sin relación real, y falta la venta en el mercado de payés."
    }
   },
   {
@@ -1000,6 +1008,14 @@
     ],
     "centre": "Bakery owner",
     "bona": "Tomorrow's bread should be decided by what sold today."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "El rol que recomienda es genérico («pan de siempre»); faltan los encargos de pastelería para celebraciones como flujo propio."
    }
   },
   {
@@ -1653,6 +1669,14 @@
     ],
     "centre": "Print shop owner",
     "bona": "Clients should leave knowing which paper suits them and when it will be ready."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "La última relación no vuelve con sentido (presupuesto a cambio de «fotos para la web») y falta la prueba de imprenta que el cliente aprueba."
    }
   },
   {
@@ -1976,6 +2000,14 @@
     ],
     "centre": "Management and board",
     "bona": "A fault should be fixed before a resident has to call twice."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "El abonado paga el peaje a la distribuidora y también a través de la comercializadora; en España lo cobra la comercializadora. Un «vecino que difunde» reseñas no encaja en una red sin competencia."
    }
   },
   {
@@ -3361,6 +3393,14 @@
     ],
     "centre": "Shop owner",
     "bona": "Customers should know what is at its best today without having to ask."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El rol que recomienda es genérico y «pedidos por app y datos de compra» suena a plantilla; falta la merma y qué se hace con lo que no se vende."
    }
   },
   {
@@ -7200,6 +7240,14 @@
     ],
     "centre": "Production company director",
     "bona": "Clients should recognise themselves in the story and want to show it."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Mezcla vídeo de empresa y obra para plataformas sin decir a cuál se ajusta; el espectador que recomienda a los clientes que encargan es un rol forzado."
    }
   },
   {
@@ -7523,6 +7571,14 @@
     ],
     "centre": "Software studio management",
     "bona": "Clients should see something working every few weeks, not only at the end."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El rol que recomienda es genérico; falta la persona del cliente que lleva el proyecto y decide qué entra en cada fase."
    }
   },
   {
@@ -7846,6 +7902,14 @@
     ],
     "centre": "Consultancy director",
     "bona": "Clients shouldn't notice IT because it simply works."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El boletín de seguridad llega de los partners y no de fabricantes ni del INCIBE; falta el incidente de seguridad (un ataque) y quién responde."
    }
   },
   {
@@ -8169,6 +8233,14 @@
     ],
     "centre": "Hosting company management",
     "bona": "When something goes down, clients should know what's happening before they ask."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Del equipo de guardia vuelve «avisos y datos de uso», eco de lo que da; falta el dominio y el registrador, que es por donde entra el cliente."
    }
   },
   {
@@ -8492,6 +8564,14 @@
     ],
     "centre": "Managing partner",
     "bona": "Clients should understand their case and the likely cost before it starts."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "No aparecen la parte contraria ni su letrado, y la socia da «difusión en redes» a quien la recomienda, al revés de lo habitual."
    }
   },
   {
@@ -8815,6 +8895,14 @@
     ],
     "centre": "Firm management",
     "bona": "Clients should hear it from their advisor before they hear it from the tax agency."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Hacienda solo devuelve «requerimientos»; falta el cliente que trae los papeles tarde, el cuello de botella de cada trimestre."
    }
   },
   {
@@ -9489,6 +9577,14 @@
     ],
     "centre": "Agency director",
     "bona": "Every campaign should start with a measurable goal and end by reporting what happened."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "No vuelve al anunciante lo que la campaña vende o mueve, que es justo lo que promete medir."
    }
   },
   {
@@ -9812,6 +9908,14 @@
     ],
     "centre": "Research firm director",
     "bona": "Every study should end in a decision the client knows how to make."
+   },
+   "nota": {
+    "roles": 5,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "La última relación se contradice: da confidencialidad por contrato y recibe difusión de los resultados en prensa."
    }
   },
   {
@@ -11833,6 +11937,14 @@
     ],
     "centre": "Support service manager",
     "bona": "Clients should always know where their paperwork stands."
+   },
+   "nota": {
+    "roles": 3,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Clase cajón escrita como oficina de trámites sin decir a qué caso se ajusta (centralita, cobros, envasado); se solapa con la asesoría 69.20."
    }
   },
   {
@@ -12156,6 +12268,14 @@
     ],
     "centre": "Mayor and governing board",
     "bona": "Every resident should know where their request stands without having to ask again."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Falta el pleno con la oposición, donde de verdad se rinden cuentas; el «vecino que difunde bandos y reseñas» es el rol genérico de quien recomienda."
    }
   },
   {
@@ -13187,6 +13307,14 @@
     ],
     "centre": "Home management",
     "bona": "The home should feel more like a house than a hospital."
+   },
+   "nota": {
+    "roles": 5,
+    "intangibles": 5,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Las plazas concertadas las paga la administración y no la familia, y ese pago no se ve; falta la lista de espera."
    }
   },
   {
@@ -13510,6 +13638,14 @@
     ],
     "centre": "Service management",
     "bona": "The person cared for should decide as much as they can about their own day."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 5,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Junta domicilio y centro de día sin decidir, y la ayuda a la dependencia paga parte del servicio sin que se vea quién copaga qué."
    }
   },
   {
@@ -13833,6 +13969,14 @@
     ],
     "centre": "Nursery management",
     "bona": "Each family should leave calm in the morning and come back knowing how the day went."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Los niños «dan» alegría y crecimiento a la dirección, relación forzada; la adaptación con las familias solo está en los pasos, no como transacción."
    }
   },
   {
@@ -14156,6 +14300,14 @@
     ],
     "centre": "Board",
     "bona": "The person supported should end up supporting someone else."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 3,
+    "global": 4,
+    "falla": "Clase amplia reducida a inclusión de barrio; la «socia que difunde» paga cuota, es socia y no quien recomienda."
    }
   },
   {
@@ -14833,6 +14985,14 @@
     ],
     "centre": "Library management",
     "bona": "Whoever comes in for a book should leave wanting to come back."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El préstamo vuelve con «peticiones y desideratas» y no con la devolución; el lector que recomienda es el rol genérico."
    }
   },
   {
