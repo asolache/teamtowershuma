@@ -3656,6 +3656,3298 @@
    }
   },
   {
+   "id": "4613_agencia_comercial_de_madera_y_materiales_de_cons",
+   "cnae": "46.13",
+   "classe": "Actividades de intermediarios del comercio al por mayor de la madera y materiales de construcción",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🪵",
+   "paraules": "agente, representación, madera, materiales, obra, almacén, comisión, catálogo, representació, fusta, materials, magatzem, comissió, prescripció",
+   "veda": {
+    "clau": [
+     "**Agència → fabricants: el que demana el mercat.** L'agent és l'orella del fabricant a les obres.",
+     "**Arquitectes → agència: prescripció.** Un material que surt al projecte es ven sol.",
+     "**Agència → magatzems: consell tècnic.** El client compra a qui li resol el dubte."
+    ],
+    "falta": [
+     "Les dades de vendes que tornen al fabricant",
+     "La relació amb qui prescriu abans de l'obra"
+    ],
+    "preguntes": [
+     "Quins fabricants us donen més feina i quins més maldecaps?",
+     "Qui us recomana a les obres noves?",
+     "Què us pregunten més els magatzems?"
+    ],
+    "senyals": [
+     "Els magatzems truquen abans de comprar",
+     "Els arquitectes demanen mostres",
+     "Les comissions es cobren a temps"
+    ]
+   },
+   "es": {
+    "nom": "Agencia comercial de madera y materiales de construcción",
+    "diu": "Para un agente comercial autónomo o una agencia pequeña que representa a fabricantes de madera y materiales ante almacenes de construcción y constructoras.",
+    "roles": [
+     "Gerencia de la agencia comercial",
+     "Fabricantes y aserraderos representados",
+     "Almacenes de materiales y constructoras clientes",
+     "Equipo comercial y de administración",
+     "Transportista y almacén logístico",
+     "Arquitectos y aparejadores que prescriben",
+     "Asociación de agentes comerciales"
+    ],
+    "pairs": [
+     [
+      "Fabricantes y aserraderos representados",
+      "Gerencia de la agencia comercial",
+      "tangible",
+      "contrato de agencia y catálogo",
+      "tangible",
+      "pedidos y pago de comisiones"
+     ],
+     [
+      "Gerencia de la agencia comercial",
+      "Almacenes de materiales y constructoras clientes",
+      "intangible",
+      "asesoramiento técnico de producto",
+      "tangible",
+      "pedido firmado"
+     ],
+     [
+      "Almacenes de materiales y constructoras clientes",
+      "Gerencia de la agencia comercial",
+      "intangible",
+      "noticias del mercado y obras",
+      "intangible",
+      "visita y agenda fiable"
+     ],
+     [
+      "Gerencia de la agencia comercial",
+      "Equipo comercial y de administración",
+      "tangible",
+      "sueldo y formación de producto",
+      "intangible",
+      "seguimiento de clientes"
+     ],
+     [
+      "Transportista y almacén logístico",
+      "Almacenes de materiales y constructoras clientes",
+      "tangible",
+      "transporte y entrega en obra",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Arquitectos y aparejadores que prescriben",
+      "Gerencia de la agencia comercial",
+      "intangible",
+      "prescripción en proyectos",
+      "intangible",
+      "fichas técnicas y muestras"
+     ],
+     [
+      "Asociación de agentes comerciales",
+      "Gerencia de la agencia comercial",
+      "intangible",
+      "colaboración y asesoría contractual",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de administración",
+      "Fabricantes y aserraderos representados",
+      "intangible",
+      "datos de ventas por zona",
+      "intangible",
+      "novedades y promociones"
+     ],
+     [
+      "Gerencia de la agencia comercial",
+      "Arquitectos y aparejadores que prescriben",
+      "intangible",
+      "comunicación de normativa y certificados",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar a quién representamos y a quién vendemos",
+     "Revisar los contratos de agencia y las comisiones",
+     "Ordenar la agenda de visitas por zona",
+     "Llevar fichas y muestras a quien prescribe",
+     "Compartir con los fabricantes lo que dice el mercado"
+    ],
+    "centre": "Gerencia de la agencia comercial",
+    "bona": "Que el fabricante sepa por el agente lo que pide la obra antes que la competencia."
+   },
+   "ca": {
+    "nom": "Agència comercial de fusta i materials de construcció",
+    "diu": "Per a un agent comercial autònom o una agència petita que representa fabricants de fusta i materials davant de magatzems de construcció i constructores.",
+    "roles": [
+     "Gerència de l'agència comercial",
+     "Fabricants i serradores representats",
+     "Magatzems de materials i constructores clients",
+     "Equip comercial i d'administració",
+     "Transportista i magatzem logístic",
+     "Arquitectes i aparelladors que prescriuen",
+     "Associació d'agents comercials"
+    ],
+    "pairs": [
+     [
+      "Fabricants i serradores representats",
+      "Gerència de l'agència comercial",
+      "tangible",
+      "contracte d'agència i catàleg",
+      "tangible",
+      "comandes i pagament de comissions"
+     ],
+     [
+      "Gerència de l'agència comercial",
+      "Magatzems de materials i constructores clients",
+      "intangible",
+      "assessorament tècnic de producte",
+      "tangible",
+      "comanda signada"
+     ],
+     [
+      "Magatzems de materials i constructores clients",
+      "Gerència de l'agència comercial",
+      "intangible",
+      "notícies del mercat i obres",
+      "intangible",
+      "visita i agenda fiable"
+     ],
+     [
+      "Gerència de l'agència comercial",
+      "Equip comercial i d'administració",
+      "tangible",
+      "sou i formació de producte",
+      "intangible",
+      "seguiment de clients"
+     ],
+     [
+      "Transportista i magatzem logístic",
+      "Magatzems de materials i constructores clients",
+      "tangible",
+      "transport i lliurament a obra",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Arquitectes i aparelladors que prescriuen",
+      "Gerència de l'agència comercial",
+      "intangible",
+      "prescripció en projectes",
+      "intangible",
+      "fitxes tècniques i mostres"
+     ],
+     [
+      "Associació d'agents comercials",
+      "Gerència de l'agència comercial",
+      "intangible",
+      "col·laboració i assessoria contractual",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i d'administració",
+      "Fabricants i serradores representats",
+      "intangible",
+      "dades de vendes per zona",
+      "intangible",
+      "novetats i promocions"
+     ],
+     [
+      "Gerència de l'agència comercial",
+      "Arquitectes i aparelladors que prescriuen",
+      "intangible",
+      "comunicació de normativa i certificats",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar qui representem i a qui venem",
+     "Revisar els contractes d'agència i les comissions",
+     "Ordenar l'agenda de visites per zona",
+     "Portar fitxes i mostres a qui prescriu",
+     "Compartir amb els fabricants el que diu el mercat"
+    ],
+    "centre": "Gerència de l'agència comercial",
+    "bona": "Que el fabricant sàpiga per l'agent el que demana l'obra abans que la competència."
+   },
+   "en": {
+    "nom": "Sales agency for timber and building materials",
+    "diu": "For a self-employed sales agent or small agency representing timber and building-material makers to builders' merchants and contractors.",
+    "roles": [
+     "Agency management",
+     "Represented makers and sawmills",
+     "Builders' merchants and contractors (clients)",
+     "Sales and admin team",
+     "Haulier and logistics warehouse",
+     "Architects and surveyors who specify",
+     "Sales agents' association"
+    ],
+    "pairs": [
+     [
+      "Represented makers and sawmills",
+      "Agency management",
+      "tangible",
+      "agency contract and catalogue",
+      "tangible",
+      "orders and commission payment"
+     ],
+     [
+      "Agency management",
+      "Builders' merchants and contractors (clients)",
+      "intangible",
+      "technical product advice",
+      "tangible",
+      "signed order"
+     ],
+     [
+      "Builders' merchants and contractors (clients)",
+      "Agency management",
+      "intangible",
+      "market and site news",
+      "intangible",
+      "reliable visits and scheduling"
+     ],
+     [
+      "Agency management",
+      "Sales and admin team",
+      "tangible",
+      "pay and product training",
+      "intangible",
+      "client follow-up"
+     ],
+     [
+      "Haulier and logistics warehouse",
+      "Builders' merchants and contractors (clients)",
+      "tangible",
+      "transport and site delivery",
+      "intangible",
+      "incident reports"
+     ],
+     [
+      "Architects and surveyors who specify",
+      "Agency management",
+      "intangible",
+      "specification in projects",
+      "intangible",
+      "data sheets and samples"
+     ],
+     [
+      "Sales agents' association",
+      "Agency management",
+      "intangible",
+      "collaboration and contract advice",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and admin team",
+      "Represented makers and sawmills",
+      "intangible",
+      "sales data by area",
+      "intangible",
+      "news and promotions"
+     ],
+     [
+      "Agency management",
+      "Architects and surveyors who specify",
+      "intangible",
+      "updates on regulation and certificates",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map who we represent and who we sell to",
+     "Review agency contracts and commissions",
+     "Plan visits by area",
+     "Bring sheets and samples to specifiers",
+     "Share market feedback with makers"
+    ],
+    "centre": "Agency management",
+    "bona": "The maker learns from the agent what sites need before competitors do."
+   }
+  },
+  {
+   "id": "4614_agencia_comercial_de_maquinaria_y_equipo_industr",
+   "cnae": "46.14",
+   "classe": "Actividades de intermediarios del comercio al por mayor de maquinaria, equipo industrial, embarcaciones y aeronaves",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "⚙️",
+   "paraules": "agente, maquinaria, industria, representación, demostración, recambios, comisión, taller, màquines, indústria, representació, recanvis, servei tècnic",
+   "veda": {
+    "clau": [
+     "**Equip tècnic → tallers: demostració.** Veure la màquina treballant decideix la compra.",
+     "**Servei tècnic → clients: resposta ràpida.** Una avaria ben resolta val més que un descompte.",
+     "**Agència → fabricants: dades d'ús.** El fabricant millora amb el que l'agent veu als tallers."
+    ],
+    "falta": [
+     "Qui finança la màquina i quan entra a la conversa",
+     "El que el client recomana a altres indústries"
+    ],
+    "preguntes": [
+     "Quina màquina demostreu més sovint?",
+     "Qui fa el servei tècnic després de la venda?",
+     "Quin client us ha portat un altre client?"
+    ],
+    "senyals": [
+     "Les avaries es resolen en pocs dies",
+     "Els clients repeteixen fabricant",
+     "Els fabricants us donen noves zones"
+    ]
+   },
+   "es": {
+    "nom": "Agencia comercial de maquinaria y equipo industrial",
+    "diu": "Para un agente o agencia pequeña que representa a fabricantes de maquinaria ante talleres, industrias y explotaciones de su zona.",
+    "roles": [
+     "Dirección de la agencia de maquinaria",
+     "Fabricantes de maquinaria representados",
+     "Talleres e industrias clientes",
+     "Equipo comercial y técnico",
+     "Servicio técnico y transporte",
+     "Clientes que recomiendan por su experiencia",
+     "Entidad financiera de renting"
+    ],
+    "pairs": [
+     [
+      "Fabricantes de maquinaria representados",
+      "Dirección de la agencia de maquinaria",
+      "tangible",
+      "contrato de representación exclusiva",
+      "tangible",
+      "ventas y pago de comisiones"
+     ],
+     [
+      "Equipo comercial y técnico",
+      "Talleres e industrias clientes",
+      "intangible",
+      "demostración en su taller",
+      "tangible",
+      "pedido de máquina"
+     ],
+     [
+      "Servicio técnico y transporte",
+      "Talleres e industrias clientes",
+      "tangible",
+      "entrega, montaje y mantenimiento",
+      "intangible",
+      "avisos de averías"
+     ],
+     [
+      "Entidad financiera de renting",
+      "Talleres e industrias clientes",
+      "tangible",
+      "financiación y renting",
+      "tangible",
+      "cuotas de pago"
+     ],
+     [
+      "Dirección de la agencia de maquinaria",
+      "Equipo comercial y técnico",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "conocimiento de cada cliente"
+     ],
+     [
+      "Clientes que recomiendan por su experiencia",
+      "Dirección de la agencia de maquinaria",
+      "intangible",
+      "recomendación a otras industrias",
+      "intangible",
+      "visita de seguimiento"
+     ],
+     [
+      "Equipo comercial y técnico",
+      "Fabricantes de maquinaria representados",
+      "intangible",
+      "datos de uso y mejoras de producto",
+      "intangible",
+      "formación técnica y novedades"
+     ],
+     [
+      "Dirección de la agencia de maquinaria",
+      "Fabricantes de maquinaria representados",
+      "intangible",
+      "comunicación del mercado y la competencia",
+      "intangible",
+      "confianza para abrir zona"
+     ],
+     [
+      "Fabricantes de maquinaria representados",
+      "Talleres e industrias clientes",
+      "tangible",
+      "garantía y normativa de seguridad",
+      "intangible",
+      "colaboración en la puesta a punto"
+     ]
+    ],
+    "passos": [
+     "Dibujar fabricantes, clientes y servicio técnico",
+     "Pactar exclusivas y comisiones por escrito",
+     "Preparar una demostración tipo por máquina",
+     "Asegurar el servicio técnico antes de vender",
+     "Pedir a los clientes contentos que recomienden"
+    ],
+    "centre": "Dirección de la agencia de maquinaria",
+    "bona": "La máquina se vende en la demostración y se recomienda por el servicio técnico."
+   },
+   "ca": {
+    "nom": "Agència comercial de maquinària i equip industrial",
+    "diu": "Per a un agent o agència petita que representa fabricants de maquinària davant de tallers, indústries i explotacions de la seva zona.",
+    "roles": [
+     "Direcció de l'agència de maquinària",
+     "Fabricants de maquinària representats",
+     "Tallers i indústries clients",
+     "Equip comercial i tècnic",
+     "Servei tècnic i transport",
+     "Clients que recomanen per la seva experiència",
+     "Entitat financera de rènting"
+    ],
+    "pairs": [
+     [
+      "Fabricants de maquinària representats",
+      "Direcció de l'agència de maquinària",
+      "tangible",
+      "contracte de representació exclusiva",
+      "tangible",
+      "vendes i pagament de comissions"
+     ],
+     [
+      "Equip comercial i tècnic",
+      "Tallers i indústries clients",
+      "intangible",
+      "demostració al seu taller",
+      "tangible",
+      "comanda de màquina"
+     ],
+     [
+      "Servei tècnic i transport",
+      "Tallers i indústries clients",
+      "tangible",
+      "lliurament, muntatge i manteniment",
+      "intangible",
+      "avisos d'avaries"
+     ],
+     [
+      "Entitat financera de rènting",
+      "Tallers i indústries clients",
+      "tangible",
+      "finançament i rènting",
+      "tangible",
+      "quotes de pagament"
+     ],
+     [
+      "Direcció de l'agència de maquinària",
+      "Equip comercial i tècnic",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "coneixement de cada client"
+     ],
+     [
+      "Clients que recomanen per la seva experiència",
+      "Direcció de l'agència de maquinària",
+      "intangible",
+      "recomanació a altres indústries",
+      "intangible",
+      "visita de seguiment"
+     ],
+     [
+      "Equip comercial i tècnic",
+      "Fabricants de maquinària representats",
+      "intangible",
+      "dades d'ús i millores de producte",
+      "intangible",
+      "formació tècnica i novetats"
+     ],
+     [
+      "Direcció de l'agència de maquinària",
+      "Fabricants de maquinària representats",
+      "intangible",
+      "comunicació del mercat i la competència",
+      "intangible",
+      "confiança per obrir zona"
+     ],
+     [
+      "Fabricants de maquinària representats",
+      "Tallers i indústries clients",
+      "tangible",
+      "garantia i normativa de seguretat",
+      "intangible",
+      "col·laboració en la posada a punt"
+     ]
+    ],
+    "passos": [
+     "Dibuixar fabricants, clients i servei tècnic",
+     "Pactar exclusives i comissions per escrit",
+     "Preparar una demostració tipus per màquina",
+     "Assegurar el servei tècnic abans de vendre",
+     "Demanar als clients contents que recomanin"
+    ],
+    "centre": "Direcció de l'agència de maquinària",
+    "bona": "La màquina es ven a la demostració i es recomana pel servei tècnic."
+   },
+   "en": {
+    "nom": "Sales agency for machinery and industrial equipment",
+    "diu": "For an agent or small agency representing machinery makers to workshops, factories and farms in their area.",
+    "roles": [
+     "Machinery agency management",
+     "Represented machinery makers",
+     "Workshops and factories (clients)",
+     "Sales and technical team",
+     "Technical service and transport",
+     "Clients who recommend from experience",
+     "Leasing finance company"
+    ],
+    "pairs": [
+     [
+      "Represented machinery makers",
+      "Machinery agency management",
+      "tangible",
+      "exclusive representation contract",
+      "tangible",
+      "sales and commission payment"
+     ],
+     [
+      "Sales and technical team",
+      "Workshops and factories (clients)",
+      "intangible",
+      "on-site demonstration",
+      "tangible",
+      "machine order"
+     ],
+     [
+      "Technical service and transport",
+      "Workshops and factories (clients)",
+      "tangible",
+      "delivery, installation and maintenance",
+      "intangible",
+      "breakdown reports"
+     ],
+     [
+      "Leasing finance company",
+      "Workshops and factories (clients)",
+      "tangible",
+      "financing and leasing",
+      "tangible",
+      "payment instalments"
+     ],
+     [
+      "Machinery agency management",
+      "Sales and technical team",
+      "tangible",
+      "pay and product training",
+      "intangible",
+      "knowledge of each client"
+     ],
+     [
+      "Clients who recommend from experience",
+      "Machinery agency management",
+      "intangible",
+      "referrals to other firms",
+      "intangible",
+      "follow-up visit"
+     ],
+     [
+      "Sales and technical team",
+      "Represented machinery makers",
+      "intangible",
+      "usage data and product ideas",
+      "intangible",
+      "technical training and news"
+     ],
+     [
+      "Machinery agency management",
+      "Represented machinery makers",
+      "intangible",
+      "market and competitor intelligence",
+      "intangible",
+      "trust to open new territory"
+     ],
+     [
+      "Represented machinery makers",
+      "Workshops and factories (clients)",
+      "tangible",
+      "warranty and safety compliance",
+      "intangible",
+      "cooperation in commissioning"
+     ]
+    ],
+    "passos": [
+     "Map makers, clients and service",
+     "Agree exclusivity and commissions in writing",
+     "Prepare a standard demo per machine",
+     "Secure service before selling",
+     "Ask happy clients for referrals"
+    ],
+    "centre": "Machinery agency management",
+    "bona": "The machine sells at the demo and is recommended for its service."
+   }
+  },
+  {
+   "id": "4615_agencia_comercial_de_muebles_hogar_y_ferreteria",
+   "cnae": "46.15",
+   "classe": "Actividades de intermediarios del comercio al por mayor de muebles, artículos para el hogar y ferretería",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🛋️",
+   "paraules": "agente, muebles, ferretería, hogar, tiendas, catálogo, feria, comisión, mobles, ferreteria, llar, botigues, fira, exposició",
+   "veda": {
+    "clau": [
+     "**Agència → botigues: consell d'assortiment.** Saber què es ven a la zona val més que el catàleg.",
+     "**Interioristes → botigues: recomanació.** El client final compra la marca que li recomanen.",
+     "**Botigues → agència: el que demana la gent.** Torna a la fàbrica com a idea."
+    ],
+    "falta": [
+     "La cooperativa de compres que decideix el catàleg",
+     "Els trencaments i devolucions que ningú compta"
+    ],
+    "preguntes": [
+     "Quina marca us obre més botigues?",
+     "Qui ve al showroom i què s'hi emporta?",
+     "Què us demanen les botigues que no teniu?"
+    ],
+    "senyals": [
+     "Les botigues repeteixen temporada",
+     "Els interioristes demanen mostrari",
+     "Poques devolucions per trencament"
+    ]
+   },
+   "es": {
+    "nom": "Agencia comercial de muebles, hogar y ferretería",
+    "diu": "Para un agente comercial autónomo que lleva varias marcas de muebles, menaje o ferretería a tiendas y cadenas pequeñas.",
+    "roles": [
+     "Propietaria de la agencia comercial",
+     "Marcas y fábricas representadas",
+     "Tiendas de muebles y ferreterías clientes",
+     "Equipo de apoyo y showroom",
+     "Operador logístico de reparto",
+     "Interioristas que recomiendan marcas",
+     "Cooperativa de compras de ferreterías"
+    ],
+    "pairs": [
+     [
+      "Marcas y fábricas representadas",
+      "Propietaria de la agencia comercial",
+      "tangible",
+      "contrato de agencia y muestrario",
+      "tangible",
+      "pedidos y pago de comisiones"
+     ],
+     [
+      "Propietaria de la agencia comercial",
+      "Tiendas de muebles y ferreterías clientes",
+      "intangible",
+      "consejo de surtido y exposición",
+      "tangible",
+      "pedido de temporada"
+     ],
+     [
+      "Equipo de apoyo y showroom",
+      "Tiendas de muebles y ferreterías clientes",
+      "intangible",
+      "visita al showroom y feria",
+      "intangible",
+      "lo que piden sus clientes"
+     ],
+     [
+      "Operador logístico de reparto",
+      "Tiendas de muebles y ferreterías clientes",
+      "tangible",
+      "transporte y entrega puntual",
+      "intangible",
+      "aviso de roturas"
+     ],
+     [
+      "Interioristas que recomiendan marcas",
+      "Tiendas de muebles y ferreterías clientes",
+      "intangible",
+      "recomendación a sus clientes finales",
+      "intangible",
+      "visibilidad en la tienda"
+     ],
+     [
+      "Cooperativa de compras de ferreterías",
+      "Propietaria de la agencia comercial",
+      "tangible",
+      "acuerdo de referencia en catálogo",
+      "intangible",
+      "novedades antes que nadie"
+     ],
+     [
+      "Propietaria de la agencia comercial",
+      "Equipo de apoyo y showroom",
+      "tangible",
+      "sueldo y formación",
+      "intangible",
+      "orden en datos y pedidos"
+     ],
+     [
+      "Equipo de apoyo y showroom",
+      "Marcas y fábricas representadas",
+      "intangible",
+      "comunicación de ventas y tendencias",
+      "intangible",
+      "promociones y material de marca"
+     ],
+     [
+      "Tiendas de muebles y ferreterías clientes",
+      "Propietaria de la agencia comercial",
+      "intangible",
+      "confianza y recomendación a otras tiendas",
+      "intangible",
+      "trato cercano"
+     ]
+    ],
+    "passos": [
+     "Dibujar marcas, tiendas y quién reparte",
+     "Revisar contratos y zonas de cada marca",
+     "Preparar la temporada con el showroom",
+     "Contar a las marcas lo que piden las tiendas",
+     "Cuidar a interioristas y cooperativas"
+    ],
+    "centre": "Propietaria de la agencia comercial",
+    "bona": "Que la tienda vea en el agente a alguien que le ayuda a vender, no solo a comprar."
+   },
+   "ca": {
+    "nom": "Agència comercial de mobles, llar i ferreteria",
+    "diu": "Per a un agent comercial autònom que porta diverses marques de mobles, parament o ferreteria a botigues i cadenes petites.",
+    "roles": [
+     "Propietària de l'agència comercial",
+     "Marques i fàbriques representades",
+     "Botigues de mobles i ferreteries clientes",
+     "Equip de suport i showroom",
+     "Operador logístic de repartiment",
+     "Interioristes que recomanen marques",
+     "Cooperativa de compres de ferreteries"
+    ],
+    "pairs": [
+     [
+      "Marques i fàbriques representades",
+      "Propietària de l'agència comercial",
+      "tangible",
+      "contracte d'agència i mostrari",
+      "tangible",
+      "comandes i pagament de comissions"
+     ],
+     [
+      "Propietària de l'agència comercial",
+      "Botigues de mobles i ferreteries clientes",
+      "intangible",
+      "consell d'assortiment i exposició",
+      "tangible",
+      "comanda de temporada"
+     ],
+     [
+      "Equip de suport i showroom",
+      "Botigues de mobles i ferreteries clientes",
+      "intangible",
+      "visita al showroom i fira",
+      "intangible",
+      "el que demanen els seus clients"
+     ],
+     [
+      "Operador logístic de repartiment",
+      "Botigues de mobles i ferreteries clientes",
+      "tangible",
+      "transport i lliurament puntual",
+      "intangible",
+      "avís de trencaments"
+     ],
+     [
+      "Interioristes que recomanen marques",
+      "Botigues de mobles i ferreteries clientes",
+      "intangible",
+      "recomanació als seus clients finals",
+      "intangible",
+      "visibilitat a la botiga"
+     ],
+     [
+      "Cooperativa de compres de ferreteries",
+      "Propietària de l'agència comercial",
+      "tangible",
+      "acord de referència en catàleg",
+      "intangible",
+      "novetats abans que ningú"
+     ],
+     [
+      "Propietària de l'agència comercial",
+      "Equip de suport i showroom",
+      "tangible",
+      "sou i formació",
+      "intangible",
+      "ordre en dades i comandes"
+     ],
+     [
+      "Equip de suport i showroom",
+      "Marques i fàbriques representades",
+      "intangible",
+      "comunicació de vendes i tendències",
+      "intangible",
+      "promocions i material de marca"
+     ],
+     [
+      "Botigues de mobles i ferreteries clientes",
+      "Propietària de l'agència comercial",
+      "intangible",
+      "confiança i recomanació a altres botigues",
+      "intangible",
+      "tracte proper"
+     ]
+    ],
+    "passos": [
+     "Dibuixar marques, botigues i qui reparteix",
+     "Revisar contractes i zones de cada marca",
+     "Preparar la temporada amb el showroom",
+     "Explicar a les marques el que demanen les botigues",
+     "Cuidar interioristes i cooperatives"
+    ],
+    "centre": "Propietària de l'agència comercial",
+    "bona": "Que la botiga vegi en l'agent algú que l'ajuda a vendre, no només a comprar."
+   },
+   "en": {
+    "nom": "Sales agency for furniture, homeware and hardware",
+    "diu": "For a self-employed agent carrying several furniture, homeware or hardware brands to shops and small chains.",
+    "roles": [
+     "Agency owner",
+     "Represented brands and factories",
+     "Furniture shops and hardware stores (clients)",
+     "Support and showroom team",
+     "Delivery logistics operator",
+     "Interior designers who recommend brands",
+     "Hardware buying cooperative"
+    ],
+    "pairs": [
+     [
+      "Represented brands and factories",
+      "Agency owner",
+      "tangible",
+      "agency contract and samples",
+      "tangible",
+      "orders and commission payment"
+     ],
+     [
+      "Agency owner",
+      "Furniture shops and hardware stores (clients)",
+      "intangible",
+      "range and display advice",
+      "tangible",
+      "seasonal order"
+     ],
+     [
+      "Support and showroom team",
+      "Furniture shops and hardware stores (clients)",
+      "intangible",
+      "showroom and fair visits",
+      "intangible",
+      "what their customers ask for"
+     ],
+     [
+      "Delivery logistics operator",
+      "Furniture shops and hardware stores (clients)",
+      "tangible",
+      "transport and timely delivery",
+      "intangible",
+      "breakage reports"
+     ],
+     [
+      "Interior designers who recommend brands",
+      "Furniture shops and hardware stores (clients)",
+      "intangible",
+      "recommendations to end customers",
+      "intangible",
+      "visibility in store"
+     ],
+     [
+      "Hardware buying cooperative",
+      "Agency owner",
+      "tangible",
+      "catalogue listing agreement",
+      "intangible",
+      "first look at new lines"
+     ],
+     [
+      "Agency owner",
+      "Support and showroom team",
+      "tangible",
+      "pay and training",
+      "intangible",
+      "tidy data and orders"
+     ],
+     [
+      "Support and showroom team",
+      "Represented brands and factories",
+      "intangible",
+      "sales and trend reports",
+      "intangible",
+      "promotions and brand material"
+     ],
+     [
+      "Furniture shops and hardware stores (clients)",
+      "Agency owner",
+      "intangible",
+      "trust and referrals to other shops",
+      "intangible",
+      "personal service"
+     ]
+    ],
+    "passos": [
+     "Map brands, shops and delivery",
+     "Review contracts and territories",
+     "Prepare the season with the showroom",
+     "Tell brands what shops ask for",
+     "Look after designers and co-ops"
+    ],
+    "centre": "Agency owner",
+    "bona": "The shop sees the agent as helping it sell, not just buy."
+   }
+  },
+  {
+   "id": "4616_agencia_comercial_de_moda_textil_y_calzado",
+   "cnae": "46.16",
+   "classe": "Actividades de intermediarios del comercio al por mayor de textiles, prendas de vestir, peletería, calzado y artículos de cuero",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "👟",
+   "paraules": "agente, moda, textil, calzado, colección, showroom, temporada, multimarca, moda, tèxtil, calçat, col·lecció, temporada, botigues",
+   "veda": {
+    "clau": [
+     "**Botigues → agència: què es ven al carrer.** És la dada que les marques més valoren.",
+     "**Agència → botigues: consell de talles.** Evita estoc mort i retorns.",
+     "**Estilistes → botigues: visibilitat.** Una peça vista a les xarxes es demana a la botiga."
+    ],
+    "falta": [
+     "La reposició a mitja temporada",
+     "El que les botigues es queden sense vendre"
+    ],
+    "preguntes": [
+     "Quina marca us demanen més les botigues?",
+     "Qui us ajuda a donar a conèixer la col·lecció?",
+     "Què es queda sense vendre a final de temporada?"
+    ],
+    "senyals": [
+     "Les botigues repeteixen campanya",
+     "Poc estoc mort a final de temporada",
+     "Les marques us donen exclusiva"
+    ]
+   },
+   "es": {
+    "nom": "Agencia comercial de moda, textil y calzado",
+    "diu": "Para un agente multimarca o showroom pequeño que vende colecciones de moda y calzado a tiendas independientes.",
+    "roles": [
+     "Gerencia del showroom multimarca",
+     "Marcas y talleres de confección representados",
+     "Tiendas de moda independientes",
+     "Equipo comercial y de showroom",
+     "Operador de transporte y almacén",
+     "Estilistas y creadoras de contenido que recomiendan",
+     "Asociación de comercio de moda"
+    ],
+    "pairs": [
+     [
+      "Marcas y talleres de confección representados",
+      "Gerencia del showroom multimarca",
+      "tangible",
+      "colección, muestrario y contrato",
+      "tangible",
+      "pedidos y pago de comisiones"
+     ],
+     [
+      "Equipo comercial y de showroom",
+      "Tiendas de moda independientes",
+      "intangible",
+      "presentación de la colección",
+      "tangible",
+      "pedido de temporada"
+     ],
+     [
+      "Tiendas de moda independientes",
+      "Gerencia del showroom multimarca",
+      "intangible",
+      "lo que se vende en su calle",
+      "intangible",
+      "consejo de tallas y surtido"
+     ],
+     [
+      "Operador de transporte y almacén",
+      "Tiendas de moda independientes",
+      "tangible",
+      "transporte y entrega de la temporada",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Estilistas y creadoras de contenido que recomiendan",
+      "Tiendas de moda independientes",
+      "intangible",
+      "visibilidad en redes",
+      "intangible",
+      "prendas para contenido"
+     ],
+     [
+      "Gerencia del showroom multimarca",
+      "Equipo comercial y de showroom",
+      "tangible",
+      "sueldo y formación de producto",
+      "intangible",
+      "ideas para el showroom"
+     ],
+     [
+      "Equipo comercial y de showroom",
+      "Marcas y talleres de confección representados",
+      "intangible",
+      "datos de ventas y reposición",
+      "intangible",
+      "calidad y plazos fiables"
+     ],
+     [
+      "Asociación de comercio de moda",
+      "Gerencia del showroom multimarca",
+      "intangible",
+      "colaboración y normativa de etiquetado",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Gerencia del showroom multimarca",
+      "Marcas y talleres de confección representados",
+      "intangible",
+      "comunicación del mercado local",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar marcas, tiendas y temporadas",
+     "Fijar por escrito comisiones y zonas",
+     "Preparar el showroom para cada campaña",
+     "Recoger lo que venden las tiendas y contarlo a las marcas",
+     "Sumar a estilistas y a la asociación de comercio"
+    ],
+    "centre": "Gerencia del showroom multimarca",
+    "bona": "La tienda compra al agente que le ayuda a no quedarse con stock."
+   },
+   "ca": {
+    "nom": "Agència comercial de moda, tèxtil i calçat",
+    "diu": "Per a un agent multimarca o showroom petit que ven col·leccions de moda i calçat a botigues independents.",
+    "roles": [
+     "Gerència del showroom multimarca",
+     "Marques i tallers de confecció representats",
+     "Botigues de moda independents",
+     "Equip comercial i de showroom",
+     "Operador de transport i magatzem",
+     "Estilistes i creadores de contingut que recomanen",
+     "Associació de comerç de moda"
+    ],
+    "pairs": [
+     [
+      "Marques i tallers de confecció representats",
+      "Gerència del showroom multimarca",
+      "tangible",
+      "col·lecció, mostrari i contracte",
+      "tangible",
+      "comandes i pagament de comissions"
+     ],
+     [
+      "Equip comercial i de showroom",
+      "Botigues de moda independents",
+      "intangible",
+      "presentació de la col·lecció",
+      "tangible",
+      "comanda de temporada"
+     ],
+     [
+      "Botigues de moda independents",
+      "Gerència del showroom multimarca",
+      "intangible",
+      "el que es ven al seu carrer",
+      "intangible",
+      "consell de talles i assortiment"
+     ],
+     [
+      "Operador de transport i magatzem",
+      "Botigues de moda independents",
+      "tangible",
+      "transport i lliurament de la temporada",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Estilistes i creadores de contingut que recomanen",
+      "Botigues de moda independents",
+      "intangible",
+      "visibilitat a les xarxes",
+      "intangible",
+      "peces per a contingut"
+     ],
+     [
+      "Gerència del showroom multimarca",
+      "Equip comercial i de showroom",
+      "tangible",
+      "sou i formació de producte",
+      "intangible",
+      "idees per al showroom"
+     ],
+     [
+      "Equip comercial i de showroom",
+      "Marques i tallers de confecció representats",
+      "intangible",
+      "dades de vendes i reposició",
+      "intangible",
+      "qualitat i terminis fiables"
+     ],
+     [
+      "Associació de comerç de moda",
+      "Gerència del showroom multimarca",
+      "intangible",
+      "col·laboració i normativa d'etiquetatge",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Gerència del showroom multimarca",
+      "Marques i tallers de confecció representats",
+      "intangible",
+      "comunicació del mercat local",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar marques, botigues i temporades",
+     "Fixar per escrit comissions i zones",
+     "Preparar el showroom per a cada campanya",
+     "Recollir el que venen les botigues i explicar-ho a les marques",
+     "Sumar estilistes i l'associació de comerç"
+    ],
+    "centre": "Gerència del showroom multimarca",
+    "bona": "La botiga compra a l'agent que l'ajuda a no quedar-se amb estoc."
+   },
+   "en": {
+    "nom": "Fashion, textile and footwear sales agency",
+    "diu": "For a multi-brand agent or small showroom selling fashion and footwear collections to independent shops.",
+    "roles": [
+     "Multi-brand showroom management",
+     "Represented brands and makers",
+     "Independent fashion shops",
+     "Sales and showroom team",
+     "Transport and warehouse operator",
+     "Stylists and creators who recommend",
+     "Fashion retail association"
+    ],
+    "pairs": [
+     [
+      "Represented brands and makers",
+      "Multi-brand showroom management",
+      "tangible",
+      "collection, samples and contract",
+      "tangible",
+      "orders and commission payment"
+     ],
+     [
+      "Sales and showroom team",
+      "Independent fashion shops",
+      "intangible",
+      "collection presentation",
+      "tangible",
+      "seasonal order"
+     ],
+     [
+      "Independent fashion shops",
+      "Multi-brand showroom management",
+      "intangible",
+      "what sells on their street",
+      "intangible",
+      "size and range advice"
+     ],
+     [
+      "Transport and warehouse operator",
+      "Independent fashion shops",
+      "tangible",
+      "transport and seasonal delivery",
+      "intangible",
+      "incident reports"
+     ],
+     [
+      "Stylists and creators who recommend",
+      "Independent fashion shops",
+      "intangible",
+      "social media visibility",
+      "intangible",
+      "pieces for content"
+     ],
+     [
+      "Multi-brand showroom management",
+      "Sales and showroom team",
+      "tangible",
+      "pay and product training",
+      "intangible",
+      "showroom ideas"
+     ],
+     [
+      "Sales and showroom team",
+      "Represented brands and makers",
+      "intangible",
+      "sales and restock data",
+      "intangible",
+      "reliable quality and lead times"
+     ],
+     [
+      "Fashion retail association",
+      "Multi-brand showroom management",
+      "intangible",
+      "collaboration and labelling rules",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Multi-brand showroom management",
+      "Represented brands and makers",
+      "intangible",
+      "local market feedback",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map brands, shops and seasons",
+     "Set commissions and territories in writing",
+     "Prepare the showroom for each campaign",
+     "Collect sell-through and report to brands",
+     "Bring in stylists and the retail association"
+    ],
+    "centre": "Multi-brand showroom management",
+    "bona": "Shops buy from the agent who helps them avoid leftover stock."
+   }
+  },
+  {
+   "id": "4617_agencia_comercial_de_vinos_alimentacion_y_bebida",
+   "cnae": "46.17",
+   "classe": "Actividades de intermediarios del comercio al por mayor de productos alimenticios, bebidas y tabaco",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🍷",
+   "paraules": "agente, vino, alimentación, bebidas, horeca, bodega, cata, distribuidor, vi, alimentació, begudes, celler, tast, restaurants",
+   "veda": {
+    "clau": [
+     "**Equip de tastos → restaurants: el relat.** Un vi explicat es ven molt més.",
+     "**Sommeliers → comensals: recomanació.** Decideixen el que entra a la carta.",
+     "**Agència → cellers: el que demana la sala.** Ajuda a fer el vi que es vendrà."
+    ],
+    "falta": [
+     "El cobrament del distribuïdor i qui el persegueix",
+     "La visita dels clients al celler"
+    ],
+    "preguntes": [
+     "Quin producte us costa més d'explicar?",
+     "Quins sommeliers us recomanen?",
+     "Qui us porta el producte i qui cobra?"
+    ],
+    "senyals": [
+     "Els restaurants mantenen la referència a la carta",
+     "Els sommeliers demanen visitar el celler",
+     "Les factures es cobren sense reclamar"
+    ]
+   },
+   "es": {
+    "nom": "Agencia comercial de vinos, alimentación y bebidas",
+    "diu": "Para un agente que representa bodegas y productores de alimentación ante restaurantes, tiendas gourmet y distribuidores.",
+    "roles": [
+     "Gerencia de la agencia de alimentación",
+     "Bodegas y productores representados",
+     "Restaurantes y tiendas gourmet clientes",
+     "Equipo comercial y de catas",
+     "Distribuidor con almacén y transporte",
+     "Sumilleres y cocineros que recomiendan",
+     "Consejo regulador y sanidad"
+    ],
+    "pairs": [
+     [
+      "Bodegas y productores representados",
+      "Gerencia de la agencia de alimentación",
+      "tangible",
+      "contrato de agencia y muestras",
+      "tangible",
+      "pedidos y pago de comisiones"
+     ],
+     [
+      "Equipo comercial y de catas",
+      "Restaurantes y tiendas gourmet clientes",
+      "intangible",
+      "cata y relato de cada producto",
+      "tangible",
+      "pedido para la carta"
+     ],
+     [
+      "Distribuidor con almacén y transporte",
+      "Restaurantes y tiendas gourmet clientes",
+      "tangible",
+      "transporte y entrega en frío",
+      "tangible",
+      "pago de la factura"
+     ],
+     [
+      "Sumilleres y cocineros que recomiendan",
+      "Restaurantes y tiendas gourmet clientes",
+      "intangible",
+      "recomendación al comensal",
+      "intangible",
+      "formación sobre el producto"
+     ],
+     [
+      "Restaurantes y tiendas gourmet clientes",
+      "Gerencia de la agencia de alimentación",
+      "intangible",
+      "lo que piden sus clientes",
+      "intangible",
+      "visita y servicio cercano"
+     ],
+     [
+      "Gerencia de la agencia de alimentación",
+      "Equipo comercial y de catas",
+      "tangible",
+      "sueldo y formación de cata",
+      "intangible",
+      "agenda de visitas cumplida"
+     ],
+     [
+      "Equipo comercial y de catas",
+      "Bodegas y productores representados",
+      "intangible",
+      "datos de ventas y opiniones",
+      "intangible",
+      "visitas a la bodega y la producción"
+     ],
+     [
+      "Consejo regulador y sanidad",
+      "Bodegas y productores representados",
+      "tangible",
+      "normativa de etiquetado e inspección",
+      "tangible",
+      "registro y trazabilidad"
+     ],
+     [
+      "Gerencia de la agencia de alimentación",
+      "Sumilleres y cocineros que recomiendan",
+      "intangible",
+      "promoción de novedades y ferias",
+      "intangible",
+      "prestigio en la red de restaurantes"
+     ]
+    ],
+    "passos": [
+     "Dibujar productores, distribuidor y clientes",
+     "Revisar contratos, zonas y comisiones",
+     "Preparar una cata tipo por productor",
+     "Llevar a sumilleres y cocineros a la bodega",
+     "Devolver a los productores lo que dicen los clientes"
+    ],
+    "centre": "Gerencia de la agencia de alimentación",
+    "bona": "Que cada botella llegue a la mesa con su historia y alguien que la recomiende."
+   },
+   "ca": {
+    "nom": "Agència comercial de vins, alimentació i begudes",
+    "diu": "Per a un agent que representa cellers i productors d'alimentació davant de restaurants, botigues gurmet i distribuïdors.",
+    "roles": [
+     "Gerència de l'agència d'alimentació",
+     "Cellers i productors representats",
+     "Restaurants i botigues gurmet clients",
+     "Equip comercial i de tastos",
+     "Distribuïdor amb magatzem i transport",
+     "Sommeliers i cuiners que recomanen",
+     "Consell regulador i sanitat"
+    ],
+    "pairs": [
+     [
+      "Cellers i productors representats",
+      "Gerència de l'agència d'alimentació",
+      "tangible",
+      "contracte d'agència i mostres",
+      "tangible",
+      "comandes i pagament de comissions"
+     ],
+     [
+      "Equip comercial i de tastos",
+      "Restaurants i botigues gurmet clients",
+      "intangible",
+      "tast i relat de cada producte",
+      "tangible",
+      "comanda per a la carta"
+     ],
+     [
+      "Distribuïdor amb magatzem i transport",
+      "Restaurants i botigues gurmet clients",
+      "tangible",
+      "transport i lliurament en fred",
+      "tangible",
+      "pagament de la factura"
+     ],
+     [
+      "Sommeliers i cuiners que recomanen",
+      "Restaurants i botigues gurmet clients",
+      "intangible",
+      "recomanació al comensal",
+      "intangible",
+      "formació sobre el producte"
+     ],
+     [
+      "Restaurants i botigues gurmet clients",
+      "Gerència de l'agència d'alimentació",
+      "intangible",
+      "el que demanen els seus clients",
+      "intangible",
+      "visita i servei proper"
+     ],
+     [
+      "Gerència de l'agència d'alimentació",
+      "Equip comercial i de tastos",
+      "tangible",
+      "sou i formació de tast",
+      "intangible",
+      "agenda de visites complerta"
+     ],
+     [
+      "Equip comercial i de tastos",
+      "Cellers i productors representats",
+      "intangible",
+      "dades de vendes i opinions",
+      "intangible",
+      "visites al celler i la producció"
+     ],
+     [
+      "Consell regulador i sanitat",
+      "Cellers i productors representats",
+      "tangible",
+      "normativa d'etiquetatge i inspecció",
+      "tangible",
+      "registre i traçabilitat"
+     ],
+     [
+      "Gerència de l'agència d'alimentació",
+      "Sommeliers i cuiners que recomanen",
+      "intangible",
+      "comunicació de novetats i fires",
+      "intangible",
+      "prestigi a la xarxa de restaurants"
+     ]
+    ],
+    "passos": [
+     "Dibuixar productors, distribuïdor i clients",
+     "Revisar contractes, zones i comissions",
+     "Preparar un tast tipus per productor",
+     "Portar sommeliers i cuiners al celler",
+     "Tornar als productors el que diuen els clients"
+    ],
+    "centre": "Gerència de l'agència d'alimentació",
+    "bona": "Que cada ampolla arribi a taula amb la seva història i algú que la recomani."
+   },
+   "en": {
+    "nom": "Food, wine and drinks sales agency",
+    "diu": "For an agent representing wineries and food producers to restaurants, delis and distributors.",
+    "roles": [
+     "Food agency management",
+     "Represented wineries and producers",
+     "Restaurants and delis (clients)",
+     "Sales and tasting team",
+     "Distributor with warehouse and transport",
+     "Sommeliers and chefs who recommend",
+     "Appellation board and health authority"
+    ],
+    "pairs": [
+     [
+      "Represented wineries and producers",
+      "Food agency management",
+      "tangible",
+      "agency contract and samples",
+      "tangible",
+      "orders and commission payment"
+     ],
+     [
+      "Sales and tasting team",
+      "Restaurants and delis (clients)",
+      "intangible",
+      "tasting and each product's story",
+      "tangible",
+      "order for the menu"
+     ],
+     [
+      "Distributor with warehouse and transport",
+      "Restaurants and delis (clients)",
+      "tangible",
+      "chilled transport and delivery",
+      "tangible",
+      "invoice payment"
+     ],
+     [
+      "Sommeliers and chefs who recommend",
+      "Restaurants and delis (clients)",
+      "intangible",
+      "recommendation to diners",
+      "intangible",
+      "product training"
+     ],
+     [
+      "Restaurants and delis (clients)",
+      "Food agency management",
+      "intangible",
+      "what diners ask for",
+      "intangible",
+      "visits and personal service"
+     ],
+     [
+      "Food agency management",
+      "Sales and tasting team",
+      "tangible",
+      "pay and tasting training",
+      "intangible",
+      "visit schedule kept"
+     ],
+     [
+      "Sales and tasting team",
+      "Represented wineries and producers",
+      "intangible",
+      "sales data and feedback",
+      "intangible",
+      "winery and production visits"
+     ],
+     [
+      "Appellation board and health authority",
+      "Represented wineries and producers",
+      "tangible",
+      "labelling rules and inspection",
+      "tangible",
+      "registration and traceability"
+     ],
+     [
+      "Food agency management",
+      "Sommeliers and chefs who recommend",
+      "intangible",
+      "news and trade fair invites",
+      "intangible",
+      "standing in the restaurant network"
+     ]
+    ],
+    "passos": [
+     "Map producers, distributor and clients",
+     "Review contracts, areas and commissions",
+     "Prepare a standard tasting per producer",
+     "Take sommeliers and chefs to the winery",
+     "Report client feedback to producers"
+    ],
+    "centre": "Food agency management",
+    "bona": "Every bottle reaches the table with its story and someone to recommend it."
+   }
+  },
+  {
+   "id": "4618_agencia_comercial_de_productos_especializados",
+   "cnae": "46.18",
+   "classe": "Actividades de intermediarios del comercio al por mayor de otros productos específicos",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧴",
+   "paraules": "agente, farmacia, cosmética, papelería, juguete, especialista, representación, comisión, cosmètica, papereria, joguina, especialitzat, botigues",
+   "veda": {
+    "clau": [
+     "**Equip → personal de botiga: formació.** Qui sap explicar el producte el ven.",
+     "**Professionals → públic: recomanació.** Decideixen més que l'aparador.",
+     "**Botigues → agència: el que pregunta la gent.** Torna al fabricant com a millora."
+    ],
+    "falta": [
+     "Les ruptures d'estoc que fan perdre vendes",
+     "La normativa que canvia i qui l'explica"
+    ],
+    "preguntes": [
+     "Quin producte us demana més explicació?",
+     "Quins professionals el recomanen?",
+     "Com sabeu que una botiga es queda sense?"
+    ],
+    "senyals": [
+     "Poques ruptures d'estoc",
+     "El personal de botiga demana formació",
+     "Els professionals recomanen la marca"
+    ]
+   },
+   "es": {
+    "nom": "Agencia comercial de productos especializados",
+    "diu": "Para un agente que vende un tipo de producto concreto, como cosmética, papelería o juguete, a tiendas especializadas y farmacias.",
+    "roles": [
+     "Gerencia de la agencia especializada",
+     "Laboratorios y fabricantes representados",
+     "Tiendas especializadas y farmacias",
+     "Equipo comercial y de formación",
+     "Almacén y mensajería de reposición",
+     "Profesionales que recomiendan al público",
+     "Colegio profesional y normativa sanitaria"
+    ],
+    "pairs": [
+     [
+      "Laboratorios y fabricantes representados",
+      "Gerencia de la agencia especializada",
+      "tangible",
+      "contrato de agencia y catálogo",
+      "tangible",
+      "pedidos y pago de comisiones"
+     ],
+     [
+      "Equipo comercial y de formación",
+      "Tiendas especializadas y farmacias",
+      "intangible",
+      "formación al personal de tienda",
+      "tangible",
+      "pedido y reposición"
+     ],
+     [
+      "Almacén y mensajería de reposición",
+      "Tiendas especializadas y farmacias",
+      "tangible",
+      "envío rápido de reposición",
+      "intangible",
+      "aviso de roturas de stock"
+     ],
+     [
+      "Profesionales que recomiendan al público",
+      "Tiendas especializadas y farmacias",
+      "intangible",
+      "recomendación al cliente final",
+      "intangible",
+      "muestras y novedades"
+     ],
+     [
+      "Tiendas especializadas y farmacias",
+      "Gerencia de la agencia especializada",
+      "intangible",
+      "lo que pregunta la clientela",
+      "intangible",
+      "visita y consejo de exposición"
+     ],
+     [
+      "Gerencia de la agencia especializada",
+      "Equipo comercial y de formación",
+      "tangible",
+      "sueldo y formación de producto",
+      "intangible",
+      "datos de cada punto de venta"
+     ],
+     [
+      "Equipo comercial y de formación",
+      "Laboratorios y fabricantes representados",
+      "intangible",
+      "informe de ventas y competencia",
+      "intangible",
+      "promociones y material de marca"
+     ],
+     [
+      "Colegio profesional y normativa sanitaria",
+      "Laboratorios y fabricantes representados",
+      "tangible",
+      "normativa y registro sanitario",
+      "tangible",
+      "documentación de producto"
+     ],
+     [
+      "Gerencia de la agencia especializada",
+      "Colegio profesional y normativa sanitaria",
+      "intangible",
+      "colaboración en formación profesional",
+      "intangible",
+      "comunicación de cambios normativos"
+     ]
+    ],
+    "passos": [
+     "Dibujar fabricantes, tiendas y quién recomienda",
+     "Ordenar contratos, zonas y comisiones",
+     "Formar al personal de cada tienda",
+     "Asegurar la reposición antes de que falte",
+     "Devolver a los fabricantes lo que pregunta la gente"
+    ],
+    "centre": "Gerencia de la agencia especializada",
+    "bona": "Un producto especializado se vende cuando quien atiende sabe explicarlo."
+   },
+   "ca": {
+    "nom": "Agència comercial de productes especialitzats",
+    "diu": "Per a un agent que ven un tipus de producte concret, com cosmètica, papereria o joguina, a botigues especialitzades i farmàcies.",
+    "roles": [
+     "Gerència de l'agència especialitzada",
+     "Laboratoris i fabricants representats",
+     "Botigues especialitzades i farmàcies",
+     "Equip comercial i de formació",
+     "Magatzem i missatgeria de reposició",
+     "Professionals que recomanen al públic",
+     "Col·legi professional i normativa sanitària"
+    ],
+    "pairs": [
+     [
+      "Laboratoris i fabricants representats",
+      "Gerència de l'agència especialitzada",
+      "tangible",
+      "contracte d'agència i catàleg",
+      "tangible",
+      "comandes i pagament de comissions"
+     ],
+     [
+      "Equip comercial i de formació",
+      "Botigues especialitzades i farmàcies",
+      "intangible",
+      "formació al personal de botiga",
+      "tangible",
+      "comanda i reposició"
+     ],
+     [
+      "Magatzem i missatgeria de reposició",
+      "Botigues especialitzades i farmàcies",
+      "tangible",
+      "enviament ràpid de reposició",
+      "intangible",
+      "avís de ruptures d'estoc"
+     ],
+     [
+      "Professionals que recomanen al públic",
+      "Botigues especialitzades i farmàcies",
+      "intangible",
+      "recomanació al client final",
+      "intangible",
+      "mostres i novetats"
+     ],
+     [
+      "Botigues especialitzades i farmàcies",
+      "Gerència de l'agència especialitzada",
+      "intangible",
+      "el que pregunta la clientela",
+      "intangible",
+      "visita i consell d'exposició"
+     ],
+     [
+      "Gerència de l'agència especialitzada",
+      "Equip comercial i de formació",
+      "tangible",
+      "sou i formació de producte",
+      "intangible",
+      "dades de cada punt de venda"
+     ],
+     [
+      "Equip comercial i de formació",
+      "Laboratoris i fabricants representats",
+      "intangible",
+      "informe de vendes i competència",
+      "intangible",
+      "promocions i material de marca"
+     ],
+     [
+      "Col·legi professional i normativa sanitària",
+      "Laboratoris i fabricants representats",
+      "tangible",
+      "normativa i registre sanitari",
+      "tangible",
+      "documentació de producte"
+     ],
+     [
+      "Gerència de l'agència especialitzada",
+      "Col·legi professional i normativa sanitària",
+      "intangible",
+      "col·laboració en formació professional",
+      "intangible",
+      "comunicació de canvis normatius"
+     ]
+    ],
+    "passos": [
+     "Dibuixar fabricants, botigues i qui recomana",
+     "Ordenar contractes, zones i comissions",
+     "Formar el personal de cada botiga",
+     "Assegurar la reposició abans que falti",
+     "Tornar als fabricants el que pregunta la gent"
+    ],
+    "centre": "Gerència de l'agència especialitzada",
+    "bona": "Un producte especialitzat es ven quan qui atén el sap explicar."
+   },
+   "en": {
+    "nom": "Sales agency for specialist products",
+    "diu": "For an agent selling one product type, such as cosmetics, stationery or toys, to specialist shops and pharmacies.",
+    "roles": [
+     "Specialist agency management",
+     "Represented labs and makers",
+     "Specialist shops and pharmacies",
+     "Sales and training team",
+     "Restock warehouse and courier",
+     "Professionals who recommend to the public",
+     "Professional body and health rules"
+    ],
+    "pairs": [
+     [
+      "Represented labs and makers",
+      "Specialist agency management",
+      "tangible",
+      "agency contract and catalogue",
+      "tangible",
+      "orders and commission payment"
+     ],
+     [
+      "Sales and training team",
+      "Specialist shops and pharmacies",
+      "intangible",
+      "staff training in store",
+      "tangible",
+      "orders and restock"
+     ],
+     [
+      "Restock warehouse and courier",
+      "Specialist shops and pharmacies",
+      "tangible",
+      "fast restock delivery",
+      "intangible",
+      "stock-out alerts"
+     ],
+     [
+      "Professionals who recommend to the public",
+      "Specialist shops and pharmacies",
+      "intangible",
+      "recommendation to end customers",
+      "intangible",
+      "samples and news"
+     ],
+     [
+      "Specialist shops and pharmacies",
+      "Specialist agency management",
+      "intangible",
+      "what shoppers ask",
+      "intangible",
+      "visits and display advice"
+     ],
+     [
+      "Specialist agency management",
+      "Sales and training team",
+      "tangible",
+      "pay and product training",
+      "intangible",
+      "data from each outlet"
+     ],
+     [
+      "Sales and training team",
+      "Represented labs and makers",
+      "intangible",
+      "sales and competitor report",
+      "intangible",
+      "promotions and brand material"
+     ],
+     [
+      "Professional body and health rules",
+      "Represented labs and makers",
+      "tangible",
+      "rules and health registration",
+      "tangible",
+      "product documentation"
+     ],
+     [
+      "Specialist agency management",
+      "Professional body and health rules",
+      "intangible",
+      "help with professional training",
+      "intangible",
+      "news on rule changes"
+     ]
+    ],
+    "passos": [
+     "Map makers, shops and recommenders",
+     "Sort contracts, areas and commissions",
+     "Train each shop's staff",
+     "Restock before it runs out",
+     "Report shopper questions to makers"
+    ],
+    "centre": "Specialist agency management",
+    "bona": "A specialist product sells when the person serving can explain it."
+   }
+  },
+  {
+   "id": "4619_agente_comercial_multisector",
+   "cnae": "46.19",
+   "classe": "Actividades de los agentes del comercio al por mayor no especializado",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧳",
+   "paraules": "agente, multisector, representación, cartera, zona, comisión, visitas, comercial, multisector, representació, cartera, zona, comissió, autònom",
+   "veda": {
+    "clau": [
+     "**Agent → comerços: consell.** El comerciant compra a qui coneix el seu negoci.",
+     "**Comerciants → agent: recomanació.** La ruta creix de boca en boca.",
+     "**Agent → empreses: el que diu el carrer.** Val tant com la comanda."
+    ],
+    "falta": [
+     "La gestoria que porta les factures i els impostos",
+     "Els subagents que cobreixen altres zones"
+    ],
+    "preguntes": [
+     "Quina marca us obre més portes?",
+     "Quin comerç us ha recomanat a un altre?",
+     "On apunteu les comandes?"
+    ],
+    "senyals": [
+     "La ruta creix sense trucar en fred",
+     "Les empreses renoven el contracte",
+     "Les comissions arriben a temps"
+    ]
+   },
+   "es": {
+    "nom": "Agente comercial multisector",
+    "diu": "Para un agente comercial autónomo que lleva una cartera de marcas de sectores distintos a los comercios de una zona.",
+    "roles": [
+     "Agente titular y gerencia de la cartera",
+     "Empresas representadas",
+     "Comercios de la zona",
+     "Equipo de apoyo y subagentes",
+     "Gestoría y asesoría fiscal",
+     "Comerciantes que recomiendan al agente",
+     "Colegio de agentes comerciales"
+    ],
+    "pairs": [
+     [
+      "Empresas representadas",
+      "Agente titular y gerencia de la cartera",
+      "tangible",
+      "contrato de agencia y producto",
+      "tangible",
+      "pago de comisiones"
+     ],
+     [
+      "Agente titular y gerencia de la cartera",
+      "Comercios de la zona",
+      "intangible",
+      "visita y consejo de surtido",
+      "tangible",
+      "pedidos"
+     ],
+     [
+      "Comercios de la zona",
+      "Agente titular y gerencia de la cartera",
+      "intangible",
+      "noticias del mercado de la zona",
+      "intangible",
+      "trato de confianza"
+     ],
+     [
+      "Comerciantes que recomiendan al agente",
+      "Comercios de la zona",
+      "intangible",
+      "recomendación del agente",
+      "intangible",
+      "confianza entre comerciantes"
+     ],
+     [
+      "Agente titular y gerencia de la cartera",
+      "Equipo de apoyo y subagentes",
+      "tangible",
+      "comisión compartida y formación",
+      "intangible",
+      "visitas en otras zonas"
+     ],
+     [
+      "Gestoría y asesoría fiscal",
+      "Agente titular y gerencia de la cartera",
+      "tangible",
+      "facturas, impuestos y seguros",
+      "tangible",
+      "pago de honorarios"
+     ],
+     [
+      "Colegio de agentes comerciales",
+      "Equipo de apoyo y subagentes",
+      "intangible",
+      "asesoría contractual y red de colegas",
+      "tangible",
+      "cuota colegial"
+     ],
+     [
+      "Equipo de apoyo y subagentes",
+      "Comercios de la zona",
+      "intangible",
+      "visita de reposición en la ruta",
+      "tangible",
+      "pedidos pequeños"
+     ],
+     [
+      "Agente titular y gerencia de la cartera",
+      "Empresas representadas",
+      "intangible",
+      "datos de pedidos y comunicación del mercado",
+      "intangible",
+      "catálogo digital y promociones"
+     ],
+     [
+      "Empresas representadas",
+      "Comercios de la zona",
+      "tangible",
+      "entrega del producto con transporte",
+      "intangible",
+      "calidad percibida"
+     ]
+    ],
+    "passos": [
+     "Dibujar la cartera de marcas y la zona",
+     "Revisar cada contrato de agencia",
+     "Ordenar la ruta de visitas",
+     "Pasar los pedidos a una herramienta común",
+     "Pedir recomendación a los comercios fieles"
+    ],
+    "centre": "Agente titular y gerencia de la cartera",
+    "bona": "La cartera vale lo que vale la confianza de los comercios de la ruta."
+   },
+   "ca": {
+    "nom": "Agent comercial multisector",
+    "diu": "Per a un agent comercial autònom que porta una cartera de marques de sectors diferents als comerços d'una zona.",
+    "roles": [
+     "Agent titular i gerència de la cartera",
+     "Empreses representades",
+     "Comerços de la zona",
+     "Equip de suport i subagents",
+     "Gestoria i assessoria fiscal",
+     "Comerciants que recomanen l'agent",
+     "Col·legi d'agents comercials"
+    ],
+    "pairs": [
+     [
+      "Empreses representades",
+      "Agent titular i gerència de la cartera",
+      "tangible",
+      "contracte d'agència i producte",
+      "tangible",
+      "pagament de comissions"
+     ],
+     [
+      "Agent titular i gerència de la cartera",
+      "Comerços de la zona",
+      "intangible",
+      "visita i consell d'assortiment",
+      "tangible",
+      "comandes"
+     ],
+     [
+      "Comerços de la zona",
+      "Agent titular i gerència de la cartera",
+      "intangible",
+      "notícies del mercat de la zona",
+      "intangible",
+      "tracte de confiança"
+     ],
+     [
+      "Comerciants que recomanen l'agent",
+      "Comerços de la zona",
+      "intangible",
+      "recomanació de l'agent",
+      "intangible",
+      "confiança entre comerciants"
+     ],
+     [
+      "Agent titular i gerència de la cartera",
+      "Equip de suport i subagents",
+      "tangible",
+      "comissió compartida i formació",
+      "intangible",
+      "visites en altres zones"
+     ],
+     [
+      "Gestoria i assessoria fiscal",
+      "Agent titular i gerència de la cartera",
+      "tangible",
+      "factures, impostos i assegurances",
+      "tangible",
+      "pagament d'honoraris"
+     ],
+     [
+      "Col·legi d'agents comercials",
+      "Equip de suport i subagents",
+      "intangible",
+      "assessoria contractual i xarxa de col·legues",
+      "tangible",
+      "quota col·legial"
+     ],
+     [
+      "Equip de suport i subagents",
+      "Comerços de la zona",
+      "intangible",
+      "visita de reposició a la ruta",
+      "tangible",
+      "comandes petites"
+     ],
+     [
+      "Agent titular i gerència de la cartera",
+      "Empreses representades",
+      "intangible",
+      "dades de comandes i comunicació del mercat",
+      "intangible",
+      "catàleg digital i promocions"
+     ],
+     [
+      "Empreses representades",
+      "Comerços de la zona",
+      "tangible",
+      "lliurament del producte amb transport",
+      "intangible",
+      "qualitat percebuda"
+     ]
+    ],
+    "passos": [
+     "Dibuixar la cartera de marques i la zona",
+     "Revisar cada contracte d'agència",
+     "Ordenar la ruta de visites",
+     "Passar les comandes a una eina comuna",
+     "Demanar recomanació als comerços fidels"
+    ],
+    "centre": "Agent titular i gerència de la cartera",
+    "bona": "La cartera val el que val la confiança dels comerços de la ruta."
+   },
+   "en": {
+    "nom": "Multi-sector sales agent",
+    "diu": "For a self-employed agent carrying a portfolio of brands from different sectors to the shops in one area.",
+    "roles": [
+     "Agent and portfolio manager",
+     "Represented companies",
+     "Local shops",
+     "Support team and sub-agents",
+     "Tax and accounting adviser",
+     "Shopkeepers who recommend the agent",
+     "Sales agents' professional body"
+    ],
+    "pairs": [
+     [
+      "Represented companies",
+      "Agent and portfolio manager",
+      "tangible",
+      "agency contract and product",
+      "tangible",
+      "commission payment"
+     ],
+     [
+      "Agent and portfolio manager",
+      "Local shops",
+      "intangible",
+      "visits and range advice",
+      "tangible",
+      "orders"
+     ],
+     [
+      "Local shops",
+      "Agent and portfolio manager",
+      "intangible",
+      "local market news",
+      "intangible",
+      "trusted relationship"
+     ],
+     [
+      "Shopkeepers who recommend the agent",
+      "Local shops",
+      "intangible",
+      "recommendation of the agent",
+      "intangible",
+      "trust between shopkeepers"
+     ],
+     [
+      "Agent and portfolio manager",
+      "Support team and sub-agents",
+      "tangible",
+      "shared commission and training",
+      "intangible",
+      "visits in other areas"
+     ],
+     [
+      "Tax and accounting adviser",
+      "Agent and portfolio manager",
+      "tangible",
+      "invoices, taxes and insurance",
+      "tangible",
+      "fee payment"
+     ],
+     [
+      "Sales agents' professional body",
+      "Support team and sub-agents",
+      "intangible",
+      "contract advice and peer network",
+      "tangible",
+      "professional fee"
+     ],
+     [
+      "Support team and sub-agents",
+      "Local shops",
+      "intangible",
+      "restock visits on the route",
+      "tangible",
+      "small orders"
+     ],
+     [
+      "Agent and portfolio manager",
+      "Represented companies",
+      "intangible",
+      "order data and market feedback",
+      "intangible",
+      "digital catalogue and promotions"
+     ],
+     [
+      "Represented companies",
+      "Local shops",
+      "tangible",
+      "product delivery with transport",
+      "intangible",
+      "perceived quality"
+     ]
+    ],
+    "passos": [
+     "Map the brand portfolio and area",
+     "Review each agency contract",
+     "Plan the visit route",
+     "Put orders in one shared tool",
+     "Ask loyal shops for referrals"
+    ],
+    "centre": "Agent and portfolio manager",
+    "bona": "The portfolio is worth the trust of the shops on the route."
+   }
+  },
+  {
+   "id": "4621_almacen_mayorista_de_cereales_semillas_y_piensos",
+   "cnae": "46.21",
+   "classe": "Comercio al por mayor de cereales, tabaco en rama, simientes y alimentos para animales",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🌾",
+   "paraules": "cereal, pienso, semillas, granja, almacén, cooperativa, campaña, agricultor, pinso, llavors, granja, magatzem, cooperativa, pagès",
+   "veda": {
+    "clau": [
+     "**Magatzem → pagesos: consell de sembra.** Lliga la collita de l'any vinent.",
+     "**Tècnics → pagesos: varietats.** Una bona recomanació es veu al camp.",
+     "**Granges → magatzem: dades de consum.** Permeten repartir abans que faltin."
+    ],
+    "falta": [
+     "Com es fixa el preu de campanya i qui el sap",
+     "Les dades de traçabilitat que ja es podrien compartir"
+    ],
+    "preguntes": [
+     "Quants pagesos us porten la collita cada any?",
+     "Qui us recomana les varietats?",
+     "Com sabeu quan una granja necessita pinso?"
+    ],
+    "senyals": [
+     "Els pagesos tornen cada campanya",
+     "Les granges no es queden sense pinso",
+     "Les inspeccions passen sense sorpreses"
+    ]
+   },
+   "es": {
+    "nom": "Almacén mayorista de cereales, semillas y piensos",
+    "diu": "Para un almacén familiar o cooperativa pequeña que compra cereal a los agricultores y vende semillas y piensos a granjas de la comarca.",
+    "roles": [
+     "Gerencia del almacén de cereales",
+     "Agricultores que venden su cosecha",
+     "Granjas clientes de pienso",
+     "Equipo de almacén y báscula",
+     "Fabricantes de pienso y semillas proveedores",
+     "Técnicos agrícolas que recomiendan",
+     "Inspección agraria y sanidad animal"
+    ],
+    "pairs": [
+     [
+      "Agricultores que venden su cosecha",
+      "Gerencia del almacén de cereales",
+      "tangible",
+      "cosecha de cereal",
+      "tangible",
+      "pago al precio de campaña"
+     ],
+     [
+      "Gerencia del almacén de cereales",
+      "Agricultores que venden su cosecha",
+      "intangible",
+      "consejo de siembra y mercado",
+      "intangible",
+      "fidelidad cada campaña"
+     ],
+     [
+      "Gerencia del almacén de cereales",
+      "Granjas clientes de pienso",
+      "tangible",
+      "pienso y transporte a la granja",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Granjas clientes de pienso",
+      "Gerencia del almacén de cereales",
+      "intangible",
+      "datos del consumo de la granja",
+      "intangible",
+      "entrega a tiempo"
+     ],
+     [
+      "Fabricantes de pienso y semillas proveedores",
+      "Gerencia del almacén de cereales",
+      "tangible",
+      "semillas y pienso de fábrica",
+      "tangible",
+      "pedido y pago a proveedores"
+     ],
+     [
+      "Gerencia del almacén de cereales",
+      "Equipo de almacén y báscula",
+      "tangible",
+      "sueldo y formación en seguridad",
+      "intangible",
+      "cuidado del grano y del stock"
+     ],
+     [
+      "Técnicos agrícolas que recomiendan",
+      "Agricultores que venden su cosecha",
+      "intangible",
+      "recomendación de variedades",
+      "intangible",
+      "resultados en el campo"
+     ],
+     [
+      "Inspección agraria y sanidad animal",
+      "Equipo de almacén y báscula",
+      "tangible",
+      "inspección y normativa de trazabilidad",
+      "tangible",
+      "registros digitales de partidas"
+     ],
+     [
+      "Técnicos agrícolas que recomiendan",
+      "Granjas clientes de pienso",
+      "intangible",
+      "consejo de nutrición animal",
+      "intangible",
+      "colaboración en jornadas de campo"
+     ],
+     [
+      "Fabricantes de pienso y semillas proveedores",
+      "Técnicos agrícolas que recomiendan",
+      "intangible",
+      "comunicación de novedades técnicas",
+      "intangible",
+      "resultados de los ensayos"
+     ]
+    ],
+    "passos": [
+     "Dibujar quién trae cosecha y quién compra pienso",
+     "Fijar con los agricultores cómo se paga la campaña",
+     "Ordenar báscula, almacén y trazabilidad",
+     "Planificar repartos a las granjas",
+     "Organizar una jornada de campo con los técnicos"
+    ],
+    "centre": "Gerencia del almacén de cereales",
+    "bona": "El almacén es de confianza cuando el agricultor sabe cómo y cuándo cobrará."
+   },
+   "ca": {
+    "nom": "Magatzem majorista de cereals, llavors i pinsos",
+    "diu": "Per a un magatzem familiar o cooperativa petita que compra cereal als pagesos i ven llavors i pinsos a granges de la comarca.",
+    "roles": [
+     "Gerència del magatzem de cereals",
+     "Pagesos que venen la seva collita",
+     "Granges clientes de pinso",
+     "Equip de magatzem i bàscula",
+     "Fabricants de pinso i llavors proveïdors",
+     "Tècnics agrícoles que recomanen",
+     "Inspecció agrària i sanitat animal"
+    ],
+    "pairs": [
+     [
+      "Pagesos que venen la seva collita",
+      "Gerència del magatzem de cereals",
+      "tangible",
+      "collita de cereal",
+      "tangible",
+      "pagament al preu de campanya"
+     ],
+     [
+      "Gerència del magatzem de cereals",
+      "Pagesos que venen la seva collita",
+      "intangible",
+      "consell de sembra i mercat",
+      "intangible",
+      "fidelitat cada campanya"
+     ],
+     [
+      "Gerència del magatzem de cereals",
+      "Granges clientes de pinso",
+      "tangible",
+      "pinso i transport a la granja",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Granges clientes de pinso",
+      "Gerència del magatzem de cereals",
+      "intangible",
+      "dades del consum de la granja",
+      "intangible",
+      "lliurament a temps"
+     ],
+     [
+      "Fabricants de pinso i llavors proveïdors",
+      "Gerència del magatzem de cereals",
+      "tangible",
+      "llavors i pinso de fàbrica",
+      "tangible",
+      "comanda i pagament a proveïdors"
+     ],
+     [
+      "Gerència del magatzem de cereals",
+      "Equip de magatzem i bàscula",
+      "tangible",
+      "sou i formació en seguretat",
+      "intangible",
+      "cura del gra i de l'estoc"
+     ],
+     [
+      "Tècnics agrícoles que recomanen",
+      "Pagesos que venen la seva collita",
+      "intangible",
+      "recomanació de varietats",
+      "intangible",
+      "resultats al camp"
+     ],
+     [
+      "Inspecció agrària i sanitat animal",
+      "Equip de magatzem i bàscula",
+      "tangible",
+      "inspecció i normativa de traçabilitat",
+      "tangible",
+      "registres digitals de partides"
+     ],
+     [
+      "Tècnics agrícoles que recomanen",
+      "Granges clientes de pinso",
+      "intangible",
+      "consell de nutrició animal",
+      "intangible",
+      "col·laboració en jornades de camp"
+     ],
+     [
+      "Fabricants de pinso i llavors proveïdors",
+      "Tècnics agrícoles que recomanen",
+      "intangible",
+      "comunicació de novetats tècniques",
+      "intangible",
+      "resultats dels assajos"
+     ]
+    ],
+    "passos": [
+     "Dibuixar qui porta collita i qui compra pinso",
+     "Fixar amb els pagesos com es paga la campanya",
+     "Ordenar bàscula, magatzem i traçabilitat",
+     "Planificar repartiments a les granges",
+     "Organitzar una jornada de camp amb els tècnics"
+    ],
+    "centre": "Gerència del magatzem de cereals",
+    "bona": "El magatzem és de confiança quan el pagès sap com i quan cobrarà."
+   },
+   "en": {
+    "nom": "Grain, seed and feed wholesaler",
+    "diu": "For a family warehouse or small co-op buying grain from farmers and selling seed and feed to local farms.",
+    "roles": [
+     "Grain warehouse management",
+     "Farmers selling their harvest",
+     "Farms buying feed",
+     "Warehouse and weighbridge team",
+     "Feed and seed suppliers",
+     "Agronomists who recommend",
+     "Agricultural and animal health inspection"
+    ],
+    "pairs": [
+     [
+      "Farmers selling their harvest",
+      "Grain warehouse management",
+      "tangible",
+      "grain harvest",
+      "tangible",
+      "payment at harvest price"
+     ],
+     [
+      "Grain warehouse management",
+      "Farmers selling their harvest",
+      "intangible",
+      "sowing and market advice",
+      "intangible",
+      "loyalty each season"
+     ],
+     [
+      "Grain warehouse management",
+      "Farms buying feed",
+      "tangible",
+      "feed and farm delivery",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Farms buying feed",
+      "Grain warehouse management",
+      "intangible",
+      "farm consumption data",
+      "intangible",
+      "on-time delivery"
+     ],
+     [
+      "Feed and seed suppliers",
+      "Grain warehouse management",
+      "tangible",
+      "seed and factory feed",
+      "tangible",
+      "orders and supplier payment"
+     ],
+     [
+      "Grain warehouse management",
+      "Warehouse and weighbridge team",
+      "tangible",
+      "pay and safety training",
+      "intangible",
+      "care of grain and stock"
+     ],
+     [
+      "Agronomists who recommend",
+      "Farmers selling their harvest",
+      "intangible",
+      "variety recommendations",
+      "intangible",
+      "field results"
+     ],
+     [
+      "Agricultural and animal health inspection",
+      "Warehouse and weighbridge team",
+      "tangible",
+      "inspection and traceability rules",
+      "tangible",
+      "digital batch records"
+     ],
+     [
+      "Agronomists who recommend",
+      "Farms buying feed",
+      "intangible",
+      "animal nutrition advice",
+      "intangible",
+      "help with field days"
+     ],
+     [
+      "Feed and seed suppliers",
+      "Agronomists who recommend",
+      "intangible",
+      "technical news",
+      "intangible",
+      "trial results"
+     ]
+    ],
+    "passos": [
+     "Map who brings grain and who buys feed",
+     "Agree harvest payment with farmers",
+     "Organise weighbridge, storage and traceability",
+     "Plan farm deliveries",
+     "Hold a field day with agronomists"
+    ],
+    "centre": "Grain warehouse management",
+    "bona": "The warehouse is trusted when farmers know how and when they'll be paid."
+   }
+  },
+  {
+   "id": "4622_mayorista_de_flores_y_plantas",
+   "cnae": "46.22",
+   "classe": "Comercio al por mayor de flores y plantas",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "💐",
+   "paraules": "flores, plantas, vivero, floristería, mayorista, mercado, temporada, frío, flors, plantes, viver, floristeria, majorista, mercat",
+   "veda": {
+    "clau": [
+     "**Majorista → floristeries: avís del que arriba.** Permet vendre abans que la flor es faci malbé.",
+     "**Organitzadors → floristeries: encàrrecs.** Els esdeveniments fan la temporada.",
+     "**Equip → clients: cura del fred.** La flor que dura fa tornar el client."
+    ],
+    "falta": [
+     "Les mermes de flor que ningú compta",
+     "Els encàrrecs d'esdeveniments que arriben tard"
+    ],
+    "preguntes": [
+     "Quina flor se us fa malbé més sovint?",
+     "Qui us encarrega flor per a casaments?",
+     "Com avisen les floristeries del que necessitaran?"
+    ],
+    "senyals": [
+     "Poca flor llençada cada setmana",
+     "Les floristeries encarreguen amb temps",
+     "Els vivers us guarden les primeres flors"
+    ]
+   },
+   "es": {
+    "nom": "Mayorista de flores y plantas",
+    "diu": "Para un mayorista pequeño, a menudo en un mercado de flor, que compra a viveros y productores y vende a floristerías y paisajistas.",
+    "roles": [
+     "Propietaria del puesto mayorista",
+     "Viveros y productores de flor",
+     "Floristerías y paisajistas clientes",
+     "Equipo de cámara y reparto",
+     "Transportista refrigerado",
+     "Organizadores de bodas que recomiendan",
+     "Mercado de flor y sanidad vegetal"
+    ],
+    "pairs": [
+     [
+      "Viveros y productores de flor",
+      "Propietaria del puesto mayorista",
+      "tangible",
+      "flor y planta de temporada",
+      "tangible",
+      "pedido y pago semanal"
+     ],
+     [
+      "Propietaria del puesto mayorista",
+      "Viveros y productores de flor",
+      "intangible",
+      "lo que pide el mercado",
+      "intangible",
+      "primeras flores de la temporada"
+     ],
+     [
+      "Propietaria del puesto mayorista",
+      "Floristerías y paisajistas clientes",
+      "tangible",
+      "flor fresca y reparto",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Floristerías y paisajistas clientes",
+      "Propietaria del puesto mayorista",
+      "intangible",
+      "encargos de eventos con tiempo",
+      "intangible",
+      "consejo de variedades y duración"
+     ],
+     [
+      "Transportista refrigerado",
+      "Propietaria del puesto mayorista",
+      "tangible",
+      "transporte refrigerado",
+      "tangible",
+      "pago del servicio"
+     ],
+     [
+      "Propietaria del puesto mayorista",
+      "Equipo de cámara y reparto",
+      "tangible",
+      "sueldo y formación en conservación",
+      "intangible",
+      "cuidado del frío y la calidad"
+     ],
+     [
+      "Organizadores de bodas que recomiendan",
+      "Floristerías y paisajistas clientes",
+      "intangible",
+      "recomendación y encargos de bodas",
+      "intangible",
+      "fotos para sus redes"
+     ],
+     [
+      "Mercado de flor y sanidad vegetal",
+      "Propietaria del puesto mayorista",
+      "tangible",
+      "puesto, normativa y pasaporte fitosanitario",
+      "tangible",
+      "cuota del mercado"
+     ],
+     [
+      "Equipo de cámara y reparto",
+      "Floristerías y paisajistas clientes",
+      "intangible",
+      "aviso digital de llegadas",
+      "intangible",
+      "colaboración en picos de demanda"
+     ]
+    ],
+    "passos": [
+     "Dibujar productores, clientes y quién lleva el frío",
+     "Pactar con viveros las temporadas fuertes",
+     "Avisar a las floristerías de lo que llega",
+     "Cuidar la cadena de frío y las mermas",
+     "Sumar a quien organiza bodas y eventos"
+    ],
+    "centre": "Propietaria del puesto mayorista",
+    "bona": "Que la floristería sepa el lunes lo que llegará el viernes."
+   },
+   "ca": {
+    "nom": "Majorista de flors i plantes",
+    "diu": "Per a un majorista petit, sovint en un mercat de flor, que compra a vivers i productors i ven a floristeries i paisatgistes.",
+    "roles": [
+     "Propietària de la parada majorista",
+     "Vivers i productors de flor",
+     "Floristeries i paisatgistes clients",
+     "Equip de cambra i repartiment",
+     "Transportista refrigerat",
+     "Organitzadors de casaments que recomanen",
+     "Mercat de flor i sanitat vegetal"
+    ],
+    "pairs": [
+     [
+      "Vivers i productors de flor",
+      "Propietària de la parada majorista",
+      "tangible",
+      "flor i planta de temporada",
+      "tangible",
+      "comanda i pagament setmanal"
+     ],
+     [
+      "Propietària de la parada majorista",
+      "Vivers i productors de flor",
+      "intangible",
+      "el que demana el mercat",
+      "intangible",
+      "primeres flors de la temporada"
+     ],
+     [
+      "Propietària de la parada majorista",
+      "Floristeries i paisatgistes clients",
+      "tangible",
+      "flor fresca i repartiment",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Floristeries i paisatgistes clients",
+      "Propietària de la parada majorista",
+      "intangible",
+      "encàrrecs d'esdeveniments amb temps",
+      "intangible",
+      "consell de varietats i durada"
+     ],
+     [
+      "Transportista refrigerat",
+      "Propietària de la parada majorista",
+      "tangible",
+      "transport refrigerat",
+      "tangible",
+      "pagament del servei"
+     ],
+     [
+      "Propietària de la parada majorista",
+      "Equip de cambra i repartiment",
+      "tangible",
+      "sou i formació en conservació",
+      "intangible",
+      "cura del fred i la qualitat"
+     ],
+     [
+      "Organitzadors de casaments que recomanen",
+      "Floristeries i paisatgistes clients",
+      "intangible",
+      "recomanació i encàrrecs de casaments",
+      "intangible",
+      "fotos per a les seves xarxes"
+     ],
+     [
+      "Mercat de flor i sanitat vegetal",
+      "Propietària de la parada majorista",
+      "tangible",
+      "parada, normativa i passaport fitosanitari",
+      "tangible",
+      "quota del mercat"
+     ],
+     [
+      "Equip de cambra i repartiment",
+      "Floristeries i paisatgistes clients",
+      "intangible",
+      "avís digital d'arribades",
+      "intangible",
+      "col·laboració en pics de demanda"
+     ]
+    ],
+    "passos": [
+     "Dibuixar productors, clients i qui porta el fred",
+     "Pactar amb vivers les temporades fortes",
+     "Avisar les floristeries del que arriba",
+     "Cuidar la cadena de fred i les mermes",
+     "Sumar qui organitza casaments i esdeveniments"
+    ],
+    "centre": "Propietària de la parada majorista",
+    "bona": "Que la floristeria sàpiga el dilluns el que arribarà divendres."
+   },
+   "en": {
+    "nom": "Flower and plant wholesaler",
+    "diu": "For a small wholesaler, often at a flower market, buying from nurseries and growers and selling to florists and landscapers.",
+    "roles": [
+     "Wholesale stall owner",
+     "Nurseries and flower growers",
+     "Florists and landscapers (clients)",
+     "Cold room and delivery team",
+     "Refrigerated haulier",
+     "Wedding planners who recommend",
+     "Flower market and plant health authority"
+    ],
+    "pairs": [
+     [
+      "Nurseries and flower growers",
+      "Wholesale stall owner",
+      "tangible",
+      "seasonal flowers and plants",
+      "tangible",
+      "weekly order and payment"
+     ],
+     [
+      "Wholesale stall owner",
+      "Nurseries and flower growers",
+      "intangible",
+      "what the market wants",
+      "intangible",
+      "first flowers of the season"
+     ],
+     [
+      "Wholesale stall owner",
+      "Florists and landscapers (clients)",
+      "tangible",
+      "fresh flowers and delivery",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Florists and landscapers (clients)",
+      "Wholesale stall owner",
+      "intangible",
+      "advance event orders",
+      "intangible",
+      "variety and vase-life advice"
+     ],
+     [
+      "Refrigerated haulier",
+      "Wholesale stall owner",
+      "tangible",
+      "refrigerated transport",
+      "tangible",
+      "service payment"
+     ],
+     [
+      "Wholesale stall owner",
+      "Cold room and delivery team",
+      "tangible",
+      "pay and care training",
+      "intangible",
+      "care of cold chain and quality"
+     ],
+     [
+      "Wedding planners who recommend",
+      "Florists and landscapers (clients)",
+      "intangible",
+      "referrals and wedding orders",
+      "intangible",
+      "photos for their social media"
+     ],
+     [
+      "Flower market and plant health authority",
+      "Wholesale stall owner",
+      "tangible",
+      "stall, rules and plant passport",
+      "tangible",
+      "market fee"
+     ],
+     [
+      "Cold room and delivery team",
+      "Florists and landscapers (clients)",
+      "intangible",
+      "digital arrival alerts",
+      "intangible",
+      "help at demand peaks"
+     ]
+    ],
+    "passos": [
+     "Map growers, clients and cold chain",
+     "Agree peak seasons with nurseries",
+     "Tell florists what's arriving",
+     "Look after cold chain and waste",
+     "Bring in wedding and event planners"
+    ],
+    "centre": "Wholesale stall owner",
+    "bona": "Florists know on Monday what arrives on Friday."
+   }
+  },
+  {
+   "id": "4623_tratante_de_ganado",
+   "cnae": "46.23",
+   "classe": "Comercio al por mayor de animales vivos",
+   "estat": "esborrany",
+   "data": "2026-12-14",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🐄",
+   "paraules": "ganado, tratante, terneros, corderos, granja, feria, transporte, sanidad, bestiar, tractant, vedells, xais, granja, fira",
+   "veda": {
+    "clau": [
+     "**Tractant → ramaders: consell de mercat.** Saber quan vendre val tant com el preu.",
+     "**Veterinària → ramaders: recomanació.** Porta les granges més sanes al tractant.",
+     "**Compradors → tractant: rendiment del lot.** Ajuda a triar millor la propera vegada."
+    ],
+    "falta": [
+     "El rendiment dels lots que torna a la granja",
+     "El benestar animal com a valor que es pot explicar"
+    ],
+    "preguntes": [
+     "Quantes granges us venen cada any?",
+     "Qui us recomana als ramaders nous?",
+     "Què us diuen els compradors dels lots?"
+    ],
+    "senyals": [
+     "Els ramaders repeteixen sense regatejar",
+     "Cap incidència a les inspeccions",
+     "Els compradors demanen el mateix origen"
+    ]
+   },
+   "es": {
+    "nom": "Tratante de ganado",
+    "diu": "Para un tratante o empresa familiar que compra ganado a granjas pequeñas y lo vende a cebaderos, mataderos y otros ganaderos.",
+    "roles": [
+     "Gerencia del tratante de ganado",
+     "Ganaderos que venden animales",
+     "Cebaderos y mataderos compradores",
+     "Equipo de manejo y carga",
+     "Transportista de ganado autorizado",
+     "Veterinaria de la zona que recomienda",
+     "Servicio de sanidad animal y registro"
+    ],
+    "pairs": [
+     [
+      "Ganaderos que venden animales",
+      "Gerencia del tratante de ganado",
+      "tangible",
+      "animales con su guía sanitaria",
+      "tangible",
+      "pago en el plazo pactado"
+     ],
+     [
+      "Gerencia del tratante de ganado",
+      "Ganaderos que venden animales",
+      "intangible",
+      "consejo de precio y mercado",
+      "intangible",
+      "confianza de años"
+     ],
+     [
+      "Gerencia del tratante de ganado",
+      "Cebaderos y mataderos compradores",
+      "tangible",
+      "lotes de animales homogéneos",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Cebaderos y mataderos compradores",
+      "Gerencia del tratante de ganado",
+      "intangible",
+      "datos de rendimiento del lote",
+      "intangible",
+      "animales sanos y bien tratados"
+     ],
+     [
+      "Transportista de ganado autorizado",
+      "Gerencia del tratante de ganado",
+      "tangible",
+      "transporte con bienestar animal",
+      "tangible",
+      "pago del servicio"
+     ],
+     [
+      "Gerencia del tratante de ganado",
+      "Equipo de manejo y carga",
+      "tangible",
+      "sueldo y formación en manejo",
+      "intangible",
+      "trato tranquilo a los animales"
+     ],
+     [
+      "Veterinaria de la zona que recomienda",
+      "Ganaderos que venden animales",
+      "intangible",
+      "recomendación del tratante",
+      "intangible",
+      "granjas con mejor sanidad"
+     ],
+     [
+      "Servicio de sanidad animal y registro",
+      "Ganaderos que venden animales",
+      "tangible",
+      "normativa, inspección y guías digitales",
+      "tangible",
+      "registro de movimientos"
+     ],
+     [
+      "Veterinaria de la zona que recomienda",
+      "Servicio de sanidad animal y registro",
+      "intangible",
+      "colaboración en campañas sanitarias",
+      "intangible",
+      "comunicación de alertas"
+     ],
+     [
+      "Equipo de manejo y carga",
+      "Cebaderos y mataderos compradores",
+      "intangible",
+      "entrega cuidadosa del lote",
+      "intangible",
+      "datos de producción y visita a la granja"
+     ]
+    ],
+    "passos": [
+     "Dibujar granjas, compradores y transporte",
+     "Pactar por escrito precios y plazos de pago",
+     "Tener al día guías y registros digitales",
+     "Formar al equipo en bienestar animal",
+     "Compartir con los ganaderos lo que dicen los compradores"
+    ],
+    "centre": "Gerencia del tratante de ganado",
+    "bona": "El ganadero vende al tratante que paga cuando dice y le explica el mercado."
+   },
+   "ca": {
+    "nom": "Tractant de bestiar",
+    "diu": "Per a un tractant o empresa familiar que compra bestiar a granges petites i el ven a engreixadors, escorxadors i altres ramaders.",
+    "roles": [
+     "Gerència del tractant de bestiar",
+     "Ramaders que venen animals",
+     "Engreixadors i escorxadors compradors",
+     "Equip de maneig i càrrega",
+     "Transportista de bestiar autoritzat",
+     "Veterinària de la zona que recomana",
+     "Servei de sanitat animal i registre"
+    ],
+    "pairs": [
+     [
+      "Ramaders que venen animals",
+      "Gerència del tractant de bestiar",
+      "tangible",
+      "animals amb la seva guia sanitària",
+      "tangible",
+      "pagament en el termini pactat"
+     ],
+     [
+      "Gerència del tractant de bestiar",
+      "Ramaders que venen animals",
+      "intangible",
+      "consell de preu i mercat",
+      "intangible",
+      "confiança de molts anys"
+     ],
+     [
+      "Gerència del tractant de bestiar",
+      "Engreixadors i escorxadors compradors",
+      "tangible",
+      "lots d'animals homogenis",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Engreixadors i escorxadors compradors",
+      "Gerència del tractant de bestiar",
+      "intangible",
+      "dades de rendiment del lot",
+      "intangible",
+      "animals sans i ben tractats"
+     ],
+     [
+      "Transportista de bestiar autoritzat",
+      "Gerència del tractant de bestiar",
+      "tangible",
+      "transport amb benestar animal",
+      "tangible",
+      "pagament del servei"
+     ],
+     [
+      "Gerència del tractant de bestiar",
+      "Equip de maneig i càrrega",
+      "tangible",
+      "sou i formació en maneig",
+      "intangible",
+      "tracte tranquil als animals"
+     ],
+     [
+      "Veterinària de la zona que recomana",
+      "Ramaders que venen animals",
+      "intangible",
+      "recomanació del tractant",
+      "intangible",
+      "granges amb millor sanitat"
+     ],
+     [
+      "Servei de sanitat animal i registre",
+      "Ramaders que venen animals",
+      "tangible",
+      "normativa, inspecció i guies digitals",
+      "tangible",
+      "registre de moviments"
+     ],
+     [
+      "Veterinària de la zona que recomana",
+      "Servei de sanitat animal i registre",
+      "intangible",
+      "col·laboració en campanyes sanitàries",
+      "intangible",
+      "comunicació d'alertes"
+     ],
+     [
+      "Equip de maneig i càrrega",
+      "Engreixadors i escorxadors compradors",
+      "intangible",
+      "lliurament acurat del lot",
+      "intangible",
+      "dades de producció i visita a la granja"
+     ]
+    ],
+    "passos": [
+     "Dibuixar granges, compradors i transport",
+     "Pactar per escrit preus i terminis de pagament",
+     "Tenir al dia guies i registres digitals",
+     "Formar l'equip en benestar animal",
+     "Compartir amb els ramaders el que diuen els compradors"
+    ],
+    "centre": "Gerència del tractant de bestiar",
+    "bona": "El ramader ven al tractant que paga quan diu i li explica el mercat."
+   },
+   "en": {
+    "nom": "Livestock dealer",
+    "diu": "For a dealer or family firm buying livestock from small farms and selling to finishers, abattoirs and other farmers.",
+    "roles": [
+     "Livestock dealer management",
+     "Farmers selling animals",
+     "Finishers and abattoirs (buyers)",
+     "Handling and loading team",
+     "Licensed livestock haulier",
+     "Local vet who recommends",
+     "Animal health and registry service"
+    ],
+    "pairs": [
+     [
+      "Farmers selling animals",
+      "Livestock dealer management",
+      "tangible",
+      "animals with health papers",
+      "tangible",
+      "payment on agreed terms"
+     ],
+     [
+      "Livestock dealer management",
+      "Farmers selling animals",
+      "intangible",
+      "price and market advice",
+      "intangible",
+      "trust built over years"
+     ],
+     [
+      "Livestock dealer management",
+      "Finishers and abattoirs (buyers)",
+      "tangible",
+      "uniform animal lots",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Finishers and abattoirs (buyers)",
+      "Livestock dealer management",
+      "intangible",
+      "lot performance data",
+      "intangible",
+      "healthy, well-treated animals"
+     ],
+     [
+      "Licensed livestock haulier",
+      "Livestock dealer management",
+      "tangible",
+      "transport with animal welfare",
+      "tangible",
+      "service payment"
+     ],
+     [
+      "Livestock dealer management",
+      "Handling and loading team",
+      "tangible",
+      "pay and handling training",
+      "intangible",
+      "calm handling of animals"
+     ],
+     [
+      "Local vet who recommends",
+      "Farmers selling animals",
+      "intangible",
+      "recommendation of the dealer",
+      "intangible",
+      "farms with better health"
+     ],
+     [
+      "Animal health and registry service",
+      "Farmers selling animals",
+      "tangible",
+      "rules, inspection and digital papers",
+      "tangible",
+      "movement records"
+     ],
+     [
+      "Local vet who recommends",
+      "Animal health and registry service",
+      "intangible",
+      "help with health campaigns",
+      "intangible",
+      "alert notices"
+     ],
+     [
+      "Handling and loading team",
+      "Finishers and abattoirs (buyers)",
+      "intangible",
+      "careful lot handover",
+      "intangible",
+      "production data and farm visit"
+     ]
+    ],
+    "passos": [
+     "Map farms, buyers and transport",
+     "Agree prices and payment terms in writing",
+     "Keep papers and digital records up to date",
+     "Train the team in animal welfare",
+     "Share buyer feedback with farmers"
+    ],
+    "centre": "Livestock dealer management",
+    "bona": "Farmers sell to the dealer who pays on time and explains the market."
+   }
+  },
+  {
    "id": "4634_distribuidor_de_bebidas_de_zona",
    "cnae": "46.34",
    "classe": "Comercio al por mayor de bebidas",
