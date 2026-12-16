@@ -6948,6 +6948,1294 @@
    }
   },
   {
+   "id": "4624_almacen_mayorista_de_cueros_y_pieles",
+   "cnae": "46.24",
+   "classe": "Comercio al por mayor de cueros y pieles",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧤",
+   "paraules": "pieles, cueros, curtido, partida, clasificación, marroquinería, calzado, origen, pells, cuir, adobat, partida, classificació, marroquineria",
+   "veda": {
+    "clau": [
+     "**Taller → magatzem: el que falla a la pell.** El defecte vist al tall millora la compra següent.",
+     "**Dissenyadors → magatzem: prescripció.** Una pell que surt a la col·lecció es ven per temporades.",
+     "**Magatzem → escorxadors: dades de qualitat.** Una pell ben salada val més que una de cara."
+    ],
+    "falta": [
+     "El retorn dels defectes a l'escorxador",
+     "La traçabilitat que demana el client final"
+    ],
+    "preguntes": [
+     "Quins tallers us compren cada temporada?",
+     "Quin defecte us torna més sovint?",
+     "Qui us porta clients nous?"
+    ],
+    "senyals": [
+     "Els tallers encarreguen sense venir a veure",
+     "Els escorxadors pregunten com millorar",
+     "Les mostres acaben en col·lecció"
+    ]
+   },
+   "es": {
+    "nom": "Almacén mayorista de cueros y pieles",
+    "diu": "Para un almacén familiar que compra pieles a mataderos y curtidurías y las vende clasificadas a talleres de marroquinería y calzado.",
+    "roles": [
+     "Gerencia del almacén de pieles",
+     "Mataderos y curtidurías proveedoras",
+     "Talleres de marroquinería y calzado clientes",
+     "Equipo de clasificación y almacén",
+     "Transportista de mercancía",
+     "Diseñadores de moda que prescriben pieles",
+     "Gremio de curtidores y asociación del sector"
+    ],
+    "pairs": [
+     [
+      "Mataderos y curtidurías proveedoras",
+      "Gerencia del almacén de pieles",
+      "tangible",
+      "pieles en bruto y saladas",
+      "tangible",
+      "pago por lote"
+     ],
+     [
+      "Gerencia del almacén de pieles",
+      "Talleres de marroquinería y calzado clientes",
+      "tangible",
+      "pieles curtidas por calidades",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Talleres de marroquinería y calzado clientes",
+      "Gerencia del almacén de pieles",
+      "intangible",
+      "tendencias de mercado y defectos",
+      "intangible",
+      "selección a medida y consejo"
+     ],
+     [
+      "Gerencia del almacén de pieles",
+      "Equipo de clasificación y almacén",
+      "tangible",
+      "sueldo y formación en clasificación",
+      "intangible",
+      "ojo experto en cada piel"
+     ],
+     [
+      "Transportista de mercancía",
+      "Talleres de marroquinería y calzado clientes",
+      "tangible",
+      "transporte y entrega puntual",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Diseñadores de moda que prescriben pieles",
+      "Gerencia del almacén de pieles",
+      "intangible",
+      "prescripción de texturas y colores",
+      "intangible",
+      "muestras y fichas de origen"
+     ],
+     [
+      "Gremio de curtidores y asociación del sector",
+      "Gerencia del almacén de pieles",
+      "intangible",
+      "normativa de trazabilidad y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo de clasificación y almacén",
+      "Mataderos y curtidurías proveedoras",
+      "intangible",
+      "datos de calidad por partida",
+      "intangible",
+      "mejor conservación en origen"
+     ],
+     [
+      "Gerencia del almacén de pieles",
+      "Diseñadores de moda que prescriben pieles",
+      "intangible",
+      "comunicación de origen y bienestar animal",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar de quién compramos y a quién vendemos",
+     "Revisar la clasificación por calidades",
+     "Devolver al origen los defectos que vemos",
+     "Llevar muestras a quien diseña",
+     "Ordenar la trazabilidad de cada partida"
+    ],
+    "centre": "Gerencia del almacén de pieles",
+    "bona": "Que el taller reciba la piel que necesita sin tener que verla antes."
+   },
+   "ca": {
+    "nom": "Magatzem majorista de cuirs i pells",
+    "diu": "Per a un magatzem familiar que compra pells a escorxadors i adoberies i les ven classificades a tallers de marroquineria i calçat.",
+    "roles": [
+     "Gerència del magatzem de pells",
+     "Escorxadors i adoberies proveïdores",
+     "Tallers de marroquineria i calçat clients",
+     "Equip de classificació i magatzem",
+     "Transportista de mercaderia",
+     "Dissenyadors de moda que prescriuen pells",
+     "Gremi d'adobers i associació del sector"
+    ],
+    "pairs": [
+     [
+      "Escorxadors i adoberies proveïdores",
+      "Gerència del magatzem de pells",
+      "tangible",
+      "pells en brut i salades",
+      "tangible",
+      "pagament per lot"
+     ],
+     [
+      "Gerència del magatzem de pells",
+      "Tallers de marroquineria i calçat clients",
+      "tangible",
+      "pells adobades per qualitats",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Tallers de marroquineria i calçat clients",
+      "Gerència del magatzem de pells",
+      "intangible",
+      "tendències de mercat i defectes",
+      "intangible",
+      "selecció a mida i consell"
+     ],
+     [
+      "Gerència del magatzem de pells",
+      "Equip de classificació i magatzem",
+      "tangible",
+      "sou i formació en classificació",
+      "intangible",
+      "ull expert a cada pell"
+     ],
+     [
+      "Transportista de mercaderia",
+      "Tallers de marroquineria i calçat clients",
+      "tangible",
+      "transport i lliurament puntual",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Dissenyadors de moda que prescriuen pells",
+      "Gerència del magatzem de pells",
+      "intangible",
+      "prescripció de textures i colors",
+      "intangible",
+      "mostres i fitxes d'origen"
+     ],
+     [
+      "Gremi d'adobers i associació del sector",
+      "Gerència del magatzem de pells",
+      "intangible",
+      "normativa de traçabilitat i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip de classificació i magatzem",
+      "Escorxadors i adoberies proveïdores",
+      "intangible",
+      "dades de qualitat per partida",
+      "intangible",
+      "millor conservació a l'origen"
+     ],
+     [
+      "Gerència del magatzem de pells",
+      "Dissenyadors de moda que prescriuen pells",
+      "intangible",
+      "comunicació d'origen i benestar animal",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar de qui comprem i a qui venem",
+     "Revisar la classificació per qualitats",
+     "Tornar a l'origen els defectes que veiem",
+     "Portar mostres a qui dissenya",
+     "Ordenar la traçabilitat de cada partida"
+    ],
+    "centre": "Gerència del magatzem de pells",
+    "bona": "Que el taller rebi la pell que necessita sense haver-la de veure abans."
+   },
+   "en": {
+    "nom": "Hides and leather wholesaler",
+    "diu": "For a family warehouse that buys hides from abattoirs and tanneries and sells them graded to leather-goods and shoe workshops.",
+    "roles": [
+     "Warehouse management",
+     "Supplying abattoirs and tanneries",
+     "Leather-goods and shoe workshops (clients)",
+     "Grading and warehouse team",
+     "Freight haulier",
+     "Fashion designers who specify hides",
+     "Tanners' guild and trade association"
+    ],
+    "pairs": [
+     [
+      "Supplying abattoirs and tanneries",
+      "Warehouse management",
+      "tangible",
+      "raw and salted hides",
+      "tangible",
+      "payment per lot"
+     ],
+     [
+      "Warehouse management",
+      "Leather-goods and shoe workshops (clients)",
+      "tangible",
+      "tanned hides by grade",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Leather-goods and shoe workshops (clients)",
+      "Warehouse management",
+      "intangible",
+      "market trends and defects",
+      "intangible",
+      "tailored selection and advice"
+     ],
+     [
+      "Warehouse management",
+      "Grading and warehouse team",
+      "tangible",
+      "pay and grading training",
+      "intangible",
+      "an expert eye on each hide"
+     ],
+     [
+      "Freight haulier",
+      "Leather-goods and shoe workshops (clients)",
+      "tangible",
+      "transport and on-time delivery",
+      "intangible",
+      "incident reports"
+     ],
+     [
+      "Fashion designers who specify hides",
+      "Warehouse management",
+      "intangible",
+      "specifying textures and colours",
+      "intangible",
+      "samples and origin sheets"
+     ],
+     [
+      "Tanners' guild and trade association",
+      "Warehouse management",
+      "intangible",
+      "traceability rules and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Grading and warehouse team",
+      "Supplying abattoirs and tanneries",
+      "intangible",
+      "quality data per batch",
+      "intangible",
+      "better curing at source"
+     ],
+     [
+      "Warehouse management",
+      "Fashion designers who specify hides",
+      "intangible",
+      "origin and animal-welfare communication",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map who we buy from and who we sell to",
+     "Review grading by quality",
+     "Send defects back to the source",
+     "Bring samples to designers",
+     "Organise traceability for each batch"
+    ],
+    "centre": "Warehouse management",
+    "bona": "The workshop gets the hide it needs without having to see it first."
+   }
+  },
+  {
+   "id": "4631_mayorista_de_frutas_y_hortalizas",
+   "cnae": "46.31",
+   "classe": "Comercio al por mayor de frutas y hortalizas",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🍅",
+   "paraules": "fruta, verdura, temporada, mercado, madrugada, calibre, merma, partida, fruita, verdura, temporada, mercat, matinada, calibre",
+   "veda": {
+    "clau": [
+     "**Fruiteries → majorista: el que demana el barri.** La comanda de demà surt de la conversa d'avui.",
+     "**Majorista → pagesos: dades de minves.** Collir al punt redueix el que es llença.",
+     "**Cuiners → majorista: recomanació.** Una varietat local que surt a la carta es ven sola."
+    ],
+    "falta": [
+     "El que es llença i on va",
+     "La previsió de collita compartida amb el pagès"
+    ],
+    "preguntes": [
+     "Quins pagesos us serveixen cada temporada?",
+     "Què us torna més sovint una fruiteria?",
+     "Qui us recomana a restaurants nous?"
+    ],
+    "senyals": [
+     "Les mermes baixen temporada rere temporada",
+     "Els pagesos truquen abans de plantar",
+     "Els clients demanen varietats pel nom"
+    ]
+   },
+   "es": {
+    "nom": "Mayorista de frutas y hortalizas",
+    "diu": "Para un mayorista con puesto en el mercado central que compra a agricultores y sirve cada madrugada a fruterías, restaurantes y comedores.",
+    "roles": [
+     "Gerencia del mayorista de fruta",
+     "Agricultores y cooperativas proveedoras",
+     "Fruterías, restaurantes y comedores clientes",
+     "Equipo de almacén y madrugada",
+     "Transportista frigorífico",
+     "Cocineros y nutricionistas que recomiendan",
+     "Mercado central y asociación de mayoristas"
+    ],
+    "pairs": [
+     [
+      "Agricultores y cooperativas proveedoras",
+      "Gerencia del mayorista de fruta",
+      "tangible",
+      "fruta y verdura de temporada",
+      "tangible",
+      "pago por partida"
+     ],
+     [
+      "Gerencia del mayorista de fruta",
+      "Fruterías, restaurantes y comedores clientes",
+      "tangible",
+      "pedido diario preparado",
+      "tangible",
+      "pago y factura semanal"
+     ],
+     [
+      "Fruterías, restaurantes y comedores clientes",
+      "Gerencia del mayorista de fruta",
+      "intangible",
+      "lo que pide el mercado",
+      "intangible",
+      "consejo de temporada y maduración"
+     ],
+     [
+      "Gerencia del mayorista de fruta",
+      "Equipo de almacén y madrugada",
+      "tangible",
+      "sueldo y formación en manipulación",
+      "intangible",
+      "cuidado del producto fresco"
+     ],
+     [
+      "Transportista frigorífico",
+      "Fruterías, restaurantes y comedores clientes",
+      "tangible",
+      "transporte y entrega de madrugada",
+      "intangible",
+      "aviso de retrasos"
+     ],
+     [
+      "Cocineros y nutricionistas que recomiendan",
+      "Gerencia del mayorista de fruta",
+      "intangible",
+      "recomendación de variedades locales",
+      "intangible",
+      "muestras y origen de cada partida"
+     ],
+     [
+      "Mercado central y asociación de mayoristas",
+      "Gerencia del mayorista de fruta",
+      "intangible",
+      "puesto, normativa sanitaria y alianzas",
+      "tangible",
+      "cuota y alquiler del puesto"
+     ],
+     [
+      "Equipo de almacén y madrugada",
+      "Agricultores y cooperativas proveedoras",
+      "intangible",
+      "datos de mermas y calidad",
+      "intangible",
+      "mejor recolección y calibre"
+     ],
+     [
+      "Gerencia del mayorista de fruta",
+      "Cocineros y nutricionistas que recomiendan",
+      "intangible",
+      "comunicación de temporada en redes",
+      "intangible",
+      "confianza en el producto"
+     ]
+    ],
+    "passos": [
+     "Dibujar de quién compramos y a quién servimos",
+     "Ordenar los pedidos de la madrugada",
+     "Medir las mermas por partida",
+     "Contar la temporada a cocineros y clientes",
+     "Devolver a los agricultores lo que pide el mercado"
+    ],
+    "centre": "Gerencia del mayorista de fruta",
+    "bona": "Que el agricultor sepa qué plantar porque el mayorista le cuenta qué pide la frutería."
+   },
+   "ca": {
+    "nom": "Majorista de fruita i verdura",
+    "diu": "Per a un majorista amb parada al mercat central que compra a pagesos i serveix cada matinada fruiteries, restaurants i menjadors.",
+    "roles": [
+     "Gerència del majorista de fruita",
+     "Pagesos i cooperatives proveïdores",
+     "Fruiteries, restaurants i menjadors clients",
+     "Equip de magatzem i matinada",
+     "Transportista frigorífic",
+     "Cuiners i nutricionistes que recomanen",
+     "Mercat central i associació de majoristes"
+    ],
+    "pairs": [
+     [
+      "Pagesos i cooperatives proveïdores",
+      "Gerència del majorista de fruita",
+      "tangible",
+      "fruita i verdura de temporada",
+      "tangible",
+      "pagament per partida"
+     ],
+     [
+      "Gerència del majorista de fruita",
+      "Fruiteries, restaurants i menjadors clients",
+      "tangible",
+      "comanda diària preparada",
+      "tangible",
+      "pagament i factura setmanal"
+     ],
+     [
+      "Fruiteries, restaurants i menjadors clients",
+      "Gerència del majorista de fruita",
+      "intangible",
+      "el que demana el mercat",
+      "intangible",
+      "consell de temporada i maduració"
+     ],
+     [
+      "Gerència del majorista de fruita",
+      "Equip de magatzem i matinada",
+      "tangible",
+      "sou i formació en manipulació",
+      "intangible",
+      "cura del producte fresc"
+     ],
+     [
+      "Transportista frigorífic",
+      "Fruiteries, restaurants i menjadors clients",
+      "tangible",
+      "transport i lliurament de matinada",
+      "intangible",
+      "avís de retards"
+     ],
+     [
+      "Cuiners i nutricionistes que recomanen",
+      "Gerència del majorista de fruita",
+      "intangible",
+      "recomanació de varietats locals",
+      "intangible",
+      "mostres i origen de cada partida"
+     ],
+     [
+      "Mercat central i associació de majoristes",
+      "Gerència del majorista de fruita",
+      "intangible",
+      "parada, normativa sanitària i aliances",
+      "tangible",
+      "quota i lloguer de la parada"
+     ],
+     [
+      "Equip de magatzem i matinada",
+      "Pagesos i cooperatives proveïdores",
+      "intangible",
+      "dades de minves i qualitat",
+      "intangible",
+      "millor collita i calibre"
+     ],
+     [
+      "Gerència del majorista de fruita",
+      "Cuiners i nutricionistes que recomanen",
+      "intangible",
+      "comunicació de temporada a les xarxes",
+      "intangible",
+      "confiança en el producte"
+     ]
+    ],
+    "passos": [
+     "Dibuixar de qui comprem i a qui servim",
+     "Ordenar les comandes de la matinada",
+     "Mesurar les minves per partida",
+     "Explicar la temporada a cuiners i clients",
+     "Tornar als pagesos el que demana el mercat"
+    ],
+    "centre": "Gerència del majorista de fruita",
+    "bona": "Que el pagès sàpiga què plantar perquè el majorista li explica què demana la fruiteria."
+   },
+   "en": {
+    "nom": "Fruit and vegetable wholesaler",
+    "diu": "For a wholesaler with a stall at the central market who buys from growers and supplies greengrocers, restaurants and canteens every dawn.",
+    "roles": [
+     "Wholesaler management",
+     "Supplying growers and co-ops",
+     "Greengrocers, restaurants and canteens (clients)",
+     "Warehouse and dawn-shift team",
+     "Refrigerated haulier",
+     "Chefs and nutritionists who recommend",
+     "Central market and wholesalers' association"
+    ],
+    "pairs": [
+     [
+      "Supplying growers and co-ops",
+      "Wholesaler management",
+      "tangible",
+      "seasonal fruit and veg",
+      "tangible",
+      "payment per batch"
+     ],
+     [
+      "Wholesaler management",
+      "Greengrocers, restaurants and canteens (clients)",
+      "tangible",
+      "daily order made up",
+      "tangible",
+      "payment and weekly invoice"
+     ],
+     [
+      "Greengrocers, restaurants and canteens (clients)",
+      "Wholesaler management",
+      "intangible",
+      "what the market asks for",
+      "intangible",
+      "seasonal and ripeness advice"
+     ],
+     [
+      "Wholesaler management",
+      "Warehouse and dawn-shift team",
+      "tangible",
+      "pay and food-handling training",
+      "intangible",
+      "care of fresh produce"
+     ],
+     [
+      "Refrigerated haulier",
+      "Greengrocers, restaurants and canteens (clients)",
+      "tangible",
+      "transport and dawn delivery",
+      "intangible",
+      "delay alerts"
+     ],
+     [
+      "Chefs and nutritionists who recommend",
+      "Wholesaler management",
+      "intangible",
+      "recommending local varieties",
+      "intangible",
+      "samples and origin of each batch"
+     ],
+     [
+      "Central market and wholesalers' association",
+      "Wholesaler management",
+      "intangible",
+      "stall, food-safety rules and alliances",
+      "tangible",
+      "fee and stall rent"
+     ],
+     [
+      "Warehouse and dawn-shift team",
+      "Supplying growers and co-ops",
+      "intangible",
+      "waste and quality data",
+      "intangible",
+      "better picking and sizing"
+     ],
+     [
+      "Wholesaler management",
+      "Chefs and nutritionists who recommend",
+      "intangible",
+      "seasonal news on social media",
+      "intangible",
+      "trust in the produce"
+     ]
+    ],
+    "passos": [
+     "Map who we buy from and who we supply",
+     "Organise the dawn orders",
+     "Measure waste per batch",
+     "Tell chefs and clients about the season",
+     "Pass market demand back to growers"
+    ],
+    "centre": "Wholesaler management",
+    "bona": "Growers know what to plant because the wholesaler tells them what greengrocers want."
+   }
+  },
+  {
+   "id": "4632_mayorista_de_carne_y_pescado",
+   "cnae": "46.32",
+   "classe": "Comercio al por mayor de carne, productos cárnicos, pescado y productos del pescado",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🐟",
+   "paraules": "carne, pescado, lonja, canal, despiece, frío, trazabilidad, pieza, carn, peix, llotja, canal, especejament, fred",
+   "veda": {
+    "clau": [
+     "**Xefs → majorista: prescripció.** Una peça poc coneguda a la carta evita llençar-la.",
+     "**Majorista → llotja i granges: dades de rendiment.** El bon maneig a l'origen es nota al tall.",
+     "**Inspecció → majorista: confiança.** La traçabilitat al dia és la porta de tots els clients."
+    ],
+    "falta": [
+     "El que es fa amb el que no es ven",
+     "El retorn del client sobre cada partida"
+    ],
+    "preguntes": [
+     "Quines peces us costa més vendre?",
+     "Qui us porta restaurants nous?",
+     "Què us demana la inspecció cada vegada?"
+    ],
+    "senyals": [
+     "Es ven tota la peça",
+     "Els xefs demanen peces pel nom",
+     "La inspecció passa sense sorpreses"
+    ]
+   },
+   "es": {
+    "nom": "Mayorista de carne y pescado",
+    "diu": "Para un mayorista pequeño que compra en lonjas y mataderos y sirve cortes y piezas a carnicerías, pescaderías y restaurantes.",
+    "roles": [
+     "Gerencia del mayorista de carne y pescado",
+     "Lonjas, mataderos y granjas productoras",
+     "Carnicerías, pescaderías y restaurantes clientes",
+     "Equipo de sala de despiece",
+     "Transportista frigorífico",
+     "Chefs que recomiendan cortes y piezas",
+     "Inspección veterinaria y asociación de mayoristas"
+    ],
+    "pairs": [
+     [
+      "Lonjas, mataderos y granjas productoras",
+      "Gerencia del mayorista de carne y pescado",
+      "tangible",
+      "canales y pescado del día",
+      "tangible",
+      "pago por subasta o lote"
+     ],
+     [
+      "Gerencia del mayorista de carne y pescado",
+      "Carnicerías, pescaderías y restaurantes clientes",
+      "tangible",
+      "cortes y piezas a medida",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Carnicerías, pescaderías y restaurantes clientes",
+      "Gerencia del mayorista de carne y pescado",
+      "intangible",
+      "lo que pide su mercado",
+      "intangible",
+      "consejo de corte y temporada"
+     ],
+     [
+      "Gerencia del mayorista de carne y pescado",
+      "Equipo de sala de despiece",
+      "tangible",
+      "sueldo y formación en despiece",
+      "intangible",
+      "oficio y aprovechamiento de la pieza"
+     ],
+     [
+      "Transportista frigorífico",
+      "Carnicerías, pescaderías y restaurantes clientes",
+      "tangible",
+      "transporte en frío y entrega",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Chefs que recomiendan cortes y piezas",
+      "Gerencia del mayorista de carne y pescado",
+      "intangible",
+      "prescripción de piezas poco conocidas",
+      "intangible",
+      "muestras y origen trazado"
+     ],
+     [
+      "Inspección veterinaria y asociación de mayoristas",
+      "Gerencia del mayorista de carne y pescado",
+      "intangible",
+      "inspección sanitaria y normativa",
+      "tangible",
+      "registro y cuota de socio"
+     ],
+     [
+      "Equipo de sala de despiece",
+      "Lonjas, mataderos y granjas productoras",
+      "intangible",
+      "datos de rendimiento por partida",
+      "intangible",
+      "mejor manejo en origen"
+     ],
+     [
+      "Gerencia del mayorista de carne y pescado",
+      "Chefs que recomiendan cortes y piezas",
+      "intangible",
+      "comunicación de pesca sostenible",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar de quién compramos y a quién servimos",
+     "Revisar la cadena de frío de punta a punta",
+     "Medir el rendimiento de cada partida",
+     "Llevar piezas poco conocidas a los chefs",
+     "Tener al día la trazabilidad para la inspección"
+    ],
+    "centre": "Gerencia del mayorista de carne y pescado",
+    "bona": "Que se aproveche toda la pieza porque alguien sabe a quién le sirve cada corte."
+   },
+   "ca": {
+    "nom": "Majorista de carn i peix",
+    "diu": "Per a un majorista petit que compra a llotges i escorxadors i serveix talls i peces a carnisseries, peixateries i restaurants.",
+    "roles": [
+     "Gerència del majorista de carn i peix",
+     "Llotges, escorxadors i granges productores",
+     "Carnisseries, peixateries i restaurants clients",
+     "Equip de sala d'especejament",
+     "Transportista frigorífic",
+     "Xefs que recomanen talls i peces",
+     "Inspecció veterinària i associació de majoristes"
+    ],
+    "pairs": [
+     [
+      "Llotges, escorxadors i granges productores",
+      "Gerència del majorista de carn i peix",
+      "tangible",
+      "canals i peix del dia",
+      "tangible",
+      "pagament per subhasta o lot"
+     ],
+     [
+      "Gerència del majorista de carn i peix",
+      "Carnisseries, peixateries i restaurants clients",
+      "tangible",
+      "talls i peces a mida",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Carnisseries, peixateries i restaurants clients",
+      "Gerència del majorista de carn i peix",
+      "intangible",
+      "el que demana el seu mercat",
+      "intangible",
+      "consell de tall i temporada"
+     ],
+     [
+      "Gerència del majorista de carn i peix",
+      "Equip de sala d'especejament",
+      "tangible",
+      "sou i formació en especejament",
+      "intangible",
+      "ofici i aprofitament de la peça"
+     ],
+     [
+      "Transportista frigorífic",
+      "Carnisseries, peixateries i restaurants clients",
+      "tangible",
+      "transport en fred i lliurament",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Xefs que recomanen talls i peces",
+      "Gerència del majorista de carn i peix",
+      "intangible",
+      "prescripció de peces poc conegudes",
+      "intangible",
+      "mostres i origen traçat"
+     ],
+     [
+      "Inspecció veterinària i associació de majoristes",
+      "Gerència del majorista de carn i peix",
+      "intangible",
+      "inspecció sanitària i normativa",
+      "tangible",
+      "registre i quota de soci"
+     ],
+     [
+      "Equip de sala d'especejament",
+      "Llotges, escorxadors i granges productores",
+      "intangible",
+      "dades de rendiment per partida",
+      "intangible",
+      "millor maneig a l'origen"
+     ],
+     [
+      "Gerència del majorista de carn i peix",
+      "Xefs que recomanen talls i peces",
+      "intangible",
+      "comunicació de pesca sostenible",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar de qui comprem i a qui servim",
+     "Revisar la cadena de fred de punta a punta",
+     "Mesurar el rendiment de cada partida",
+     "Portar peces poc conegudes als xefs",
+     "Tenir al dia la traçabilitat per a la inspecció"
+    ],
+    "centre": "Gerència del majorista de carn i peix",
+    "bona": "Que s'aprofiti tota la peça perquè algú sap a qui li serveix cada tall."
+   },
+   "en": {
+    "nom": "Meat and fish wholesaler",
+    "diu": "For a small wholesaler who buys at fish auctions and abattoirs and supplies cuts to butchers, fishmongers and restaurants.",
+    "roles": [
+     "Wholesaler management",
+     "Producing fish auctions, abattoirs and farms",
+     "Butchers, fishmongers and restaurants (clients)",
+     "Cutting-room team",
+     "Refrigerated haulier",
+     "Chefs who recommend cuts",
+     "Veterinary inspection and wholesalers' association"
+    ],
+    "pairs": [
+     [
+      "Producing fish auctions, abattoirs and farms",
+      "Wholesaler management",
+      "tangible",
+      "carcasses and today's catch",
+      "tangible",
+      "payment per auction or lot"
+     ],
+     [
+      "Wholesaler management",
+      "Butchers, fishmongers and restaurants (clients)",
+      "tangible",
+      "made-to-order cuts",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Butchers, fishmongers and restaurants (clients)",
+      "Wholesaler management",
+      "intangible",
+      "what their market asks for",
+      "intangible",
+      "cutting and seasonal advice"
+     ],
+     [
+      "Wholesaler management",
+      "Cutting-room team",
+      "tangible",
+      "pay and butchery training",
+      "intangible",
+      "craft and whole-animal use"
+     ],
+     [
+      "Refrigerated haulier",
+      "Butchers, fishmongers and restaurants (clients)",
+      "tangible",
+      "cold transport and delivery",
+      "intangible",
+      "incident reports"
+     ],
+     [
+      "Chefs who recommend cuts",
+      "Wholesaler management",
+      "intangible",
+      "specifying lesser-known cuts",
+      "intangible",
+      "samples and traced origin"
+     ],
+     [
+      "Veterinary inspection and wholesalers' association",
+      "Wholesaler management",
+      "intangible",
+      "health inspection and rules",
+      "tangible",
+      "registration and membership fee"
+     ],
+     [
+      "Cutting-room team",
+      "Producing fish auctions, abattoirs and farms",
+      "intangible",
+      "yield data per batch",
+      "intangible",
+      "better handling at source"
+     ],
+     [
+      "Wholesaler management",
+      "Chefs who recommend cuts",
+      "intangible",
+      "sustainable-fishing communication",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map who we buy from and who we supply",
+     "Check the cold chain end to end",
+     "Measure the yield of each batch",
+     "Bring lesser-known cuts to chefs",
+     "Keep traceability ready for inspection"
+    ],
+    "centre": "Wholesaler management",
+    "bona": "The whole animal gets used because someone knows who needs each cut."
+   }
+  },
+  {
+   "id": "4633_distribuidora_de_lacteos_huevos_y_aceites",
+   "cnae": "46.33",
+   "classe": "Comercio al por mayor de productos lácteos, huevos, aceites y grasas comestibles",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧀",
+   "paraules": "lácteos, huevos, aceite, queso, frío, caducidad, origen, surtido, lactis, ous, oli, formatge, fred, caducitat",
+   "veda": {
+    "clau": [
+     "**Distribuïdora → productors: dades de rotació.** Saber què es ven ajuda a fer el que cal.",
+     "**Tastadors → distribuïdora: recomanació.** Un formatge premiat obre botigues.",
+     "**Botigues → distribuïdora: gustos de la clientela.** El surtit es fa escoltant el taulell."
+    ],
+    "falta": [
+     "El que caduca i on va",
+     "La història del productor a la botiga"
+    ],
+    "preguntes": [
+     "Quins productors porteu des de fa més temps?",
+     "Què caduca més sovint al magatzem?",
+     "Qui us recomana a botigues noves?"
+    ],
+    "senyals": [
+     "Les caducitats baixen",
+     "Les botigues demanen productors pel nom",
+     "Els productors planifiquen amb les vostres dades"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora de lácteos, huevos y aceites",
+    "diu": "Para una distribuidora pequeña que lleva leche, quesos, huevos y aceite de productores de la zona a tiendas, hornos y restaurantes.",
+    "roles": [
+     "Gerencia de la distribuidora",
+     "Granjas, queserías y almazaras proveedoras",
+     "Tiendas, hornos y restaurantes clientes",
+     "Equipo de almacén y reparto",
+     "Transportista frigorífico",
+     "Catadores de aceite y queso que recomiendan",
+     "Denominaciones de origen y asociación del sector"
+    ],
+    "pairs": [
+     [
+      "Granjas, queserías y almazaras proveedoras",
+      "Gerencia de la distribuidora",
+      "tangible",
+      "leche, quesos, huevos y aceite",
+      "tangible",
+      "pago por pedido"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Tiendas, hornos y restaurantes clientes",
+      "tangible",
+      "surtido y pedido semanal",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Tiendas, hornos y restaurantes clientes",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "gustos del mercado local",
+      "intangible",
+      "consejo de conservación y uso"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Equipo de almacén y reparto",
+      "tangible",
+      "sueldo y formación en cadena de frío",
+      "intangible",
+      "cuidado de cada producto"
+     ],
+     [
+      "Transportista frigorífico",
+      "Tiendas, hornos y restaurantes clientes",
+      "tangible",
+      "transporte en frío y entrega",
+      "intangible",
+      "aviso de roturas"
+     ],
+     [
+      "Catadores de aceite y queso que recomiendan",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "recomendación de productores pequeños",
+      "intangible",
+      "muestras para catar"
+     ],
+     [
+      "Denominaciones de origen y asociación del sector",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "sellos de origen y normativa",
+      "tangible",
+      "cuota y control de etiquetas"
+     ],
+     [
+      "Equipo de almacén y reparto",
+      "Granjas, queserías y almazaras proveedoras",
+      "intangible",
+      "datos de caducidades y rotación",
+      "intangible",
+      "mejor planificación de la producción"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Catadores de aceite y queso que recomiendan",
+      "intangible",
+      "comunicación de origen y oficio",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué productores llevamos y a quién",
+     "Revisar la cadena de frío y las caducidades",
+     "Compartir la rotación con cada productor",
+     "Llevar muestras a quien cata y recomienda",
+     "Ordenar etiquetas y sellos de origen"
+    ],
+    "centre": "Gerencia de la distribuidora",
+    "bona": "Que el productor pequeño llegue a la tienda sin que se pierda nada por el camino."
+   },
+   "ca": {
+    "nom": "Distribuïdora de lactis, ous i olis",
+    "diu": "Per a una distribuïdora petita que porta llet, formatges, ous i oli de productors de la zona a botigues, forns i restaurants.",
+    "roles": [
+     "Gerència de la distribuïdora",
+     "Granges, formatgeries i molins d'oli proveïdors",
+     "Botigues, forns i restaurants clients",
+     "Equip de magatzem i repartiment",
+     "Transportista frigorífic",
+     "Tastadors d'oli i formatge que recomanen",
+     "Denominacions d'origen i associació del sector"
+    ],
+    "pairs": [
+     [
+      "Granges, formatgeries i molins d'oli proveïdors",
+      "Gerència de la distribuïdora",
+      "tangible",
+      "llet, formatges, ous i oli",
+      "tangible",
+      "pagament per comanda"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Botigues, forns i restaurants clients",
+      "tangible",
+      "assortiment i comanda setmanal",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Botigues, forns i restaurants clients",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "gustos del mercat local",
+      "intangible",
+      "consell de conservació i ús"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Equip de magatzem i repartiment",
+      "tangible",
+      "sou i formació en cadena de fred",
+      "intangible",
+      "cura de cada producte"
+     ],
+     [
+      "Transportista frigorífic",
+      "Botigues, forns i restaurants clients",
+      "tangible",
+      "transport en fred i lliurament",
+      "intangible",
+      "avís de trencaments"
+     ],
+     [
+      "Tastadors d'oli i formatge que recomanen",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "recomanació de productors petits",
+      "intangible",
+      "mostres per tastar"
+     ],
+     [
+      "Denominacions d'origen i associació del sector",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "segells d'origen i normativa",
+      "tangible",
+      "quota i control d'etiquetes"
+     ],
+     [
+      "Equip de magatzem i repartiment",
+      "Granges, formatgeries i molins d'oli proveïdors",
+      "intangible",
+      "dades de caducitats i rotació",
+      "intangible",
+      "millor planificació de la producció"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Tastadors d'oli i formatge que recomanen",
+      "intangible",
+      "comunicació d'origen i ofici",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quins productors portem i a qui",
+     "Revisar la cadena de fred i les caducitats",
+     "Compartir la rotació amb cada productor",
+     "Portar mostres a qui tasta i recomana",
+     "Ordenar etiquetes i segells d'origen"
+    ],
+    "centre": "Gerència de la distribuïdora",
+    "bona": "Que el productor petit arribi a la botiga sense que es perdi res pel camí."
+   },
+   "en": {
+    "nom": "Dairy, egg and oil distributor",
+    "diu": "For a small distributor carrying milk, cheese, eggs and oil from local producers to shops, bakeries and restaurants.",
+    "roles": [
+     "Distributor management",
+     "Supplying farms, cheesemakers and olive mills",
+     "Shops, bakeries and restaurants (clients)",
+     "Warehouse and delivery team",
+     "Refrigerated haulier",
+     "Oil and cheese tasters who recommend",
+     "Designations of origin and trade association"
+    ],
+    "pairs": [
+     [
+      "Supplying farms, cheesemakers and olive mills",
+      "Distributor management",
+      "tangible",
+      "milk, cheese, eggs and oil",
+      "tangible",
+      "payment per order"
+     ],
+     [
+      "Distributor management",
+      "Shops, bakeries and restaurants (clients)",
+      "tangible",
+      "range and weekly order",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Shops, bakeries and restaurants (clients)",
+      "Distributor management",
+      "intangible",
+      "local market tastes",
+      "intangible",
+      "storage and usage advice"
+     ],
+     [
+      "Distributor management",
+      "Warehouse and delivery team",
+      "tangible",
+      "pay and cold-chain training",
+      "intangible",
+      "care of each product"
+     ],
+     [
+      "Refrigerated haulier",
+      "Shops, bakeries and restaurants (clients)",
+      "tangible",
+      "cold transport and delivery",
+      "intangible",
+      "breakage alerts"
+     ],
+     [
+      "Oil and cheese tasters who recommend",
+      "Distributor management",
+      "intangible",
+      "recommending small producers",
+      "intangible",
+      "tasting samples"
+     ],
+     [
+      "Designations of origin and trade association",
+      "Distributor management",
+      "intangible",
+      "origin seals and rules",
+      "tangible",
+      "fee and label checks"
+     ],
+     [
+      "Warehouse and delivery team",
+      "Supplying farms, cheesemakers and olive mills",
+      "intangible",
+      "expiry and turnover data",
+      "intangible",
+      "better production planning"
+     ],
+     [
+      "Distributor management",
+      "Oil and cheese tasters who recommend",
+      "intangible",
+      "origin and craft communication",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map which producers we carry and to whom",
+     "Check the cold chain and expiry dates",
+     "Share turnover with each producer",
+     "Bring samples to tasters who recommend",
+     "Organise labels and origin seals"
+    ],
+    "centre": "Distributor management",
+    "bona": "Small producers reach the shop with nothing lost on the way."
+   }
+  },
+  {
    "id": "4634_distribuidor_de_bebidas_de_zona",
    "cnae": "46.34",
    "classe": "Comercio al por mayor de bebidas",
@@ -7299,6 +8587,1962 @@
     "especificitat": 4,
     "global": 4,
     "falla": "Faltan las promociones y rappels de la bodega y los envases retornables como relación propia."
+   }
+  },
+  {
+   "id": "4635_almacen_autorizado_de_labores_de_tabaco",
+   "cnae": "46.35",
+   "classe": "Comercio al por mayor de productos del tabaco",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "📦",
+   "paraules": "almacén, labores, estanco, precinto, autorización, trazabilidad, inventario, normativa, magatzem, estanc, precinte, autorització, traçabilitat, inventari",
+   "veda": {
+    "clau": [
+     "**Magatzem → estancs: avís de canvis normatius.** L'estanc confia en qui l'avisa abans.",
+     "**Equip → regulador: dades de traçabilitat.** Un inventari quadrat fa la inspecció tranquil·la.",
+     "**Magatzem → estancs: venda responsable.** La prevenció i l'edat mínima formen part del servei."
+    ],
+    "falta": [
+     "La formació en venda responsable al punt de venda",
+     "El retorn de les incidències al fabricant"
+    ],
+    "preguntes": [
+     "Quins canvis normatius us han costat més?",
+     "Quines incidències us arriben dels estancs?",
+     "Qui us ha portat estancs nous?"
+    ],
+    "senyals": [
+     "L'inventari quadra cada setmana",
+     "Els estancs pregunten abans de dubtar",
+     "La inspecció passa sense requeriments"
+    ]
+   },
+   "es": {
+    "nom": "Almacén autorizado de labores de tabaco",
+    "diu": "Para un almacén pequeño autorizado que sirve labores de tabaco a estancos y puntos de venta con recargo, con la normativa siempre por delante.",
+    "roles": [
+     "Gerencia del almacén autorizado",
+     "Fabricantes e importadores autorizados",
+     "Estancos y puntos de venta clientes",
+     "Equipo de almacén y control",
+     "Transporte de seguridad",
+     "Asociación de estanqueros que recomienda",
+     "Comisionado para el Mercado de Tabacos"
+    ],
+    "pairs": [
+     [
+      "Fabricantes e importadores autorizados",
+      "Gerencia del almacén autorizado",
+      "tangible",
+      "labores de tabaco precintadas",
+      "tangible",
+      "pago y garantías"
+     ],
+     [
+      "Gerencia del almacén autorizado",
+      "Estancos y puntos de venta clientes",
+      "tangible",
+      "pedido semanal precintado",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Estancos y puntos de venta clientes",
+      "Gerencia del almacén autorizado",
+      "intangible",
+      "incidencias del punto de venta",
+      "intangible",
+      "aviso de cambios normativos"
+     ],
+     [
+      "Gerencia del almacén autorizado",
+      "Equipo de almacén y control",
+      "tangible",
+      "sueldo y formación en control",
+      "intangible",
+      "inventario sin descuadres"
+     ],
+     [
+      "Transporte de seguridad",
+      "Estancos y puntos de venta clientes",
+      "tangible",
+      "transporte seguro y entrega",
+      "intangible",
+      "firma de recepción"
+     ],
+     [
+      "Asociación de estanqueros que recomienda",
+      "Gerencia del almacén autorizado",
+      "intangible",
+      "recomendación a otros estancos",
+      "intangible",
+      "servicio fiable y puntual"
+     ],
+     [
+      "Comisionado para el Mercado de Tabacos",
+      "Gerencia del almacén autorizado",
+      "tangible",
+      "autorización y normativa sanitaria",
+      "tangible",
+      "declaraciones y tasas"
+     ],
+     [
+      "Asociación de estanqueros que recomienda",
+      "Gerencia del almacén autorizado",
+      "intangible",
+      "colaboración y formación del sector",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo de almacén y control",
+      "Comisionado para el Mercado de Tabacos",
+      "intangible",
+      "datos de trazabilidad por precinto",
+      "intangible",
+      "inspección sin sorpresas"
+     ],
+     [
+      "Gerencia del almacén autorizado",
+      "Estancos y puntos de venta clientes",
+      "intangible",
+      "comunicación de prevención y edad mínima",
+      "intangible",
+      "venta responsable"
+     ]
+    ],
+    "passos": [
+     "Dibujar quién nos autoriza, a quién compramos y a quién servimos",
+     "Revisar la autorización y las declaraciones",
+     "Cuadrar el inventario precinto a precinto",
+     "Avisar a los estancos de cada cambio normativo",
+     "Acordar con la asociación la formación en venta responsable"
+    ],
+    "centre": "Gerencia del almacén autorizado",
+    "bona": "Que el estanco reciba a tiempo y sepa antes que nadie qué cambia en la normativa."
+   },
+   "ca": {
+    "nom": "Magatzem autoritzat de labors de tabac",
+    "diu": "Per a un magatzem petit autoritzat que serveix labors de tabac a estancs i punts de venda amb recàrrec, amb la normativa sempre al davant.",
+    "roles": [
+     "Gerència del magatzem autoritzat",
+     "Fabricants i importadors autoritzats",
+     "Estancs i punts de venda clients",
+     "Equip de magatzem i control",
+     "Transport de seguretat",
+     "Associació d'estanquers que recomana",
+     "Comissionat per al Mercat de Tabacs"
+    ],
+    "pairs": [
+     [
+      "Fabricants i importadors autoritzats",
+      "Gerència del magatzem autoritzat",
+      "tangible",
+      "labors de tabac precintades",
+      "tangible",
+      "pagament i garanties"
+     ],
+     [
+      "Gerència del magatzem autoritzat",
+      "Estancs i punts de venda clients",
+      "tangible",
+      "comanda setmanal precintada",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Estancs i punts de venda clients",
+      "Gerència del magatzem autoritzat",
+      "intangible",
+      "incidències del punt de venda",
+      "intangible",
+      "avís de canvis normatius"
+     ],
+     [
+      "Gerència del magatzem autoritzat",
+      "Equip de magatzem i control",
+      "tangible",
+      "sou i formació en control",
+      "intangible",
+      "inventari sense diferències"
+     ],
+     [
+      "Transport de seguretat",
+      "Estancs i punts de venda clients",
+      "tangible",
+      "transport segur i lliurament",
+      "intangible",
+      "signatura de recepció"
+     ],
+     [
+      "Associació d'estanquers que recomana",
+      "Gerència del magatzem autoritzat",
+      "intangible",
+      "recomanació a altres estancs",
+      "intangible",
+      "servei fiable i puntual"
+     ],
+     [
+      "Comissionat per al Mercat de Tabacs",
+      "Gerència del magatzem autoritzat",
+      "tangible",
+      "autorització i normativa sanitària",
+      "tangible",
+      "declaracions i taxes"
+     ],
+     [
+      "Associació d'estanquers que recomana",
+      "Gerència del magatzem autoritzat",
+      "intangible",
+      "col·laboració i formació del sector",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip de magatzem i control",
+      "Comissionat per al Mercat de Tabacs",
+      "intangible",
+      "dades de traçabilitat per precinte",
+      "intangible",
+      "inspecció sense sorpreses"
+     ],
+     [
+      "Gerència del magatzem autoritzat",
+      "Estancs i punts de venda clients",
+      "intangible",
+      "comunicació de prevenció i edat mínima",
+      "intangible",
+      "venda responsable"
+     ]
+    ],
+    "passos": [
+     "Dibuixar qui ens autoritza, a qui comprem i a qui servim",
+     "Revisar l'autorització i les declaracions",
+     "Quadrar l'inventari precinte a precinte",
+     "Avisar els estancs de cada canvi normatiu",
+     "Acordar amb l'associació la formació en venda responsable"
+    ],
+    "centre": "Gerència del magatzem autoritzat",
+    "bona": "Que l'estanc rebi a temps i sàpiga abans que ningú què canvia a la normativa."
+   },
+   "en": {
+    "nom": "Licensed tobacco wholesaler",
+    "diu": "For a small licensed warehouse supplying tobacco to tobacconists and authorised outlets, always compliance first.",
+    "roles": [
+     "Licensed warehouse management",
+     "Licensed manufacturers and importers",
+     "Tobacconists and outlets (clients)",
+     "Warehouse and control team",
+     "Secure transport",
+     "Tobacconists' association that recommends",
+     "Tobacco market regulator"
+    ],
+    "pairs": [
+     [
+      "Licensed manufacturers and importers",
+      "Licensed warehouse management",
+      "tangible",
+      "sealed tobacco products",
+      "tangible",
+      "payment and guarantees"
+     ],
+     [
+      "Licensed warehouse management",
+      "Tobacconists and outlets (clients)",
+      "tangible",
+      "sealed weekly order",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Tobacconists and outlets (clients)",
+      "Licensed warehouse management",
+      "intangible",
+      "outlet incidents",
+      "intangible",
+      "notice of rule changes"
+     ],
+     [
+      "Licensed warehouse management",
+      "Warehouse and control team",
+      "tangible",
+      "pay and control training",
+      "intangible",
+      "inventory with no gaps"
+     ],
+     [
+      "Secure transport",
+      "Tobacconists and outlets (clients)",
+      "tangible",
+      "secure transport and delivery",
+      "intangible",
+      "signed receipt"
+     ],
+     [
+      "Tobacconists' association that recommends",
+      "Licensed warehouse management",
+      "intangible",
+      "recommendation to other tobacconists",
+      "intangible",
+      "reliable, punctual service"
+     ],
+     [
+      "Tobacco market regulator",
+      "Licensed warehouse management",
+      "tangible",
+      "licence and health rules",
+      "tangible",
+      "returns and fees"
+     ],
+     [
+      "Tobacconists' association that recommends",
+      "Licensed warehouse management",
+      "intangible",
+      "sector collaboration and training",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Warehouse and control team",
+      "Tobacco market regulator",
+      "intangible",
+      "traceability data per seal",
+      "intangible",
+      "inspection without surprises"
+     ],
+     [
+      "Licensed warehouse management",
+      "Tobacconists and outlets (clients)",
+      "intangible",
+      "prevention and minimum-age communication",
+      "intangible",
+      "responsible selling"
+     ]
+    ],
+    "passos": [
+     "Map who licenses us, who we buy from and who we supply",
+     "Review the licence and returns",
+     "Reconcile inventory seal by seal",
+     "Tell tobacconists about each rule change",
+     "Agree responsible-selling training with the association"
+    ],
+    "centre": "Licensed warehouse management",
+    "bona": "Tobacconists get supplied on time and hear first about any rule change."
+   }
+  },
+  {
+   "id": "4636_distribuidora_de_chocolate_azucar_y_confiteria",
+   "cnae": "46.36",
+   "classe": "Comercio al por mayor de azúcar, chocolate y confitería",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🍫",
+   "paraules": "chocolate, golosinas, azúcar, confitería, campaña, temporada, alérgenos, surtido, xocolata, llaminadures, sucre, confiteria, campanya, al·lèrgens",
+   "veda": {
+    "clau": [
+     "**Pastissers → distribuïdora: prescripció.** Una cobertura que fa servir un bon pastisser s'estén pel gremi.",
+     "**Distribuïdora → obradors: dades per campanya.** Pasqua i Nadal es preparen amb mesos.",
+     "**Botigues → distribuïdora: el que demana el taulell.** El surtit es fa escoltant."
+    ],
+    "falta": [
+     "El que sobra després de cada campanya",
+     "La informació d'al·lèrgens fins al client final"
+    ],
+    "preguntes": [
+     "Quina campanya us dona més feina?",
+     "Què us sobra quan s'acaba la temporada?",
+     "Quin pastisser us ha portat més clients?"
+    ],
+    "senyals": [
+     "Les campanyes arriben sense presses",
+     "Els pastissers demanen mostres",
+     "Sobra poc després de Pasqua i Nadal"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora de chocolate, azúcar y confitería",
+    "diu": "Para una distribuidora pequeña que lleva chocolate, coberturas y golosinas de obradores y fábricas a pastelerías, quioscos y tiendas.",
+    "roles": [
+     "Gerencia de la distribuidora de dulces",
+     "Obradores y fábricas de chocolate proveedoras",
+     "Pastelerías, quioscos y tiendas clientes",
+     "Equipo comercial y de almacén",
+     "Transportista con control de temperatura",
+     "Pasteleros que recomiendan materias primas",
+     "Gremio de pastelería y asociación de distribuidores"
+    ],
+    "pairs": [
+     [
+      "Obradores y fábricas de chocolate proveedoras",
+      "Gerencia de la distribuidora de dulces",
+      "tangible",
+      "chocolate, azúcar y golosinas",
+      "tangible",
+      "pago por pedido"
+     ],
+     [
+      "Gerencia de la distribuidora de dulces",
+      "Pastelerías, quioscos y tiendas clientes",
+      "tangible",
+      "surtido por temporada",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Pastelerías, quioscos y tiendas clientes",
+      "Gerencia de la distribuidora de dulces",
+      "intangible",
+      "lo que piden en el mostrador",
+      "intangible",
+      "consejo de temporada y campañas"
+     ],
+     [
+      "Gerencia de la distribuidora de dulces",
+      "Equipo comercial y de almacén",
+      "tangible",
+      "sueldo y formación de producto",
+      "intangible",
+      "visitas y reposición cuidada"
+     ],
+     [
+      "Transportista con control de temperatura",
+      "Pastelerías, quioscos y tiendas clientes",
+      "tangible",
+      "transporte sin calor y entrega",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Pasteleros que recomiendan materias primas",
+      "Gerencia de la distribuidora de dulces",
+      "intangible",
+      "prescripción de coberturas y cacaos",
+      "intangible",
+      "muestras y fichas técnicas"
+     ],
+     [
+      "Gremio de pastelería y asociación de distribuidores",
+      "Gerencia de la distribuidora de dulces",
+      "intangible",
+      "normativa de alérgenos y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de almacén",
+      "Obradores y fábricas de chocolate proveedoras",
+      "intangible",
+      "datos de ventas por campaña",
+      "intangible",
+      "novedades a tiempo"
+     ],
+     [
+      "Gerencia de la distribuidora de dulces",
+      "Pasteleros que recomiendan materias primas",
+      "intangible",
+      "comunicación de novedades en redes",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué obradores llevamos y a quién",
+     "Preparar el calendario de campañas",
+     "Revisar alérgenos y fichas técnicas",
+     "Llevar muestras a los pasteleros",
+     "Devolver a los obradores los datos de cada campaña"
+    ],
+    "centre": "Gerencia de la distribuidora de dulces",
+    "bona": "Que cada campaña llegue a tiempo porque el obrador supo antes lo que pedía el mostrador."
+   },
+   "ca": {
+    "nom": "Distribuïdora de xocolata, sucre i confiteria",
+    "diu": "Per a una distribuïdora petita que porta xocolata, cobertures i llaminadures d'obradors i fàbriques a pastisseries, quioscos i botigues.",
+    "roles": [
+     "Gerència de la distribuïdora de dolços",
+     "Obradors i fàbriques de xocolata proveïdores",
+     "Pastisseries, quioscos i botigues clients",
+     "Equip comercial i de magatzem",
+     "Transportista amb control de temperatura",
+     "Pastissers que recomanen matèries primeres",
+     "Gremi de pastisseria i associació de distribuïdors"
+    ],
+    "pairs": [
+     [
+      "Obradors i fàbriques de xocolata proveïdores",
+      "Gerència de la distribuïdora de dolços",
+      "tangible",
+      "xocolata, sucre i llaminadures",
+      "tangible",
+      "pagament per comanda"
+     ],
+     [
+      "Gerència de la distribuïdora de dolços",
+      "Pastisseries, quioscos i botigues clients",
+      "tangible",
+      "assortiment per temporada",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Pastisseries, quioscos i botigues clients",
+      "Gerència de la distribuïdora de dolços",
+      "intangible",
+      "el que demanen al taulell",
+      "intangible",
+      "consell de temporada i campanyes"
+     ],
+     [
+      "Gerència de la distribuïdora de dolços",
+      "Equip comercial i de magatzem",
+      "tangible",
+      "sou i formació de producte",
+      "intangible",
+      "visites i reposició acurada"
+     ],
+     [
+      "Transportista amb control de temperatura",
+      "Pastisseries, quioscos i botigues clients",
+      "tangible",
+      "transport sense calor i lliurament",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Pastissers que recomanen matèries primeres",
+      "Gerència de la distribuïdora de dolços",
+      "intangible",
+      "prescripció de cobertures i cacaus",
+      "intangible",
+      "mostres i fitxes tècniques"
+     ],
+     [
+      "Gremi de pastisseria i associació de distribuïdors",
+      "Gerència de la distribuïdora de dolços",
+      "intangible",
+      "normativa d'al·lèrgens i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de magatzem",
+      "Obradors i fàbriques de xocolata proveïdores",
+      "intangible",
+      "dades de vendes per campanya",
+      "intangible",
+      "novetats a temps"
+     ],
+     [
+      "Gerència de la distribuïdora de dolços",
+      "Pastissers que recomanen matèries primeres",
+      "intangible",
+      "comunicació de novetats a les xarxes",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quins obradors portem i a qui",
+     "Preparar el calendari de campanyes",
+     "Revisar al·lèrgens i fitxes tècniques",
+     "Portar mostres als pastissers",
+     "Tornar als obradors les dades de cada campanya"
+    ],
+    "centre": "Gerència de la distribuïdora de dolços",
+    "bona": "Que cada campanya arribi a temps perquè l'obrador va saber abans el que demanava el taulell."
+   },
+   "en": {
+    "nom": "Chocolate, sugar and confectionery distributor",
+    "diu": "For a small distributor carrying chocolate, couvertures and sweets from makers to pastry shops, kiosks and stores.",
+    "roles": [
+     "Sweets distributor management",
+     "Supplying chocolate makers and workshops",
+     "Pastry shops, kiosks and stores (clients)",
+     "Sales and warehouse team",
+     "Temperature-controlled haulier",
+     "Pastry chefs who recommend ingredients",
+     "Pastry guild and distributors' association"
+    ],
+    "pairs": [
+     [
+      "Supplying chocolate makers and workshops",
+      "Sweets distributor management",
+      "tangible",
+      "chocolate, sugar and sweets",
+      "tangible",
+      "payment per order"
+     ],
+     [
+      "Sweets distributor management",
+      "Pastry shops, kiosks and stores (clients)",
+      "tangible",
+      "seasonal range",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Pastry shops, kiosks and stores (clients)",
+      "Sweets distributor management",
+      "intangible",
+      "what customers ask for at the counter",
+      "intangible",
+      "seasonal and campaign advice"
+     ],
+     [
+      "Sweets distributor management",
+      "Sales and warehouse team",
+      "tangible",
+      "pay and product training",
+      "intangible",
+      "visits and careful restocking"
+     ],
+     [
+      "Temperature-controlled haulier",
+      "Pastry shops, kiosks and stores (clients)",
+      "tangible",
+      "heat-free transport and delivery",
+      "intangible",
+      "incident reports"
+     ],
+     [
+      "Pastry chefs who recommend ingredients",
+      "Sweets distributor management",
+      "intangible",
+      "specifying couvertures and cocoas",
+      "intangible",
+      "samples and data sheets"
+     ],
+     [
+      "Pastry guild and distributors' association",
+      "Sweets distributor management",
+      "intangible",
+      "allergen rules and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and warehouse team",
+      "Supplying chocolate makers and workshops",
+      "intangible",
+      "sales data per campaign",
+      "intangible",
+      "new products on time"
+     ],
+     [
+      "Sweets distributor management",
+      "Pastry chefs who recommend ingredients",
+      "intangible",
+      "news on social media",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map which makers we carry and to whom",
+     "Prepare the campaign calendar",
+     "Check allergens and data sheets",
+     "Bring samples to pastry chefs",
+     "Pass campaign data back to makers"
+    ],
+    "centre": "Sweets distributor management",
+    "bona": "Each campaign arrives on time because the maker knew early what the counter wanted."
+   }
+  },
+  {
+   "id": "4637_tostadero_y_distribuidora_de_cafe_te_y_especias",
+   "cnae": "46.37",
+   "classe": "Comercio al por mayor de café, té, cacao y especias",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "☕",
+   "paraules": "café, tueste, té, especias, origen, barista, molino, blend, cafè, torrat, te, espècies, origen, molinet",
+   "veda": {
+    "clau": [
+     "**Torrefactor → cafeteries: formació i ajust de molinet.** El cafè es perd a la barra si ningú l'ensenya.",
+     "**Baristes → torrefactor: recomanació.** Una barista contenta porta la cafeteria del costat.",
+     "**Torrefactor → origen: dades de tast.** La qualitat millora quan el productor sap què passa a la tassa."
+    ],
+    "falta": [
+     "El retorn del tast al productor d'origen",
+     "La formació contínua del personal de barra"
+    ],
+    "preguntes": [
+     "Quines cafeteries us compren des de fa més temps?",
+     "Què us pregunten més els baristes?",
+     "De quin origen esteu més orgullosos?"
+    ],
+    "senyals": [
+     "Les cafeteries demanen formació",
+     "Els baristes recomanen el cafè",
+     "Els productors repeteixen any rere any"
+    ]
+   },
+   "es": {
+    "nom": "Tostadero y distribuidora de café, té y especias",
+    "diu": "Para un tostadero pequeño que compra café verde, té y especias y los sirve a cafeterías, restaurantes y tiendas.",
+    "roles": [
+     "Gerencia del tostadero",
+     "Productores de origen e importadores",
+     "Cafeterías, restaurantes y tiendas clientes",
+     "Equipo de tueste y almacén",
+     "Transportista y mensajería",
+     "Baristas que recomiendan",
+     "Asociación de cafés de especialidad"
+    ],
+    "pairs": [
+     [
+      "Productores de origen e importadores",
+      "Gerencia del tostadero",
+      "tangible",
+      "café verde, té y especias",
+      "tangible",
+      "pago por saco"
+     ],
+     [
+      "Gerencia del tostadero",
+      "Cafeterías, restaurantes y tiendas clientes",
+      "tangible",
+      "café tostado y mezclas",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Cafeterías, restaurantes y tiendas clientes",
+      "Gerencia del tostadero",
+      "intangible",
+      "lo que pide su mercado",
+      "intangible",
+      "formación y ajuste de molino"
+     ],
+     [
+      "Gerencia del tostadero",
+      "Equipo de tueste y almacén",
+      "tangible",
+      "sueldo y formación de cata",
+      "intangible",
+      "tueste constante y cuidado"
+     ],
+     [
+      "Transportista y mensajería",
+      "Cafeterías, restaurantes y tiendas clientes",
+      "tangible",
+      "transporte y entrega semanal",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Baristas que recomiendan",
+      "Gerencia del tostadero",
+      "intangible",
+      "recomendación a otras cafeterías",
+      "intangible",
+      "cursos y orígenes nuevos"
+     ],
+     [
+      "Asociación de cafés de especialidad",
+      "Gerencia del tostadero",
+      "intangible",
+      "normativa, comercio justo y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo de tueste y almacén",
+      "Productores de origen e importadores",
+      "intangible",
+      "datos de calidad por lote",
+      "intangible",
+      "relación directa con origen"
+     ],
+     [
+      "Gerencia del tostadero",
+      "Baristas que recomiendan",
+      "intangible",
+      "comunicación del origen en redes",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar de qué orígenes compramos y a quién servimos",
+     "Fijar el perfil de tueste de cada café",
+     "Formar a los baristas de los clientes",
+     "Contar el origen en redes y en la taza",
+     "Devolver a origen lo que dice la cata"
+    ],
+    "centre": "Gerencia del tostadero",
+    "bona": "Que la cafetería sirva bien el café porque el tostadero le enseñó a hacerlo."
+   },
+   "ca": {
+    "nom": "Torrefactor i distribuïdora de cafè, te i espècies",
+    "diu": "Per a un torrefactor petit que compra cafè verd, te i espècies i els serveix a cafeteries, restaurants i botigues.",
+    "roles": [
+     "Gerència del torrefactor",
+     "Productors d'origen i importadors",
+     "Cafeteries, restaurants i botigues clients",
+     "Equip de torrat i magatzem",
+     "Transportista i missatgeria",
+     "Baristes que recomanen",
+     "Associació de cafès d'especialitat"
+    ],
+    "pairs": [
+     [
+      "Productors d'origen i importadors",
+      "Gerència del torrefactor",
+      "tangible",
+      "cafè verd, te i espècies",
+      "tangible",
+      "pagament per sac"
+     ],
+     [
+      "Gerència del torrefactor",
+      "Cafeteries, restaurants i botigues clients",
+      "tangible",
+      "cafè torrat i mescles",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Cafeteries, restaurants i botigues clients",
+      "Gerència del torrefactor",
+      "intangible",
+      "el que demana el seu mercat",
+      "intangible",
+      "formació i ajust de molinet"
+     ],
+     [
+      "Gerència del torrefactor",
+      "Equip de torrat i magatzem",
+      "tangible",
+      "sou i formació de tast",
+      "intangible",
+      "torrat constant i acurat"
+     ],
+     [
+      "Transportista i missatgeria",
+      "Cafeteries, restaurants i botigues clients",
+      "tangible",
+      "transport i lliurament setmanal",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Baristes que recomanen",
+      "Gerència del torrefactor",
+      "intangible",
+      "recomanació a altres cafeteries",
+      "intangible",
+      "cursos i orígens nous"
+     ],
+     [
+      "Associació de cafès d'especialitat",
+      "Gerència del torrefactor",
+      "intangible",
+      "normativa, comerç just i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip de torrat i magatzem",
+      "Productors d'origen i importadors",
+      "intangible",
+      "dades de qualitat per lot",
+      "intangible",
+      "relació directa amb l'origen"
+     ],
+     [
+      "Gerència del torrefactor",
+      "Baristes que recomanen",
+      "intangible",
+      "comunicació de l'origen a les xarxes",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar de quins orígens comprem i a qui servim",
+     "Fixar el perfil de torrat de cada cafè",
+     "Formar els baristes dels clients",
+     "Explicar l'origen a les xarxes i a la tassa",
+     "Tornar a l'origen el que diu el tast"
+    ],
+    "centre": "Gerència del torrefactor",
+    "bona": "Que la cafeteria serveixi bé el cafè perquè el torrefactor li va ensenyar a fer-ho."
+   },
+   "en": {
+    "nom": "Coffee roaster and tea and spice distributor",
+    "diu": "For a small roaster that buys green coffee, tea and spices and supplies cafés, restaurants and shops.",
+    "roles": [
+     "Roastery management",
+     "Origin producers and importers",
+     "Cafés, restaurants and shops (clients)",
+     "Roasting and warehouse team",
+     "Haulier and courier",
+     "Baristas who recommend",
+     "Specialty coffee association"
+    ],
+    "pairs": [
+     [
+      "Origin producers and importers",
+      "Roastery management",
+      "tangible",
+      "green coffee, tea and spices",
+      "tangible",
+      "payment per sack"
+     ],
+     [
+      "Roastery management",
+      "Cafés, restaurants and shops (clients)",
+      "tangible",
+      "roasted coffee and blends",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Cafés, restaurants and shops (clients)",
+      "Roastery management",
+      "intangible",
+      "what their market wants",
+      "intangible",
+      "training and grinder setup"
+     ],
+     [
+      "Roastery management",
+      "Roasting and warehouse team",
+      "tangible",
+      "pay and cupping training",
+      "intangible",
+      "consistent, careful roasting"
+     ],
+     [
+      "Haulier and courier",
+      "Cafés, restaurants and shops (clients)",
+      "tangible",
+      "transport and weekly delivery",
+      "intangible",
+      "incident reports"
+     ],
+     [
+      "Baristas who recommend",
+      "Roastery management",
+      "intangible",
+      "recommendation to other cafés",
+      "intangible",
+      "courses and new origins"
+     ],
+     [
+      "Specialty coffee association",
+      "Roastery management",
+      "intangible",
+      "rules, fair trade and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Roasting and warehouse team",
+      "Origin producers and importers",
+      "intangible",
+      "quality data per lot",
+      "intangible",
+      "direct relationship with origin"
+     ],
+     [
+      "Roastery management",
+      "Baristas who recommend",
+      "intangible",
+      "origin stories on social media",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map which origins we buy from and who we supply",
+     "Set the roast profile for each coffee",
+     "Train client baristas",
+     "Tell the origin story online and in the cup",
+     "Pass cupping notes back to origin"
+    ],
+    "centre": "Roastery management",
+    "bona": "The café serves coffee well because the roaster taught it how."
+   }
+  },
+  {
+   "id": "4638_distribuidora_de_alimentacion_de_despensa",
+   "cnae": "46.38",
+   "classe": "Comercio al por mayor de otros alimentos",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🥫",
+   "paraules": "conservas, legumbres, harinas, despensa, artesano, etiquetado, rotación, ruta, conserves, llegums, farines, rebost, artesà, etiquetatge",
+   "veda": {
+    "clau": [
+     "**Distribuïdora → botigues: la història del productor.** Un pot amb història es ven millor que un pot sol.",
+     "**Periodistes → distribuïdora: ressenyes.** Una ressenya obre botigues gurmet.",
+     "**Distribuïdora → productors: dades de venda.** El lot just evita caducitats."
+    ],
+    "falta": [
+     "El que caduca al magatzem i on va",
+     "La història del productor fins al client final"
+    ],
+    "preguntes": [
+     "Quins productors us demanen més les botigues?",
+     "Què us caduca més sovint?",
+     "Qui ha parlat bé de vosaltres?"
+    ],
+    "senyals": [
+     "Les botigues demanen productors pel nom",
+     "Les caducitats baixen",
+     "Els productors ajusten els lots amb les vostres dades"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora de alimentación de despensa",
+    "diu": "Para una distribuidora pequeña que lleva conservas, legumbres, harinas y productos artesanos a colmados, tiendas gourmet y restaurantes.",
+    "roles": [
+     "Gerencia de la distribuidora de alimentación",
+     "Conserveras y productores artesanos",
+     "Colmados, tiendas gourmet y restaurantes clientes",
+     "Equipo comercial y de almacén",
+     "Transportista y operador logístico",
+     "Periodistas gastronómicos que recomiendan",
+     "Asociación de productores artesanos"
+    ],
+    "pairs": [
+     [
+      "Conserveras y productores artesanos",
+      "Gerencia de la distribuidora de alimentación",
+      "tangible",
+      "conservas, legumbres y harinas",
+      "tangible",
+      "pago por pedido"
+     ],
+     [
+      "Gerencia de la distribuidora de alimentación",
+      "Colmados, tiendas gourmet y restaurantes clientes",
+      "tangible",
+      "surtido de despensa",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Colmados, tiendas gourmet y restaurantes clientes",
+      "Gerencia de la distribuidora de alimentación",
+      "intangible",
+      "lo que pide su mercado",
+      "intangible",
+      "consejo de surtido y rotación"
+     ],
+     [
+      "Gerencia de la distribuidora de alimentación",
+      "Equipo comercial y de almacén",
+      "tangible",
+      "sueldo y formación de producto",
+      "intangible",
+      "visitas y reposición cuidada"
+     ],
+     [
+      "Transportista y operador logístico",
+      "Colmados, tiendas gourmet y restaurantes clientes",
+      "tangible",
+      "transporte y entrega por rutas",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Periodistas gastronómicos que recomiendan",
+      "Gerencia de la distribuidora de alimentación",
+      "intangible",
+      "reseñas de productos artesanos",
+      "intangible",
+      "muestras e historia del productor"
+     ],
+     [
+      "Asociación de productores artesanos",
+      "Gerencia de la distribuidora de alimentación",
+      "intangible",
+      "normativa de etiquetado y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de almacén",
+      "Conserveras y productores artesanos",
+      "intangible",
+      "datos de ventas y caducidades",
+      "intangible",
+      "lotes ajustados a la demanda"
+     ],
+     [
+      "Gerencia de la distribuidora de alimentación",
+      "Periodistas gastronómicos que recomiendan",
+      "intangible",
+      "comunicación de novedades en redes",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar qué productores llevamos y a quién",
+     "Ordenar las rutas de reparto",
+     "Revisar etiquetas y caducidades",
+     "Contar la historia de cada productor",
+     "Devolver a los productores los datos de venta"
+    ],
+    "centre": "Gerencia de la distribuidora de alimentación",
+    "bona": "Que el producto artesano se venda en la tienda porque llega con su historia."
+   },
+   "ca": {
+    "nom": "Distribuïdora d'alimentació de rebost",
+    "diu": "Per a una distribuïdora petita que porta conserves, llegums, farines i productes artesans a colmados, botigues gurmet i restaurants.",
+    "roles": [
+     "Gerència de la distribuïdora d'alimentació",
+     "Conserveres i productors artesans",
+     "Colmados, botigues gurmet i restaurants clients",
+     "Equip comercial i de magatzem",
+     "Transportista i operador logístic",
+     "Periodistes gastronòmics que recomanen",
+     "Associació de productors artesans"
+    ],
+    "pairs": [
+     [
+      "Conserveres i productors artesans",
+      "Gerència de la distribuïdora d'alimentació",
+      "tangible",
+      "conserves, llegums i farines",
+      "tangible",
+      "pagament per comanda"
+     ],
+     [
+      "Gerència de la distribuïdora d'alimentació",
+      "Colmados, botigues gurmet i restaurants clients",
+      "tangible",
+      "assortiment de rebost",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Colmados, botigues gurmet i restaurants clients",
+      "Gerència de la distribuïdora d'alimentació",
+      "intangible",
+      "el que demana el seu mercat",
+      "intangible",
+      "consell d'assortiment i rotació"
+     ],
+     [
+      "Gerència de la distribuïdora d'alimentació",
+      "Equip comercial i de magatzem",
+      "tangible",
+      "sou i formació de producte",
+      "intangible",
+      "visites i reposició acurada"
+     ],
+     [
+      "Transportista i operador logístic",
+      "Colmados, botigues gurmet i restaurants clients",
+      "tangible",
+      "transport i lliurament per rutes",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Periodistes gastronòmics que recomanen",
+      "Gerència de la distribuïdora d'alimentació",
+      "intangible",
+      "ressenyes de productes artesans",
+      "intangible",
+      "mostres i història del productor"
+     ],
+     [
+      "Associació de productors artesans",
+      "Gerència de la distribuïdora d'alimentació",
+      "intangible",
+      "normativa d'etiquetatge i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de magatzem",
+      "Conserveres i productors artesans",
+      "intangible",
+      "dades de vendes i caducitats",
+      "intangible",
+      "lots ajustats a la demanda"
+     ],
+     [
+      "Gerència de la distribuïdora d'alimentació",
+      "Periodistes gastronòmics que recomanen",
+      "intangible",
+      "comunicació de novetats a les xarxes",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar quins productors portem i a qui",
+     "Ordenar les rutes de repartiment",
+     "Revisar etiquetes i caducitats",
+     "Explicar la història de cada productor",
+     "Tornar als productors les dades de venda"
+    ],
+    "centre": "Gerència de la distribuïdora d'alimentació",
+    "bona": "Que el producte artesà es vengui a la botiga perquè hi arriba amb la seva història."
+   },
+   "en": {
+    "nom": "Pantry food distributor",
+    "diu": "For a small distributor carrying preserves, pulses, flours and artisan foods to grocers, delis and restaurants.",
+    "roles": [
+     "Food distributor management",
+     "Canneries and artisan producers",
+     "Grocers, delis and restaurants (clients)",
+     "Sales and warehouse team",
+     "Haulier and logistics operator",
+     "Food writers who recommend",
+     "Artisan producers' association"
+    ],
+    "pairs": [
+     [
+      "Canneries and artisan producers",
+      "Food distributor management",
+      "tangible",
+      "preserves, pulses and flours",
+      "tangible",
+      "payment per order"
+     ],
+     [
+      "Food distributor management",
+      "Grocers, delis and restaurants (clients)",
+      "tangible",
+      "pantry range",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Grocers, delis and restaurants (clients)",
+      "Food distributor management",
+      "intangible",
+      "what their market wants",
+      "intangible",
+      "range and turnover advice"
+     ],
+     [
+      "Food distributor management",
+      "Sales and warehouse team",
+      "tangible",
+      "pay and product training",
+      "intangible",
+      "visits and careful restocking"
+     ],
+     [
+      "Haulier and logistics operator",
+      "Grocers, delis and restaurants (clients)",
+      "tangible",
+      "route transport and delivery",
+      "intangible",
+      "incident reports"
+     ],
+     [
+      "Food writers who recommend",
+      "Food distributor management",
+      "intangible",
+      "reviews of artisan products",
+      "intangible",
+      "samples and the producer's story"
+     ],
+     [
+      "Artisan producers' association",
+      "Food distributor management",
+      "intangible",
+      "labelling rules and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and warehouse team",
+      "Canneries and artisan producers",
+      "intangible",
+      "sales and expiry data",
+      "intangible",
+      "batches matched to demand"
+     ],
+     [
+      "Food distributor management",
+      "Food writers who recommend",
+      "intangible",
+      "news on social media",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map which producers we carry and to whom",
+     "Organise delivery routes",
+     "Check labels and expiry dates",
+     "Tell each producer's story",
+     "Pass sales data back to producers"
+    ],
+    "centre": "Food distributor management",
+    "bona": "Artisan food sells in the shop because it arrives with its story."
+   }
+  },
+  {
+   "id": "4639_cash_and_carry_y_almacen_de_alimentacion_y_bebid",
+   "cnae": "46.39",
+   "classe": "Comercio al por mayor, no especializado, de productos alimenticios, bebidas y tabaco",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🛒",
+   "paraules": "almacén, cash, surtido, hostelería, reparto, ruta, rotación, central de compras, magatzem, assortiment, hostaleria, repartiment, rotació, central de compres",
+   "veda": {
+    "clau": [
+     "**Bars → magatzem: el que falta a la barra.** La conversa a la caixa és la millor previsió.",
+     "**Hostalers → magatzem: recomanació.** Un bar content porta els del carrer.",
+     "**Central de compres → magatzem: compres conjuntes.** Sol no s'arriba a les condicions dels grans."
+    ],
+    "falta": [
+     "La previsió de cada client abans que demani",
+     "El que es fa amb les referències que no roten"
+    ],
+    "preguntes": [
+     "Quins clients veniu cada setmana?",
+     "Quines referències no roten?",
+     "Qui us ha portat més bars nous?"
+    ],
+    "senyals": [
+     "Els clients repeteixen cada setmana",
+     "Les referències mortes baixen",
+     "Els repartiments arriben sense retards"
+    ]
+   },
+   "es": {
+    "nom": "Cash and carry y almacén de alimentación y bebidas",
+    "diu": "Para un almacén pequeño de alimentación y bebidas que sirve en sala y a domicilio a bares, restaurantes y tiendas de barrio.",
+    "roles": [
+     "Gerencia del cash and carry",
+     "Fabricantes y distribuidores proveedores",
+     "Bares, restaurantes y tiendas de barrio clientes",
+     "Equipo de sala, caja y almacén",
+     "Repartidor y flota propia",
+     "Hosteleros que recomiendan el almacén",
+     "Central de compras y asociación de mayoristas"
+    ],
+    "pairs": [
+     [
+      "Fabricantes y distribuidores proveedores",
+      "Gerencia del cash and carry",
+      "tangible",
+      "bebidas, alimentación y droguería",
+      "tangible",
+      "pago y rappels"
+     ],
+     [
+      "Gerencia del cash and carry",
+      "Bares, restaurantes y tiendas de barrio clientes",
+      "tangible",
+      "surtido amplio a precio de almacén",
+      "tangible",
+      "pago al contado o factura"
+     ],
+     [
+      "Bares, restaurantes y tiendas de barrio clientes",
+      "Gerencia del cash and carry",
+      "intangible",
+      "lo que falta en su barra",
+      "intangible",
+      "avisos de promociones y novedades"
+     ],
+     [
+      "Gerencia del cash and carry",
+      "Equipo de sala, caja y almacén",
+      "tangible",
+      "sueldo y formación en sala",
+      "intangible",
+      "atención rápida y orden"
+     ],
+     [
+      "Repartidor y flota propia",
+      "Bares, restaurantes y tiendas de barrio clientes",
+      "tangible",
+      "reparto y entrega a domicilio",
+      "intangible",
+      "aviso de retrasos"
+     ],
+     [
+      "Hosteleros que recomiendan el almacén",
+      "Gerencia del cash and carry",
+      "intangible",
+      "recomendación a otros hosteleros",
+      "intangible",
+      "trato preferente y confianza"
+     ],
+     [
+      "Central de compras y asociación de mayoristas",
+      "Gerencia del cash and carry",
+      "intangible",
+      "compras conjuntas, normativa y alianzas",
+      "tangible",
+      "cuota y compromiso de volumen"
+     ],
+     [
+      "Equipo de sala, caja y almacén",
+      "Fabricantes y distribuidores proveedores",
+      "intangible",
+      "datos de rotación por referencia",
+      "intangible",
+      "mejores condiciones de compra"
+     ],
+     [
+      "Gerencia del cash and carry",
+      "Bares, restaurantes y tiendas de barrio clientes",
+      "intangible",
+      "comunicación de ofertas por app",
+      "intangible",
+      "fidelidad del cliente"
+     ]
+    ],
+    "passos": [
+     "Dibujar de quién compramos y a quién servimos",
+     "Revisar la rotación de cada referencia",
+     "Ordenar las rutas de reparto",
+     "Avisar a los clientes de promociones por la app",
+     "Negociar con la central de compras"
+    ],
+    "centre": "Gerencia del cash and carry",
+    "bona": "Que al bar no le falte nada porque el almacén sabe qué gasta antes de que lo pida."
+   },
+   "ca": {
+    "nom": "Cash and carry i magatzem d'alimentació i begudes",
+    "diu": "Per a un magatzem petit d'alimentació i begudes que serveix a la sala i a domicili bars, restaurants i botigues de barri.",
+    "roles": [
+     "Gerència del cash and carry",
+     "Fabricants i distribuïdors proveïdors",
+     "Bars, restaurants i botigues de barri clients",
+     "Equip de sala, caixa i magatzem",
+     "Repartidor i flota pròpia",
+     "Hostalers que recomanen el magatzem",
+     "Central de compres i associació de majoristes"
+    ],
+    "pairs": [
+     [
+      "Fabricants i distribuïdors proveïdors",
+      "Gerència del cash and carry",
+      "tangible",
+      "begudes, alimentació i drogueria",
+      "tangible",
+      "pagament i ràpels"
+     ],
+     [
+      "Gerència del cash and carry",
+      "Bars, restaurants i botigues de barri clients",
+      "tangible",
+      "assortiment ampli a preu de magatzem",
+      "tangible",
+      "pagament al comptat o factura"
+     ],
+     [
+      "Bars, restaurants i botigues de barri clients",
+      "Gerència del cash and carry",
+      "intangible",
+      "el que falta a la seva barra",
+      "intangible",
+      "avisos de promocions i novetats"
+     ],
+     [
+      "Gerència del cash and carry",
+      "Equip de sala, caixa i magatzem",
+      "tangible",
+      "sou i formació a la sala",
+      "intangible",
+      "atenció ràpida i ordre"
+     ],
+     [
+      "Repartidor i flota pròpia",
+      "Bars, restaurants i botigues de barri clients",
+      "tangible",
+      "repartiment i lliurament a domicili",
+      "intangible",
+      "avís de retards"
+     ],
+     [
+      "Hostalers que recomanen el magatzem",
+      "Gerència del cash and carry",
+      "intangible",
+      "recomanació a altres hostalers",
+      "intangible",
+      "tracte preferent i confiança"
+     ],
+     [
+      "Central de compres i associació de majoristes",
+      "Gerència del cash and carry",
+      "intangible",
+      "compres conjuntes, normativa i aliances",
+      "tangible",
+      "quota i compromís de volum"
+     ],
+     [
+      "Equip de sala, caixa i magatzem",
+      "Fabricants i distribuïdors proveïdors",
+      "intangible",
+      "dades de rotació per referència",
+      "intangible",
+      "millors condicions de compra"
+     ],
+     [
+      "Gerència del cash and carry",
+      "Bars, restaurants i botigues de barri clients",
+      "intangible",
+      "comunicació d'ofertes per app",
+      "intangible",
+      "fidelitat del client"
+     ]
+    ],
+    "passos": [
+     "Dibuixar de qui comprem i a qui servim",
+     "Revisar la rotació de cada referència",
+     "Ordenar les rutes de repartiment",
+     "Avisar els clients de promocions per l'app",
+     "Negociar amb la central de compres"
+    ],
+    "centre": "Gerència del cash and carry",
+    "bona": "Que al bar no li falti res perquè el magatzem sap què gasta abans que ho demani."
+   },
+   "en": {
+    "nom": "Cash and carry for food and drink",
+    "diu": "For a small food and drink cash and carry serving bars, restaurants and corner shops on site and by delivery.",
+    "roles": [
+     "Cash-and-carry management",
+     "Supplying manufacturers and distributors",
+     "Bars, restaurants and corner shops (clients)",
+     "Floor, till and warehouse team",
+     "Driver and own fleet",
+     "Hospitality owners who recommend us",
+     "Buying group and wholesalers' association"
+    ],
+    "pairs": [
+     [
+      "Supplying manufacturers and distributors",
+      "Cash-and-carry management",
+      "tangible",
+      "drinks, food and household goods",
+      "tangible",
+      "payment and rebates"
+     ],
+     [
+      "Cash-and-carry management",
+      "Bars, restaurants and corner shops (clients)",
+      "tangible",
+      "wide range at trade prices",
+      "tangible",
+      "cash payment or invoice"
+     ],
+     [
+      "Bars, restaurants and corner shops (clients)",
+      "Cash-and-carry management",
+      "intangible",
+      "what their bar is missing",
+      "intangible",
+      "promotion and new-product alerts"
+     ],
+     [
+      "Cash-and-carry management",
+      "Floor, till and warehouse team",
+      "tangible",
+      "pay and floor training",
+      "intangible",
+      "quick service and tidiness"
+     ],
+     [
+      "Driver and own fleet",
+      "Bars, restaurants and corner shops (clients)",
+      "tangible",
+      "delivery to the door",
+      "intangible",
+      "delay alerts"
+     ],
+     [
+      "Hospitality owners who recommend us",
+      "Cash-and-carry management",
+      "intangible",
+      "recommendation to other owners",
+      "intangible",
+      "preferential treatment and trust"
+     ],
+     [
+      "Buying group and wholesalers' association",
+      "Cash-and-carry management",
+      "intangible",
+      "joint buying, rules and alliances",
+      "tangible",
+      "fee and volume commitment"
+     ],
+     [
+      "Floor, till and warehouse team",
+      "Supplying manufacturers and distributors",
+      "intangible",
+      "turnover data per item",
+      "intangible",
+      "better buying terms"
+     ],
+     [
+      "Cash-and-carry management",
+      "Bars, restaurants and corner shops (clients)",
+      "intangible",
+      "offers sent by app",
+      "intangible",
+      "customer loyalty"
+     ]
+    ],
+    "passos": [
+     "Map who we buy from and who we supply",
+     "Review turnover for each item",
+     "Organise delivery routes",
+     "Tell clients about promotions via the app",
+     "Negotiate with the buying group"
+    ],
+    "centre": "Cash-and-carry management",
+    "bona": "The bar never runs out because the warehouse knows what it uses before it asks."
+   }
+  },
+  {
+   "id": "4641_almacen_mayorista_de_tejidos",
+   "cnae": "46.41",
+   "classe": "Comercio al por mayor de textiles",
+   "estat": "esborrany",
+   "data": "2026-12-16",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧵",
+   "paraules": "tejidos, pieza, metro, muestrario, confección, temporada, color, composición, teixits, peça, metre, mostrari, confecció, temporada",
+   "veda": {
+    "clau": [
+     "**Dissenyadors → magatzem: prescripció.** Un teixit que entra en una col·lecció es repeteix.",
+     "**Tallers → magatzem: tendències i talles.** El mostrari es fa escoltant qui talla.",
+     "**Magatzem → teixidories: vendes per color.** La reposició a temps depèn de les dades."
+    ],
+    "falta": [
+     "El que queda de cada peça i on va",
+     "La composició explicada fins al client final"
+    ],
+    "preguntes": [
+     "Quins tallers us compren cada temporada?",
+     "Quins colors us queden?",
+     "Quin dissenyador us ha portat més feina?"
+    ],
+    "senyals": [
+     "Els tallers demanen mostres abans de la temporada",
+     "Queden pocs restos de peça",
+     "Els dissenyadors repeteixen teixits"
+    ]
+   },
+   "es": {
+    "nom": "Almacén mayorista de tejidos",
+    "diu": "Para un almacén familiar de tejidos que compra a hilaturas y tejedurías y vende por pieza o por metro a talleres de confección y tiendas.",
+    "roles": [
+     "Gerencia del almacén textil",
+     "Hilaturas y tejedurías proveedoras",
+     "Talleres de confección y tiendas de tejidos clientes",
+     "Equipo de corte, muestrario y almacén",
+     "Transportista y mensajería",
+     "Diseñadores y patronistas que prescriben",
+     "Clúster textil y asociación del sector"
+    ],
+    "pairs": [
+     [
+      "Hilaturas y tejedurías proveedoras",
+      "Gerencia del almacén textil",
+      "tangible",
+      "tejidos por pieza y temporada",
+      "tangible",
+      "pago por pedido"
+     ],
+     [
+      "Gerencia del almacén textil",
+      "Talleres de confección y tiendas de tejidos clientes",
+      "tangible",
+      "metros cortados y muestrarios",
+      "tangible",
+      "pedido y factura"
+     ],
+     [
+      "Talleres de confección y tiendas de tejidos clientes",
+      "Gerencia del almacén textil",
+      "intangible",
+      "tendencias de mercado y tallas",
+      "intangible",
+      "consejo de tejido y caída"
+     ],
+     [
+      "Gerencia del almacén textil",
+      "Equipo de corte, muestrario y almacén",
+      "tangible",
+      "sueldo y formación en tejidos",
+      "intangible",
+      "muestrario ordenado y al día"
+     ],
+     [
+      "Transportista y mensajería",
+      "Talleres de confección y tiendas de tejidos clientes",
+      "tangible",
+      "transporte y entrega rápida",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Diseñadores y patronistas que prescriben",
+      "Gerencia del almacén textil",
+      "intangible",
+      "prescripción en colecciones",
+      "intangible",
+      "muestras y fichas de composición"
+     ],
+     [
+      "Clúster textil y asociación del sector",
+      "Gerencia del almacén textil",
+      "intangible",
+      "normativa de etiquetado y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo de corte, muestrario y almacén",
+      "Hilaturas y tejedurías proveedoras",
+      "intangible",
+      "datos de ventas por color",
+      "intangible",
+      "reposición a tiempo"
+     ],
+     [
+      "Gerencia del almacén textil",
+      "Diseñadores y patronistas que prescriben",
+      "intangible",
+      "comunicación de tejidos sostenibles",
+      "intangible",
+      "confianza en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibujar de qué tejedurías compramos y a quién vendemos",
+     "Ordenar el muestrario por temporada",
+     "Llevar muestras a quien diseña",
+     "Revisar el etiquetado de composición",
+     "Devolver a las tejedurías las ventas por color"
+    ],
+    "centre": "Gerencia del almacén textil",
+    "bona": "Que el taller encuentre el tejido justo a tiempo porque el almacén escuchó a quien diseña."
+   },
+   "ca": {
+    "nom": "Magatzem majorista de teixits",
+    "diu": "Per a un magatzem familiar de teixits que compra a filatures i teixidories i ven per peça o per metre a tallers de confecció i botigues.",
+    "roles": [
+     "Gerència del magatzem tèxtil",
+     "Filatures i teixidories proveïdores",
+     "Tallers de confecció i botigues de teixits clients",
+     "Equip de tall, mostrari i magatzem",
+     "Transportista i missatgeria",
+     "Dissenyadors i patronistes que prescriuen",
+     "Clúster tèxtil i associació del sector"
+    ],
+    "pairs": [
+     [
+      "Filatures i teixidories proveïdores",
+      "Gerència del magatzem tèxtil",
+      "tangible",
+      "teixits per peça i temporada",
+      "tangible",
+      "pagament per comanda"
+     ],
+     [
+      "Gerència del magatzem tèxtil",
+      "Tallers de confecció i botigues de teixits clients",
+      "tangible",
+      "metres tallats i mostraris",
+      "tangible",
+      "comanda i factura"
+     ],
+     [
+      "Tallers de confecció i botigues de teixits clients",
+      "Gerència del magatzem tèxtil",
+      "intangible",
+      "tendències de mercat i talles",
+      "intangible",
+      "consell de teixit i caiguda"
+     ],
+     [
+      "Gerència del magatzem tèxtil",
+      "Equip de tall, mostrari i magatzem",
+      "tangible",
+      "sou i formació en teixits",
+      "intangible",
+      "mostrari ordenat i al dia"
+     ],
+     [
+      "Transportista i missatgeria",
+      "Tallers de confecció i botigues de teixits clients",
+      "tangible",
+      "transport i lliurament ràpid",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Dissenyadors i patronistes que prescriuen",
+      "Gerència del magatzem tèxtil",
+      "intangible",
+      "prescripció en col·leccions",
+      "intangible",
+      "mostres i fitxes de composició"
+     ],
+     [
+      "Clúster tèxtil i associació del sector",
+      "Gerència del magatzem tèxtil",
+      "intangible",
+      "normativa d'etiquetatge i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip de tall, mostrari i magatzem",
+      "Filatures i teixidories proveïdores",
+      "intangible",
+      "dades de vendes per color",
+      "intangible",
+      "reposició a temps"
+     ],
+     [
+      "Gerència del magatzem tèxtil",
+      "Dissenyadors i patronistes que prescriuen",
+      "intangible",
+      "comunicació de teixits sostenibles",
+      "intangible",
+      "confiança en la marca"
+     ]
+    ],
+    "passos": [
+     "Dibuixar de quines teixidories comprem i a qui venem",
+     "Ordenar el mostrari per temporada",
+     "Portar mostres a qui dissenya",
+     "Revisar l'etiquetatge de composició",
+     "Tornar a les teixidories les vendes per color"
+    ],
+    "centre": "Gerència del magatzem tèxtil",
+    "bona": "Que el taller trobi el teixit just a temps perquè el magatzem va escoltar qui dissenya."
+   },
+   "en": {
+    "nom": "Textile fabric wholesaler",
+    "diu": "For a family fabric warehouse buying from mills and weavers and selling by the roll or metre to garment workshops and shops.",
+    "roles": [
+     "Textile warehouse management",
+     "Supplying spinning and weaving mills",
+     "Garment workshops and fabric shops (clients)",
+     "Cutting, swatch and warehouse team",
+     "Haulier and courier",
+     "Designers and pattern-makers who specify",
+     "Textile cluster and trade association"
+    ],
+    "pairs": [
+     [
+      "Supplying spinning and weaving mills",
+      "Textile warehouse management",
+      "tangible",
+      "fabric by roll and season",
+      "tangible",
+      "payment per order"
+     ],
+     [
+      "Textile warehouse management",
+      "Garment workshops and fabric shops (clients)",
+      "tangible",
+      "cut lengths and swatches",
+      "tangible",
+      "order and invoice"
+     ],
+     [
+      "Garment workshops and fabric shops (clients)",
+      "Textile warehouse management",
+      "intangible",
+      "market trends and sizes",
+      "intangible",
+      "fabric and drape advice"
+     ],
+     [
+      "Textile warehouse management",
+      "Cutting, swatch and warehouse team",
+      "tangible",
+      "pay and fabric training",
+      "intangible",
+      "tidy, up-to-date swatches"
+     ],
+     [
+      "Haulier and courier",
+      "Garment workshops and fabric shops (clients)",
+      "tangible",
+      "transport and fast delivery",
+      "intangible",
+      "incident reports"
+     ],
+     [
+      "Designers and pattern-makers who specify",
+      "Textile warehouse management",
+      "intangible",
+      "specifying for collections",
+      "intangible",
+      "samples and composition sheets"
+     ],
+     [
+      "Textile cluster and trade association",
+      "Textile warehouse management",
+      "intangible",
+      "labelling rules and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Cutting, swatch and warehouse team",
+      "Supplying spinning and weaving mills",
+      "intangible",
+      "sales data per colour",
+      "intangible",
+      "timely restocking"
+     ],
+     [
+      "Textile warehouse management",
+      "Designers and pattern-makers who specify",
+      "intangible",
+      "sustainable-fabric communication",
+      "intangible",
+      "trust in the brand"
+     ]
+    ],
+    "passos": [
+     "Map which mills we buy from and who we sell to",
+     "Organise swatches by season",
+     "Bring samples to designers",
+     "Check composition labelling",
+     "Pass sales by colour back to mills"
+    ],
+    "centre": "Textile warehouse management",
+    "bona": "The workshop finds the right fabric in time because the warehouse listened to designers."
    }
   },
   {
