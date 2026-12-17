@@ -13,7 +13,7 @@ La cosa mateixa: el que fa servir la gent. Una sola font de veritat per cada cos
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 659 · 28503 KB |
+| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 666 · 29355 KB |
 | `SOS/atles/` | Dades geogràfiques i institucionals del territori | 5 · 15 KB |
 | `SOS/canal/` | Paquets de canal per tema, xifrats | 2 · 2 KB |
 | `SOS/cervell/` | El motor del cervell de cadascú: el lector del codex, les forces, el 3D per koshas, la vista, l'explorador d'una pàgina sencera i l'exportació (IA, HTML i SCORM). El fan servir `cervell.html` i les webs filles | 12 · 204 KB |
@@ -28,6 +28,7 @@ La cosa mateixa: el que fa servir la gent. Una sola font de veritat per cada cos
 | `cliente/` | Espai de client: el compte, el primer diagnòstic, qui hi ha al voltant i el boceto de la web, en esborrany | 2 · 347 KB |
 | `conecta/` | Prototip de serveis connectables: la pila per rol, el catàleg de serveis i el cost real de l'IA, en esborrany | 1 · 87 KB |
 | `mapa-web/` | Servei «mapa de valor i web en una hora»: la pàgina pública, en esborrany | 2 · 178 KB |
+| `marca/` | El logo de TeamTowers Humà: el de teamtowers.eu amb «Humà» a sota, en quatre talls (sencer, barra, mòbil i segell) i el perquè de la lletra | 5 · 149 KB |
 | `netlify/` | Funcions del web públic: el formulari que entra al CRM (submission-created), el pagament (checkout), l'espai de cada agència (espai-partner) i la IA de /cliente/ amb qui la fa servir (pule-mapa, identitat) el preu de cada client, només per a ell (proposta), i el seu dibuix, guardat amb el seu compte (fitxa), i la seva web d'ara, llegida amb el seu sí (llegeix-web), i el router que tria quin model de Claude fa cada tasca i compta el que gasta cada projecte (ia-router), i els proveïdors del banc de proves de la IA (ia-proveidors) | 22 · 160 KB |
 | `referencias/` | Les referències dels clients sobre l'Àlvaro: escriure-la amb l'enllaç signat que ell envia i llegir-la (una o totes) només si qui la signa ho ha permès | 1 · 15 KB |
 | `visita/` | On porten els botons de la pàgina que rep el lead: el formulari per reservar la visita o dir que el mapa no és així | 1 · 6 KB |
@@ -39,8 +40,8 @@ El que comprova que l'obra compleix la llei. Ha de petar quan toca, i només lla
 | carpeta | què hi entra | fitxers |
 |---|---|---|
 | `.github/` | El CI: quines guardes corren i en quin ordre | 5 · 47 KB |
-| `SOS/tests/` | Playwright contra les pàgines de debò, per `file://` | 159 · 1939 KB |
-| `SOS/tools/` | Les guardes que peten al CI quan una promesa deixa de ser certa | 84 · 1747 KB |
+| `SOS/tests/` | Playwright contra les pàgines de debò, per `file://` | 159 · 1940 KB |
+| `SOS/tools/` | Les guardes que peten al CI quan una promesa deixa de ser certa | 84 · 1749 KB |
 
 ## saber
 
@@ -48,9 +49,9 @@ El que sabem i encara no és obra. Es cita, no es copia.
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 252 · 6072 KB |
+| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 259 · 6919 KB |
 | `SOS/knowledge/cervell/` | El cervell reutilitzable: el model, la plantilla per a un projecte nou i com s'hi instal·la | 19 · 77 KB |
-| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1385 KB |
+| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1389 KB |
 | `SOS/knowledge/for-ai/` | El contracte de treball per a una IA que hi contribueix | 2 · 18 KB |
 | `SOS/knowledge/formacio/` | La formació: la pràctica a la comunitat de cada mòdul, l'evidència i el que en revisa la IA tutora (build-certificacio.js) | 2 · 50 KB |
 | `SOS/knowledge/legal/` | Protecció de dades: els tractaments, el registre d'activitats que en surt i la plantilla d'encàrrec amb cada client (rgpd.js) | 3 · 20 KB |
@@ -59,7 +60,7 @@ El que sabem i encara no és obra. Es cita, no es copia.
 | `SOS/knowledge/negoci/` | Model d'equip gestor, formació i mentoria | 5 · 69 KB |
 | `SOS/knowledge/references/` | Els referents conceptuals, citats i no copiats | 4 · 41 KB |
 | `SOS/knowledge/vision/` | Decisions d'arquitectura vives i auditories fetes | 20 · 209 KB |
-| `SOS/knowledge/vna/` | Els casos de mapa de valor i els patrons que n'han sortit | 78 · 3419 KB |
+| `SOS/knowledge/vna/` | Els casos de mapa de valor i els patrons que n'han sortit | 85 · 4262 KB |
 | `SOS/prompts/` | Un fitxer per intent d'IA: el que se li demana, versionat | 8 · 8 KB |
 
 ## arxiu
@@ -125,7 +126,7 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 | [`SOS/knowledge/vision/muntatge-imac-ipad.md`](vision/muntatge-imac-ipad.md) | procés | sistemes i dades | La casa | vigent | pública | muntatge |
 | [`SOS/knowledge/vision/quatre-preguntes.md`](vision/quatre-preguntes.md) | informe | direcció i estratègia | TeamTowers Huma i SOS | vigent | pública | creixement |
 | [`SOS/knowledge/vision/review-ux-flux-de-valor.md`](vision/review-ux-flux-de-valor.md) | informe | sistemes i dades, direcció i estratègia | TeamTowers Huma i SOS | vigent | pública | ux, mapa-de-valor |
-| [`SOS/knowledge/vision/taulers-colla.md`](vision/taulers-colla.md) | proposta | producció, vendes, finances | TeamTowers Huma i SOS | esborrany | pública | taulers |
+| [`SOS/knowledge/vision/taulers-colla.md`](vision/taulers-colla.md) | proposta | producció, vendes, finances, persones | TeamTowers Huma i SOS | esborrany | pública | taulers |
 | [`SOS/knowledge/vision/tokenitzacio-actius.md`](vision/tokenitzacio-actius.md) | pla | finances, legal i compliment | La casa | esborrany | privada | web3 |
 | [`SOS/knowledge/vision/tokenitzacio-leads-publics.md`](vision/tokenitzacio-leads-publics.md) | informe | xarxa i aliances, vendes | TeamTowers Huma i SOS | vigent | privada | web3, sector-public |
 | [`SOS/knowledge/vna/sectors/acollida.md`](vna/sectors/acollida.md) | model | persones, xarxa i aliances, comunicació | La casa | esborrany | pública | veda, mapa-de-valor, acollida |
@@ -156,4 +157,4 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 
 ---
 
-*46 carpetes declarades · generat des de l'arbre, no escrit.*
+*47 carpetes declarades · generat des de l'arbre, no escrit.*

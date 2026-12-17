@@ -1,7 +1,7 @@
 ---
 tipo: propuesta
 de: huma
-rol: [producción, ventas, finanzas]
+rol: [producción, ventas, finanzas, personas]
 fase: crea
 visible: pública
 estado: borrador

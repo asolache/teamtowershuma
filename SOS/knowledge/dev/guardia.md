@@ -95,6 +95,12 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
    - [ ] `test-rols`, `test-ux-flux` · són de l'app `SOS/index.html` (fil «Revisión UX de SOS»)
    - [ ] `test-cliente` · és de `cliente/` (fil del kanban)
    - Nota: les peces 1–8 es van saltar el 15/11 perquè #376/#378 toquen aquells fitxers.
+   - Passada del 15/12/2026 (dimarts, cua A–C): **21 de 155** fitxers fallen. Cap no es pot arreglar sense tocar un fitxer d'un PR obert o d'un altre fil, i per això aquesta nit no hi ha peça de codi:
+     - [ ] De l'app `SOS/index.html`: `test-cami` (la frase «Aquí també et formes»), `test-eines` (§4, l'app sense el bloc generat no arrenca: temps esgotat), `test-gent` (el botó d'alta porta a la portada de gestió), `test-links` (`#/fons/impacte` no diu «Impacte»), a més de `test-rols` i `test-ux-flux`.
+     - [ ] `test-sw`: la segona visita fa **14** peticions (el llindar és 4) perquè l'app ja carrega deu peces de `lib/` i cadascuna porta el seu refresc de fons. La causa és l'estratègia de `SOS/sw.js` (refresca fins i tot el que l'empremta de `CAU` ja cobreix), i `sw.js` és al #430: tornar-hi quan es mergegi. Pujar el llindar no és arreglar-ho.
+     - [ ] Del #430 (portada `index.html`, `vna.html`): `test-portada`, `test-redisseny`, `test-organisme`, `test-dues-vistes` (temps esgotat), a més de `test-cost`, `test-endreca`, `test-mapavalor`, `test-menu`, `test-vna-llenc` i `test-vna`.
+     - [ ] De `cliente/` (fil del kanban): `test-tauler-client`, a més de `test-cliente`. De `formacio.html` (fil del catàleg formatiu): `test-formacio` (l'app modela menys de 22 mòduls, falta el Bloc B), a més de `test-ia`.
+     - La resta de la cua A–C (A6, A8, B11, C12, C13 i C14) també espera el #430, obert des del 24/11. Mentre no es mergegi, els dimarts del guardià no tenen peça: vegeu «Esperen l'Álvaro».
 10. [x] Enllaços morts del lloc i del SOS: `test-enllacos.mjs` (a la CI) rastreja els `href` de 91 pàgines contra fitxers i `_redirects`; els tres morts de `/ia` i `/finances.html` van on viu ara allò (#432)
    - 25/11/2026 (dimecres, cua D): el lot 2 d'oficis espera el #424 (mateixos fitxers); A6 i A8 esperen el #430 (`blog.html`, `build-nav.js`); de B9, `test-cost`/`test-endreca` són de la portada (#430), `test-mapavalor`/`test-vna-llenc` de `vna.html` (#430) i `test-ia` de `formacio.html`.
 11. [ ] Textos sense traduir: bloc de la pinya de `vna.html` (19 cadenes), bloc de l'embut del blog
@@ -124,11 +130,15 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] lot 3 · focus B (Events Penedès) · 01.21 11.01 46.34 47.25 79.11 79.12 49.39 74.20 96.23 77.39 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#452)
     - [x] lot 4 · focus C (TeamTowers Humà) · 69.20 69.10 73.11 62.10 62.20 63.10 59.11 18.12 73.20 82.99 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#457)
     - [x] lot 5 · focus D (SOS comunitari) · 84.11 88.10 88.91 88.99 87.30 35.14 91.11 10.71 47.21 01.13 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #457 (#459)
+    - [x] lot 6 · focus E (el barri) · 38.21 81.30 96.21 47.22 41.00 43.99 91.21 91.30 49.32 53.20 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#462)
+    - [x] lot 7 · la resta del catàleg (intermediaris i majoristes) · 46.13 46.14 46.15 46.16 46.17 46.18 46.19 46.21 46.22 46.23 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #462 (#465)
+    - [x] lot 8 · la resta del catàleg (majoristes d'alimentació i tèxtil) · 46.24 46.31 46.32 46.33 46.35 46.36 46.37 46.38 46.39 46.41 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #465 (#467)
     - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
     També mira les dotze àrees: les que falten, ¿són de debò fora de l'ofici?
     - [x] 05/12/2026 · 30 oficis (lots 1–3): mitjana global 3,77 (23 amb 4, 7 amb 3); cap torna a `pendents`. Els pitjors: 49.39, 46.11, 46.12, 56.40, 77.39, 85.52, 93.29. Es repeteix el rol que recomana genèric (11 de 30) i les classes àmplies reduïdes al focus. Cap `arees_falten`. Informe a `banc-mapes/resultats/jutgessa-2026-12-05/`; va sobre el #452 (#453)
+    - [x] 12/12/2026 · 20 oficis (lots 4–5): mitjana global 3,90 (18 amb 4, 2 amb 3); cap torna a `pendents`. Els pitjors: 35.14 (el peatge el cobra la comercialitzadora) i 82.99 (classe calaix). Reciprocitat, la més baixa (3,55): l'última transacció sovint no torna amb sentit. Encara genèric el rol que recomana (14 de 20) i no es veu qui paga quan paga l'administració. Cap `arees_falten`. Informe a `banc-mapes/resultats/jutgessa-2026-12-12/` (#463)
 18. [ ] Cada 4 lots: la cobertura de `base.json` (exacta / aproximada /
     només sector) en una línia aquí, per veure si el client ha de triar menys.
     - [x] 07/12/2026, després del lot 4: de 651 classes, 59 exactes, 318 aproximades i 274 només sector (cap sense res); 40 oficis generats a la base, tots esborrany (#457)
@@ -144,7 +154,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [ ] persones ·
+  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [x] persones (#464) ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -330,9 +340,31 @@ per setmana, la volta sencera en sis setmanes)
     incidències) amb el que dona i rep, o `arees.operations: "no-aplica"` si
     de debò no n'hi ha.
 
+- Torn de **persones** (13/12/2026, diumenge · #464):
+  - Documents: 12 del tronc comú porten el rol (noms oficials, equip gestor,
+    dossier personal, `vision/aigua-escola-sector.md` i vuit sectors del VNA:
+    acollida, cura social, cures, digitalització, formació, joventut, ocupació
+    i servei de proximitat). Hi faltava `vision/taulers-colla.md`, que és tot
+    de persones: els estils d'equip, la colla que vol saber on és cadascú i
+    què li falta, la formació que tapa el forat i les hores del co-dissenyador
+    comptades en llesques. Ara porta `personas`, sense canviar res més. Cap
+    enllaç relatiu mort als tretze; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 85 peces de `base.json` amb transaccions):
+    83 cobreixen l'àrea (sobretot per «equipo», «formación», «horas»), 2 no:
+    el model servei tècnic, on les persones són «Consultores/as» i el «Núcleo
+    operativo», i el sector habitatge, on el «Grupo motor» posa la
+    implicació i el cuidat. Cultura només hi entra per «equipamientos», que
+    comença per «equip» però no és cap equip: un fals positiu. Es podria
+    afegir «consultor», «grupo motor/grup motor», «socia/sòcia» i
+    «cuidado/cura» a les paraules de persones, i fer que «equip» no casi amb
+    «equipamiento» (canvi del motor, peça a part). Per a la cua D: a cada
+    ofici, qui hi posa les hores i què rep a canvi (sou, formació,
+    reconeixement), o `arees.people: "no-aplica"` si de debò no n'hi ha.
+
 ## Esperen l'Álvaro (el guardià no les toca)
 
 - `mapa-web/`: és de venda; ¿fa de «landing» amb scroll o va en pantalles?
 - `negoci/trajectoria.md`: ¿pública sense els noms de clients que atura el sedàs, o es queda privada? (#439)
 - `SOS/formacio.html`: la porta el fil del catàleg formatiu.
 - `knowledge-base/stakeholders.html` («Stakeholders Dashboard», en anglès, de la generació anterior): publicada, sense cap enllaç que hi porti i sense estils (`styles.css` no existeix). ¿Es retira amb un 301 com les catorze de l'01/10? Fins llavors, `test-enllacos.mjs` la té apartada.
+- El PR #430 (logo amb «Humà» a la barra i el peu), obert des del 24/11, bloqueja tota la cua A–C (15/12/2026): ¿es mergeja en una tanda, o es tanca i se'n treu el logo en un PR més petit perquè la cua torni a córrer?
