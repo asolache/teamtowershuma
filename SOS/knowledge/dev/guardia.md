@@ -132,6 +132,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] lot 5 · focus D (SOS comunitari) · 84.11 88.10 88.91 88.99 87.30 35.14 91.11 10.71 47.21 01.13 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #457 (#459)
     - [x] lot 6 · focus E (el barri) · 38.21 81.30 96.21 47.22 41.00 43.99 91.21 91.30 49.32 53.20 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#462)
     - [x] lot 7 · la resta del catàleg (intermediaris i majoristes) · 46.13 46.14 46.15 46.16 46.17 46.18 46.19 46.21 46.22 46.23 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #462 (#465)
+    - [x] lot 8 · la resta del catàleg (majoristes d'alimentació i tèxtil) · 46.24 46.31 46.32 46.33 46.35 46.36 46.37 46.38 46.39 46.41 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #465 (#467)
     - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
