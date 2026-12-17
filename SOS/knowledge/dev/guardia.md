@@ -146,7 +146,7 @@ per setmana, la volta sencera en sis setmanes)
   intangibles de la base que toquen l'àrea). Un PR petit o, si no cal res, una
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
-  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [ ] persones ·
+  [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [x] persones (#464) ·
   [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
@@ -331,6 +331,27 @@ per setmana, la volta sencera en sis setmanes)
     ofici, qui fa que funcioni cada dia (atenció, entrega, manteniment,
     incidències) amb el que dona i rep, o `arees.operations: "no-aplica"` si
     de debò no n'hi ha.
+
+- Torn de **persones** (13/12/2026, diumenge · #464):
+  - Documents: 12 del tronc comú porten el rol (noms oficials, equip gestor,
+    dossier personal, `vision/aigua-escola-sector.md` i vuit sectors del VNA:
+    acollida, cura social, cures, digitalització, formació, joventut, ocupació
+    i servei de proximitat). Hi faltava `vision/taulers-colla.md`, que és tot
+    de persones: els estils d'equip, la colla que vol saber on és cadascú i
+    què li falta, la formació que tapa el forat i les hores del co-dissenyador
+    comptades en llesques. Ara porta `personas`, sense canviar res més. Cap
+    enllaç relatiu mort als tretze; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 85 peces de `base.json` amb transaccions):
+    83 cobreixen l'àrea (sobretot per «equipo», «formación», «horas»), 2 no:
+    el model servei tècnic, on les persones són «Consultores/as» i el «Núcleo
+    operativo», i el sector habitatge, on el «Grupo motor» posa la
+    implicació i el cuidat. Cultura només hi entra per «equipamientos», que
+    comença per «equip» però no és cap equip: un fals positiu. Es podria
+    afegir «consultor», «grupo motor/grup motor», «socia/sòcia» i
+    «cuidado/cura» a les paraules de persones, i fer que «equip» no casi amb
+    «equipamiento» (canvi del motor, peça a part). Per a la cua D: a cada
+    ofici, qui hi posa les hores i què rep a canvi (sou, formació,
+    reconeixement), o `arees.people: "no-aplica"` si de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 
