@@ -155,7 +155,7 @@ per setmana, la volta sencera en sis setmanes)
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
   [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [x] persones (#464) ·
-  [ ] xarxa i aliances · [ ] sistemes i dades · [ ] legal i compliment
+  [x] xarxa i aliances (#469) · [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
     rol; el pla de negoci de la casa (ara a `Teamtowers-estrategia/negocio-huma/formacio-mentoria.md`, privat) i els altres
@@ -360,6 +360,33 @@ per setmana, la volta sencera en sis setmanes)
     «equipamiento» (canvi del motor, peça a part). Per a la cua D: a cada
     ofici, qui hi posa les hores i què rep a canvi (sou, formació,
     reconeixement), o `arees.people: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **xarxa i aliances** (17/12/2026, dijous · #469):
+  - Documents: 21 del tronc comú porten el rol (equip gestor, sis de `vision/`
+    —les dues de l'aigua, fons mentre la xarxa, mapa estratègic de la regió,
+    leads públics— i catorze sectors del VNA). Hi faltava
+    `vna/sectors/servei_tecnic.md`, on la «Xarxa de partners» dona i rep en sis
+    transaccions (revisió entre iguals, sub-encàrrecs, contractes marc,
+    capacitat extra): ara porta `network`, sense canviar res més. Cap enllaç
+    relatiu mort als vint-i-dos; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 115 peces de `base.json` amb
+    transaccions, lots 1–8 inclosos): 102 cobreixen l'àrea (sobretot per
+    «colabor», «red», «soci», «vecin»), 13 no: 2 de 7 models (negoci, servei
+    de proximitat), 4 de 14 sectors (ocupació, alimentació, turisme,
+    territori) i 7 de 94 oficis (productora cultural, escola d'idiomes, casa
+    rural, formació de professionals, salut autònoma, hotel petit, parada de
+    menjar). **Ocupació, turisme i territori diuen xarxa a la capçalera i el
+    mapa no ho diu**, tot i tenir «Entidades formativas», «Ente de destino» i
+    «Voluntariado». `negoci` té «Aliados» i servei de proximitat «Ecosistema
+    aliado», però «aliad» no és cap paraula de l'àrea («alianz» i «alianc» sí).
+    Als oficis la xarxa té un altre nom: «patrocinadores», «centros
+    examinadores», «actividades del entorno», «profesional que deriva»,
+    «colegio», «organizadores de mercados». Es podria afegir «aliad»,
+    «entidad/entitat», «patrocin», «deriva», «colegio/col·legi»,
+    «voluntari» i «ente de» a les paraules de xarxa (canvi del motor, peça a
+    part). Per a la cua D: a cada ofici, amb qui s'alia (entitats, gremi,
+    altres negocis del poble, qui li deriva clients) amb el que dona i rep, o
+    `arees.network: "no-aplica"` si de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 
