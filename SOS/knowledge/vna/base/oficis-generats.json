@@ -10578,6 +10578,3226 @@
    }
   },
   {
+   "id": "4642_showroom_mayorista_de_moda_y_calzado",
+   "cnae": "46.42",
+   "classe": "Comercio al por mayor de prendas de vestir y calzado",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "👗",
+   "paraules": "moda, temporada, colección, muestrario, showroom, tallas, surtido, calzado, reposición, temporada, col·lecció, mostrari, talles, assortiment, calçat",
+   "veda": {
+    "clau": [
+     "**Botigues → showroom: el que es ven al carrer.** Aquesta lectura val més que qualsevol previsió de temporada.",
+     "**Estilistes → showroom: prescripció.** Un aparador ben fet ven la col·lecció abans que el comercial.",
+     "**Equip → botigues: estoc a la vista.** Reposar sense visita estalvia una temporada perduda."
+    ],
+    "falta": [
+     "Les devolucions de talles que no funcionen",
+     "El que el client final diu a la botiga"
+    ],
+    "preguntes": [
+     "Quines botigues us compren cada temporada?",
+     "Quina talla us sobra més sovint?",
+     "Qui us presenta botigues noves?"
+    ],
+    "senyals": [
+     "Les botigues reposen sense trucar",
+     "Les marques pregunten què es ven",
+     "Les mostres acaben a l'aparador"
+    ]
+   },
+   "es": {
+    "nom": "Showroom mayorista de moda y calzado",
+    "diu": "Para un showroom o agencia mayorista que lleva marcas de ropa y calzado a tiendas de moda independientes.",
+    "roles": [
+     "Gerencia del showroom",
+     "Marcas y talleres de confección",
+     "Tiendas de moda independientes",
+     "Equipo comercial y de showroom",
+     "Operador de transporte y almacén",
+     "Estilistas y escaparatistas que recomiendan",
+     "Asociación de comercio textil y moda"
+    ],
+    "centre": "Gerencia del showroom",
+    "bona": "Que cada tienda reciba el surtido que vende su calle, no el que sobra al almacén.",
+    "passos": [
+     "Dibujar qué marcas llevamos y a qué tiendas",
+     "Revisar el surtido por tallas de cada tienda",
+     "Abrir el stock a las tiendas en la plataforma",
+     "Prestar muestras a quien recomienda",
+     "Medir qué vuelve de cada temporada"
+    ],
+    "pairs": [
+     [
+      "Marcas y talleres de confección",
+      "Gerencia del showroom",
+      "tangible",
+      "colección y muestrario de temporada",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia del showroom",
+      "Tiendas de moda independientes",
+      "tangible",
+      "surtido por tallas y temporada",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Tiendas de moda independientes",
+      "Gerencia del showroom",
+      "intangible",
+      "lo que se vende en su calle",
+      "intangible",
+      "consejo de surtido y tallas"
+     ],
+     [
+      "Gerencia del showroom",
+      "Equipo comercial y de showroom",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "conocimiento de cada tienda"
+     ],
+     [
+      "Operador de transporte y almacén",
+      "Tiendas de moda independientes",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Estilistas y escaparatistas que recomiendan",
+      "Gerencia del showroom",
+      "intangible",
+      "prescripción de looks y escaparates",
+      "intangible",
+      "préstamo de muestras"
+     ],
+     [
+      "Asociación de comercio textil y moda",
+      "Gerencia del showroom",
+      "intangible",
+      "normativa de etiquetado y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de showroom",
+      "Tiendas de moda independientes",
+      "intangible",
+      "datos de stock en la plataforma",
+      "intangible",
+      "reposición sin esperar visita"
+     ],
+     [
+      "Gerencia del showroom",
+      "Estilistas y escaparatistas que recomiendan",
+      "intangible",
+      "comunicación de colecciones en redes y web",
+      "intangible",
+      "visibilidad entre tiendas"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Showroom majorista de moda i calçat",
+    "diu": "Per a un showroom o agència majorista que porta marques de roba i calçat a botigues de moda independents.",
+    "roles": [
+     "Gerència del showroom",
+     "Marques i tallers de confecció",
+     "Botigues de moda independents",
+     "Equip comercial i de showroom",
+     "Operador de transport i magatzem",
+     "Estilistes i aparadoristes que recomanen",
+     "Associació de comerç tèxtil i moda"
+    ],
+    "centre": "Gerència del showroom",
+    "bona": "Que cada botiga rebi l'assortiment que ven el seu carrer, no el que sobra al magatzem.",
+    "passos": [
+     "Dibuixar quines marques portem i a quines botigues",
+     "Revisar l'assortiment per talles de cada botiga",
+     "Obrir l'estoc a les botigues a la plataforma",
+     "Deixar mostres a qui recomana",
+     "Mesurar què torna de cada temporada"
+    ],
+    "pairs": [
+     [
+      "Marques i tallers de confecció",
+      "Gerència del showroom",
+      "tangible",
+      "col·lecció i mostrari de temporada",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència del showroom",
+      "Botigues de moda independents",
+      "tangible",
+      "assortiment per talles i temporada",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Botigues de moda independents",
+      "Gerència del showroom",
+      "intangible",
+      "el que es ven al seu carrer",
+      "intangible",
+      "consell d'assortiment i talles"
+     ],
+     [
+      "Gerència del showroom",
+      "Equip comercial i de showroom",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "coneixement de cada botiga"
+     ],
+     [
+      "Operador de transport i magatzem",
+      "Botigues de moda independents",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Estilistes i aparadoristes que recomanen",
+      "Gerència del showroom",
+      "intangible",
+      "prescripció de looks i aparadors",
+      "intangible",
+      "préstec de mostres"
+     ],
+     [
+      "Associació de comerç tèxtil i moda",
+      "Gerència del showroom",
+      "intangible",
+      "normativa d'etiquetatge i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de showroom",
+      "Botigues de moda independents",
+      "intangible",
+      "dades d'estoc a la plataforma",
+      "intangible",
+      "reposició sense esperar visita"
+     ],
+     [
+      "Gerència del showroom",
+      "Estilistes i aparadoristes que recomanen",
+      "intangible",
+      "comunicació de col·leccions a xarxes i web",
+      "intangible",
+      "visibilitat entre botigues"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Fashion and footwear wholesale showroom",
+    "diu": "For a wholesale showroom or agency that brings clothing and footwear brands to independent fashion shops.",
+    "roles": [
+     "Showroom director",
+     "Brands and garment workshops",
+     "Independent fashion shops",
+     "Sales and showroom team",
+     "Transport and warehouse operator",
+     "Stylists and window dressers who recommend",
+     "Textile and fashion trade association"
+    ],
+    "centre": "Showroom director",
+    "bona": "Each shop gets the assortment its street buys, not what is left in the warehouse.",
+    "passos": [
+     "Draw which brands we carry and to which shops",
+     "Review each shop’s size assortment",
+     "Open stock to shops on the platform",
+     "Lend samples to those who recommend",
+     "Measure what comes back each season"
+    ],
+    "pairs": [
+     [
+      "Brands and garment workshops",
+      "Showroom director",
+      "tangible",
+      "seasonal collection and samples",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Showroom director",
+      "Independent fashion shops",
+      "tangible",
+      "assortment by size and season",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Independent fashion shops",
+      "Showroom director",
+      "intangible",
+      "what sells on their street",
+      "intangible",
+      "assortment and sizing advice"
+     ],
+     [
+      "Showroom director",
+      "Sales and showroom team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "knowledge of every shop"
+     ],
+     [
+      "Transport and warehouse operator",
+      "Independent fashion shops",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Stylists and window dressers who recommend",
+      "Showroom director",
+      "intangible",
+      "looks and window recommendations",
+      "intangible",
+      "sample loans"
+     ],
+     [
+      "Textile and fashion trade association",
+      "Showroom director",
+      "intangible",
+      "labelling rules and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and showroom team",
+      "Independent fashion shops",
+      "intangible",
+      "stock data on the platform",
+      "intangible",
+      "restocking without a visit"
+     ],
+     [
+      "Showroom director",
+      "Stylists and window dressers who recommend",
+      "intangible",
+      "collection news on social media and web",
+      "intangible",
+      "visibility among shops"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4643_distribuidora_de_electrodomesticos_para_tiendas_",
+   "cnae": "46.43",
+   "classe": "Comercio al por mayor de aparatos electrodomésticos",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🔌",
+   "paraules": "electrodomésticos, gama blanca, instalador, garantía, recambios, reposición, posventa, tienda, electrodomèstics, instal·lador, garantia, recanvis, postvenda, botiga",
+   "veda": {
+    "clau": [
+     "**Botigues → distribuïdora: què demana el client.** Les queixes diuen quina gamma cal portar.",
+     "**Serveis tècnics → distribuïdora: confiança en la marca.** Qui repara recomana el que no falla.",
+     "**Distribuïdora → botigues: entrega que es compleix.** La promesa de la botiga depèn d'aquest camió."
+    ],
+    "falta": [
+     "La recollida de l'aparell vell",
+     "El que els serveis tècnics veuen que falla"
+    ],
+    "preguntes": [
+     "Quines botigues us compren cada setmana?",
+     "Quina marca us dona més incidències?",
+     "Qui us recomana als instal·ladors?"
+    ],
+    "senyals": [
+     "Les botigues prometen terminis sense trucar",
+     "Els serveis tècnics demanen formació",
+     "Les incidències baixen cada mes"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora de electrodomésticos para tiendas e instaladores",
+    "diu": "Para una distribuidora pequeña que sirve gama blanca y pequeño electrodoméstico a tiendas de barrio e instaladores.",
+    "roles": [
+     "Gerencia de la distribuidora",
+     "Fabricantes e importadores de electrodomésticos",
+     "Tiendas de barrio e instaladores",
+     "Equipo comercial y técnico",
+     "Transportista de mercancía",
+     "Servicios técnicos que recomiendan",
+     "Gremio de comerciantes de electrodomésticos"
+    ],
+    "centre": "Gerencia de la distribuidora",
+    "bona": "Que la tienda de barrio pueda prometer una entrega y la cumpla.",
+    "passos": [
+     "Dibujar qué marcas servimos y a quién",
+     "Ordenar garantías y recambios por marca",
+     "Abrir el stock a tiendas e instaladores",
+     "Formar a los servicios técnicos que recomiendan",
+     "Revisar cada mes las incidencias"
+    ],
+    "pairs": [
+     [
+      "Fabricantes e importadores de electrodomésticos",
+      "Gerencia de la distribuidora",
+      "tangible",
+      "gama, tarifas y garantías",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Tiendas de barrio e instaladores",
+      "tangible",
+      "electrodomésticos servidos en 24 horas",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Tiendas de barrio e instaladores",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "qué piden sus clientes y quejas",
+      "intangible",
+      "consejo de gama y eficiencia"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Equipo comercial y técnico",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "soporte técnico y posventa"
+     ],
+     [
+      "Transportista de mercancía",
+      "Tiendas de barrio e instaladores",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Servicios técnicos que recomiendan",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "recomendación de marcas fiables",
+      "intangible",
+      "recambios y formación técnica"
+     ],
+     [
+      "Gremio de comerciantes de electrodomésticos",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "normativa de etiquetado energético y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y técnico",
+      "Tiendas de barrio e instaladores",
+      "intangible",
+      "datos de stock y garantías en la plataforma",
+      "intangible",
+      "pedidos repetidos y confianza"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Servicios técnicos que recomiendan",
+      "intangible",
+      "comunicación de novedades en redes y web",
+      "intangible",
+      "clientes derivados"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Distribuïdora d'electrodomèstics per a botigues i instal·ladors",
+    "diu": "Per a una distribuïdora petita que serveix gamma blanca i petit electrodomèstic a botigues de barri i instal·ladors.",
+    "roles": [
+     "Gerència de la distribuïdora",
+     "Fabricants i importadors d'electrodomèstics",
+     "Botigues de barri i instal·ladors",
+     "Equip comercial i tècnic",
+     "Transportista de mercaderia",
+     "Serveis tècnics que recomanen",
+     "Gremi de comerciants d'electrodomèstics"
+    ],
+    "centre": "Gerència de la distribuïdora",
+    "bona": "Que la botiga de barri pugui prometre una entrega i la compleixi.",
+    "passos": [
+     "Dibuixar quines marques servim i a qui",
+     "Ordenar garanties i recanvis per marca",
+     "Obrir l'estoc a botigues i instal·ladors",
+     "Formar els serveis tècnics que recomanen",
+     "Revisar cada mes les incidències"
+    ],
+    "pairs": [
+     [
+      "Fabricants i importadors d'electrodomèstics",
+      "Gerència de la distribuïdora",
+      "tangible",
+      "gamma, tarifes i garanties",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Botigues de barri i instal·ladors",
+      "tangible",
+      "electrodomèstics servits en 24 hores",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Botigues de barri i instal·ladors",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "què demanen els seus clients i queixes",
+      "intangible",
+      "consell de gamma i eficiència"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Equip comercial i tècnic",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "suport tècnic i postvenda"
+     ],
+     [
+      "Transportista de mercaderia",
+      "Botigues de barri i instal·ladors",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Serveis tècnics que recomanen",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "recomanació de marques fiables",
+      "intangible",
+      "recanvis i formació tècnica"
+     ],
+     [
+      "Gremi de comerciants d'electrodomèstics",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "normativa d'etiquetatge energètic i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i tècnic",
+      "Botigues de barri i instal·ladors",
+      "intangible",
+      "dades d'estoc i garanties a la plataforma",
+      "intangible",
+      "comandes repetides i confiança"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Serveis tècnics que recomanen",
+      "intangible",
+      "comunicació de novetats a xarxes i web",
+      "intangible",
+      "clients derivats"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Home appliance distributor for shops and installers",
+    "diu": "For a small distributor serving large and small appliances to local shops and installers.",
+    "roles": [
+     "Distributor director",
+     "Appliance manufacturers and importers",
+     "Local shops and installers",
+     "Sales and technical team",
+     "Freight carrier",
+     "Repair services who recommend",
+     "Appliance retailers guild"
+    ],
+    "centre": "Distributor director",
+    "bona": "The local shop can promise a delivery and keep it.",
+    "passos": [
+     "Draw which brands we serve and to whom",
+     "Sort warranties and spare parts by brand",
+     "Open stock to shops and installers",
+     "Train the repair services who recommend",
+     "Review incidents every month"
+    ],
+    "pairs": [
+     [
+      "Appliance manufacturers and importers",
+      "Distributor director",
+      "tangible",
+      "range, price lists and warranties",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Distributor director",
+      "Local shops and installers",
+      "tangible",
+      "appliances delivered within 24 hours",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Local shops and installers",
+      "Distributor director",
+      "intangible",
+      "what their customers ask and complaints",
+      "intangible",
+      "range and efficiency advice"
+     ],
+     [
+      "Distributor director",
+      "Sales and technical team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "technical and after-sales support"
+     ],
+     [
+      "Freight carrier",
+      "Local shops and installers",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Repair services who recommend",
+      "Distributor director",
+      "intangible",
+      "recommendation of reliable brands",
+      "intangible",
+      "spare parts and technical training"
+     ],
+     [
+      "Appliance retailers guild",
+      "Distributor director",
+      "intangible",
+      "energy labelling rules and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and technical team",
+      "Local shops and installers",
+      "intangible",
+      "stock and warranty data on the platform",
+      "intangible",
+      "repeat orders and trust"
+     ],
+     [
+      "Distributor director",
+      "Repair services who recommend",
+      "intangible",
+      "news on social media and web",
+      "intangible",
+      "referred customers"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4644_distribuidora_de_menaje_y_limpieza_para_hosteler",
+   "cnae": "46.44",
+   "classe": "Comercio al por mayor de porcelana, cristalería y artículos de limpieza",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧽",
+   "paraules": "menaje, vajilla, cristalería, limpieza, higiene, hostelería, reposición, rotura, parament, vaixella, cristalleria, neteja, higiene, hostaleria",
+   "veda": {
+    "clau": [
+     "**Locals → distribuïdora: trencaments i consums.** Saber-los és servir abans que faltin.",
+     "**Cuiners → distribuïdora: recomanació.** Una cuina que prova el producte el passa a la del costat.",
+     "**Equip → locals: formació en dosis.** Menys químic, menys risc i menys queixa."
+    ],
+    "falta": [
+     "La recollida d'envasos i garrafes",
+     "La seguretat de qui neteja al local"
+    ],
+    "preguntes": [
+     "Quins locals us demanen cada setmana?",
+     "Quina peça es trenca més?",
+     "Qui us recomana a cuines noves?"
+    ],
+    "senyals": [
+     "Les comandes arriben previstes, no urgents",
+     "Els cuiners demanen proves",
+     "Baixen les queixes pels químics"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora de menaje y limpieza para hostelería",
+    "diu": "Para una distribuidora pequeña que sirve vajilla, cristalería y productos de limpieza a bares, restaurantes y hoteles.",
+    "roles": [
+     "Gerencia de la distribuidora",
+     "Fabricantes de vajilla y productos de limpieza",
+     "Bares, restaurantes y hoteles",
+     "Equipo comercial y de reparto",
+     "Transportista de mercancía",
+     "Cocineros y jefes de sala que recomiendan",
+     "Asociación de distribuidores de hostelería"
+    ],
+    "centre": "Gerencia de la distribuidora",
+    "bona": "Que al local nunca le falte el vaso ni el jabón el sábado por la noche.",
+    "passos": [
+     "Dibujar qué locales servimos y con qué ruta",
+     "Medir roturas y consumos de cada local",
+     "Formar en dosis y seguridad de los químicos",
+     "Probar producto con quien recomienda",
+     "Prever la reposición antes de la urgencia"
+    ],
+    "pairs": [
+     [
+      "Fabricantes de vajilla y productos de limpieza",
+      "Gerencia de la distribuidora",
+      "tangible",
+      "vajilla, cristalería y químicos",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Bares, restaurantes y hoteles",
+      "tangible",
+      "reposición de vajilla y limpieza",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Bares, restaurantes y hoteles",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "roturas y consumos de cada local",
+      "intangible",
+      "consejo de dosis y piezas"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Equipo comercial y de reparto",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "atención en cada ruta"
+     ],
+     [
+      "Transportista de mercancía",
+      "Bares, restaurantes y hoteles",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Cocineros y jefes de sala que recomiendan",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "recomendación entre cocinas",
+      "intangible",
+      "pruebas de producto en su cocina"
+     ],
+     [
+      "Asociación de distribuidores de hostelería",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "normativa de químicos y seguridad",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de reparto",
+      "Bares, restaurantes y hoteles",
+      "intangible",
+      "datos de consumo en la plataforma",
+      "intangible",
+      "pedidos previstos sin urgencias"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Cocineros y jefes de sala que recomiendan",
+      "intangible",
+      "comunicación de novedades en redes y web",
+      "intangible",
+      "reconocimiento del oficio"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Distribuïdora de parament i neteja per a l'hostaleria",
+    "diu": "Per a una distribuïdora petita que serveix vaixella, cristalleria i productes de neteja a bars, restaurants i hotels.",
+    "roles": [
+     "Gerència de la distribuïdora",
+     "Fabricants de vaixella i productes de neteja",
+     "Bars, restaurants i hotels",
+     "Equip comercial i de repartiment",
+     "Transportista de mercaderia",
+     "Cuiners i caps de sala que recomanen",
+     "Associació de distribuïdors d'hostaleria"
+    ],
+    "centre": "Gerència de la distribuïdora",
+    "bona": "Que al local mai no li falti el got ni el sabó el dissabte a la nit.",
+    "passos": [
+     "Dibuixar quins locals servim i amb quina ruta",
+     "Mesurar trencaments i consums de cada local",
+     "Formar en dosis i seguretat dels químics",
+     "Provar producte amb qui recomana",
+     "Preveure la reposició abans de la urgència"
+    ],
+    "pairs": [
+     [
+      "Fabricants de vaixella i productes de neteja",
+      "Gerència de la distribuïdora",
+      "tangible",
+      "vaixella, cristalleria i químics",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Bars, restaurants i hotels",
+      "tangible",
+      "reposició de vaixella i neteja",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Bars, restaurants i hotels",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "trencaments i consums de cada local",
+      "intangible",
+      "consell de dosis i peces"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Equip comercial i de repartiment",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "atenció a cada ruta"
+     ],
+     [
+      "Transportista de mercaderia",
+      "Bars, restaurants i hotels",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Cuiners i caps de sala que recomanen",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "recomanació entre cuines",
+      "intangible",
+      "proves de producte a la seva cuina"
+     ],
+     [
+      "Associació de distribuïdors d'hostaleria",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "normativa de químics i seguretat",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de repartiment",
+      "Bars, restaurants i hotels",
+      "intangible",
+      "dades de consum a la plataforma",
+      "intangible",
+      "comandes previstes sense urgències"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Cuiners i caps de sala que recomanen",
+      "intangible",
+      "comunicació de novetats a xarxes i web",
+      "intangible",
+      "reconeixement de l'ofici"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Tableware and cleaning supplies distributor for hospitality",
+    "diu": "For a small distributor serving tableware, glassware and cleaning products to bars, restaurants and hotels.",
+    "roles": [
+     "Distributor director",
+     "Tableware and cleaning product manufacturers",
+     "Bars, restaurants and hotels",
+     "Sales and delivery team",
+     "Freight carrier",
+     "Chefs and floor managers who recommend",
+     "Hospitality distributors association"
+    ],
+    "centre": "Distributor director",
+    "bona": "The venue never runs out of glasses or soap on a Saturday night.",
+    "passos": [
+     "Draw which venues we serve and on which route",
+     "Measure breakage and usage per venue",
+     "Train on chemical dosage and safety",
+     "Trial products with those who recommend",
+     "Plan restocking before the rush"
+    ],
+    "pairs": [
+     [
+      "Tableware and cleaning product manufacturers",
+      "Distributor director",
+      "tangible",
+      "tableware, glassware and chemicals",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Distributor director",
+      "Bars, restaurants and hotels",
+      "tangible",
+      "tableware and cleaning restock",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Bars, restaurants and hotels",
+      "Distributor director",
+      "intangible",
+      "breakage and usage per venue",
+      "intangible",
+      "dosage and item advice"
+     ],
+     [
+      "Distributor director",
+      "Sales and delivery team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "attention on every route"
+     ],
+     [
+      "Freight carrier",
+      "Bars, restaurants and hotels",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Chefs and floor managers who recommend",
+      "Distributor director",
+      "intangible",
+      "recommendation between kitchens",
+      "intangible",
+      "product trials in their kitchen"
+     ],
+     [
+      "Hospitality distributors association",
+      "Distributor director",
+      "intangible",
+      "chemical safety rules",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and delivery team",
+      "Bars, restaurants and hotels",
+      "intangible",
+      "usage data on the platform",
+      "intangible",
+      "planned orders without rush"
+     ],
+     [
+      "Distributor director",
+      "Chefs and floor managers who recommend",
+      "intangible",
+      "news on social media and web",
+      "intangible",
+      "recognition of the craft"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4645_distribuidora_de_perfumeria_y_cosmetica_profesio",
+   "cnae": "46.45",
+   "classe": "Comercio al por mayor de productos de perfumería y cosmética",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "💄",
+   "paraules": "perfumería, cosmética, peluquería, estética, fragancias, tratamientos, muestras, formación, perfumeria, cosmètica, perruqueria, estètica, fragàncies, tractaments, mostres",
+   "veda": {
+    "clau": [
+     "**Saló → distribuïdora: què demanen les clientes.** És la millor guia per triar gamma.",
+     "**Equip → saló: formació.** Un tractament que se sap fer és un producte que es torna a demanar.",
+     "**Esteticistes → distribuïdora: recomanació.** La clienta compra el que li ha aplicat qui confia."
+    ],
+    "falta": [
+     "El control de lots i caducitats",
+     "Les reaccions o queixes de la clienta final"
+    ],
+    "preguntes": [
+     "Quins salons us compren cada mes?",
+     "Quin tractament formeu més?",
+     "Qui us recomana a salons nous?"
+    ],
+    "senyals": [
+     "Els salons demanen cursos nous",
+     "No es llença producte caducat",
+     "Les clientes tornen pel mateix tractament"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora de perfumería y cosmética profesional",
+    "diu": "Para una distribuidora pequeña que lleva cosmética y perfumería a perfumerías de barrio, peluquerías y centros de estética.",
+    "roles": [
+     "Gerencia de la distribuidora",
+     "Laboratorios y marcas de cosmética",
+     "Perfumerías, peluquerías y centros de estética",
+     "Equipo comercial y de formación",
+     "Transportista de mercancía",
+     "Esteticistas y maquilladoras que recomiendan",
+     "Asociación de perfumería y cosmética"
+    ],
+    "centre": "Gerencia de la distribuidora",
+    "bona": "Que el salón venda lo que sabe aplicar, y sepa aplicar lo que vende.",
+    "passos": [
+     "Dibujar qué marcas llevamos y a qué salones",
+     "Formar al salón en cada tratamiento",
+     "Controlar caducidades y lotes en la plataforma",
+     "Dar muestras a quien recomienda",
+     "Escuchar qué piden las clientas finales"
+    ],
+    "pairs": [
+     [
+      "Laboratorios y marcas de cosmética",
+      "Gerencia de la distribuidora",
+      "tangible",
+      "gama, muestras y fichas técnicas",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Perfumerías, peluquerías y centros de estética",
+      "tangible",
+      "producto profesional y de reventa",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Perfumerías, peluquerías y centros de estética",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "qué piden sus clientas",
+      "intangible",
+      "consejo de gama y temporada"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Equipo comercial y de formación",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "formación en técnica y producto"
+     ],
+     [
+      "Transportista de mercancía",
+      "Perfumerías, peluquerías y centros de estética",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Esteticistas y maquilladoras que recomiendan",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "recomendación de tratamientos",
+      "intangible",
+      "muestras y cursos"
+     ],
+     [
+      "Asociación de perfumería y cosmética",
+      "Gerencia de la distribuidora",
+      "intangible",
+      "normativa cosmética y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de formación",
+      "Perfumerías, peluquerías y centros de estética",
+      "intangible",
+      "datos de stock y caducidades en la plataforma",
+      "intangible",
+      "pedidos sin rotura de stock"
+     ],
+     [
+      "Gerencia de la distribuidora",
+      "Esteticistas y maquilladoras que recomiendan",
+      "intangible",
+      "comunicación de lanzamientos en redes y web",
+      "intangible",
+      "visibilidad de su trabajo"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Distribuïdora de perfumeria i cosmètica professional",
+    "diu": "Per a una distribuïdora petita que porta cosmètica i perfumeria a perfumeries de barri, perruqueries i centres d'estètica.",
+    "roles": [
+     "Gerència de la distribuïdora",
+     "Laboratoris i marques de cosmètica",
+     "Perfumeries, perruqueries i centres d'estètica",
+     "Equip comercial i de formació",
+     "Transportista de mercaderia",
+     "Esteticistes i maquilladores que recomanen",
+     "Associació de perfumeria i cosmètica"
+    ],
+    "centre": "Gerència de la distribuïdora",
+    "bona": "Que el saló vengui el que sap aplicar, i sàpiga aplicar el que ven.",
+    "passos": [
+     "Dibuixar quines marques portem i a quins salons",
+     "Formar el saló en cada tractament",
+     "Controlar caducitats i lots a la plataforma",
+     "Donar mostres a qui recomana",
+     "Escoltar què demanen les clientes finals"
+    ],
+    "pairs": [
+     [
+      "Laboratoris i marques de cosmètica",
+      "Gerència de la distribuïdora",
+      "tangible",
+      "gamma, mostres i fitxes tècniques",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Perfumeries, perruqueries i centres d'estètica",
+      "tangible",
+      "producte professional i de revenda",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Perfumeries, perruqueries i centres d'estètica",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "què demanen les seves clientes",
+      "intangible",
+      "consell de gamma i temporada"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Equip comercial i de formació",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "formació en tècnica i producte"
+     ],
+     [
+      "Transportista de mercaderia",
+      "Perfumeries, perruqueries i centres d'estètica",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Esteticistes i maquilladores que recomanen",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "recomanació de tractaments",
+      "intangible",
+      "mostres i cursos"
+     ],
+     [
+      "Associació de perfumeria i cosmètica",
+      "Gerència de la distribuïdora",
+      "intangible",
+      "normativa cosmètica i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de formació",
+      "Perfumeries, perruqueries i centres d'estètica",
+      "intangible",
+      "dades d'estoc i caducitats a la plataforma",
+      "intangible",
+      "comandes sense trencament d'estoc"
+     ],
+     [
+      "Gerència de la distribuïdora",
+      "Esteticistes i maquilladores que recomanen",
+      "intangible",
+      "comunicació de llançaments a xarxes i web",
+      "intangible",
+      "visibilitat de la seva feina"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Professional perfumery and cosmetics distributor",
+    "diu": "For a small distributor bringing cosmetics and perfumery to local perfume shops, hair salons and beauty centres.",
+    "roles": [
+     "Distributor director",
+     "Cosmetics laboratories and brands",
+     "Perfume shops, hair salons and beauty centres",
+     "Sales and training team",
+     "Freight carrier",
+     "Beauticians and make-up artists who recommend",
+     "Perfumery and cosmetics association"
+    ],
+    "centre": "Distributor director",
+    "bona": "The salon sells what it knows how to apply, and knows how to apply what it sells.",
+    "passos": [
+     "Draw which brands we carry and to which salons",
+     "Train each salon on every treatment",
+     "Track expiry dates and batches on the platform",
+     "Give samples to those who recommend",
+     "Listen to what end clients ask for"
+    ],
+    "pairs": [
+     [
+      "Cosmetics laboratories and brands",
+      "Distributor director",
+      "tangible",
+      "range, samples and data sheets",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Distributor director",
+      "Perfume shops, hair salons and beauty centres",
+      "tangible",
+      "professional and retail product",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Perfume shops, hair salons and beauty centres",
+      "Distributor director",
+      "intangible",
+      "what their clients ask for",
+      "intangible",
+      "range and season advice"
+     ],
+     [
+      "Distributor director",
+      "Sales and training team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "technique and product training"
+     ],
+     [
+      "Freight carrier",
+      "Perfume shops, hair salons and beauty centres",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Beauticians and make-up artists who recommend",
+      "Distributor director",
+      "intangible",
+      "treatment recommendations",
+      "intangible",
+      "samples and courses"
+     ],
+     [
+      "Perfumery and cosmetics association",
+      "Distributor director",
+      "intangible",
+      "cosmetics regulation and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and training team",
+      "Perfume shops, hair salons and beauty centres",
+      "intangible",
+      "stock and expiry data on the platform",
+      "intangible",
+      "orders without stock-outs"
+     ],
+     [
+      "Distributor director",
+      "Beauticians and make-up artists who recommend",
+      "intangible",
+      "launch news on social media and web",
+      "intangible",
+      "visibility for their work"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4646_distribuidora_de_material_sanitario_y_ortopedia",
+   "cnae": "46.46",
+   "classe": "Comercio al por mayor de productos farmacéuticos y médicos",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "💊",
+   "paraules": "material sanitario, ortopedia, clínica, farmacia, lote, trazabilidad, receta, consumibles, material sanitari, ortopèdia, clínica, farmàcia, lot, traçabilitat, consumibles",
+   "veda": {
+    "clau": [
+     "**Centres → distribuïdora: què falta.** Sentir-ho a temps evita la compra d'urgència.",
+     "**Professionals → distribuïdora: prescripció.** El producte que recomana qui cura és el que es fa servir.",
+     "**Distribuïdora → centres: traçabilitat.** Saber on és cada lot és la confiança del sector."
+    ],
+    "falta": [
+     "L'assaig de retirada de lots",
+     "El retorn d'ús dels pacients"
+    ],
+    "preguntes": [
+     "Quins centres us demanen cada setmana?",
+     "Quin producte us falta més sovint?",
+     "Qui us prescriu a centres nous?"
+    ],
+    "senyals": [
+     "Cada lot es troba en minuts",
+     "Els centres no compren d'urgència",
+     "Els professionals demanen fitxes i formació"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidora de material sanitario y ortopedia",
+    "diu": "Para una distribuidora pequeña con almacén autorizado que sirve material sanitario y ortopedia a clínicas, farmacias y residencias.",
+    "roles": [
+     "Dirección técnica y gerencia",
+     "Fabricantes de material sanitario",
+     "Clínicas, farmacias y residencias",
+     "Equipo de almacén y atención",
+     "Transportista sanitario",
+     "Profesionales sanitarios que recomiendan",
+     "Colegio y asociación del sector sanitario"
+    ],
+    "centre": "Dirección técnica y gerencia",
+    "bona": "Que cada lote se sepa dónde está, y se pueda retirar en una hora.",
+    "passos": [
+     "Dibujar qué centros servimos y con qué frecuencia",
+     "Revisar licencia, lotes y temperatura del almacén",
+     "Ordenar la trazabilidad en la plataforma",
+     "Formar a quien prescribe y a quien atiende",
+     "Ensayar una retirada de lote"
+    ],
+    "pairs": [
+     [
+      "Fabricantes de material sanitario",
+      "Dirección técnica y gerencia",
+      "tangible",
+      "producto con lote y certificado",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Dirección técnica y gerencia",
+      "Clínicas, farmacias y residencias",
+      "tangible",
+      "consumibles y ortopedia en plazo",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Clínicas, farmacias y residencias",
+      "Dirección técnica y gerencia",
+      "intangible",
+      "qué usan y qué falta",
+      "intangible",
+      "consejo de producto y tallas"
+     ],
+     [
+      "Dirección técnica y gerencia",
+      "Equipo de almacén y atención",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "atención con criterio sanitario"
+     ],
+     [
+      "Transportista sanitario",
+      "Clínicas, farmacias y residencias",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Profesionales sanitarios que recomiendan",
+      "Dirección técnica y gerencia",
+      "intangible",
+      "prescripción de producto",
+      "intangible",
+      "fichas técnicas y formación"
+     ],
+     [
+      "Colegio y asociación del sector sanitario",
+      "Dirección técnica y gerencia",
+      "intangible",
+      "normativa sanitaria y licencia de almacén",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo de almacén y atención",
+      "Clínicas, farmacias y residencias",
+      "intangible",
+      "datos de lote y trazabilidad en la plataforma",
+      "intangible",
+      "confianza en la retirada de lotes"
+     ],
+     [
+      "Dirección técnica y gerencia",
+      "Profesionales sanitarios que recomiendan",
+      "intangible",
+      "comunicación de alertas y novedades en web",
+      "intangible",
+      "confianza profesional"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Distribuïdora de material sanitari i ortopèdia",
+    "diu": "Per a una distribuïdora petita amb magatzem autoritzat que serveix material sanitari i ortopèdia a clíniques, farmàcies i residències.",
+    "roles": [
+     "Direcció tècnica i gerència",
+     "Fabricants de material sanitari",
+     "Clíniques, farmàcies i residències",
+     "Equip de magatzem i atenció",
+     "Transportista sanitari",
+     "Professionals sanitaris que recomanen",
+     "Col·legi i associació del sector sanitari"
+    ],
+    "centre": "Direcció tècnica i gerència",
+    "bona": "Que de cada lot se sàpiga on és, i es pugui retirar en una hora.",
+    "passos": [
+     "Dibuixar quins centres servim i amb quina freqüència",
+     "Revisar llicència, lots i temperatura del magatzem",
+     "Ordenar la traçabilitat a la plataforma",
+     "Formar qui prescriu i qui atén",
+     "Assajar una retirada de lot"
+    ],
+    "pairs": [
+     [
+      "Fabricants de material sanitari",
+      "Direcció tècnica i gerència",
+      "tangible",
+      "producte amb lot i certificat",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Direcció tècnica i gerència",
+      "Clíniques, farmàcies i residències",
+      "tangible",
+      "consumibles i ortopèdia en termini",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Clíniques, farmàcies i residències",
+      "Direcció tècnica i gerència",
+      "intangible",
+      "què fan servir i què falta",
+      "intangible",
+      "consell de producte i talles"
+     ],
+     [
+      "Direcció tècnica i gerència",
+      "Equip de magatzem i atenció",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "atenció amb criteri sanitari"
+     ],
+     [
+      "Transportista sanitari",
+      "Clíniques, farmàcies i residències",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Professionals sanitaris que recomanen",
+      "Direcció tècnica i gerència",
+      "intangible",
+      "prescripció de producte",
+      "intangible",
+      "fitxes tècniques i formació"
+     ],
+     [
+      "Col·legi i associació del sector sanitari",
+      "Direcció tècnica i gerència",
+      "intangible",
+      "normativa sanitària i llicència de magatzem",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip de magatzem i atenció",
+      "Clíniques, farmàcies i residències",
+      "intangible",
+      "dades de lot i traçabilitat a la plataforma",
+      "intangible",
+      "confiança en la retirada de lots"
+     ],
+     [
+      "Direcció tècnica i gerència",
+      "Professionals sanitaris que recomanen",
+      "intangible",
+      "comunicació d'alertes i novetats a la web",
+      "intangible",
+      "confiança professional"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Medical supplies and orthopaedics distributor",
+    "diu": "For a small distributor with an authorised warehouse serving medical supplies and orthopaedics to clinics, pharmacies and care homes.",
+    "roles": [
+     "Technical director and management",
+     "Medical supply manufacturers",
+     "Clinics, pharmacies and care homes",
+     "Warehouse and service team",
+     "Medical freight carrier",
+     "Health professionals who recommend",
+     "Professional college and health sector association"
+    ],
+    "centre": "Technical director and management",
+    "bona": "Every batch can be located, and recalled within an hour.",
+    "passos": [
+     "Draw which centres we serve and how often",
+     "Check licence, batches and warehouse temperature",
+     "Organise traceability on the platform",
+     "Train those who prescribe and those who serve",
+     "Rehearse a batch recall"
+    ],
+    "pairs": [
+     [
+      "Medical supply manufacturers",
+      "Technical director and management",
+      "tangible",
+      "product with batch and certificate",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Technical director and management",
+      "Clinics, pharmacies and care homes",
+      "tangible",
+      "consumables and orthopaedics on time",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Clinics, pharmacies and care homes",
+      "Technical director and management",
+      "intangible",
+      "what they use and what is missing",
+      "intangible",
+      "product and size advice"
+     ],
+     [
+      "Technical director and management",
+      "Warehouse and service team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "service with clinical judgement"
+     ],
+     [
+      "Medical freight carrier",
+      "Clinics, pharmacies and care homes",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Health professionals who recommend",
+      "Technical director and management",
+      "intangible",
+      "product prescription",
+      "intangible",
+      "data sheets and training"
+     ],
+     [
+      "Professional college and health sector association",
+      "Technical director and management",
+      "intangible",
+      "health regulation and warehouse licence",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Warehouse and service team",
+      "Clinics, pharmacies and care homes",
+      "intangible",
+      "batch and traceability data on the platform",
+      "intangible",
+      "trust in batch recalls"
+     ],
+     [
+      "Technical director and management",
+      "Health professionals who recommend",
+      "intangible",
+      "alerts and news on the web",
+      "intangible",
+      "professional trust"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4647_almacen_de_mobiliario_e_iluminacion_para_proyect",
+   "cnae": "46.47",
+   "classe": "Comercio al por mayor de mobiliario para el hogar, la oficina y los establecimientos comerciales, alfombras y aparatos de iluminación",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🛋️",
+   "paraules": "mobiliario, iluminación, alfombras, contract, proyecto, interiorismo, hotel, oficina, mobiliari, il·luminació, catifes, projecte, interiorisme, oficina",
+   "veda": {
+    "clau": [
+     "**Interioristes → magatzem: prescripció.** Un projecte especificat arrossega el mobiliari de tot l'espai.",
+     "**Clients → magatzem: com es fa servir l'espai.** Aquesta lectura fa la proposta bona.",
+     "**Muntador → client: el dia promès.** El projecte es recorda pel muntatge."
+    ],
+    "falta": [
+     "La revisió del projecte un any després",
+     "La recollida del mobiliari vell"
+    ],
+    "preguntes": [
+     "Quins projectes heu fet aquest any?",
+     "Quin acabat us fa endarrerir més?",
+     "Qui us especifica als seus projectes?"
+    ],
+    "senyals": [
+     "Els interioristes tornen amb projectes nous",
+     "Els muntatges acaben el dia promès",
+     "Els hotels repeteixen"
+    ]
+   },
+   "es": {
+    "nom": "Almacén de mobiliario e iluminación para proyectos",
+    "diu": "Para un almacén pequeño que sirve muebles, alfombras e iluminación a tiendas, hoteles, oficinas y estudios de interiorismo.",
+    "roles": [
+     "Gerencia del almacén",
+     "Fábricas y talleres de mobiliario e iluminación",
+     "Tiendas, hoteles y oficinas",
+     "Equipo comercial y de proyectos",
+     "Transportista y montador",
+     "Interioristas y arquitectos que recomiendan",
+     "Asociación del mueble y la iluminación"
+    ],
+    "centre": "Gerencia del almacén",
+    "bona": "Que el proyecto llegue montado el día prometido y se parezca al dibujo.",
+    "passos": [
+     "Dibujar qué fábricas y qué clientes conectamos",
+     "Ordenar acabados, medidas y plazos",
+     "Seguir cada proyecto en la plataforma",
+     "Prestar muestras a quien prescribe",
+     "Revisar el montaje con el cliente"
+    ],
+    "pairs": [
+     [
+      "Fábricas y talleres de mobiliario e iluminación",
+      "Gerencia del almacén",
+      "tangible",
+      "colección, acabados y plazos",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia del almacén",
+      "Tiendas, hoteles y oficinas",
+      "tangible",
+      "muebles e iluminación por proyecto",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Tiendas, hoteles y oficinas",
+      "Gerencia del almacén",
+      "intangible",
+      "cómo se usa el espacio",
+      "intangible",
+      "propuesta de diseño y medidas"
+     ],
+     [
+      "Gerencia del almacén",
+      "Equipo comercial y de proyectos",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "seguimiento de cada proyecto"
+     ],
+     [
+      "Transportista y montador",
+      "Tiendas, hoteles y oficinas",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Interioristas y arquitectos que recomiendan",
+      "Gerencia del almacén",
+      "intangible",
+      "prescripción en sus proyectos",
+      "intangible",
+      "muestras de acabados y catálogo"
+     ],
+     [
+      "Asociación del mueble y la iluminación",
+      "Gerencia del almacén",
+      "intangible",
+      "normativa de seguridad y alianzas",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de proyectos",
+      "Tiendas, hoteles y oficinas",
+      "intangible",
+      "datos de plazos y medidas en la plataforma",
+      "intangible",
+      "proyectos que repiten"
+     ],
+     [
+      "Gerencia del almacén",
+      "Interioristas y arquitectos que recomiendan",
+      "intangible",
+      "comunicación de proyectos en redes y web",
+      "intangible",
+      "visibilidad de su obra"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Magatzem de mobiliari i il·luminació per a projectes",
+    "diu": "Per a un magatzem petit que serveix mobles, catifes i il·luminació a botigues, hotels, oficines i estudis d'interiorisme.",
+    "roles": [
+     "Gerència del magatzem",
+     "Fàbriques i tallers de mobiliari i il·luminació",
+     "Botigues, hotels i oficines",
+     "Equip comercial i de projectes",
+     "Transportista i muntador",
+     "Interioristes i arquitectes que recomanen",
+     "Associació del moble i la il·luminació"
+    ],
+    "centre": "Gerència del magatzem",
+    "bona": "Que el projecte arribi muntat el dia promès i s'assembli al dibuix.",
+    "passos": [
+     "Dibuixar quines fàbriques i quins clients connectem",
+     "Ordenar acabats, mides i terminis",
+     "Seguir cada projecte a la plataforma",
+     "Deixar mostres a qui prescriu",
+     "Revisar el muntatge amb el client"
+    ],
+    "pairs": [
+     [
+      "Fàbriques i tallers de mobiliari i il·luminació",
+      "Gerència del magatzem",
+      "tangible",
+      "col·lecció, acabats i terminis",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència del magatzem",
+      "Botigues, hotels i oficines",
+      "tangible",
+      "mobles i il·luminació per projecte",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Botigues, hotels i oficines",
+      "Gerència del magatzem",
+      "intangible",
+      "com es fa servir l'espai",
+      "intangible",
+      "proposta de disseny i mides"
+     ],
+     [
+      "Gerència del magatzem",
+      "Equip comercial i de projectes",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "seguiment de cada projecte"
+     ],
+     [
+      "Transportista i muntador",
+      "Botigues, hotels i oficines",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Interioristes i arquitectes que recomanen",
+      "Gerència del magatzem",
+      "intangible",
+      "prescripció als seus projectes",
+      "intangible",
+      "mostres d'acabats i catàleg"
+     ],
+     [
+      "Associació del moble i la il·luminació",
+      "Gerència del magatzem",
+      "intangible",
+      "normativa de seguretat i aliances",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de projectes",
+      "Botigues, hotels i oficines",
+      "intangible",
+      "dades de terminis i mides a la plataforma",
+      "intangible",
+      "projectes que repeteixen"
+     ],
+     [
+      "Gerència del magatzem",
+      "Interioristes i arquitectes que recomanen",
+      "intangible",
+      "comunicació de projectes a xarxes i web",
+      "intangible",
+      "visibilitat de la seva obra"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Furniture and lighting warehouse for projects",
+    "diu": "For a small warehouse serving furniture, rugs and lighting to shops, hotels, offices and interior design studios.",
+    "roles": [
+     "Warehouse director",
+     "Furniture and lighting factories and workshops",
+     "Shops, hotels and offices",
+     "Sales and projects team",
+     "Carrier and fitter",
+     "Interior designers and architects who recommend",
+     "Furniture and lighting association"
+    ],
+    "centre": "Warehouse director",
+    "bona": "The project arrives fitted on the promised day and looks like the drawing.",
+    "passos": [
+     "Draw which factories and clients we connect",
+     "Organise finishes, measurements and lead times",
+     "Track each project on the platform",
+     "Lend samples to those who specify",
+     "Review the fitting with the client"
+    ],
+    "pairs": [
+     [
+      "Furniture and lighting factories and workshops",
+      "Warehouse director",
+      "tangible",
+      "collection, finishes and lead times",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Warehouse director",
+      "Shops, hotels and offices",
+      "tangible",
+      "furniture and lighting per project",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Shops, hotels and offices",
+      "Warehouse director",
+      "intangible",
+      "how the space is used",
+      "intangible",
+      "design proposal and measurements"
+     ],
+     [
+      "Warehouse director",
+      "Sales and projects team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "follow-up of every project"
+     ],
+     [
+      "Carrier and fitter",
+      "Shops, hotels and offices",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Interior designers and architects who recommend",
+      "Warehouse director",
+      "intangible",
+      "specification in their projects",
+      "intangible",
+      "finish samples and catalogue"
+     ],
+     [
+      "Furniture and lighting association",
+      "Warehouse director",
+      "intangible",
+      "safety rules and alliances",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and projects team",
+      "Shops, hotels and offices",
+      "intangible",
+      "lead time and measurement data on the platform",
+      "intangible",
+      "repeat projects"
+     ],
+     [
+      "Warehouse director",
+      "Interior designers and architects who recommend",
+      "intangible",
+      "project stories on social media and web",
+      "intangible",
+      "visibility for their work"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4648_mayorista_de_relojeria_y_joyeria_para_joyerias_d",
+   "cnae": "46.48",
+   "classe": "Comercio al por mayor de artículos de relojería y joyería",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "⌚",
+   "paraules": "relojería, joyería, oro, plata, reloj, reparación, garantía, colección, rellotgeria, joieria, or, plata, rellotge, reparació, garantia",
+   "veda": {
+    "clau": [
+     "**Majorista → joieria: el dipòsit.** Ensenyar sense comprar és el que deixa provar col·leccions noves.",
+     "**Joieries → majorista: què es regala.** Les dates de regal diuen què portar.",
+     "**Servei tècnic → joieria: la reparació que torna.** Un rellotge ben reparat és un client per anys."
+    ],
+    "falta": [
+     "El seguiment de les peces en dipòsit",
+     "La recompra d'or i plata vells"
+    ],
+    "preguntes": [
+     "Quines joieries treballen amb dipòsit?",
+     "Quina reparació us arriba més?",
+     "Qui us recomana a joieries noves?"
+    ],
+    "senyals": [
+     "Les peces en dipòsit roten",
+     "Les reparacions tornen en termini",
+     "Els artesans proposen col·laboracions"
+    ]
+   },
+   "es": {
+    "nom": "Mayorista de relojería y joyería para joyerías de barrio",
+    "diu": "Para un mayorista pequeño que sirve relojes y joyas a joyerías y relojerías de barrio.",
+    "roles": [
+     "Gerencia del mayorista",
+     "Marcas y talleres de joyería y relojería",
+     "Joyerías y relojerías de barrio",
+     "Equipo comercial y de servicio técnico",
+     "Transporte de valores asegurado",
+     "Joyeros artesanos que recomiendan",
+     "Gremio de joyeros y relojeros"
+    ],
+    "centre": "Gerencia del mayorista",
+    "bona": "Que la joyería de barrio pueda enseñar la pieza sin arriesgar su caja.",
+    "passos": [
+     "Dibujar qué marcas y qué joyerías conectamos",
+     "Ordenar depósitos, garantías y certificados",
+     "Seguir cada reparación en la plataforma",
+     "Dejar piezas a quien recomienda",
+     "Revisar el escaparate con cada joyería"
+    ],
+    "pairs": [
+     [
+      "Marcas y talleres de joyería y relojería",
+      "Gerencia del mayorista",
+      "tangible",
+      "colecciones, garantías y certificados",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia del mayorista",
+      "Joyerías y relojerías de barrio",
+      "tangible",
+      "joyas y relojes en depósito o compra",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Joyerías y relojerías de barrio",
+      "Gerencia del mayorista",
+      "intangible",
+      "qué regalan sus clientes",
+      "intangible",
+      "consejo de colección y escaparate"
+     ],
+     [
+      "Gerencia del mayorista",
+      "Equipo comercial y de servicio técnico",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "servicio técnico y reparaciones"
+     ],
+     [
+      "Transporte de valores asegurado",
+      "Joyerías y relojerías de barrio",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Joyeros artesanos que recomiendan",
+      "Gerencia del mayorista",
+      "intangible",
+      "recomendación de piezas y marcas",
+      "intangible",
+      "piezas en depósito para probar"
+     ],
+     [
+      "Gremio de joyeros y relojeros",
+      "Gerencia del mayorista",
+      "intangible",
+      "normativa de metales preciosos y contratos",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de servicio técnico",
+      "Joyerías y relojerías de barrio",
+      "intangible",
+      "datos de garantías y reparaciones en la plataforma",
+      "intangible",
+      "reparaciones sin perder la pieza"
+     ],
+     [
+      "Gerencia del mayorista",
+      "Joyeros artesanos que recomiendan",
+      "intangible",
+      "comunicación de colecciones en redes y web",
+      "intangible",
+      "reconocimiento del oficio"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Majorista de rellotgeria i joieria per a joieries de barri",
+    "diu": "Per a un majorista petit que serveix rellotges i joies a joieries i rellotgeries de barri.",
+    "roles": [
+     "Gerència del majorista",
+     "Marques i tallers de joieria i rellotgeria",
+     "Joieries i rellotgeries de barri",
+     "Equip comercial i de servei tècnic",
+     "Transport de valors assegurat",
+     "Joiers artesans que recomanen",
+     "Gremi de joiers i rellotgers"
+    ],
+    "centre": "Gerència del majorista",
+    "bona": "Que la joieria de barri pugui ensenyar la peça sense arriscar la caixa.",
+    "passos": [
+     "Dibuixar quines marques i quines joieries connectem",
+     "Ordenar dipòsits, garanties i certificats",
+     "Seguir cada reparació a la plataforma",
+     "Deixar peces a qui recomana",
+     "Revisar l'aparador amb cada joieria"
+    ],
+    "pairs": [
+     [
+      "Marques i tallers de joieria i rellotgeria",
+      "Gerència del majorista",
+      "tangible",
+      "col·leccions, garanties i certificats",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència del majorista",
+      "Joieries i rellotgeries de barri",
+      "tangible",
+      "joies i rellotges en dipòsit o compra",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Joieries i rellotgeries de barri",
+      "Gerència del majorista",
+      "intangible",
+      "què regalen els seus clients",
+      "intangible",
+      "consell de col·lecció i aparador"
+     ],
+     [
+      "Gerència del majorista",
+      "Equip comercial i de servei tècnic",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "servei tècnic i reparacions"
+     ],
+     [
+      "Transport de valors assegurat",
+      "Joieries i rellotgeries de barri",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Joiers artesans que recomanen",
+      "Gerència del majorista",
+      "intangible",
+      "recomanació de peces i marques",
+      "intangible",
+      "peces en dipòsit per provar"
+     ],
+     [
+      "Gremi de joiers i rellotgers",
+      "Gerència del majorista",
+      "intangible",
+      "normativa de metalls preciosos i contractes",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de servei tècnic",
+      "Joieries i rellotgeries de barri",
+      "intangible",
+      "dades de garanties i reparacions a la plataforma",
+      "intangible",
+      "reparacions sense perdre la peça"
+     ],
+     [
+      "Gerència del majorista",
+      "Joiers artesans que recomanen",
+      "intangible",
+      "comunicació de col·leccions a xarxes i web",
+      "intangible",
+      "reconeixement de l'ofici"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Watch and jewellery wholesaler for local jewellers",
+    "diu": "For a small wholesaler serving watches and jewellery to local jewellers and watchmakers.",
+    "roles": [
+     "Wholesaler director",
+     "Jewellery and watch brands and workshops",
+     "Local jewellers and watchmakers",
+     "Sales and repair service team",
+     "Insured valuables transport",
+     "Artisan jewellers who recommend",
+     "Jewellers and watchmakers guild"
+    ],
+    "centre": "Wholesaler director",
+    "bona": "The local jeweller can show the piece without risking its cash.",
+    "passos": [
+     "Draw which brands and jewellers we connect",
+     "Organise consignments, warranties and certificates",
+     "Track every repair on the platform",
+     "Leave pieces with those who recommend",
+     "Review the window with each jeweller"
+    ],
+    "pairs": [
+     [
+      "Jewellery and watch brands and workshops",
+      "Wholesaler director",
+      "tangible",
+      "collections, warranties and certificates",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Wholesaler director",
+      "Local jewellers and watchmakers",
+      "tangible",
+      "jewellery and watches on consignment or sale",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Local jewellers and watchmakers",
+      "Wholesaler director",
+      "intangible",
+      "what their customers give as gifts",
+      "intangible",
+      "collection and window advice"
+     ],
+     [
+      "Wholesaler director",
+      "Sales and repair service team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "repair service"
+     ],
+     [
+      "Insured valuables transport",
+      "Local jewellers and watchmakers",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Artisan jewellers who recommend",
+      "Wholesaler director",
+      "intangible",
+      "piece and brand recommendations",
+      "intangible",
+      "consignment pieces to try"
+     ],
+     [
+      "Jewellers and watchmakers guild",
+      "Wholesaler director",
+      "intangible",
+      "precious metals rules and contracts",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and repair service team",
+      "Local jewellers and watchmakers",
+      "intangible",
+      "warranty and repair data on the platform",
+      "intangible",
+      "repairs without losing the piece"
+     ],
+     [
+      "Wholesaler director",
+      "Artisan jewellers who recommend",
+      "intangible",
+      "collection news on social media and web",
+      "intangible",
+      "recognition of the craft"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4649_mayorista_de_regalo_juguete_y_papeleria",
+   "cnae": "46.49",
+   "classe": "Comercio al por mayor de otros artículos de uso doméstico",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🎁",
+   "paraules": "regalo, juguete, papelería, bazar, temporada, novedades, campaña, reposición, regal, joguina, papereria, basar, temporada, novetats, campanya",
+   "veda": {
+    "clau": [
+     "**Botigues → majorista: què es demana a cada campanya.** Tornada a l'escola i Nadal mouen l'any.",
+     "**Mestres → majorista: recomanació.** El material que fan servir a classe és el que compren les famílies.",
+     "**Majorista → botigues: campanya a temps.** Arribar tard és quedar-se l'estoc."
+    ],
+    "falta": [
+     "El que sobra de cada campanya",
+     "La seguretat de la joguina importada"
+    ],
+    "preguntes": [
+     "Quines campanyes us mouen més?",
+     "Què us va sobrar l'última vegada?",
+     "Qui us recomana a escoles i famílies?"
+    ],
+    "senyals": [
+     "Les botigues encarreguen abans de la campanya",
+     "Sobra menys estoc",
+     "Les mestres demanen novetats"
+    ]
+   },
+   "es": {
+    "nom": "Mayorista de regalo, juguete y papelería",
+    "diu": "Para un mayorista pequeño que sirve artículos de regalo, juguete y papelería a bazares, papelerías y tiendas de barrio.",
+    "roles": [
+     "Gerencia del mayorista",
+     "Fabricantes e importadores de regalo y juguete",
+     "Papelerías, bazares y tiendas de barrio",
+     "Equipo comercial y de almacén",
+     "Transportista de mercancía",
+     "Maestras y familias que recomiendan",
+     "Asociación de comercio de juguete y papelería"
+    ],
+    "centre": "Gerencia del mayorista",
+    "bona": "Que la tienda tenga la campaña montada antes de que llegue el cliente.",
+    "passos": [
+     "Dibujar qué campañas mueven a cada tienda",
+     "Preparar el catálogo antes de cada campaña",
+     "Abrir el stock a las tiendas en la plataforma",
+     "Dar muestras a quien recomienda",
+     "Revisar qué sobró de la campaña"
+    ],
+    "pairs": [
+     [
+      "Fabricantes e importadores de regalo y juguete",
+      "Gerencia del mayorista",
+      "tangible",
+      "novedades y catálogo de campaña",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia del mayorista",
+      "Papelerías, bazares y tiendas de barrio",
+      "tangible",
+      "surtido de campaña y reposición",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Papelerías, bazares y tiendas de barrio",
+      "Gerencia del mayorista",
+      "intangible",
+      "qué piden en cada campaña",
+      "intangible",
+      "consejo de surtido y escaparate"
+     ],
+     [
+      "Gerencia del mayorista",
+      "Equipo comercial y de almacén",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "conocimiento de cada tienda"
+     ],
+     [
+      "Transportista de mercancía",
+      "Papelerías, bazares y tiendas de barrio",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Maestras y familias que recomiendan",
+      "Gerencia del mayorista",
+      "intangible",
+      "recomendación de juegos y material",
+      "intangible",
+      "muestras para probar en clase"
+     ],
+     [
+      "Asociación de comercio de juguete y papelería",
+      "Gerencia del mayorista",
+      "intangible",
+      "normativa de seguridad del juguete",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de almacén",
+      "Papelerías, bazares y tiendas de barrio",
+      "intangible",
+      "datos de stock de campaña en la plataforma",
+      "intangible",
+      "pedidos antes de la campaña"
+     ],
+     [
+      "Gerencia del mayorista",
+      "Maestras y familias que recomiendan",
+      "intangible",
+      "comunicación de novedades en redes y web",
+      "intangible",
+      "confianza en lo que recomiendan"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Majorista de regal, joguina i papereria",
+    "diu": "Per a un majorista petit que serveix articles de regal, joguina i papereria a basars, papereries i botigues de barri.",
+    "roles": [
+     "Gerència del majorista",
+     "Fabricants i importadors de regal i joguina",
+     "Papereries, basars i botigues de barri",
+     "Equip comercial i de magatzem",
+     "Transportista de mercaderia",
+     "Mestres i famílies que recomanen",
+     "Associació de comerç de joguina i papereria"
+    ],
+    "centre": "Gerència del majorista",
+    "bona": "Que la botiga tingui la campanya muntada abans que arribi el client.",
+    "passos": [
+     "Dibuixar quines campanyes mouen cada botiga",
+     "Preparar el catàleg abans de cada campanya",
+     "Obrir l'estoc a les botigues a la plataforma",
+     "Donar mostres a qui recomana",
+     "Revisar què va sobrar de la campanya"
+    ],
+    "pairs": [
+     [
+      "Fabricants i importadors de regal i joguina",
+      "Gerència del majorista",
+      "tangible",
+      "novetats i catàleg de campanya",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència del majorista",
+      "Papereries, basars i botigues de barri",
+      "tangible",
+      "assortiment de campanya i reposició",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Papereries, basars i botigues de barri",
+      "Gerència del majorista",
+      "intangible",
+      "què demanen a cada campanya",
+      "intangible",
+      "consell d'assortiment i aparador"
+     ],
+     [
+      "Gerència del majorista",
+      "Equip comercial i de magatzem",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "coneixement de cada botiga"
+     ],
+     [
+      "Transportista de mercaderia",
+      "Papereries, basars i botigues de barri",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Mestres i famílies que recomanen",
+      "Gerència del majorista",
+      "intangible",
+      "recomanació de jocs i material",
+      "intangible",
+      "mostres per provar a classe"
+     ],
+     [
+      "Associació de comerç de joguina i papereria",
+      "Gerència del majorista",
+      "intangible",
+      "normativa de seguretat de la joguina",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de magatzem",
+      "Papereries, basars i botigues de barri",
+      "intangible",
+      "dades d'estoc de campanya a la plataforma",
+      "intangible",
+      "comandes abans de la campanya"
+     ],
+     [
+      "Gerència del majorista",
+      "Mestres i famílies que recomanen",
+      "intangible",
+      "comunicació de novetats a xarxes i web",
+      "intangible",
+      "confiança en el que recomanen"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Gift, toy and stationery wholesaler",
+    "diu": "For a small wholesaler serving gifts, toys and stationery to variety stores, stationers and local shops.",
+    "roles": [
+     "Wholesaler director",
+     "Gift and toy manufacturers and importers",
+     "Stationers, variety stores and local shops",
+     "Sales and warehouse team",
+     "Freight carrier",
+     "Teachers and families who recommend",
+     "Toy and stationery trade association"
+    ],
+    "centre": "Wholesaler director",
+    "bona": "The shop has the campaign set up before the customer arrives.",
+    "passos": [
+     "Draw which campaigns move each shop",
+     "Prepare the catalogue before each campaign",
+     "Open stock to shops on the platform",
+     "Give samples to those who recommend",
+     "Review what was left after the campaign"
+    ],
+    "pairs": [
+     [
+      "Gift and toy manufacturers and importers",
+      "Wholesaler director",
+      "tangible",
+      "new products and campaign catalogue",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Wholesaler director",
+      "Stationers, variety stores and local shops",
+      "tangible",
+      "campaign assortment and restock",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Stationers, variety stores and local shops",
+      "Wholesaler director",
+      "intangible",
+      "what is asked for each campaign",
+      "intangible",
+      "assortment and window advice"
+     ],
+     [
+      "Wholesaler director",
+      "Sales and warehouse team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "knowledge of every shop"
+     ],
+     [
+      "Freight carrier",
+      "Stationers, variety stores and local shops",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Teachers and families who recommend",
+      "Wholesaler director",
+      "intangible",
+      "game and material recommendations",
+      "intangible",
+      "samples to try in class"
+     ],
+     [
+      "Toy and stationery trade association",
+      "Wholesaler director",
+      "intangible",
+      "toy safety rules",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and warehouse team",
+      "Stationers, variety stores and local shops",
+      "intangible",
+      "campaign stock data on the platform",
+      "intangible",
+      "orders before the campaign"
+     ],
+     [
+      "Wholesaler director",
+      "Teachers and families who recommend",
+      "intangible",
+      "news on social media and web",
+      "intangible",
+      "trust in what they recommend"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4650_distribuidor_de_informatica_y_telecomunicaciones",
+   "cnae": "46.50",
+   "classe": "Comercio al por mayor de equipos para las tecnologías de la información y las comunicaciones",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "💻",
+   "paraules": "informática, telecomunicaciones, ordenadores, redes, integrador, licencias, garantía, stock, informàtica, telecomunicacions, ordinadors, xarxes, integrador, llicències, garantia",
+   "veda": {
+    "clau": [
+     "**Integradors → distribuïdor: projectes en marxa.** Saber-los a temps és tenir l'estoc quan cal.",
+     "**Equip → integradors: prevenda.** Una configuració ben pensada evita devolucions.",
+     "**Tècnics → distribuïdor: recomanació.** La comunitat tria la marca que no li dona feina."
+    ],
+    "falta": [
+     "La recollida de residus electrònics",
+     "La renovació de llicències i garanties"
+    ],
+    "preguntes": [
+     "Quins integradors us compren cada mes?",
+     "Quin equip us tornen més?",
+     "Qui us recomana a la comunitat tècnica?"
+    ],
+    "senyals": [
+     "Els integradors avisen dels projectes abans",
+     "Baixen les devolucions",
+     "Els tècnics demanen equips de prova"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidor de informática y telecomunicaciones",
+    "diu": "Para un distribuidor pequeño que sirve equipos informáticos y de telecomunicaciones a tiendas, integradores y técnicos.",
+    "roles": [
+     "Gerencia del distribuidor",
+     "Fabricantes y mayoristas de tecnología",
+     "Tiendas de informática e integradores",
+     "Equipo comercial y de preventa",
+     "Transportista de mercancía",
+     "Técnicos y comunidades tecnológicas que recomiendan",
+     "Asociación de empresas de tecnología"
+    ],
+    "centre": "Gerencia del distribuidor",
+    "bona": "Que el integrador cierre su proyecto sabiendo que el equipo llega configurado.",
+    "passos": [
+     "Dibujar qué marcas y qué integradores conectamos",
+     "Abrir stock y tarifas en la plataforma",
+     "Preparar la preventa de los proyectos grandes",
+     "Prestar equipos a quien recomienda",
+     "Ordenar garantías y residuos electrónicos"
+    ],
+    "pairs": [
+     [
+      "Fabricantes y mayoristas de tecnología",
+      "Gerencia del distribuidor",
+      "tangible",
+      "equipos, licencias y garantías",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Tiendas de informática e integradores",
+      "tangible",
+      "equipos configurados y en plazo",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Tiendas de informática e integradores",
+      "Gerencia del distribuidor",
+      "intangible",
+      "qué proyectos tienen en marcha",
+      "intangible",
+      "preventa y consejo de configuración"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Equipo comercial y de preventa",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "soporte técnico de preventa"
+     ],
+     [
+      "Transportista de mercancía",
+      "Tiendas de informática e integradores",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Técnicos y comunidades tecnológicas que recomiendan",
+      "Gerencia del distribuidor",
+      "intangible",
+      "recomendación de equipos fiables",
+      "intangible",
+      "equipos de demostración"
+     ],
+     [
+      "Asociación de empresas de tecnología",
+      "Gerencia del distribuidor",
+      "intangible",
+      "normativa de residuos electrónicos y contratos",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de preventa",
+      "Tiendas de informática e integradores",
+      "intangible",
+      "datos de stock y precios en la plataforma",
+      "intangible",
+      "proyectos cerrados sin roturas"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Técnicos y comunidades tecnológicas que recomiendan",
+      "intangible",
+      "comunicación de novedades en redes y web",
+      "intangible",
+      "visibilidad en la comunidad"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Distribuïdor d'informàtica i telecomunicacions",
+    "diu": "Per a un distribuïdor petit que serveix equips informàtics i de telecomunicacions a botigues, integradors i tècnics.",
+    "roles": [
+     "Gerència del distribuïdor",
+     "Fabricants i majoristes de tecnologia",
+     "Botigues d'informàtica i integradors",
+     "Equip comercial i de prevenda",
+     "Transportista de mercaderia",
+     "Tècnics i comunitats tecnològiques que recomanen",
+     "Associació d'empreses de tecnologia"
+    ],
+    "centre": "Gerència del distribuïdor",
+    "bona": "Que l'integrador tanqui el projecte sabent que l'equip arriba configurat.",
+    "passos": [
+     "Dibuixar quines marques i quins integradors connectem",
+     "Obrir estoc i tarifes a la plataforma",
+     "Preparar la prevenda dels projectes grans",
+     "Deixar equips a qui recomana",
+     "Ordenar garanties i residus electrònics"
+    ],
+    "pairs": [
+     [
+      "Fabricants i majoristes de tecnologia",
+      "Gerència del distribuïdor",
+      "tangible",
+      "equips, llicències i garanties",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Botigues d'informàtica i integradors",
+      "tangible",
+      "equips configurats i en termini",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Botigues d'informàtica i integradors",
+      "Gerència del distribuïdor",
+      "intangible",
+      "quins projectes tenen en marxa",
+      "intangible",
+      "prevenda i consell de configuració"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Equip comercial i de prevenda",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "suport tècnic de prevenda"
+     ],
+     [
+      "Transportista de mercaderia",
+      "Botigues d'informàtica i integradors",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Tècnics i comunitats tecnològiques que recomanen",
+      "Gerència del distribuïdor",
+      "intangible",
+      "recomanació d'equips fiables",
+      "intangible",
+      "equips de demostració"
+     ],
+     [
+      "Associació d'empreses de tecnologia",
+      "Gerència del distribuïdor",
+      "intangible",
+      "normativa de residus electrònics i contractes",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de prevenda",
+      "Botigues d'informàtica i integradors",
+      "intangible",
+      "dades d'estoc i preus a la plataforma",
+      "intangible",
+      "projectes tancats sense trencaments"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Tècnics i comunitats tecnològiques que recomanen",
+      "intangible",
+      "comunicació de novetats a xarxes i web",
+      "intangible",
+      "visibilitat a la comunitat"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "IT and telecoms equipment distributor",
+    "diu": "For a small distributor serving IT and telecoms equipment to shops, integrators and technicians.",
+    "roles": [
+     "Distributor director",
+     "Technology manufacturers and wholesalers",
+     "IT shops and integrators",
+     "Sales and pre-sales team",
+     "Freight carrier",
+     "Technicians and tech communities who recommend",
+     "Technology companies association"
+    ],
+    "centre": "Distributor director",
+    "bona": "The integrator closes the project knowing the equipment arrives configured.",
+    "passos": [
+     "Draw which brands and integrators we connect",
+     "Open stock and price lists on the platform",
+     "Prepare pre-sales for big projects",
+     "Lend equipment to those who recommend",
+     "Organise warranties and e-waste"
+    ],
+    "pairs": [
+     [
+      "Technology manufacturers and wholesalers",
+      "Distributor director",
+      "tangible",
+      "equipment, licences and warranties",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Distributor director",
+      "IT shops and integrators",
+      "tangible",
+      "configured equipment on time",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "IT shops and integrators",
+      "Distributor director",
+      "intangible",
+      "which projects they have running",
+      "intangible",
+      "pre-sales and configuration advice"
+     ],
+     [
+      "Distributor director",
+      "Sales and pre-sales team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "pre-sales technical support"
+     ],
+     [
+      "Freight carrier",
+      "IT shops and integrators",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Technicians and tech communities who recommend",
+      "Distributor director",
+      "intangible",
+      "reliable equipment recommendations",
+      "intangible",
+      "demo equipment"
+     ],
+     [
+      "Technology companies association",
+      "Distributor director",
+      "intangible",
+      "e-waste rules and contracts",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and pre-sales team",
+      "IT shops and integrators",
+      "intangible",
+      "stock and price data on the platform",
+      "intangible",
+      "projects closed without stock-outs"
+     ],
+     [
+      "Distributor director",
+      "Technicians and tech communities who recommend",
+      "intangible",
+      "news on social media and web",
+      "intangible",
+      "visibility in the community"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "4661_distribuidor_de_maquinaria_y_suministros_agricol",
+   "cnae": "46.61",
+   "classe": "Comercio al por mayor de maquinaria, equipos y suministros agrícolas",
+   "estat": "esborrany",
+   "data": "2026-12-18",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🚜",
+   "paraules": "tractor, maquinaria agrícola, recambios, taller, campaña, cosecha, payés, cooperativa, tractor, maquinària agrícola, recanvis, collita, pagès, cooperativa",
+   "veda": {
+    "clau": [
+     "**Pagesos → distribuïdor: com treballen la terra.** És el que fa encertar la màquina i l'estri.",
+     "**Taller → pagesos: reparació en campanya.** Una avaria resolta en un dia és un client per sempre.",
+     "**Tècnics agrícoles → distribuïdor: recomanació.** El pagès compra el que ha vist funcionar al camp."
+    ],
+    "falta": [
+     "El manteniment preventiu fora de campanya",
+     "La formació en seguretat de qui condueix"
+    ],
+    "preguntes": [
+     "Quines cooperatives us compren cada any?",
+     "Quina avaria us arriba en plena campanya?",
+     "Qui us recomana als pagesos nous?"
+    ],
+    "senyals": [
+     "Les màquines passen la revisió abans de la campanya",
+     "Les avaries en campanya baixen",
+     "Els tècnics demanen demostracions"
+    ]
+   },
+   "es": {
+    "nom": "Distribuidor de maquinaria y suministros agrícolas",
+    "diu": "Para un distribuidor comarcal con taller que vende y repara maquinaria y sirve suministros a payeses y cooperativas.",
+    "roles": [
+     "Gerencia del distribuidor",
+     "Fabricantes de maquinaria agrícola",
+     "Payeses y cooperativas agrarias",
+     "Equipo comercial y de taller",
+     "Transportista de maquinaria",
+     "Técnicos agrícolas que recomiendan",
+     "Asociación de distribuidores de maquinaria agrícola"
+    ],
+    "centre": "Gerencia del distribuidor",
+    "bona": "Que ninguna máquina se pare en plena cosecha por un recambio que faltaba.",
+    "passos": [
+     "Dibujar qué payeses y cooperativas servimos",
+     "Preparar el taller antes de cada campaña",
+     "Seguir el mantenimiento de cada máquina en la plataforma",
+     "Hacer demostraciones con quien recomienda",
+     "Revisar seguridad e inspecciones al año"
+    ],
+    "pairs": [
+     [
+      "Fabricantes de maquinaria agrícola",
+      "Gerencia del distribuidor",
+      "tangible",
+      "máquinas, recambios y garantías",
+      "tangible",
+      "pago y factura"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Payeses y cooperativas agrarias",
+      "tangible",
+      "máquina a punto para la campaña",
+      "tangible",
+      "pedido y pago"
+     ],
+     [
+      "Payeses y cooperativas agrarias",
+      "Gerencia del distribuidor",
+      "intangible",
+      "cómo trabaja la tierra",
+      "intangible",
+      "consejo de máquina y apero"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Equipo comercial y de taller",
+      "tangible",
+      "sueldo y formación en producto",
+      "intangible",
+      "reparaciones en plena campaña"
+     ],
+     [
+      "Transportista de maquinaria",
+      "Payeses y cooperativas agrarias",
+      "tangible",
+      "entrega puntual y transporte",
+      "intangible",
+      "aviso de incidencias"
+     ],
+     [
+      "Técnicos agrícolas que recomiendan",
+      "Gerencia del distribuidor",
+      "intangible",
+      "recomendación de máquinas y aperos",
+      "intangible",
+      "demostraciones en el campo"
+     ],
+     [
+      "Asociación de distribuidores de maquinaria agrícola",
+      "Gerencia del distribuidor",
+      "intangible",
+      "normativa de seguridad e inspección de maquinaria",
+      "tangible",
+      "cuota de socio"
+     ],
+     [
+      "Equipo comercial y de taller",
+      "Payeses y cooperativas agrarias",
+      "intangible",
+      "datos de mantenimiento en la plataforma",
+      "intangible",
+      "campaña sin averías"
+     ],
+     [
+      "Gerencia del distribuidor",
+      "Técnicos agrícolas que recomiendan",
+      "intangible",
+      "comunicación de demostraciones en redes y web",
+      "intangible",
+      "confianza de los payeses"
+     ]
+    ]
+   },
+   "ca": {
+    "nom": "Distribuïdor de maquinària i subministraments agrícoles",
+    "diu": "Per a un distribuïdor comarcal amb taller que ven i repara maquinària i serveix subministraments a pagesos i cooperatives.",
+    "roles": [
+     "Gerència del distribuïdor",
+     "Fabricants de maquinària agrícola",
+     "Pagesos i cooperatives agràries",
+     "Equip comercial i de taller",
+     "Transportista de maquinària",
+     "Tècnics agrícoles que recomanen",
+     "Associació de distribuïdors de maquinària agrícola"
+    ],
+    "centre": "Gerència del distribuïdor",
+    "bona": "Que cap màquina no es pari en plena collita per un recanvi que faltava.",
+    "passos": [
+     "Dibuixar quins pagesos i cooperatives servim",
+     "Preparar el taller abans de cada campanya",
+     "Seguir el manteniment de cada màquina a la plataforma",
+     "Fer demostracions amb qui recomana",
+     "Revisar seguretat i inspeccions cada any"
+    ],
+    "pairs": [
+     [
+      "Fabricants de maquinària agrícola",
+      "Gerència del distribuïdor",
+      "tangible",
+      "màquines, recanvis i garanties",
+      "tangible",
+      "pagament i factura"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Pagesos i cooperatives agràries",
+      "tangible",
+      "màquina a punt per a la campanya",
+      "tangible",
+      "comanda i pagament"
+     ],
+     [
+      "Pagesos i cooperatives agràries",
+      "Gerència del distribuïdor",
+      "intangible",
+      "com treballa la terra",
+      "intangible",
+      "consell de màquina i estri"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Equip comercial i de taller",
+      "tangible",
+      "sou i formació en producte",
+      "intangible",
+      "reparacions en plena campanya"
+     ],
+     [
+      "Transportista de maquinària",
+      "Pagesos i cooperatives agràries",
+      "tangible",
+      "entrega puntual i transport",
+      "intangible",
+      "avís d'incidències"
+     ],
+     [
+      "Tècnics agrícoles que recomanen",
+      "Gerència del distribuïdor",
+      "intangible",
+      "recomanació de màquines i estris",
+      "intangible",
+      "demostracions al camp"
+     ],
+     [
+      "Associació de distribuïdors de maquinària agrícola",
+      "Gerència del distribuïdor",
+      "intangible",
+      "normativa de seguretat i inspecció de maquinària",
+      "tangible",
+      "quota de soci"
+     ],
+     [
+      "Equip comercial i de taller",
+      "Pagesos i cooperatives agràries",
+      "intangible",
+      "dades de manteniment a la plataforma",
+      "intangible",
+      "campanya sense avaries"
+     ],
+     [
+      "Gerència del distribuïdor",
+      "Tècnics agrícoles que recomanen",
+      "intangible",
+      "comunicació de demostracions a xarxes i web",
+      "intangible",
+      "confiança dels pagesos"
+     ]
+    ]
+   },
+   "en": {
+    "nom": "Farm machinery and supplies distributor",
+    "diu": "For a county distributor with a workshop that sells and repairs machinery and serves supplies to farmers and cooperatives.",
+    "roles": [
+     "Distributor director",
+     "Farm machinery manufacturers",
+     "Farmers and agricultural cooperatives",
+     "Sales and workshop team",
+     "Machinery carrier",
+     "Agronomists who recommend",
+     "Farm machinery distributors association"
+    ],
+    "centre": "Distributor director",
+    "bona": "No machine stops mid-harvest for a missing spare part.",
+    "passos": [
+     "Draw which farmers and cooperatives we serve",
+     "Prepare the workshop before each season",
+     "Track each machine’s maintenance on the platform",
+     "Run demonstrations with those who recommend",
+     "Review safety and inspections every year"
+    ],
+    "pairs": [
+     [
+      "Farm machinery manufacturers",
+      "Distributor director",
+      "tangible",
+      "machines, spare parts and warranties",
+      "tangible",
+      "payment and invoice"
+     ],
+     [
+      "Distributor director",
+      "Farmers and agricultural cooperatives",
+      "tangible",
+      "machine ready for the season",
+      "tangible",
+      "order and payment"
+     ],
+     [
+      "Farmers and agricultural cooperatives",
+      "Distributor director",
+      "intangible",
+      "how they work the land",
+      "intangible",
+      "machine and implement advice"
+     ],
+     [
+      "Distributor director",
+      "Sales and workshop team",
+      "tangible",
+      "salary and product training",
+      "intangible",
+      "repairs in the middle of harvest"
+     ],
+     [
+      "Machinery carrier",
+      "Farmers and agricultural cooperatives",
+      "tangible",
+      "on-time delivery and transport",
+      "intangible",
+      "incident alerts"
+     ],
+     [
+      "Agronomists who recommend",
+      "Distributor director",
+      "intangible",
+      "machine and implement recommendations",
+      "intangible",
+      "field demonstrations"
+     ],
+     [
+      "Farm machinery distributors association",
+      "Distributor director",
+      "intangible",
+      "machinery safety and inspection rules",
+      "tangible",
+      "membership fee"
+     ],
+     [
+      "Sales and workshop team",
+      "Farmers and agricultural cooperatives",
+      "intangible",
+      "maintenance data on the platform",
+      "intangible",
+      "season without breakdowns"
+     ],
+     [
+      "Distributor director",
+      "Agronomists who recommend",
+      "intangible",
+      "demo news on social media and web",
+      "intangible",
+      "farmers’ trust"
+     ]
+    ]
+   }
+  },
+  {
    "id": "4721_fruteria_de_barrio",
    "cnae": "47.21",
    "classe": "Comercio al por menor de frutas y verduras",
