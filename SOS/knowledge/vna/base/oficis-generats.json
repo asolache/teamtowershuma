@@ -2331,6 +2331,14 @@
     ],
     "centre": "Recovery plant management",
     "bona": "Let whoever hands in the waste see what it has become."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El gremio que «recomienda» una planta de residuos es forzado; falta el canon o tasa municipal y el rechazo que vuelve al vertedero."
    }
   },
   {
@@ -2654,6 +2662,14 @@
     ],
     "centre": "Construction firm management",
     "bona": "Let the client know each change and its cost before it is made, not after."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Juntar ayuntamiento y aseguradora en un rol mezcla licencia y seguro decenal; falta la subcontrata como rol propio y la posventa de garantía."
    }
   },
   {
@@ -2977,6 +2993,14 @@
     ],
     "centre": "Business owner",
     "bona": "Let the building see in photos what was fixed and what to watch."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Falta la garantía por escrito de la impermeabilización y quién vuelve cuando hay gotera; la mutua da «seguro» como si fuera tangible del oficio."
    }
   },
   {
@@ -4007,6 +4031,14 @@
     ],
     "centre": "Agency management",
     "bona": "The maker learns from the agent what sites need before competitors do."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El transportista entrega al cliente sin relación con la agencia; falta que el agente no cobra hasta que el fabricante cobra (riesgo de impago)."
    }
   },
   {
@@ -4329,6 +4361,14 @@
     ],
     "centre": "Machinery agency management",
     "bona": "The machine sells at the demo and is recommended for its service."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien la demostración y el renting; falta la exclusiva de zona como algo que se gana o se pierde por ventas."
    }
   },
   {
@@ -4651,6 +4691,14 @@
     ],
     "centre": "Agency owner",
     "bona": "The shop sees the agent as helping it sell, not just buy."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "«Trato cercano» a cambio de recomendación es genérico; el transportista y la cooperativa de compras no dicen qué gana el agente."
    }
   },
   {
@@ -4973,6 +5021,14 @@
     ],
     "centre": "Multi-brand showroom management",
     "bona": "Shops buy from the agent who helps them avoid leftover stock."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien las campañas y los pedidos de temporada; falta la devolución de lo que no se vende, que en moda pesa."
    }
   },
   {
@@ -5295,6 +5351,14 @@
     ],
     "centre": "Food agency management",
     "bona": "Every bottle reaches the table with its story and someone to recommend it."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "La sanidad le da normativa a la bodega, no a la agencia: esa relación sobra en el mapa del agente; falta el riesgo de impago del restaurante."
    }
   },
   {
@@ -5617,6 +5681,14 @@
     ],
     "centre": "Specialist agency management",
     "bona": "A specialist product sells when the person serving can explain it."
+   },
+   "nota": {
+    "roles": 3,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Mezcla cosmética, papelería y juguete con normativa sanitaria de farmacia; el colegio profesional no encaja si no es parafarmacia."
    }
   },
   {
@@ -5963,6 +6035,14 @@
     ],
     "centre": "Agent and portfolio manager",
     "bona": "The portfolio is worth the trust of the shops on the route."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Clase calaix bien acotada como cartera multimarca, pero no se reconoce el oficio por lo que vende; falta el conflicto entre marcas de la cartera."
    }
   },
   {
@@ -6309,6 +6389,14 @@
     ],
     "centre": "Grain warehouse management",
     "bona": "The warehouse is trusted when farmers know how and when they'll be paid."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Bien la campaña y el pago al agricultor; falta el secado y almacenaje del grano como servicio y el anticipo a cuenta de cosecha."
    }
   },
   {
@@ -6631,6 +6719,14 @@
     ],
     "centre": "Wholesale stall owner",
     "bona": "Florists know on Monday what arrives on Friday."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Bien la temporada y las bodas; falta la merma de flor que no se vende y quién la asume."
    }
   },
   {
@@ -6977,6 +7073,14 @@
     ],
     "centre": "Livestock dealer management",
     "bona": "Farmers sell to the dealer who pays on time and explains the market."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Bien la guía sanitaria y los lotes; la veterinaria «recomienda tratante» y luego da alertas a sanidad, dos papeles en un rol."
    }
   },
   {
@@ -7299,6 +7403,14 @@
     ],
     "centre": "Warehouse management",
     "bona": "The workshop gets the hide it needs without having to see it first."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "«Confianza en la marca» a cambio de comunicar origen es plantilla; falta el salado y el curtido por encargo entre matadero y almacén."
    }
   },
   {
@@ -7621,6 +7733,14 @@
     ],
     "centre": "Wholesaler management",
     "bona": "Growers know what to plant because the wholesaler tells them what greengrocers want."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien la madrugada y las mermas; el mercado central da «puesto» como intangible y falta el pago al agricultor a comisión o en firme."
    }
   },
   {
@@ -7943,6 +8063,14 @@
     ],
     "centre": "Wholesaler management",
     "bona": "The whole animal gets used because someone knows who needs each cut."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien la lonja y el despiece; la inspección veterinaria y la asociación de mayoristas juntas mezclan control público y gremio."
    }
   },
   {
@@ -8265,6 +8393,14 @@
     ],
     "centre": "Distributor management",
     "bona": "Small producers reach the shop with nothing lost on the way."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Leche, queso, huevos y aceite en una sola ruta pesan distinto; «confianza en la marca» por comunicar origen es plantilla."
    }
   },
   {
@@ -8965,6 +9101,14 @@
     ],
     "centre": "Licensed warehouse management",
     "bona": "Tobacconists get supplied on time and hear first about any rule change."
+   },
+   "nota": {
+    "roles": 3,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "La asociación de estanqueros sale dos veces en la misma dirección; el Comisionado regula el mercado, no da «normativa sanitaria», y en España la distribución mayorista está muy concentrada."
    }
   },
   {
@@ -9287,6 +9431,14 @@
     ],
     "centre": "Sweets distributor management",
     "bona": "Each campaign arrives on time because the maker knew early what the counter wanted."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "Bien la temperatura y las campañas; «comunicación en redes / confianza en la marca» y «normativa y alianzas / cuota» son plantilla."
    }
   },
   {
@@ -9609,6 +9761,14 @@
     ],
     "centre": "Roastery management",
     "bona": "The café serves coffee well because the roaster taught it how."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Bien el ajuste de molino y la relación con origen; el rol se llama tostadero pero la clase es mayorista: aclarar que tuesta y distribuye."
    }
   },
   {
@@ -9931,6 +10091,14 @@
     ],
     "centre": "Food distributor management",
     "bona": "Artisan food sells in the shop because it arrives with its story."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Despensa es amplia; «periodistas que recomiendan» a una distribuidora es raro, quien prescribe es el colmado o la cocinera."
    }
   },
   {
@@ -10253,6 +10421,14 @@
     ],
     "centre": "Cash-and-carry management",
     "bona": "The bar never runs out because the warehouse knows what it uses before it asks."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "Un cash and carry vive de que el cliente venga y se lleve; el reparto a domicilio y «comunicación por app» lo diluyen. Falta el carné de cliente profesional."
    }
   },
   {
@@ -10575,6 +10751,14 @@
     ],
     "centre": "Textile warehouse management",
     "bona": "The workshop finds the right fabric in time because the warehouse listened to designers."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "Bien el corte por metro; la relación con patronistas y el clúster repiten la plantilla «normativa y alianzas / cuota de socio»."
    }
   },
   {
@@ -10897,6 +11081,14 @@
       "visibility among shops"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 2,
+    "global": 3,
+    "falla": "Casi igual que la agencia 46.16 (mismo showroom, tiendas y estilistas); lo que la distingue, comprar y tener stock propio, no se ve en ninguna transacción."
    }
   },
   {
@@ -11219,6 +11411,14 @@
       "referred customers"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "Bien la gama blanca en 24 h; falta la recogida del aparato viejo (RAEE) y la garantía que vuelve por la distribuidora."
    }
   },
   {
@@ -11541,6 +11741,14 @@
       "recognition of the craft"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "Bien roturas y dosis; falta el servicio técnico de dosificadores y lavavajillas, que es lo que fideliza en hostelería."
    }
   },
   {
@@ -11863,6 +12071,14 @@
       "visibility for their work"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "La distribuidora da formación al equipo y el equipo le «devuelve» formación: la relación no tiene sentido; plantilla en redes y asociación."
    }
   },
   {
@@ -12185,6 +12401,14 @@
       "professional trust"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien el lote y la retirada; el colegio no da la licencia de almacén (es la administración sanitaria) y falta quién paga cuando paga la sanidad pública."
    }
   },
   {
@@ -12507,6 +12731,14 @@
       "visibility for their work"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien el proyecto y los acabados; falta el plazo de fábrica y las penalizaciones cuando un hotel abre en fecha."
    }
   },
   {
@@ -12829,6 +13061,14 @@
       "recognition of the craft"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien el depósito y el transporte de valores; el gremio da «contratos» vago, falta la contrastación de metales."
    }
   },
   {
@@ -13151,6 +13391,14 @@
       "trust in what they recommend"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 3,
+    "global": 3,
+    "falla": "Regalo, juguete y papelería en uno; «maestras y familias que recomiendan» a un mayorista no es real: prescriben en la tienda, no al almacén."
    }
   },
   {
@@ -13473,6 +13721,14 @@
       "visibility in the community"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 3,
+    "falla": "Bien la preventa; falta la financiación y el crédito al integrador, que es lo que decide; plantilla en redes y asociación."
    }
   },
   {
@@ -13795,6 +14051,14 @@
       "farmers’ trust"
      ]
     ]
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Bien la campaña y el taller; falta la segunda mano y la ayuda pública a la compra de maquinaria (renovación) que pasa por el distribuidor."
    }
   },
   {
@@ -14449,6 +14713,14 @@
     ],
     "centre": "Butcher shop owner",
     "bona": "Let customers know where their meat comes from and how to cook it."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 3,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El rol que recomienda recibe «trato cercano y ofertas», genérico; falta el encargo para fiestas y celebraciones."
    }
   },
   {
@@ -15126,6 +15398,14 @@
     ],
     "centre": "Coach company management",
     "bona": "Let the group step off the coach wanting to come back."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien el grupo y los hoteles; falta el tacógrafo y los descansos del conductor, que marcan qué viaje se puede hacer."
    }
   },
   {
@@ -15779,6 +16059,14 @@
     ],
     "centre": "Courier management",
     "bona": "Let the parcel arrive first time and the recipient know when."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien los puntos de recogida; la privacidad «a cambio de» confianza fuerza la relación, y falta el pago por entrega del repartidor autónomo."
    }
   },
   {
@@ -23628,6 +23916,14 @@
     ],
     "centre": "Owner of the gardening business",
     "bona": "Let the client know what was done in their garden on every visit."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 3,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "El ayuntamiento recibe «cuidado del verde» por dar permisos: la vuelta no tiene sentido; falta el contrato de mantenimiento anual."
    }
   },
   {
@@ -27330,6 +27626,14 @@
     ],
     "centre": "Museum management",
     "bona": "Let every visitor leave with a story to tell at home."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien la cesión de piezas y las escuelas; falta quién decide qué se expone (patronato o comisión) cuando lo paga el ayuntamiento."
    }
   },
   {
@@ -27653,6 +27957,14 @@
     ],
     "centre": "Restoration workshop management",
     "bona": "Let whoever keeps the piece understand what was done and how to look after it."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 5,
+    "global": 4,
+    "falla": "Bien el informe técnico y la autorización; falta quién paga cuando paga la diócesis o la administración y el plazo que eso impone."
    }
   },
   {
@@ -29746,6 +30058,14 @@
     ],
     "centre": "Salon owner",
     "bona": "Let every client leave knowing how to look after their new look."
+   },
+   "nota": {
+    "roles": 4,
+    "intangibles": 4,
+    "reciprocitat": 4,
+    "especificitat": 4,
+    "global": 4,
+    "falla": "Bien la agenda y los cursos; el rol que recomienda recibe «trato especial», genérico, y falta la venta de producto como ingreso propio."
    }
   },
   {
