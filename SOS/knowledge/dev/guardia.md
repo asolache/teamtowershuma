@@ -35,8 +35,8 @@ que es pugui fer, agafa la peça següent de la cola A–C.
 
 | Nit | Cola | Model |
 |---|---|---|
-| dilluns, dimecres, divendres | **D · Oficis VNA**: un lot de 10 classes de `pendents` | Sonnet |
-| dimarts | **A–C** (la de sempre) | el de la tasca |
+| dilluns, dimarts, dimecres, divendres | **D · Oficis VNA**: un lot de **20** classes de `pendents` | Sonnet |
+| dimarts, si A–C torna a tenir peça | **A–C** (la de sempre) | el de la tasca |
 | dijous i diumenge | **E · L'àrea de torn** del cervell | Sonnet |
 | dissabte | **D · La jutgessa**: nota a cegues dels oficis de la setmana | Opus |
 
@@ -44,6 +44,21 @@ Els oficis els escriu la mateixa sessió amb el saldo del pla: no cal la clau de
 l'API ni cap crèdit. Cada ofici passa per `salutOfici` (sota 70 es descarta) i
 entra a `base/oficis-generats.json` com a **esborrany**: una persona el revisa
 abans que el vegi un client.
+
+**Esprint d'oficis (l'Álvaro, 19/12/2026).** «Si hay como 600 puestos y llevamos
+90, hacer un sprint para que suba un poco más rápido». Des d'aquest dia els lots
+són de 20 i també surten el dimarts mentre la cua A–C no tingui peça (espera el
+#430): 80 oficis per setmana, i els 512 que queden, en unes sis setmanes i mitja.
+A més, quan l'Álvaro té el pla lliure de dia, un fil pot fer un esprint de 30
+(`oficis --lot 30 --a-ma`). La qualitat no baixa: `ingereixOficis` ara descarta
+el que és **casi igual** a un ofici que ja hi és (paraules en comú ≥ 0,45; el
+46.42 i el 46.16 en fan 0,52) i el que porta **més d'una transacció de plantilla**
+(una que ja surt semblant en 5 oficis o més: el transportista que entrega, el
+gremi que dona normativa per la quota, la gerència que comunica a les xarxes).
+El context de cada classe porta els germans ja fets (`ja_fets`) i les plantilles
+(`plantilla`), i el prompt demana el que és propi de l'ofici (en un majorista:
+crèdit, devolucions, mermes, exclusives, impagament) i qui paga quan paga
+l'administració. És el que va dir la jutgessa del 19/12 (#472).
 
 **Que no pari (l'Álvaro, 02/12/2026).** L'ordre de `pendents` el marquen els
 quatre focus del negoci (`FOCUS` a `build-base-vna.js`): lot A Fent Pinya,
@@ -121,7 +136,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     peticions del lot a `banc-mapes/resultats/a-ma/`, i `--ingereix <fitxer>`
     fa passar les respostes pel mateix camí (salut, descartats, `build-base-vna.js`).
     Test que ho cobreixi. (#405)
-16. [ ] Lots de 10 en l'ordre de `pendents` (des del 02/12/2026, els focus A–E; abans, l'hostaleria 55.x).
+16. [ ] Lots de 20 (fins al 19/12/2026, de 10) en l'ordre de `pendents` (des del 02/12/2026, els focus A–E; abans, l'hostaleria 55.x).
     Marca aquí el lot i el PR: «lot N · codis · entrats/descartats (#457)».
     Cada ofici diu les àrees que li falten (`arees_falten`, de `MapaValor.arees`):
     una àrea crítica que falta va a «falta», o l'ofici no entra.
@@ -135,6 +150,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] lot 8 · la resta del catàleg (majoristes d'alimentació i tèxtil) · 46.24 46.31 46.32 46.33 46.35 46.36 46.37 46.38 46.39 46.41 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #465 (#467)
     - [x] lot 9 · la resta del catàleg (majoristes de llar, salut, tecnologia i maquinària agrícola) · 46.42 46.43 46.44 46.45 46.46 46.47 46.48 46.49 46.50 46.61 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#471)
     - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
+    - [x] lot 10 · esprint de dia (19/12/2026), 30 classes · la resta del catàleg (majoristes de maquinària, vehicles, combustibles, metalls, materials, química i residus; botigues de pa, peix, tabac, informàtica, teixits, ferreteria, terres, electrodomèstics, mobles, llibres, premsa i esports) · 46.62–46.90 i 47.12–47.63 · 30/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat i cap amb més d'una transacció de plantilla; va sobre el #472 (#PR)
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
     També mira les dotze àrees: les que falten, ¿són de debò fora de l'ofici?
@@ -144,6 +160,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
 18. [ ] Cada 4 lots: la cobertura de `base.json` (exacta / aproximada /
     només sector) en una línia aquí, per veure si el client ha de triar menys.
     - [x] 07/12/2026, després del lot 4: de 651 classes, 59 exactes, 318 aproximades i 274 només sector (cap sense res); 40 oficis generats a la base, tots esborrany (#457)
+    - [x] 19/12/2026, després del lot 10: 139 exactes, 374 aproximades i 138 només sector; 120 oficis generats, tots esborrany (#PR)
     - [x] 18/12/2026, després del lot 9 (la del lot 8 no es va fer): de 651 classes, 109 exactes, 359 aproximades i 183 només sector (cap sense res); 90 oficis generats a la base, tots esborrany (#471)
 19. [ ] Qui decideix (`MapaValor.decideix`, 22/11/2026): a cada ofici i model
     sense ningú que decideixi, el rol que ho fa (propietària, gerència, junta)

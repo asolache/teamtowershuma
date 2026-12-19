@@ -4,7 +4,7 @@ import { readFileSync, mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
-import { BASE, BANC, codisLot, escriuLotAMa, respostesDeFitxer, ingereixOficis, llegeixResposta } from '../tools/banc-mapes.mjs';
+import { BASE, BANC, GENERATS, codisLot, escriuLotAMa, respostesDeFitxer, ingereixOficis, llegeixResposta, plantilles, originalitat, contextClasse } from '../tools/banc-mapes.mjs';
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const base = J(BASE), antic = J(join(BANC, '..', 'base', 'fonts', 'sos-antic.json'));
@@ -50,5 +50,21 @@ ok(codisLot(base, gen, 10)[0] === codis[4], 'el lot següent salta el que ja és
 /* 4 · el camí de l'API fa servir el mateix lector */
 ok(llegeixResposta({ content: [{ type: 'text', text: JSON.stringify(bo) }] }).o.es.nom === bo.es.nom, 'resposta de l\'API llegida');
 ok(llegeixResposta({ content: [{ type: 'text', text: 'res' }] }).cru === 'res', 'resposta que no és JSON');
+
+/* 5 · la jutgessa del 19/12/2026: transaccions de plantilla i casi duplicats */
+const real = J(GENERATS);
+const pl = plantilles(real);
+ok(pl.some(t => /entrega/.test(t)) && pl.some(t => /cuota|socio/.test(t)), 'les plantilles de la base: el transportista i la quota del gremi');
+const o4642 = real.oficis.find(o => o.cnae === '46.42');
+const sense = { versio: 1, oficis: real.oficis.filter(o => o.cnae !== '46.42'), descartats: [] };
+const or = originalitat(o4642, sense);
+ok(or.bessó && or.bessó.cnae === '46.16', 'el 46.42 és casi igual al 46.16');
+ok(or.plantilla.length >= 2, 'i porta transaccions de plantilla');
+ok(!originalitat(real.oficis.find(o => o.cnae === '55.10'), real).bessó, 'un ofici propi no té bessó');
+const g2 = JSON.parse(JSON.stringify(sense));
+ingereixOficis([{ id: 'cnae-46_42', o: o4642, model: 'prova' }], base, g2, '2026-12-19');
+ok(/^casi igual a 46\.16/.test((g2.descartats[0] || {}).motiu || ''), 'el casi duplicat es descarta amb el motiu');
+const ctx = contextClasse('46.62', base, antic, real);
+ok(ctx.ja_fets && ctx.ja_fets.some(t => t.startsWith('46.61')) && ctx.plantilla.length, 'el context porta els germans ja fets i les plantilles');
 
 console.log('✓ oficis a mà · ' + n + ' comprovacions');
