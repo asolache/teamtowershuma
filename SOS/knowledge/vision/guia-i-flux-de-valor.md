@@ -1,7 +1,7 @@
 ---
 tipo: decisión
 de: huma
-rol: [operaciones, comunicación]
+rol: [operaciones, comunicación, sistemas]
 fase: sostiene
 visible: pública
 estado: vigente

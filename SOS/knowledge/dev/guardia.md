@@ -175,7 +175,7 @@ per setmana, la volta sencera en sis setmanes)
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
   [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [x] persones (#464) ·
-  [x] xarxa i aliances (#469) · [ ] sistemes i dades · [ ] legal i compliment
+  [x] xarxa i aliances (#469) · [x] sistemes i dades (#475) · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
     rol; el pla de negoci de la casa (ara a `Teamtowers-estrategia/negocio-huma/formacio-mentoria.md`, privat) i els altres
@@ -407,6 +407,34 @@ per setmana, la volta sencera en sis setmanes)
     part). Per a la cua D: a cada ofici, amb qui s'alia (entitats, gremi,
     altres negocis del poble, qui li deriva clients) amb el que dona i rep, o
     `arees.network: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **sistemes i dades** (20/12/2026, diumenge · #475, va sobre el #474):
+  - Documents: 20 del tronc comú porten el rol (la cartera de `dev/`, els dos de
+    `cervell/`, frontera Molekulon, mapa del kanban amb IA, quatre de `vision/`
+    i els sectors README, digitalització i producte digital). Hi faltaven dos:
+    `vision/tokenitzacio-actius.md`, que és un registre d'apunts signats (qui té
+    quin dret sobre quin actiu, comptabilitat de triple entrada, el «notari del
+    poble»), i `vision/guia-i-flux-de-valor.md`, «que l'eina s'expliqui sola»: la
+    guia que viu dins l'app del SOS. Ara porten `sistemas`, sense canviar res
+    més. Cap enllaç relatiu mort als dos; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 155 peces de `base.json` amb
+    transaccions, l'esprint del #474 inclòs): 136 cobreixen l'àrea (sobretot per
+    «datos», «plataforma», «digital», «app»), 19 no: 4 de 7 models (negoci,
+    servei de proximitat, producte artesà, servei tècnic), 7 de 14 sectors
+    (dinamització comercial, habitatge, alimentació, cultura, joventut,
+    acollida, territori) i 8 de 134 oficis, tots dels primers escrits a mà
+    (estudi creatiu, productora cultural, escola d'idiomes, formació de
+    professionals, celler, restaurant, botiga, salut autònoma). Els oficis
+    generats hi són tots. Digitalització i producte digital, que diuen
+    sistemes a la capçalera, també ho diuen al mapa. Les dades hi són amb un
+    altre nom: «trazabilidad» (alimentació, producte artesà), «seguimiento»
+    (servei tècnic, acollida, escola d'idiomes, salut autònoma), «agenda» i
+    «programación» (productora cultural), «informe» i «ficha» (celler). Es
+    podria afegir «trazab/traçab», «registr», «seguim/seguiment», «inventari»,
+    «historial» i «fitxa/ficha» a les paraules de sistemes (canvi del motor,
+    peça a part). Per a la cua D: a cada ofici, amb què porta el registre
+    (reserves, comandes, historial, estoc) i qui l'hi manté, amb el que dona
+    i rep, o `arees.systems: "no-aplica"` si de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 
