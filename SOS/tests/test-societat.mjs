@@ -100,6 +100,11 @@ else {
   ok(await p.$eval('#cvSoc .soc-mig', e => e.textContent.indexOf('Catering') >= 0), 'un enllaç a un ofici hi arriba directe');
   await p.click('.vistes [data-v="org"]');
   ok(await p.$eval('#cvSoc', e => e.hidden), 'les altres vistes amaguen «Qui fa què»');
+  /* 21/12/2026: la porta de dalt hi porta des de qualsevol vista. */
+  ok(await p.$eval('#socPorta', e => e.getBoundingClientRect().height >= 44 && e.offsetTop < document.querySelector('.vistes').offsetTop), 'la porta de la biblioteca d\'oficis és a dalt i es toca bé');
+  await p.click('#socPorta');
+  await p.waitForSelector('#cvSoc .soc-g button', { timeout: 8000 });
+  ok(await p.$eval('[data-v="societat"]', e => e.getAttribute('aria-selected')) === 'true' && /#societat/.test(p.url()), 'la porta obre «Qui fa què» amb el seu enllaç');
   ok(!errs.length, 'cap error a la pàgina' + (errs.length ? ': ' + errs.join(' · ') : ''));
   await b.close();
 }
