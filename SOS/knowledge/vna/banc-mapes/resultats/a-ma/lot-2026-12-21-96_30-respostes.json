@@ -1,0 +1,6324 @@
+{
+ "respostes": [
+  {
+   "custom_id": "cnae-96_30",
+   "ofici": {
+    "icona": "🕯️",
+    "paraules": "funeraria, tanatorio, sepelio, velatorio, incineración, esquela, decesos, duelo, funerària, tanatori, vetlla, incineració, condol, dol",
+    "veda": {
+     "clau": [
+      "**Funerària → família: acompanyament les primeres hores.** És el que la família recorda.",
+      "**Asseguradora de decessos → funerària: el servei pactat.** Qui té pòlissa no tria preu, tria tracte.",
+      "**Parròquia o centre cívic → família: la cerimònia.** El comiat no és només el taüt."
+     ],
+     "falta": [
+      "El seguiment del dol setmanes després",
+      "Les últimes voluntats parlades abans"
+     ],
+     "preguntes": [
+      "Quants serveis us arriben per asseguradora i quants per la família directa?",
+      "Qui truca a la família un mes després?",
+      "Amb quin cementiri o crematori treballeu més?"
+     ],
+     "senyals": [
+      "Les famílies tornen a confiar en vosaltres",
+      "L'asseguradora no reclama",
+      "Els horaris de la vetlla es compleixen"
+     ]
+    },
+    "ca": {
+     "nom": "Funerària i tanatori",
+     "diu": "Per a una funerària petita que organitza el servei complet, del trasllat a l'últim adeu, amb assegurança de decessos o sense.",
+     "roles": [
+      "Gerència de la funerària",
+      "Asseguradora de decessos",
+      "Família que acomiada",
+      "Cementiri i crematori municipal",
+      "Celebrant o parròquia",
+      "Proveïdors de taüts i flors",
+      "Equip de tanatori i trasllats"
+     ],
+     "centre": "Gerència de la funerària",
+     "bona": "Que la família només hagi de decidir el que és important perquè els tràmits ja els porta algú de confiança.",
+     "passos": [
+      "Dibuixar família, asseguradora i cementiri",
+      "Ordenar les primeres hores després de l'avís",
+      "Pactar el servei amb les asseguradores",
+      "Preparar la cerimònia amb qui la celebra",
+      "Trucar a la família al cap d'un mes"
+     ],
+     "pairs": [
+      [
+       "Asseguradora de decessos",
+       "Gerència de la funerària",
+       "tangible",
+       "servei pactat a la pòlissa",
+       "tangible",
+       "pagament del servei tancat"
+      ],
+      [
+       "Gerència de la funerària",
+       "Família que acomiada",
+       "intangible",
+       "acompanyament les primeres hores",
+       "intangible",
+       "confiança i record agraït"
+      ],
+      [
+       "Gerència de la funerària",
+       "Família que acomiada",
+       "tangible",
+       "tràmits, esquela i difusió de l'avís",
+       "tangible",
+       "factura detallada sense sorpreses"
+      ],
+      [
+       "Cementiri i crematori municipal",
+       "Gerència de la funerària",
+       "tangible",
+       "nínxol o torn d'incineració",
+       "tangible",
+       "llicència municipal i taxes pagades"
+      ],
+      [
+       "Celebrant o parròquia",
+       "Família que acomiada",
+       "intangible",
+       "cerimònia preparada en col·laboració",
+       "intangible",
+       "reconeixement de la família"
+      ],
+      [
+       "Proveïdors de taüts i flors",
+       "Gerència de la funerària",
+       "tangible",
+       "taüts i corones elaborades al taller",
+       "tangible",
+       "compra regular i pagament a termini"
+      ],
+      [
+       "Gerència de la funerària",
+       "Equip de tanatori i trasllats",
+       "intangible",
+       "normes de cura i protocol de trasllat",
+       "intangible",
+       "torns, formació en dol i hores"
+      ],
+      [
+       "Equip de tanatori i trasllats",
+       "Gerència de la funerària",
+       "intangible",
+       "avís de la defunció a qualsevol hora",
+       "intangible",
+       "agenda de guàrdies i resposta immediata"
+      ],
+      [
+       "Família que acomiada",
+       "Equip de tanatori i trasllats",
+       "intangible",
+       "opinió del servei i ressenya",
+       "intangible",
+       "dades per millorar l'atenció"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Funeraria y tanatorio",
+     "diu": "Para una funeraria pequeña que organiza el servicio completo, del traslado al último adiós, con o sin seguro de decesos.",
+     "roles": [
+      "Gerencia de la funeraria",
+      "Aseguradora de decesos",
+      "Familia que despide",
+      "Cementerio y crematorio municipal",
+      "Celebrante o parroquia",
+      "Proveedores de féretros y flores",
+      "Equipo de tanatorio y traslados"
+     ],
+     "centre": "Gerencia de la funeraria",
+     "bona": "Que la familia solo tenga que decidir lo importante porque los trámites ya los lleva alguien de confianza.",
+     "passos": [
+      "Dibujar familia, aseguradora y cementerio",
+      "Ordenar las primeras horas tras el aviso",
+      "Pactar el servicio con las aseguradoras",
+      "Preparar la ceremonia con quien la celebra",
+      "Llamar a la familia al cabo de un mes"
+     ],
+     "pairs": [
+      [
+       "Aseguradora de decesos",
+       "Gerencia de la funeraria",
+       "tangible",
+       "servicio pactado en la póliza",
+       "tangible",
+       "pago del servicio cerrado"
+      ],
+      [
+       "Gerencia de la funeraria",
+       "Familia que despide",
+       "intangible",
+       "acompañamiento las primeras horas",
+       "intangible",
+       "confianza y recuerdo agradecido"
+      ],
+      [
+       "Gerencia de la funeraria",
+       "Familia que despide",
+       "tangible",
+       "trámites, esquela y difusión del aviso",
+       "tangible",
+       "factura detallada sin sorpresas"
+      ],
+      [
+       "Cementerio y crematorio municipal",
+       "Gerencia de la funeraria",
+       "tangible",
+       "nicho o turno de incineración",
+       "tangible",
+       "licencia municipal y tasas pagadas"
+      ],
+      [
+       "Celebrante o parroquia",
+       "Familia que despide",
+       "intangible",
+       "ceremonia preparada en colaboración",
+       "intangible",
+       "reconocimiento de la familia"
+      ],
+      [
+       "Proveedores de féretros y flores",
+       "Gerencia de la funeraria",
+       "tangible",
+       "féretros y coronas elaboradas en taller",
+       "tangible",
+       "compra regular y pago a plazo"
+      ],
+      [
+       "Gerencia de la funeraria",
+       "Equipo de tanatorio y traslados",
+       "intangible",
+       "normas de cuidado y protocolo de traslado",
+       "intangible",
+       "turnos, formación en duelo y horas"
+      ],
+      [
+       "Equipo de tanatorio y traslados",
+       "Gerencia de la funeraria",
+       "intangible",
+       "aviso del fallecimiento a cualquier hora",
+       "intangible",
+       "agenda de guardias y respuesta inmediata"
+      ],
+      [
+       "Familia que despide",
+       "Equipo de tanatorio y traslados",
+       "intangible",
+       "opinión del servicio y reseña",
+       "intangible",
+       "datos para mejorar la atención"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Funeral home",
+     "diu": "For a small funeral home that organises the whole service, from transfer to the last farewell, with or without funeral insurance.",
+     "roles": [
+      "Funeral home management",
+      "Funeral insurer",
+      "Bereaved family",
+      "Municipal cemetery and crematorium",
+      "Celebrant or parish",
+      "Coffin and flower suppliers",
+      "Funeral parlour and transfer team"
+     ],
+     "centre": "Funeral home management",
+     "bona": "The family only has to decide what matters because a trusted person handles the paperwork.",
+     "passos": [
+      "Map family, insurer and cemetery",
+      "Order the first hours after the call",
+      "Agree the service with insurers",
+      "Prepare the ceremony with the celebrant",
+      "Call the family a month later"
+     ],
+     "pairs": [
+      [
+       "Funeral insurer",
+       "Funeral home management",
+       "tangible",
+       "service agreed in the policy",
+       "tangible",
+       "payment for the closed service"
+      ],
+      [
+       "Funeral home management",
+       "Bereaved family",
+       "intangible",
+       "support in the first hours",
+       "intangible",
+       "trust and grateful memory"
+      ],
+      [
+       "Funeral home management",
+       "Bereaved family",
+       "tangible",
+       "paperwork, obituary and spreading the notice",
+       "tangible",
+       "itemised invoice, no surprises"
+      ],
+      [
+       "Municipal cemetery and crematorium",
+       "Funeral home management",
+       "tangible",
+       "niche or cremation slot",
+       "tangible",
+       "municipal licence and fees paid"
+      ],
+      [
+       "Celebrant or parish",
+       "Bereaved family",
+       "intangible",
+       "ceremony prepared together",
+       "intangible",
+       "family recognition"
+      ],
+      [
+       "Coffin and flower suppliers",
+       "Funeral home management",
+       "tangible",
+       "coffins and workshop-made wreaths",
+       "tangible",
+       "regular orders and deferred payment"
+      ],
+      [
+       "Funeral home management",
+       "Funeral parlour and transfer team",
+       "intangible",
+       "care rules and transfer protocol",
+       "intangible",
+       "shifts, grief training and hours"
+      ],
+      [
+       "Funeral parlour and transfer team",
+       "Funeral home management",
+       "intangible",
+       "death notice at any hour",
+       "intangible",
+       "on-call schedule and immediate response"
+      ],
+      [
+       "Bereaved family",
+       "Funeral parlour and transfer team",
+       "intangible",
+       "opinion of the service and review",
+       "intangible",
+       "data to improve care"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-96_40",
+   "ofici": {
+    "icona": "🤝",
+    "paraules": "agencia, cuidadoras, canguros, selección, intermediación, perfiles, sustitución, contrato, agència, cuidadores, cangurs, selecció, substitució",
+    "veda": {
+     "clau": [
+      "**Agència → família: la persona adequada i una substituta.** Paguen per no quedar-se sense ningú.",
+      "**Cuidadora → agència: disponibilitat i referències.** Sense bona borsa no hi ha servei.",
+      "**Treball social → agència: famílies derivades.** El primer contacte sovint ve dels serveis socials."
+     ],
+     "falta": [
+      "Qui cuida la cuidadora (descans, formació, queixes)",
+      "El que passa quan la família deixa de pagar"
+     ],
+     "preguntes": [
+      "Quantes substitucions feu al mes?",
+      "Quant temps aguanta una cuidadora amb la mateixa família?",
+      "Qui us deriva famílies?"
+     ],
+     "senyals": [
+      "Les cuidadores repeteixen amb vosaltres",
+      "Les substitucions arriben el mateix dia",
+      "Les famílies us recomanen a altres famílies"
+     ]
+    },
+    "ca": {
+     "nom": "Agència de cuidadores i serveis personals",
+     "diu": "Per a una agència que selecciona i col·loca cuidadores, cangurs i personal de la llar amb famílies, i respon quan cal substituir.",
+     "roles": [
+      "Direcció de l'agència",
+      "Cuidadores i personal de la llar",
+      "Famílies que contracten",
+      "Treball social de l'ajuntament",
+      "Gestoria laboral",
+      "Plataforma d'ofertes de feina",
+      "Família que recomana al barri"
+     ],
+     "centre": "Direcció de l'agència",
+     "bona": "Que la família no es quedi mai sense ningú i la cuidadora sàpiga que algú la recolza.",
+     "passos": [
+      "Dibuixar famílies, cuidadores i derivacions",
+      "Muntar la borsa amb referències comprovades",
+      "Pactar quota i garantia de substitució",
+      "Ordenar contractes i altes amb la gestoria",
+      "Revisar cada mes com va cada parella"
+     ],
+     "pairs": [
+      [
+       "Famílies que contracten",
+       "Direcció de l'agència",
+       "tangible",
+       "encàrrec amb horari i necessitats",
+       "tangible",
+       "quota de selecció pagada"
+      ],
+      [
+       "Direcció de l'agència",
+       "Famílies que contracten",
+       "tangible",
+       "persona adequada i disseny del pla de cura",
+       "tangible",
+       "contracte i garantia per escrit"
+      ],
+      [
+       "Cuidadores i personal de la llar",
+       "Direcció de l'agència",
+       "intangible",
+       "disponibilitat i referències",
+       "tangible",
+       "col·locació amb salari just"
+      ],
+      [
+       "Direcció de l'agència",
+       "Cuidadores i personal de la llar",
+       "intangible",
+       "suport davant conflictes i formació",
+       "intangible",
+       "permanència i lleialtat a l'agència"
+      ],
+      [
+       "Treball social de l'ajuntament",
+       "Direcció de l'agència",
+       "intangible",
+       "famílies derivades i seguiment",
+       "intangible",
+       "servei que compleix la normativa"
+      ],
+      [
+       "Gestoria laboral",
+       "Direcció de l'agència",
+       "tangible",
+       "altes, nòmines i contracte laboral",
+       "tangible",
+       "pagament de la gestoria"
+      ],
+      [
+       "Plataforma d'ofertes de feina",
+       "Cuidadores i personal de la llar",
+       "intangible",
+       "ofertes publicades i difusió",
+       "intangible",
+       "perfil verificat i dades d'experiència"
+      ],
+      [
+       "Família que recomana al barri",
+       "Famílies que contracten",
+       "intangible",
+       "recomanació a una altra família del replà",
+       "intangible",
+       "favor tornat i ressenya veïnal"
+      ],
+      [
+       "Cuidadores i personal de la llar",
+       "Famílies que contracten",
+       "tangible",
+       "atenció diària segons el pla",
+       "tangible",
+       "horari respectat i transport pagat"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Agencia de cuidadoras y servicios personales",
+     "diu": "Para una agencia que selecciona y coloca cuidadoras, canguros y personal de hogar con familias, y responde cuando hay que sustituir.",
+     "roles": [
+      "Dirección de la agencia",
+      "Cuidadoras y personal de hogar",
+      "Familias que contratan",
+      "Trabajo social del ayuntamiento",
+      "Gestoría laboral",
+      "Plataforma de ofertas de empleo",
+      "Familia que recomienda en el barrio"
+     ],
+     "centre": "Dirección de la agencia",
+     "bona": "Que la familia nunca se quede sin nadie y la cuidadora sepa que alguien la respalda.",
+     "passos": [
+      "Dibujar familias, cuidadoras y derivaciones",
+      "Montar la bolsa con referencias comprobadas",
+      "Pactar cuota y garantía de sustitución",
+      "Ordenar contratos y altas con la gestoría",
+      "Revisar cada mes cómo va cada pareja"
+     ],
+     "pairs": [
+      [
+       "Familias que contratan",
+       "Dirección de la agencia",
+       "tangible",
+       "encargo con horario y necesidades",
+       "tangible",
+       "cuota de selección pagada"
+      ],
+      [
+       "Dirección de la agencia",
+       "Familias que contratan",
+       "tangible",
+       "persona adecuada y diseño del plan de cuidados",
+       "tangible",
+       "contrato y garantía por escrito"
+      ],
+      [
+       "Cuidadoras y personal de hogar",
+       "Dirección de la agencia",
+       "intangible",
+       "disponibilidad y referencias",
+       "tangible",
+       "colocación con salario justo"
+      ],
+      [
+       "Dirección de la agencia",
+       "Cuidadoras y personal de hogar",
+       "intangible",
+       "apoyo ante conflictos y formación",
+       "intangible",
+       "permanencia y lealtad a la agencia"
+      ],
+      [
+       "Trabajo social del ayuntamiento",
+       "Dirección de la agencia",
+       "intangible",
+       "familias derivadas y seguimiento",
+       "intangible",
+       "servicio que cumple la normativa"
+      ],
+      [
+       "Gestoría laboral",
+       "Dirección de la agencia",
+       "tangible",
+       "altas, nóminas y contrato laboral",
+       "tangible",
+       "pago de la gestoría"
+      ],
+      [
+       "Plataforma de ofertas de empleo",
+       "Cuidadoras y personal de hogar",
+       "intangible",
+       "ofertas publicadas y difusión",
+       "intangible",
+       "perfil verificado y datos de experiencia"
+      ],
+      [
+       "Familia que recomienda en el barrio",
+       "Familias que contratan",
+       "intangible",
+       "recomendación a otra familia del rellano",
+       "intangible",
+       "favor devuelto y reseña vecinal"
+      ],
+      [
+       "Cuidadoras y personal de hogar",
+       "Familias que contratan",
+       "tangible",
+       "atención diaria según el plan",
+       "tangible",
+       "horario respetado y transporte pagado"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Carer and personal services agency",
+     "diu": "For an agency that selects and places carers, babysitters and household staff with families, and responds when a replacement is needed.",
+     "roles": [
+      "Agency management",
+      "Carers and household staff",
+      "Hiring families",
+      "Council social work",
+      "Labour advisory firm",
+      "Job listings platform",
+      "Family recommending in the neighbourhood"
+     ],
+     "centre": "Agency management",
+     "bona": "The family is never left without anyone and the carer knows someone backs her.",
+     "passos": [
+      "Map families, carers and referrals",
+      "Build the pool with checked references",
+      "Agree fee and replacement guarantee",
+      "Sort contracts and registration with the advisor",
+      "Review each match every month"
+     ],
+     "pairs": [
+      [
+       "Hiring families",
+       "Agency management",
+       "tangible",
+       "request with schedule and needs",
+       "tangible",
+       "selection fee paid"
+      ],
+      [
+       "Agency management",
+       "Hiring families",
+       "tangible",
+       "right person and a designed care plan",
+       "tangible",
+       "written contract and guarantee"
+      ],
+      [
+       "Carers and household staff",
+       "Agency management",
+       "intangible",
+       "availability and references",
+       "tangible",
+       "placement with fair pay"
+      ],
+      [
+       "Agency management",
+       "Carers and household staff",
+       "intangible",
+       "support in conflicts and training",
+       "intangible",
+       "staying loyal to the agency"
+      ],
+      [
+       "Council social work",
+       "Agency management",
+       "intangible",
+       "referred families and follow-up",
+       "intangible",
+       "service that meets regulations"
+      ],
+      [
+       "Labour advisory firm",
+       "Agency management",
+       "tangible",
+       "registrations, payroll and employment contract",
+       "tangible",
+       "payment to the advisor"
+      ],
+      [
+       "Job listings platform",
+       "Carers and household staff",
+       "intangible",
+       "published offers and outreach",
+       "intangible",
+       "verified profile and experience data"
+      ],
+      [
+       "Family recommending in the neighbourhood",
+       "Hiring families",
+       "intangible",
+       "recommendation to the family next door",
+       "intangible",
+       "favour returned and a neighbourly review"
+      ],
+      [
+       "Carers and household staff",
+       "Hiring families",
+       "tangible",
+       "daily care following the plan",
+       "tangible",
+       "schedule respected and travel paid"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-96_91",
+   "ofici": {
+    "icona": "🧹",
+    "paraules": "limpieza, hogar, plancha, empleada de hogar, horas, llaves, casa, neteja, llar, planxa, treballadora de la llar, claus",
+    "veda": {
+     "clau": [
+      "**Família → treballadora: les claus de casa.** La confiança és el contracte de veritat.",
+      "**Treballadora → família: la casa com li agrada.** Saber on va cada cosa no es paga.",
+      "**Veïna → treballadora: una casa nova.** Les hores es fan per boca a boca."
+     ],
+     "falta": [
+      "La cotització a la Seguretat Social i les vacances",
+      "Què passa si la treballadora es fa mal a la feina"
+     ],
+     "preguntes": [
+      "Quantes cases porteu i quantes hores a cada una?",
+      "Teniu contracte i alta a totes?",
+      "Qui us cobreix quan esteu de baixa?"
+     ],
+     "senyals": [
+      "Les famílies us donen més hores",
+      "Cobreu el mateix dia",
+      "Teniu cases d'espera"
+     ]
+    },
+    "ca": {
+     "nom": "Treball domèstic per hores",
+     "diu": "Per a una treballadora de la llar autònoma o donada d'alta que neteja, planxa i endreça en diverses cases per hores.",
+     "roles": [
+      "Propietària del servei de neteja",
+      "Família ocupadora",
+      "Botiga de productes de neteja",
+      "Veïna que recomana",
+      "Gestoria i cotització social",
+      "Associació de treballadores de la llar",
+      "Companya que cobreix baixes"
+     ],
+     "centre": "Propietària del servei de neteja",
+     "bona": "Que la casa quedi com la família vol i la treballadora cobri, coticitzi i descansi el que toca.",
+     "passos": [
+      "Dibuixar cases, hores i qui recomana",
+      "Posar per escrit tasques i horari",
+      "Donar-se d'alta i pactar vacances",
+      "Acordar qui cobreix les absències",
+      "Revisar cada any hores i salari"
+     ],
+     "pairs": [
+      [
+       "Propietària del servei de neteja",
+       "Família ocupadora",
+       "tangible",
+       "neteja, planxa i ordre setmanal",
+       "tangible",
+       "salari per hores i pagament puntual"
+      ],
+      [
+       "Família ocupadora",
+       "Propietària del servei de neteja",
+       "intangible",
+       "claus de casa i confiança",
+       "intangible",
+       "cura del que hi ha a casa"
+      ],
+      [
+       "Propietària del servei de neteja",
+       "Família ocupadora",
+       "intangible",
+       "saber com li agrada cada cosa",
+       "intangible",
+       "horari estable i avís per app"
+      ],
+      [
+       "Botiga de productes de neteja",
+       "Propietària del servei de neteja",
+       "tangible",
+       "productes i material de neteja",
+       "tangible",
+       "compra mensual a la botiga"
+      ],
+      [
+       "Veïna que recomana",
+       "Propietària del servei de neteja",
+       "intangible",
+       "una casa nova a l'escala",
+       "intangible",
+       "ressenya agraïda i casa ben cuidada"
+      ],
+      [
+       "Gestoria i cotització social",
+       "Propietària del servei de neteja",
+       "tangible",
+       "alta, cotització i contracte de la llar",
+       "tangible",
+       "quota de gestoria pagada"
+      ],
+      [
+       "Associació de treballadores de la llar",
+       "Propietària del servei de neteja",
+       "intangible",
+       "assessoria de drets i xarxa de suport",
+       "intangible",
+       "participació i veu a l'associació"
+      ],
+      [
+       "Companya que cobreix baixes",
+       "Família ocupadora",
+       "tangible",
+       "neteja durant la baixa",
+       "tangible",
+       "pagament directe d'aquestes hores"
+      ],
+      [
+       "Associació de treballadores de la llar",
+       "Companya que cobreix baixes",
+       "intangible",
+       "formació i difusió de drets",
+       "intangible",
+       "companyes que s'hi sumen"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Trabajo doméstico por horas",
+     "diu": "Para una empleada de hogar autónoma o dada de alta que limpia, plancha y ordena en varias casas por horas.",
+     "roles": [
+      "Propietaria del servicio de limpieza",
+      "Familia empleadora",
+      "Tienda de productos de limpieza",
+      "Vecina que recomienda",
+      "Gestoría y cotización social",
+      "Asociación de trabajadoras del hogar",
+      "Compañera que cubre bajas"
+     ],
+     "centre": "Propietaria del servicio de limpieza",
+     "bona": "Que la casa quede como la familia quiere y la trabajadora cobre, cotice y descanse lo que toca.",
+     "passos": [
+      "Dibujar casas, horas y quien recomienda",
+      "Poner por escrito tareas y horario",
+      "Darse de alta y pactar vacaciones",
+      "Acordar quién cubre las ausencias",
+      "Revisar cada año horas y salario"
+     ],
+     "pairs": [
+      [
+       "Propietaria del servicio de limpieza",
+       "Familia empleadora",
+       "tangible",
+       "limpieza, plancha y orden semanal",
+       "tangible",
+       "salario por horas y pago puntual"
+      ],
+      [
+       "Familia empleadora",
+       "Propietaria del servicio de limpieza",
+       "intangible",
+       "llaves de casa y confianza",
+       "intangible",
+       "cuidado de lo que hay en casa"
+      ],
+      [
+       "Propietaria del servicio de limpieza",
+       "Familia empleadora",
+       "intangible",
+       "saber cómo le gusta cada cosa",
+       "intangible",
+       "horario estable y aviso por app"
+      ],
+      [
+       "Tienda de productos de limpieza",
+       "Propietaria del servicio de limpieza",
+       "tangible",
+       "productos y material de limpieza",
+       "tangible",
+       "compra mensual en la tienda"
+      ],
+      [
+       "Vecina que recomienda",
+       "Propietaria del servicio de limpieza",
+       "intangible",
+       "una casa nueva en la escalera",
+       "intangible",
+       "reseña agradecida y casa bien cuidada"
+      ],
+      [
+       "Gestoría y cotización social",
+       "Propietaria del servicio de limpieza",
+       "tangible",
+       "alta, cotización y contrato del hogar",
+       "tangible",
+       "cuota de gestoría pagada"
+      ],
+      [
+       "Asociación de trabajadoras del hogar",
+       "Propietaria del servicio de limpieza",
+       "intangible",
+       "asesoría de derechos y red de apoyo",
+       "intangible",
+       "participación y voz en la asociación"
+      ],
+      [
+       "Compañera que cubre bajas",
+       "Familia empleadora",
+       "tangible",
+       "limpieza durante la baja",
+       "tangible",
+       "pago directo de esas horas"
+      ],
+      [
+       "Asociación de trabajadoras del hogar",
+       "Compañera que cubre bajas",
+       "intangible",
+       "formación y difusión de derechos",
+       "intangible",
+       "compañeras que se suman"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Domestic work by the hour",
+     "diu": "For a self-employed or registered household worker who cleans, irons and tidies in several homes by the hour.",
+     "roles": [
+      "Owner of the cleaning service",
+      "Employing family",
+      "Cleaning supplies shop",
+      "Neighbour who recommends",
+      "Advisor and social contributions",
+      "Household workers association",
+      "Colleague who covers sick leave"
+     ],
+     "centre": "Owner of the cleaning service",
+     "bona": "The home is left the way the family wants and the worker is paid, insured and rests as she should.",
+     "passos": [
+      "Map homes, hours and who recommends",
+      "Write down tasks and schedule",
+      "Register and agree holidays",
+      "Agree who covers absences",
+      "Review hours and pay every year"
+     ],
+     "pairs": [
+      [
+       "Owner of the cleaning service",
+       "Employing family",
+       "tangible",
+       "weekly cleaning, ironing and tidying",
+       "tangible",
+       "hourly pay on time"
+      ],
+      [
+       "Employing family",
+       "Owner of the cleaning service",
+       "intangible",
+       "house keys and trust",
+       "intangible",
+       "care for what is in the home"
+      ],
+      [
+       "Owner of the cleaning service",
+       "Employing family",
+       "intangible",
+       "knowing how they like each thing",
+       "intangible",
+       "stable schedule and app notice"
+      ],
+      [
+       "Cleaning supplies shop",
+       "Owner of the cleaning service",
+       "tangible",
+       "cleaning products and materials",
+       "tangible",
+       "monthly purchase at the shop"
+      ],
+      [
+       "Neighbour who recommends",
+       "Owner of the cleaning service",
+       "intangible",
+       "a new home on the staircase",
+       "intangible",
+       "grateful review and a well-kept home"
+      ],
+      [
+       "Advisor and social contributions",
+       "Owner of the cleaning service",
+       "tangible",
+       "registration, contributions and household contract",
+       "tangible",
+       "advisor fee paid"
+      ],
+      [
+       "Household workers association",
+       "Owner of the cleaning service",
+       "intangible",
+       "rights advice and support network",
+       "intangible",
+       "participation and voice in the association"
+      ],
+      [
+       "Colleague who covers sick leave",
+       "Employing family",
+       "tangible",
+       "cleaning during sick leave",
+       "tangible",
+       "direct payment for those hours"
+      ],
+      [
+       "Household workers association",
+       "Colleague who covers sick leave",
+       "intangible",
+       "training and spreading of rights",
+       "intangible",
+       "colleagues who join"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-96_99",
+   "ofici": {
+    "icona": "🧺",
+    "paraules": "recados, organización del hogar, mudanza, acompañamiento, gestiones, asistente personal, encàrrecs, organització, acompanyament, gestions, ordre",
+    "veda": {
+     "clau": [
+      "**Fills a distància → assistent: tranquil·litat.** Paguen per saber que el pare té qui l'acompanya.",
+      "**Assistent → client gran: les gestions fetes.** Metge, banc i papers en un sol encàrrec.",
+      "**Farmàcia del barri → assistent: clients que ho necessiten.** És qui veu primer qui va sol."
+     ],
+     "falta": [
+      "El límit del que fa i del que és cura sanitària",
+      "Qui té accés a diners i documents del client"
+     ],
+     "preguntes": [
+      "Qui paga: el client o la família?",
+      "Quins encàrrecs es repeteixen cada setmana?",
+      "Com deixeu constància del que heu fet?"
+     ],
+     "senyals": [
+      "La família rep el resum sense demanar-lo",
+      "Els encàrrecs es reserven per avançat",
+      "La farmàcia us torna a derivar"
+     ]
+    },
+    "ca": {
+     "nom": "Assistent personal d'encàrrecs i organització",
+     "diu": "Per a una persona autònoma que fa encàrrecs, gestions, acompanyaments i ordre a casa a gent gran o amb poc temps.",
+     "roles": [
+      "Propietària del servei d'encàrrecs",
+      "Persona gran atesa",
+      "Fills que contracten a distància",
+      "Farmàcia del barri",
+      "Gestoria i banc del client",
+      "Comunitat de veïns",
+      "Asseguradora de responsabilitat civil"
+     ],
+     "centre": "Propietària del servei d'encàrrecs",
+     "bona": "Que la persona gran guanyi autonomia i la família sàpiga cada setmana què s'ha fet, sense haver de preguntar.",
+     "passos": [
+      "Dibuixar qui paga i qui rep",
+      "Ordenar els encàrrecs que es repeteixen",
+      "Pactar l'accés a claus, diners i papers",
+      "Enviar a la família el resum de la setmana",
+      "Revisar l'assegurança i els límits del servei"
+     ],
+     "pairs": [
+      [
+       "Fills que contracten a distància",
+       "Propietària del servei d'encàrrecs",
+       "tangible",
+       "encàrrec setmanal i pagament per bons",
+       "intangible",
+       "resum del que s'ha fet i tranquil·litat"
+      ],
+      [
+       "Propietària del servei d'encàrrecs",
+       "Persona gran atesa",
+       "intangible",
+       "acompanyament al metge i compres",
+       "intangible",
+       "confiança i conversa"
+      ],
+      [
+       "Persona gran atesa",
+       "Fills que contracten a distància",
+       "intangible",
+       "avís del que preocupa",
+       "intangible",
+       "visita i decisions a temps"
+      ],
+      [
+       "Farmàcia del barri",
+       "Propietària del servei d'encàrrecs",
+       "intangible",
+       "clients que necessiten ajuda",
+       "intangible",
+       "recollida de receptes i lliurament a domicili"
+      ],
+      [
+       "Gestoria i banc del client",
+       "Persona gran atesa",
+       "tangible",
+       "declaració i rebuts al dia",
+       "tangible",
+       "factura de la gestoria pagada"
+      ],
+      [
+       "Comunitat de veïns",
+       "Propietària del servei d'encàrrecs",
+       "intangible",
+       "avís de qui viu sol",
+       "intangible",
+       "col·laboració i difusió a l'escala"
+      ],
+      [
+       "Asseguradora de responsabilitat civil",
+       "Propietària del servei d'encàrrecs",
+       "tangible",
+       "pòlissa de responsabilitat civil",
+       "tangible",
+       "quota de l'assegurança pagada"
+      ],
+      [
+       "Persona gran atesa",
+       "Propietària del servei d'encàrrecs",
+       "intangible",
+       "agenda i preferències de la persona",
+       "intangible",
+       "dades per planificar la setmana"
+      ],
+      [
+       "Propietària del servei d'encàrrecs",
+       "Fills que contracten a distància",
+       "tangible",
+       "disseny de l'ordre de la casa per hores",
+       "intangible",
+       "ressenya al web i recomanació"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Asistente personal de recados y organización",
+     "diu": "Para una persona autónoma que hace recados, gestiones, acompañamientos y orden en casa a personas mayores o con poco tiempo.",
+     "roles": [
+      "Propietaria del servicio de recados",
+      "Persona mayor atendida",
+      "Hijos que contratan a distancia",
+      "Farmacia del barrio",
+      "Gestoría y banco del cliente",
+      "Comunidad de vecinos",
+      "Aseguradora de responsabilidad civil"
+     ],
+     "centre": "Propietaria del servicio de recados",
+     "bona": "Que la persona mayor gane autonomía y la familia sepa cada semana qué se ha hecho, sin tener que preguntar.",
+     "passos": [
+      "Dibujar quién paga y quién recibe",
+      "Ordenar los recados que se repiten",
+      "Pactar acceso a llaves, dinero y papeles",
+      "Enviar a la familia el resumen de la semana",
+      "Revisar el seguro y los límites del servicio"
+     ],
+     "pairs": [
+      [
+       "Hijos que contratan a distancia",
+       "Propietaria del servicio de recados",
+       "tangible",
+       "encargo semanal y pago por bonos",
+       "intangible",
+       "resumen de lo hecho y tranquilidad"
+      ],
+      [
+       "Propietaria del servicio de recados",
+       "Persona mayor atendida",
+       "intangible",
+       "acompañamiento al médico y compras",
+       "intangible",
+       "confianza y conversación"
+      ],
+      [
+       "Persona mayor atendida",
+       "Hijos que contratan a distancia",
+       "intangible",
+       "aviso de lo que preocupa",
+       "intangible",
+       "visita y decisiones a tiempo"
+      ],
+      [
+       "Farmacia del barrio",
+       "Propietaria del servicio de recados",
+       "intangible",
+       "clientes que necesitan ayuda",
+       "intangible",
+       "recogida de recetas y entrega a domicilio"
+      ],
+      [
+       "Gestoría y banco del cliente",
+       "Persona mayor atendida",
+       "tangible",
+       "declaración y recibos al día",
+       "tangible",
+       "factura de la gestoría pagada"
+      ],
+      [
+       "Comunidad de vecinos",
+       "Propietaria del servicio de recados",
+       "intangible",
+       "aviso de quien vive solo",
+       "intangible",
+       "colaboración y difusión en la escalera"
+      ],
+      [
+       "Aseguradora de responsabilidad civil",
+       "Propietaria del servicio de recados",
+       "tangible",
+       "póliza de responsabilidad civil",
+       "tangible",
+       "cuota del seguro pagada"
+      ],
+      [
+       "Persona mayor atendida",
+       "Propietaria del servicio de recados",
+       "intangible",
+       "agenda y preferencias de la persona",
+       "intangible",
+       "datos para planificar la semana"
+      ],
+      [
+       "Propietaria del servicio de recados",
+       "Hijos que contratan a distancia",
+       "tangible",
+       "diseño del orden de la casa por horas",
+       "intangible",
+       "reseña en la web y recomendación"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Personal errands and organising assistant",
+     "diu": "For a self-employed person who runs errands, paperwork, accompaniment and home organising for older people or busy households.",
+     "roles": [
+      "Owner of the errand service",
+      "Older person served",
+      "Children hiring from afar",
+      "Local pharmacy",
+      "Client's advisor and bank",
+      "Residents' association",
+      "Liability insurer"
+     ],
+     "centre": "Owner of the errand service",
+     "bona": "The older person gains autonomy and the family knows each week what was done, without asking.",
+     "passos": [
+      "Map who pays and who receives",
+      "Order the recurring errands",
+      "Agree access to keys, money and papers",
+      "Send the family a weekly summary",
+      "Review insurance and service limits"
+     ],
+     "pairs": [
+      [
+       "Children hiring from afar",
+       "Owner of the errand service",
+       "tangible",
+       "weekly request and voucher payment",
+       "intangible",
+       "summary of what was done and peace of mind"
+      ],
+      [
+       "Owner of the errand service",
+       "Older person served",
+       "intangible",
+       "doctor visits and shopping",
+       "intangible",
+       "trust and conversation"
+      ],
+      [
+       "Older person served",
+       "Children hiring from afar",
+       "intangible",
+       "warning of what worries",
+       "intangible",
+       "visit and timely decisions"
+      ],
+      [
+       "Local pharmacy",
+       "Owner of the errand service",
+       "intangible",
+       "clients who need help",
+       "intangible",
+       "prescription pickup and home delivery"
+      ],
+      [
+       "Client's advisor and bank",
+       "Older person served",
+       "tangible",
+       "tax return and bills up to date",
+       "tangible",
+       "advisor invoice paid"
+      ],
+      [
+       "Residents' association",
+       "Owner of the errand service",
+       "intangible",
+       "notice of who lives alone",
+       "intangible",
+       "cooperation and word on the staircase"
+      ],
+      [
+       "Liability insurer",
+       "Owner of the errand service",
+       "tangible",
+       "liability insurance policy",
+       "tangible",
+       "insurance premium paid"
+      ],
+      [
+       "Older person served",
+       "Owner of the errand service",
+       "intangible",
+       "the person's schedule and preferences",
+       "intangible",
+       "data to plan the week"
+      ],
+      [
+       "Owner of the errand service",
+       "Children hiring from afar",
+       "tangible",
+       "home organising plan by the hour",
+       "intangible",
+       "web review and recommendation"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_10",
+   "ofici": {
+    "icona": "🧸",
+    "paraules": "escuela infantil, guardería, bebés, adaptación, comedor, siesta, familias, escola bressol, llar d'infants, nadons, adaptació, menjador",
+    "veda": {
+     "clau": [
+      "**Educadora → família: com ha anat el dia.** La nota de la tarda val més que el menú.",
+      "**Família → escola: confiança per deixar el nadó.** Es guanya la setmana d'adaptació.",
+      "**Pediatria del CAP → escola: criteris de salut.** Quan torna, quan no torna."
+     ],
+     "falta": [
+      "El relleu quan una educadora està de baixa",
+      "Les places per a famílies que no poden pagar"
+     ],
+     "preguntes": [
+      "Com és la setmana d'adaptació?",
+      "Qui paga la plaça: família, ajuntament o els dos?",
+      "Com expliqueu el dia a les famílies?"
+     ],
+     "senyals": [
+      "La llista d'espera es manté",
+      "Les educadores repeteixen curs",
+      "Els germans petits també hi vénen"
+     ]
+    },
+    "ca": {
+     "nom": "Escola bressol de 0 a 3 anys",
+     "diu": "Per a una escola bressol petita, privada o amb places concertades amb l'ajuntament, que cuida i educa nadons i infants de 0 a 3 anys.",
+     "roles": [
+      "Direcció de l'escola bressol",
+      "Famílies dels infants",
+      "Educadores de l'aula",
+      "Ajuntament que concerta places",
+      "Pediatria del CAP",
+      "Cuina i menjador",
+      "Família que recomana al parc"
+     ],
+     "centre": "Direcció de l'escola bressol",
+     "bona": "Que la família deixi l'infant tranquil·la perquè cada tarda sap què ha menjat, dormit i après.",
+     "passos": [
+      "Dibuixar famílies, educadores i ajuntament",
+      "Preparar la setmana d'adaptació",
+      "Pactar places concertades i ajuts",
+      "Ordenar menjador, migdiada i salut",
+      "Explicar cada tarda el dia a la família"
+     ],
+     "pairs": [
+      [
+       "Famílies dels infants",
+       "Direcció de l'escola bressol",
+       "tangible",
+       "matrícula i quota mensual",
+       "tangible",
+       "plaça segura i horari ampliat"
+      ],
+      [
+       "Educadores de l'aula",
+       "Famílies dels infants",
+       "intangible",
+       "nota diària i comunicació del dia",
+       "intangible",
+       "confiança i suggeriments de la família"
+      ],
+      [
+       "Direcció de l'escola bressol",
+       "Famílies dels infants",
+       "tangible",
+       "cura, joc i primers aprenentatges",
+       "tangible",
+       "pagament puntual de la quota"
+      ],
+      [
+       "Ajuntament que concerta places",
+       "Direcció de l'escola bressol",
+       "tangible",
+       "places concertades i subvenció per infant",
+       "tangible",
+       "servei amb llicència i normativa al dia"
+      ],
+      [
+       "Pediatria del CAP",
+       "Direcció de l'escola bressol",
+       "intangible",
+       "criteris de salut i vacunes",
+       "intangible",
+       "avís de brots i símptomes"
+      ],
+      [
+       "Cuina i menjador",
+       "Direcció de l'escola bressol",
+       "tangible",
+       "menús adaptats i subministrament d'aliments",
+       "tangible",
+       "quota del menjador"
+      ],
+      [
+       "Direcció de l'escola bressol",
+       "Educadores de l'aula",
+       "intangible",
+       "projecte educatiu i formació",
+       "intangible",
+       "dedicació i dades de cada infant"
+      ],
+      [
+       "Família que recomana al parc",
+       "Famílies dels infants",
+       "intangible",
+       "recomanació a altres famílies del parc",
+       "intangible",
+       "visibilitat i comunitat de famílies"
+      ],
+      [
+       "Educadores de l'aula",
+       "Cuina i menjador",
+       "intangible",
+       "avís d'al·lèrgies i agenda d'àpats",
+       "intangible",
+       "menús que els infants mengen"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Escuela infantil de 0 a 3 años",
+     "diu": "Para una escuela infantil pequeña, privada o con plazas concertadas con el ayuntamiento, que cuida y educa a bebés y niños de 0 a 3 años.",
+     "roles": [
+      "Dirección de la escuela infantil",
+      "Familias de los niños",
+      "Educadoras del aula",
+      "Ayuntamiento que concierta plazas",
+      "Pediatría del centro de salud",
+      "Cocina y comedor",
+      "Familia que recomienda en el parque"
+     ],
+     "centre": "Dirección de la escuela infantil",
+     "bona": "Que la familia deje al niño tranquila porque cada tarde sabe qué ha comido, dormido y aprendido.",
+     "passos": [
+      "Dibujar familias, educadoras y ayuntamiento",
+      "Preparar la semana de adaptación",
+      "Pactar plazas concertadas y ayudas",
+      "Ordenar comedor, siesta y salud",
+      "Explicar cada tarde el día a la familia"
+     ],
+     "pairs": [
+      [
+       "Familias de los niños",
+       "Dirección de la escuela infantil",
+       "tangible",
+       "matrícula y cuota mensual",
+       "tangible",
+       "plaza segura y horario ampliado"
+      ],
+      [
+       "Educadoras del aula",
+       "Familias de los niños",
+       "intangible",
+       "nota diaria y comunicación del día",
+       "intangible",
+       "confianza y sugerencias de la familia"
+      ],
+      [
+       "Dirección de la escuela infantil",
+       "Familias de los niños",
+       "tangible",
+       "cuidado, juego y primeros aprendizajes",
+       "tangible",
+       "pago puntual de la cuota"
+      ],
+      [
+       "Ayuntamiento que concierta plazas",
+       "Dirección de la escuela infantil",
+       "tangible",
+       "plazas concertadas y subvención por niño",
+       "tangible",
+       "servicio con licencia y normativa al día"
+      ],
+      [
+       "Pediatría del centro de salud",
+       "Dirección de la escuela infantil",
+       "intangible",
+       "criterios de salud y vacunas",
+       "intangible",
+       "aviso de brotes y síntomas"
+      ],
+      [
+       "Cocina y comedor",
+       "Dirección de la escuela infantil",
+       "tangible",
+       "menús adaptados y suministro de alimentos",
+       "tangible",
+       "cuota del comedor"
+      ],
+      [
+       "Dirección de la escuela infantil",
+       "Educadoras del aula",
+       "intangible",
+       "proyecto educativo y formación",
+       "intangible",
+       "dedicación y datos de cada niño"
+      ],
+      [
+       "Familia que recomienda en el parque",
+       "Familias de los niños",
+       "intangible",
+       "recomendación a otras familias del parque",
+       "intangible",
+       "visibilidad y comunidad de familias"
+      ],
+      [
+       "Educadoras del aula",
+       "Cocina y comedor",
+       "intangible",
+       "aviso de alergias y agenda de comidas",
+       "intangible",
+       "menús que los niños comen"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Nursery school for ages 0 to 3",
+     "diu": "For a small nursery school, private or with places funded by the council, that cares for and educates babies and toddlers aged 0 to 3.",
+     "roles": [
+      "Nursery management",
+      "Children's families",
+      "Classroom educators",
+      "Council funding places",
+      "Health centre paediatrics",
+      "Kitchen and meals",
+      "Family recommending at the park"
+     ],
+     "centre": "Nursery management",
+     "bona": "The family leaves the child calmly because every afternoon they know what the child ate, slept and learned.",
+     "passos": [
+      "Map families, educators and council",
+      "Prepare the settling-in week",
+      "Agree funded places and grants",
+      "Organise meals, naps and health",
+      "Tell the family about the day every afternoon"
+     ],
+     "pairs": [
+      [
+       "Children's families",
+       "Nursery management",
+       "tangible",
+       "enrolment and monthly fee",
+       "tangible",
+       "secure place and extended hours"
+      ],
+      [
+       "Classroom educators",
+       "Children's families",
+       "intangible",
+       "daily note and report of the day",
+       "intangible",
+       "trust and family suggestions"
+      ],
+      [
+       "Nursery management",
+       "Children's families",
+       "tangible",
+       "care, play and first learning",
+       "tangible",
+       "fee paid on time"
+      ],
+      [
+       "Council funding places",
+       "Nursery management",
+       "tangible",
+       "funded places and grant per child",
+       "tangible",
+       "licensed service meeting regulations"
+      ],
+      [
+       "Health centre paediatrics",
+       "Nursery management",
+       "intangible",
+       "health and vaccine criteria",
+       "intangible",
+       "notice of outbreaks and symptoms"
+      ],
+      [
+       "Kitchen and meals",
+       "Nursery management",
+       "tangible",
+       "adapted menus and food supply",
+       "tangible",
+       "meal fee"
+      ],
+      [
+       "Nursery management",
+       "Classroom educators",
+       "intangible",
+       "educational project and training",
+       "intangible",
+       "dedication and data on each child"
+      ],
+      [
+       "Family recommending at the park",
+       "Children's families",
+       "intangible",
+       "recommendation to other park families",
+       "intangible",
+       "visibility and a community of families"
+      ],
+      [
+       "Classroom educators",
+       "Kitchen and meals",
+       "intangible",
+       "allergy notice and meal schedule",
+       "intangible",
+       "menus the children eat"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_20",
+   "ofici": {
+    "icona": "🎒",
+    "paraules": "escuela, primaria, tutoría, concertada, deberes, colonias, ampa, extraescolares, escola, tutoria, deures, colònies, afa, extraescolars",
+    "veda": {
+     "clau": [
+      "**Tutora → família: com aprèn el seu fill.** La tutoria val més que la nota.",
+      "**AFA → escola: mans per a festes, colònies i extraescolars.** Sense AFA, l'escola fa menys.",
+      "**Equip d'orientació → mestres: com atendre qui va diferent.** És el que evita el fracàs a sisè."
+     ],
+     "falta": [
+      "Com es parla amb les famílies que no vénen mai a l'escola",
+      "Qui paga les colònies de qui no pot"
+     ],
+     "preguntes": [
+      "Quantes tutories feu per família i curs?",
+      "Què organitza l'AFA i què paga?",
+      "Com passeu la informació de l'alumne de primer a sisè?"
+     ],
+     "senyals": [
+      "Les famílies vénen a les tutories",
+      "Els germans es matriculen",
+      "L'AFA té relleu"
+     ]
+    },
+    "ca": {
+     "nom": "Escola de primària",
+     "diu": "Per a una escola de primària petita, concertada o cooperativa, on mestres, famílies i AFA sostenen juntes el curs de 6 a 12 anys.",
+     "roles": [
+      "Direcció de l'escola",
+      "Famílies de l'alumnat",
+      "Tutores i mestres",
+      "Departament d'educació",
+      "Associació de famílies",
+      "Equip d'orientació",
+      "Empresa de menjador i extraescolars"
+     ],
+     "centre": "Direcció de l'escola",
+     "bona": "Que cada família sàpiga com aprèn el seu fill i tingui on ajudar l'escola.",
+     "passos": [
+      "Dibuixar famílies, mestres, associació i departament",
+      "Fixar les tutories de cada curs",
+      "Pactar amb l'associació festes i colònies",
+      "Ordenar menjador i extraescolars",
+      "Passar l'informe de l'alumne de curs en curs"
+     ],
+     "pairs": [
+      [
+       "Departament d'educació",
+       "Direcció de l'escola",
+       "tangible",
+       "concert, plantilla docent i subvenció",
+       "tangible",
+       "programació i compliment de la normativa"
+      ],
+      [
+       "Famílies de l'alumnat",
+       "Direcció de l'escola",
+       "tangible",
+       "matrícula i aportació voluntària",
+       "tangible",
+       "plaça i projecte educatiu publicat al web"
+      ],
+      [
+       "Tutores i mestres",
+       "Famílies de l'alumnat",
+       "intangible",
+       "tutoria i informe de com aprèn",
+       "intangible",
+       "confiança i col·laboració a casa"
+      ],
+      [
+       "Associació de famílies",
+       "Direcció de l'escola",
+       "intangible",
+       "voluntariat per a festes i colònies",
+       "intangible",
+       "espais i difusió a la circular"
+      ],
+      [
+       "Direcció de l'escola",
+       "Tutores i mestres",
+       "intangible",
+       "direcció del claustre i formació",
+       "intangible",
+       "hores de dedicació i dades de seguiment"
+      ],
+      [
+       "Equip d'orientació",
+       "Tutores i mestres",
+       "intangible",
+       "pautes per a qui va diferent",
+       "intangible",
+       "casos derivats a temps"
+      ],
+      [
+       "Empresa de menjador i extraescolars",
+       "Famílies de l'alumnat",
+       "tangible",
+       "menjador, monitors i tallers",
+       "tangible",
+       "quota de menjador i extraescolar"
+      ],
+      [
+       "Associació de famílies",
+       "Empresa de menjador i extraescolars",
+       "intangible",
+       "selecció d'activitats i control de qualitat",
+       "intangible",
+       "contracte anual amb l'associació"
+      ],
+      [
+       "Famílies de l'alumnat",
+       "Tutores i mestres",
+       "intangible",
+       "dubtes i opinió a la plataforma",
+       "intangible",
+       "resposta i agenda de reunions"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Escuela de primaria",
+     "diu": "Para una escuela de primaria pequeña, concertada o cooperativa, donde maestras, familias y AMPA sostienen juntas el curso de 6 a 12 años.",
+     "roles": [
+      "Dirección de la escuela",
+      "Familias del alumnado",
+      "Tutoras y maestros",
+      "Departamento de educación",
+      "Asociación de familias",
+      "Equipo de orientación",
+      "Empresa de comedor y extraescolares"
+     ],
+     "centre": "Dirección de la escuela",
+     "bona": "Que cada familia sepa cómo aprende su hijo y tenga dónde ayudar a la escuela.",
+     "passos": [
+      "Dibujar familias, maestros, asociación y departamento",
+      "Fijar las tutorías de cada curso",
+      "Pactar con la asociación fiestas y colonias",
+      "Ordenar comedor y extraescolares",
+      "Pasar el informe del alumno de curso en curso"
+     ],
+     "pairs": [
+      [
+       "Departamento de educación",
+       "Dirección de la escuela",
+       "tangible",
+       "concierto, plantilla docente y subvención",
+       "tangible",
+       "programación y cumplimiento de la normativa"
+      ],
+      [
+       "Familias del alumnado",
+       "Dirección de la escuela",
+       "tangible",
+       "matrícula y aportación voluntaria",
+       "tangible",
+       "plaza y proyecto educativo publicado en la web"
+      ],
+      [
+       "Tutoras y maestros",
+       "Familias del alumnado",
+       "intangible",
+       "tutoría e informe de cómo aprende",
+       "intangible",
+       "confianza y colaboración en casa"
+      ],
+      [
+       "Asociación de familias",
+       "Dirección de la escuela",
+       "intangible",
+       "voluntariado para fiestas y colonias",
+       "intangible",
+       "espacios y difusión en la circular"
+      ],
+      [
+       "Dirección de la escuela",
+       "Tutoras y maestros",
+       "intangible",
+       "dirección del claustro y formación",
+       "intangible",
+       "horas de dedicación y datos de seguimiento"
+      ],
+      [
+       "Equipo de orientación",
+       "Tutoras y maestros",
+       "intangible",
+       "pautas para quien va diferente",
+       "intangible",
+       "casos derivados a tiempo"
+      ],
+      [
+       "Empresa de comedor y extraescolares",
+       "Familias del alumnado",
+       "tangible",
+       "comedor, monitores y talleres",
+       "tangible",
+       "cuota de comedor y extraescolar"
+      ],
+      [
+       "Asociación de familias",
+       "Empresa de comedor y extraescolares",
+       "intangible",
+       "selección de actividades y control de calidad",
+       "intangible",
+       "contrato anual con la asociación"
+      ],
+      [
+       "Familias del alumnado",
+       "Tutoras y maestros",
+       "intangible",
+       "dudas y opinión en la plataforma",
+       "intangible",
+       "respuesta y agenda de reuniones"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Primary school",
+     "diu": "For a small primary school, state-funded or cooperative, where teachers, families and the parents' association carry the school year for ages 6 to 12.",
+     "roles": [
+      "School management",
+      "Pupils' families",
+      "Tutors and teachers",
+      "Education department",
+      "Parents' association",
+      "Guidance team",
+      "Lunch and after-school company"
+     ],
+     "centre": "School management",
+     "bona": "Every family knows how their child learns and has a place to help the school.",
+     "passos": [
+      "Map families, teachers, association and department",
+      "Set each year's tutorials",
+      "Agree parties and camps with the association",
+      "Organise lunch and after-school",
+      "Hand the pupil report on year to year"
+     ],
+     "pairs": [
+      [
+       "Education department",
+       "School management",
+       "tangible",
+       "funding agreement, teaching staff and grant",
+       "tangible",
+       "curriculum and regulatory compliance"
+      ],
+      [
+       "Pupils' families",
+       "School management",
+       "tangible",
+       "enrolment and voluntary contribution",
+       "tangible",
+       "place and educational project on the website"
+      ],
+      [
+       "Tutors and teachers",
+       "Pupils' families",
+       "intangible",
+       "tutorial and report on how they learn",
+       "intangible",
+       "trust and support at home"
+      ],
+      [
+       "Parents' association",
+       "School management",
+       "intangible",
+       "volunteering for parties and camps",
+       "intangible",
+       "spaces and word in the newsletter"
+      ],
+      [
+       "School management",
+       "Tutors and teachers",
+       "intangible",
+       "staff leadership and training",
+       "intangible",
+       "dedicated hours and follow-up data"
+      ],
+      [
+       "Guidance team",
+       "Tutors and teachers",
+       "intangible",
+       "guidelines for those who learn differently",
+       "intangible",
+       "cases referred in time"
+      ],
+      [
+       "Lunch and after-school company",
+       "Pupils' families",
+       "tangible",
+       "lunch, monitors and workshops",
+       "tangible",
+       "lunch and after-school fee"
+      ],
+      [
+       "Parents' association",
+       "Lunch and after-school company",
+       "intangible",
+       "choice of activities and quality control",
+       "intangible",
+       "yearly contract with the association"
+      ],
+      [
+       "Pupils' families",
+       "Tutors and teachers",
+       "intangible",
+       "questions and feedback on the platform",
+       "intangible",
+       "answers and meeting schedule"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_31",
+   "ofici": {
+    "icona": "📚",
+    "paraules": "instituto, eso, bachillerato, selectividad, orientación, tutoría, optativas, institut, batxillerat, selectivitat, orientació, optatives",
+    "veda": {
+     "clau": [
+      "**Orientadora → alumne: quin camí triar.** A quart i a segon de batxillerat es decideix el futur.",
+      "**Alumnes grans → petits: com sobreviure a l'institut.** El mentoratge entre iguals no surt a cap horari.",
+      "**Universitat → institut: com ha anat la selectivitat.** El retorn ajuda a ajustar el batxillerat."
+     ],
+     "falta": [
+      "Qui segueix l'alumne que deixa els estudis a mig curs",
+      "El retorn dels exalumnes"
+     ],
+     "preguntes": [
+      "Quants alumnes canvien d'itinerari a quart?",
+      "Qui fa el mentoratge entre iguals?",
+      "Com us arriben els resultats de la selectivitat?"
+     ],
+     "senyals": [
+      "Baixa l'abandonament",
+      "Els exalumnes tornen a explicar-se",
+      "Les famílies trien el centre per l'orientació"
+     ]
+    },
+    "ca": {
+     "nom": "Institut de secundària i batxillerat",
+     "diu": "Per a un institut concertat o privat petit de 12 a 18 anys, on el que és decisiu és orientar cada itinerari cap a estudis o feina.",
+     "roles": [
+      "Direcció de l'institut",
+      "Famílies de l'alumnat",
+      "Equip docent",
+      "Departament d'educació",
+      "Orientació del centre",
+      "Universitat i escoles que acullen",
+      "Alumnes mentors de cursos alts"
+     ],
+     "centre": "Direcció de l'institut",
+     "bona": "Que cada alumne surti amb un camí triat i algú que l'hagi acompanyat a triar-lo.",
+     "passos": [
+      "Dibuixar alumnes, famílies, orientació i universitat",
+      "Fixar les tutories de cada itinerari",
+      "Muntar el mentoratge entre iguals",
+      "Demanar el retorn de la selectivitat",
+      "Seguir qui deixa els estudis"
+     ],
+     "pairs": [
+      [
+       "Departament d'educació",
+       "Direcció de l'institut",
+       "tangible",
+       "concert, places i normativa d'avaluació",
+       "tangible",
+       "resultats i memòria anual"
+      ],
+      [
+       "Famílies de l'alumnat",
+       "Direcció de l'institut",
+       "tangible",
+       "matrícula i quota de serveis",
+       "tangible",
+       "plaça, optatives i material escolar"
+      ],
+      [
+       "Equip docent",
+       "Famílies de l'alumnat",
+       "tangible",
+       "classes, avaluació i notes",
+       "intangible",
+       "confiança i suport a casa"
+      ],
+      [
+       "Orientació del centre",
+       "Equip docent",
+       "intangible",
+       "perfil i dificultats de cada alumne",
+       "intangible",
+       "plans adaptats i elaboració de materials"
+      ],
+      [
+       "Direcció de l'institut",
+       "Orientació del centre",
+       "intangible",
+       "direcció del pla d'orientació",
+       "intangible",
+       "dades d'itineraris i abandonament"
+      ],
+      [
+       "Universitat i escoles que acullen",
+       "Direcció de l'institut",
+       "intangible",
+       "resultats de selectivitat i jornades de promoció",
+       "intangible",
+       "col·laboració i alumnes preparats"
+      ],
+      [
+       "Equip docent",
+       "Alumnes mentors de cursos alts",
+       "intangible",
+       "formació per fer de mentor",
+       "intangible",
+       "temps i difusió entre companys"
+      ],
+      [
+       "Alumnes mentors de cursos alts",
+       "Equip docent",
+       "intangible",
+       "acollida dels de primer",
+       "intangible",
+       "reconeixement i crèdits a l'expedient"
+      ],
+      [
+       "Famílies de l'alumnat",
+       "Orientació del centre",
+       "intangible",
+       "dubtes sobre el futur",
+       "intangible",
+       "sessió d'orientació amb la família"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Instituto de secundaria y bachillerato",
+     "diu": "Para un instituto concertado o privado pequeño de 12 a 18 años, donde lo decisivo es orientar cada itinerario hacia estudios o trabajo.",
+     "roles": [
+      "Dirección del instituto",
+      "Familias del alumnado",
+      "Equipo docente",
+      "Departamento de educación",
+      "Orientación del centro",
+      "Universidad y escuelas que acogen",
+      "Alumnos mentores de cursos altos"
+     ],
+     "centre": "Dirección del instituto",
+     "bona": "Que cada alumno salga con un camino elegido y alguien que lo haya acompañado al elegirlo.",
+     "passos": [
+      "Dibujar alumnos, familias, orientación y universidad",
+      "Fijar las tutorías de cada itinerario",
+      "Montar la mentoría entre iguales",
+      "Pedir el retorno de la selectividad",
+      "Seguir a quien deja los estudios"
+     ],
+     "pairs": [
+      [
+       "Departamento de educación",
+       "Dirección del instituto",
+       "tangible",
+       "concierto, plazas y normativa de evaluación",
+       "tangible",
+       "resultados y memoria anual"
+      ],
+      [
+       "Familias del alumnado",
+       "Dirección del instituto",
+       "tangible",
+       "matrícula y cuota de servicios",
+       "tangible",
+       "plaza, optativas y material escolar"
+      ],
+      [
+       "Equipo docente",
+       "Familias del alumnado",
+       "tangible",
+       "clases, evaluación y notas",
+       "intangible",
+       "confianza y apoyo en casa"
+      ],
+      [
+       "Orientación del centro",
+       "Equipo docente",
+       "intangible",
+       "perfil y dificultades de cada alumno",
+       "intangible",
+       "planes adaptados y elaboración de materiales"
+      ],
+      [
+       "Dirección del instituto",
+       "Orientación del centro",
+       "intangible",
+       "dirección del plan de orientación",
+       "intangible",
+       "datos de itinerarios y abandono"
+      ],
+      [
+       "Universidad y escuelas que acogen",
+       "Dirección del instituto",
+       "intangible",
+       "resultados de selectividad y jornadas de promoción",
+       "intangible",
+       "colaboración y alumnos preparados"
+      ],
+      [
+       "Equipo docente",
+       "Alumnos mentores de cursos altos",
+       "intangible",
+       "formación para mentorizar",
+       "intangible",
+       "tiempo y difusión entre compañeros"
+      ],
+      [
+       "Alumnos mentores de cursos altos",
+       "Equipo docente",
+       "intangible",
+       "acogida de los de primero",
+       "intangible",
+       "reconocimiento y créditos en el expediente"
+      ],
+      [
+       "Familias del alumnado",
+       "Orientación del centro",
+       "intangible",
+       "dudas sobre el futuro",
+       "intangible",
+       "sesión de orientación con la familia"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Secondary and sixth-form school",
+     "diu": "For a small state-funded or private secondary school for ages 12 to 18, where the key is guiding each pathway towards study or work.",
+     "roles": [
+      "School management",
+      "Pupils' families",
+      "Teaching staff",
+      "Education department",
+      "School guidance",
+      "Receiving universities and colleges",
+      "Senior student mentors"
+     ],
+     "centre": "School management",
+     "bona": "Every pupil leaves with a chosen path and someone who walked with them while choosing it.",
+     "passos": [
+      "Map pupils, families, guidance and university",
+      "Set tutorials for each pathway",
+      "Set up peer mentoring",
+      "Ask for entrance exam feedback",
+      "Follow those who drop out"
+     ],
+     "pairs": [
+      [
+       "Education department",
+       "School management",
+       "tangible",
+       "funding agreement, places and assessment rules",
+       "tangible",
+       "results and annual report"
+      ],
+      [
+       "Pupils' families",
+       "School management",
+       "tangible",
+       "enrolment and services fee",
+       "tangible",
+       "place, electives and school materials"
+      ],
+      [
+       "Teaching staff",
+       "Pupils' families",
+       "tangible",
+       "lessons, assessment and marks",
+       "intangible",
+       "trust and support at home"
+      ],
+      [
+       "School guidance",
+       "Teaching staff",
+       "intangible",
+       "profile and difficulties of each pupil",
+       "intangible",
+       "adapted plans and crafted materials"
+      ],
+      [
+       "School management",
+       "School guidance",
+       "intangible",
+       "leading the guidance plan",
+       "intangible",
+       "pathway and dropout data"
+      ],
+      [
+       "Receiving universities and colleges",
+       "School management",
+       "intangible",
+       "entrance exam results and promotion days",
+       "intangible",
+       "cooperation and prepared pupils"
+      ],
+      [
+       "Teaching staff",
+       "Senior student mentors",
+       "intangible",
+       "training to mentor",
+       "intangible",
+       "time and word among peers"
+      ],
+      [
+       "Senior student mentors",
+       "Teaching staff",
+       "intangible",
+       "welcoming first-years",
+       "intangible",
+       "recognition and credits on the record"
+      ],
+      [
+       "Pupils' families",
+       "School guidance",
+       "intangible",
+       "questions about the future",
+       "intangible",
+       "guidance session with the family"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_32",
+   "ofici": {
+    "icona": "🛠️",
+    "paraules": "formación profesional, ciclo formativo, dual, prácticas, empresa, taller, grado medio, grado superior, cicle formatiu, pràctiques, grau mitjà, grau superior",
+    "veda": {
+     "clau": [
+      "**Empresa → centre: places de pràctiques i què necessita.** El cicle viu de saber què demana l'ofici.",
+      "**Tutor d'empresa → alumne: l'ofici de debò.** S'aprèn més a la planta que a l'aula.",
+      "**Centre → empresa: aprenents preparats per contractar.** La inserció és el que ven el cicle."
+     ],
+     "falta": [
+      "El seguiment de la inserció un any després",
+      "Qui forma els tutors d'empresa"
+     ],
+     "preguntes": [
+      "Quantes empreses us acullen cada curs?",
+      "Quants alumnes contracten després de les pràctiques?",
+      "Qui us diu què ha de canviar al cicle?"
+     ],
+     "senyals": [
+      "Les empreses repeteixen i en demanen més",
+      "Els alumnes troben feina del que han estudiat",
+      "Els tutors d'empresa vénen al centre"
+     ]
+    },
+    "ca": {
+     "nom": "Centre de formació professional",
+     "diu": "Per a un centre privat o concertat de cicles formatius de grau mitjà i superior, on la meitat de l'aprenentatge passa a l'empresa.",
+     "roles": [
+      "Direcció del centre de formació",
+      "Alumnat del cicle",
+      "Professorat de taller",
+      "Departament d'educació",
+      "Empreses que acullen pràctiques",
+      "Tutor d'empresa",
+      "Proveïdors de maquinària i material"
+     ],
+     "centre": "Direcció del centre de formació",
+     "bona": "Que l'alumne acabi sabent fer l'ofici en una empresa real i amb una oferta damunt la taula.",
+     "passos": [
+      "Dibuixar alumnes, empreses i departament",
+      "Pactar places de pràctiques per cicle",
+      "Formar els tutors d'empresa",
+      "Ajustar el cicle amb el que demanen les empreses",
+      "Seguir la inserció a l'any"
+     ],
+     "pairs": [
+      [
+       "Departament d'educació",
+       "Direcció del centre de formació",
+       "tangible",
+       "autorització de cicles i subvenció dual",
+       "tangible",
+       "memòria, inserció i normativa complerta"
+      ],
+      [
+       "Alumnat del cicle",
+       "Direcció del centre de formació",
+       "tangible",
+       "matrícula i quota del cicle",
+       "tangible",
+       "títol oficial i plaça de pràctiques"
+      ],
+      [
+       "Professorat de taller",
+       "Alumnat del cicle",
+       "tangible",
+       "classes de taller i avaluació",
+       "intangible",
+       "motivació i projectes propis"
+      ],
+      [
+       "Empreses que acullen pràctiques",
+       "Direcció del centre de formació",
+       "intangible",
+       "necessitats de l'ofici i places",
+       "intangible",
+       "alumnes filtrats i col·laboració"
+      ],
+      [
+       "Tutor d'empresa",
+       "Alumnat del cicle",
+       "intangible",
+       "l'ofici a la planta i mentoria",
+       "intangible",
+       "mans i ganes d'aprendre"
+      ],
+      [
+       "Direcció del centre de formació",
+       "Empreses que acullen pràctiques",
+       "tangible",
+       "conveni de pràctiques i assegurança",
+       "intangible",
+       "visibilitat com a empresa formadora"
+      ],
+      [
+       "Proveïdors de maquinària i material",
+       "Direcció del centre de formació",
+       "tangible",
+       "maquinària, material i manteniment",
+       "tangible",
+       "compra anual i difusió de la marca"
+      ],
+      [
+       "Empreses que acullen pràctiques",
+       "Professorat de taller",
+       "intangible",
+       "mètode de producció i eines",
+       "intangible",
+       "formació tècnica del professorat"
+      ],
+      [
+       "Alumnat del cicle",
+       "Empreses que acullen pràctiques",
+       "intangible",
+       "feina en pràctiques",
+       "tangible",
+       "contracte o reserva de candidat"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Centro de formación profesional",
+     "diu": "Para un centro privado o concertado de ciclos formativos de grado medio y superior, donde la mitad del aprendizaje pasa en la empresa.",
+     "roles": [
+      "Dirección del centro de formación",
+      "Alumnado del ciclo",
+      "Profesorado de taller",
+      "Departamento de educación",
+      "Empresas que acogen prácticas",
+      "Tutor de empresa",
+      "Proveedores de maquinaria y material"
+     ],
+     "centre": "Dirección del centro de formación",
+     "bona": "Que el alumno termine sabiendo hacer el oficio en una empresa real y con una oferta encima de la mesa.",
+     "passos": [
+      "Dibujar alumnos, empresas y departamento",
+      "Pactar plazas de prácticas por ciclo",
+      "Formar a los tutores de empresa",
+      "Ajustar el ciclo con lo que piden las empresas",
+      "Seguir la inserción al año"
+     ],
+     "pairs": [
+      [
+       "Departamento de educación",
+       "Dirección del centro de formación",
+       "tangible",
+       "autorización de ciclos y subvención dual",
+       "tangible",
+       "memoria, inserción y normativa cumplida"
+      ],
+      [
+       "Alumnado del ciclo",
+       "Dirección del centro de formación",
+       "tangible",
+       "matrícula y cuota del ciclo",
+       "tangible",
+       "título oficial y plaza de prácticas"
+      ],
+      [
+       "Profesorado de taller",
+       "Alumnado del ciclo",
+       "tangible",
+       "clases de taller y evaluación",
+       "intangible",
+       "motivación y proyectos propios"
+      ],
+      [
+       "Empresas que acogen prácticas",
+       "Dirección del centro de formación",
+       "intangible",
+       "necesidades del oficio y plazas",
+       "intangible",
+       "alumnos filtrados y colaboración"
+      ],
+      [
+       "Tutor de empresa",
+       "Alumnado del ciclo",
+       "intangible",
+       "el oficio en la planta y mentoría",
+       "intangible",
+       "manos y ganas de aprender"
+      ],
+      [
+       "Dirección del centro de formación",
+       "Empresas que acogen prácticas",
+       "tangible",
+       "convenio de prácticas y seguro",
+       "intangible",
+       "visibilidad como empresa formadora"
+      ],
+      [
+       "Proveedores de maquinaria y material",
+       "Dirección del centro de formación",
+       "tangible",
+       "maquinaria, material y mantenimiento",
+       "tangible",
+       "compra anual y difusión de la marca"
+      ],
+      [
+       "Empresas que acogen prácticas",
+       "Profesorado de taller",
+       "intangible",
+       "método de producción y herramientas",
+       "intangible",
+       "formación técnica del profesorado"
+      ],
+      [
+       "Alumnado del ciclo",
+       "Empresas que acogen prácticas",
+       "intangible",
+       "trabajo en prácticas",
+       "tangible",
+       "contrato o reserva de candidato"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Vocational training centre",
+     "diu": "For a private or state-funded centre offering intermediate and advanced vocational courses, where half the learning happens in the company.",
+     "roles": [
+      "Training centre management",
+      "Course students",
+      "Workshop teachers",
+      "Education department",
+      "Companies hosting placements",
+      "Company tutor",
+      "Machinery and material suppliers"
+     ],
+     "centre": "Training centre management",
+     "bona": "The student finishes able to do the trade in a real company, with an offer on the table.",
+     "passos": [
+      "Map students, companies and department",
+      "Agree placements per course",
+      "Train company tutors",
+      "Adjust the course to what companies ask",
+      "Track employment after a year"
+     ],
+     "pairs": [
+      [
+       "Education department",
+       "Training centre management",
+       "tangible",
+       "course authorisation and dual-training grant",
+       "tangible",
+       "report, employment and regulations met"
+      ],
+      [
+       "Course students",
+       "Training centre management",
+       "tangible",
+       "enrolment and course fee",
+       "tangible",
+       "official diploma and placement"
+      ],
+      [
+       "Workshop teachers",
+       "Course students",
+       "tangible",
+       "workshop lessons and assessment",
+       "intangible",
+       "motivation and own projects"
+      ],
+      [
+       "Companies hosting placements",
+       "Training centre management",
+       "intangible",
+       "trade needs and placements",
+       "intangible",
+       "screened students and cooperation"
+      ],
+      [
+       "Company tutor",
+       "Course students",
+       "intangible",
+       "the trade on the shop floor and mentoring",
+       "intangible",
+       "hands and eagerness to learn"
+      ],
+      [
+       "Training centre management",
+       "Companies hosting placements",
+       "tangible",
+       "placement agreement and insurance",
+       "intangible",
+       "visibility as a training company"
+      ],
+      [
+       "Machinery and material suppliers",
+       "Training centre management",
+       "tangible",
+       "machinery, materials and maintenance",
+       "tangible",
+       "yearly purchase and brand exposure"
+      ],
+      [
+       "Companies hosting placements",
+       "Workshop teachers",
+       "intangible",
+       "production method and tools",
+       "intangible",
+       "technical training for teachers"
+      ],
+      [
+       "Course students",
+       "Companies hosting placements",
+       "intangible",
+       "work during placement",
+       "tangible",
+       "contract or candidate reserved"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_33",
+   "ofici": {
+    "icona": "📜",
+    "paraules": "certificado de profesionalidad, curso subvencionado, parados, ocupación, módulo, prácticas no laborales, acreditación, certificat de professionalitat, curs subvencionat, aturats, ocupació, acreditació",
+    "veda": {
+     "clau": [
+      "**Servei d'ocupació → centre: el curs pagat i els alumnes.** Qui paga és l'administració, i mira la inserció.",
+      "**Alumne → centre: constància fins al final.** Sense assistència no hi ha justificació.",
+      "**Empresa del territori → alumne: pràctiques i potser feina.** És el pont que fa servir el certificat."
+     ],
+     "falta": [
+      "L'acompanyament de qui deixa el curs per una feina temporal",
+      "La justificació que es menja hores del formador"
+     ],
+     "preguntes": [
+      "Quants alumnes acaben el curs sencer?",
+      "Quanta feina us costa justificar cada acció?",
+      "Quines empreses acullen les pràctiques?"
+     ],
+     "senyals": [
+      "La subvenció es renova",
+      "Els alumnes troben feina del certificat",
+      "Les empreses truquen per demanar alumnes"
+     ]
+    },
+    "ca": {
+     "nom": "Centre de certificats de professionalitat",
+     "diu": "Per a un centre acreditat que imparteix certificats de professionalitat i cursos subvencionats per a persones a l'atur o que es volen reciclar.",
+     "roles": [
+      "Gerència del centre acreditat",
+      "Alumnat en recerca de feina",
+      "Formadors acreditats",
+      "Servei públic d'ocupació",
+      "Empreses de pràctiques no laborals",
+      "Proveïdor d'aules i equips",
+      "Oficina d'inserció de l'ajuntament"
+     ],
+     "centre": "Gerència del centre acreditat",
+     "bona": "Que qui és a l'atur acabi el certificat, faci pràctiques reals i surti amb feina o amb una pista clara.",
+     "passos": [
+      "Dibuixar servei d'ocupació, alumnes i empreses",
+      "Acreditar aules i formadors",
+      "Seleccionar alumnes amb l'oficina d'ocupació",
+      "Pactar pràctiques amb les empreses",
+      "Justificar assistència i inserció"
+     ],
+     "pairs": [
+      [
+       "Servei públic d'ocupació",
+       "Gerència del centre acreditat",
+       "tangible",
+       "subvenció per acció formativa",
+       "tangible",
+       "justificació d'assistència i contractació"
+      ],
+      [
+       "Servei públic d'ocupació",
+       "Alumnat en recerca de feina",
+       "intangible",
+       "derivació d'alumnes i orientació",
+       "intangible",
+       "assistència i dades d'inserció"
+      ],
+      [
+       "Formadors acreditats",
+       "Alumnat en recerca de feina",
+       "tangible",
+       "mòduls, continguts i avaluació",
+       "intangible",
+       "constància i opinió del curs"
+      ],
+      [
+       "Alumnat en recerca de feina",
+       "Gerència del centre acreditat",
+       "intangible",
+       "constància fins al final",
+       "tangible",
+       "acreditació oficial gratuïta"
+      ],
+      [
+       "Gerència del centre acreditat",
+       "Formadors acreditats",
+       "tangible",
+       "contracte per hores de docència",
+       "tangible",
+       "programació i control de qualitat"
+      ],
+      [
+       "Empreses de pràctiques no laborals",
+       "Alumnat en recerca de feina",
+       "intangible",
+       "pràctiques no laborals i tutoria",
+       "intangible",
+       "mans i candidats per contractar"
+      ],
+      [
+       "Proveïdor d'aules i equips",
+       "Gerència del centre acreditat",
+       "tangible",
+       "aules, equips i material homologat",
+       "tangible",
+       "lloguer i pagament per curs"
+      ],
+      [
+       "Gerència del centre acreditat",
+       "Oficina d'inserció de l'ajuntament",
+       "intangible",
+       "alumnes que acaben i difusió",
+       "intangible",
+       "col·laboració i anunci d'ofertes"
+      ],
+      [
+       "Oficina d'inserció de l'ajuntament",
+       "Empreses de pràctiques no laborals",
+       "intangible",
+       "ofertes de feina del territori",
+       "intangible",
+       "xarxa d'empreses i visibilitat"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Centro de certificados de profesionalidad",
+     "diu": "Para un centro acreditado que imparte certificados de profesionalidad y cursos subvencionados para personas en paro o que quieren reciclarse.",
+     "roles": [
+      "Gerencia del centro acreditado",
+      "Alumnado en búsqueda de empleo",
+      "Formadores acreditados",
+      "Servicio público de empleo",
+      "Empresas de prácticas no laborales",
+      "Proveedor de aulas y equipos",
+      "Oficina de inserción del ayuntamiento"
+     ],
+     "centre": "Gerencia del centro acreditado",
+     "bona": "Que quien está en paro acabe el certificado, haga prácticas reales y salga con trabajo o con una pista clara.",
+     "passos": [
+      "Dibujar servicio de empleo, alumnos y empresas",
+      "Acreditar aulas y formadores",
+      "Seleccionar alumnos con la oficina de empleo",
+      "Pactar prácticas con las empresas",
+      "Justificar asistencia e inserción"
+     ],
+     "pairs": [
+      [
+       "Servicio público de empleo",
+       "Gerencia del centro acreditado",
+       "tangible",
+       "subvención por acción formativa",
+       "tangible",
+       "justificación de asistencia y contratación"
+      ],
+      [
+       "Servicio público de empleo",
+       "Alumnado en búsqueda de empleo",
+       "intangible",
+       "derivación de alumnos y orientación",
+       "intangible",
+       "asistencia y datos de inserción"
+      ],
+      [
+       "Formadores acreditados",
+       "Alumnado en búsqueda de empleo",
+       "tangible",
+       "módulos, contenidos y evaluación",
+       "intangible",
+       "constancia y opinión del curso"
+      ],
+      [
+       "Alumnado en búsqueda de empleo",
+       "Gerencia del centro acreditado",
+       "intangible",
+       "constancia hasta el final",
+       "tangible",
+       "acreditación oficial gratuita"
+      ],
+      [
+       "Gerencia del centro acreditado",
+       "Formadores acreditados",
+       "tangible",
+       "contrato por horas de docencia",
+       "tangible",
+       "programación y control de calidad"
+      ],
+      [
+       "Empresas de prácticas no laborales",
+       "Alumnado en búsqueda de empleo",
+       "intangible",
+       "prácticas no laborales y tutoría",
+       "intangible",
+       "manos y candidatos para contratar"
+      ],
+      [
+       "Proveedor de aulas y equipos",
+       "Gerencia del centro acreditado",
+       "tangible",
+       "aulas, equipos y material homologado",
+       "tangible",
+       "alquiler y pago por curso"
+      ],
+      [
+       "Gerencia del centro acreditado",
+       "Oficina de inserción del ayuntamiento",
+       "intangible",
+       "alumnos que terminan y difusión",
+       "intangible",
+       "colaboración y anuncio de ofertas"
+      ],
+      [
+       "Oficina de inserción del ayuntamiento",
+       "Empresas de prácticas no laborales",
+       "intangible",
+       "ofertas de empleo del territorio",
+       "intangible",
+       "red de empresas y visibilidad"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Professional certificate training centre",
+     "diu": "For an accredited centre delivering professional certificates and funded courses for unemployed people or those retraining.",
+     "roles": [
+      "Accredited centre management",
+      "Job-seeking students",
+      "Accredited trainers",
+      "Public employment service",
+      "Companies offering unpaid placements",
+      "Classroom and equipment provider",
+      "Council job placement office"
+     ],
+     "centre": "Accredited centre management",
+     "bona": "Unemployed people finish the certificate, do real placements and leave with a job or a clear lead.",
+     "passos": [
+      "Map employment service, students and companies",
+      "Accredit classrooms and trainers",
+      "Select students with the job office",
+      "Agree placements with companies",
+      "Justify attendance and employment"
+     ],
+     "pairs": [
+      [
+       "Public employment service",
+       "Accredited centre management",
+       "tangible",
+       "grant per training action",
+       "tangible",
+       "proof of attendance and hiring"
+      ],
+      [
+       "Public employment service",
+       "Job-seeking students",
+       "intangible",
+       "referred students and guidance",
+       "intangible",
+       "attendance and employment data"
+      ],
+      [
+       "Accredited trainers",
+       "Job-seeking students",
+       "tangible",
+       "modules, content and assessment",
+       "intangible",
+       "persistence and course feedback"
+      ],
+      [
+       "Job-seeking students",
+       "Accredited centre management",
+       "intangible",
+       "persistence to the end",
+       "tangible",
+       "free official accreditation"
+      ],
+      [
+       "Accredited centre management",
+       "Accredited trainers",
+       "tangible",
+       "contract for teaching hours",
+       "tangible",
+       "programme and quality control"
+      ],
+      [
+       "Companies offering unpaid placements",
+       "Job-seeking students",
+       "intangible",
+       "unpaid placements and tutoring",
+       "intangible",
+       "hands and candidates to hire"
+      ],
+      [
+       "Classroom and equipment provider",
+       "Accredited centre management",
+       "tangible",
+       "classrooms, equipment and approved materials",
+       "tangible",
+       "rent and payment per course"
+      ],
+      [
+       "Accredited centre management",
+       "Council job placement office",
+       "intangible",
+       "graduating students and outreach",
+       "intangible",
+       "cooperation and job ads"
+      ],
+      [
+       "Council job placement office",
+       "Companies offering unpaid placements",
+       "intangible",
+       "local job offers",
+       "intangible",
+       "company network and visibility"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_40",
+   "ofici": {
+    "icona": "🎓",
+    "paraules": "escuela superior, grado, máster, centro adscrito, créditos, trabajo final, prácticas, acreditación, escola superior, grau, màster, crèdits, treball final, acreditació",
+    "veda": {
+     "clau": [
+      "**Universitat → escola adscrita: el títol oficial.** Sense adscripció, el grau no val.",
+      "**Professionals en actiu → alumnes: l'ofici d'avui.** És el que diferencia una escola petita.",
+      "**Exalumnes → escola: feina, encàrrecs i prestigi.** La xarxa d'exalumnes és el millor anunci."
+     ],
+     "falta": [
+      "El que l'escola aprèn de l'avaluació de l'agència de qualitat",
+      "La beca per a qui té talent i no pot pagar"
+     ],
+     "preguntes": [
+      "Quants professors treballen també fora de l'escola?",
+      "Què us demana la universitat per renovar l'adscripció?",
+      "On treballen els vostres exalumnes?"
+     ],
+     "senyals": [
+      "L'agència de qualitat renova sense condicions",
+      "Els exalumnes tornen com a professors",
+      "Les empreses encarreguen projectes als alumnes"
+     ]
+    },
+    "ca": {
+     "nom": "Escola superior privada adscrita",
+     "diu": "Per a una escola superior petita (disseny, turisme, arts, salut) adscrita a una universitat, que imparteix graus i màsters amb professorat en actiu.",
+     "roles": [
+      "Direcció acadèmica de l'escola",
+      "Estudiants de grau i màster",
+      "Professorat en actiu",
+      "Universitat que adscriu",
+      "Agència de qualitat universitària",
+      "Xarxa d'exalumnes i empreses",
+      "Equip d'admissions i campus"
+     ],
+     "centre": "Direcció acadèmica de l'escola",
+     "bona": "Que l'estudiant aprengui l'ofici d'avui amb qui l'exerceix i surti amb xarxa i encàrrecs.",
+     "passos": [
+      "Dibuixar universitat, agència, estudiants i exalumnes",
+      "Pactar crèdits i títols amb la universitat",
+      "Fitxar professionals en actiu",
+      "Obrir projectes reals amb empreses",
+      "Preparar l'acreditació amb dades"
+     ],
+     "pairs": [
+      [
+       "Universitat que adscriu",
+       "Direcció acadèmica de l'escola",
+       "tangible",
+       "títol oficial i supervisió acadèmica",
+       "tangible",
+       "cànon per estudiant i compliment de la normativa"
+      ],
+      [
+       "Estudiants de grau i màster",
+       "Direcció acadèmica de l'escola",
+       "tangible",
+       "matrícula i pagament per crèdits",
+       "tangible",
+       "plaça, espais del campus i servei de tutoria"
+      ],
+      [
+       "Professorat en actiu",
+       "Estudiants de grau i màster",
+       "tangible",
+       "classes, tallers i treball final",
+       "intangible",
+       "curiositat i projectes de producció pròpia"
+      ],
+      [
+       "Agència de qualitat universitària",
+       "Direcció acadèmica de l'escola",
+       "intangible",
+       "informe d'avaluació i criteris",
+       "intangible",
+       "dades, memòria i pla de millora"
+      ],
+      [
+       "Xarxa d'exalumnes i empreses",
+       "Estudiants de grau i màster",
+       "intangible",
+       "pràctiques, encàrrecs i mentoria",
+       "intangible",
+       "talent jove i lliuraments a temps"
+      ],
+      [
+       "Estudiants de grau i màster",
+       "Xarxa d'exalumnes i empreses",
+       "intangible",
+       "treballs que es mostren a les xarxes",
+       "intangible",
+       "visibilitat per a la xarxa d'exalumnes"
+      ],
+      [
+       "Equip d'admissions i campus",
+       "Direcció acadèmica de l'escola",
+       "intangible",
+       "promoció i atenció a candidats",
+       "tangible",
+       "pressupost de campanyes i agenda"
+      ],
+      [
+       "Direcció acadèmica de l'escola",
+       "Professorat en actiu",
+       "tangible",
+       "contracte per assignatura i formació docent",
+       "intangible",
+       "experiència de l'ofici i prestigi"
+      ],
+      [
+       "Xarxa d'exalumnes i empreses",
+       "Professorat en actiu",
+       "intangible",
+       "casos reals per a l'aula",
+       "intangible",
+       "col·laboració i professors convidats"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Escuela superior privada adscrita",
+     "diu": "Para una escuela superior pequeña (diseño, turismo, artes, salud) adscrita a una universidad, que imparte grados y másteres con profesorado en activo.",
+     "roles": [
+      "Dirección académica de la escuela",
+      "Estudiantes de grado y máster",
+      "Profesorado en activo",
+      "Universidad que adscribe",
+      "Agencia de calidad universitaria",
+      "Red de exalumnos y empresas",
+      "Equipo de admisiones y campus"
+     ],
+     "centre": "Dirección académica de la escuela",
+     "bona": "Que el estudiante aprenda el oficio de hoy con quien lo ejerce y salga con red y encargos.",
+     "passos": [
+      "Dibujar universidad, agencia, estudiantes y exalumnos",
+      "Pactar créditos y títulos con la universidad",
+      "Fichar profesionales en activo",
+      "Abrir proyectos reales con empresas",
+      "Preparar la acreditación con datos"
+     ],
+     "pairs": [
+      [
+       "Universidad que adscribe",
+       "Dirección académica de la escuela",
+       "tangible",
+       "título oficial y supervisión académica",
+       "tangible",
+       "canon por estudiante y cumplimiento de la normativa"
+      ],
+      [
+       "Estudiantes de grado y máster",
+       "Dirección académica de la escuela",
+       "tangible",
+       "matrícula y pago por créditos",
+       "tangible",
+       "plaza, espacios del campus y servicio de tutoría"
+      ],
+      [
+       "Profesorado en activo",
+       "Estudiantes de grado y máster",
+       "tangible",
+       "clases, talleres y trabajo final",
+       "intangible",
+       "curiosidad y proyectos de producción propia"
+      ],
+      [
+       "Agencia de calidad universitaria",
+       "Dirección académica de la escuela",
+       "intangible",
+       "informe de evaluación y criterios",
+       "intangible",
+       "datos, memoria y plan de mejora"
+      ],
+      [
+       "Red de exalumnos y empresas",
+       "Estudiantes de grado y máster",
+       "intangible",
+       "prácticas, encargos y mentoría",
+       "intangible",
+       "talento joven y entregas a tiempo"
+      ],
+      [
+       "Estudiantes de grado y máster",
+       "Red de exalumnos y empresas",
+       "intangible",
+       "trabajos que se muestran en redes",
+       "intangible",
+       "visibilidad para la red de exalumnos"
+      ],
+      [
+       "Equipo de admisiones y campus",
+       "Dirección académica de la escuela",
+       "intangible",
+       "promoción y atención a candidatos",
+       "tangible",
+       "presupuesto de campañas y agenda"
+      ],
+      [
+       "Dirección académica de la escuela",
+       "Profesorado en activo",
+       "tangible",
+       "contrato por asignatura y formación docente",
+       "intangible",
+       "experiencia del oficio y prestigio"
+      ],
+      [
+       "Red de exalumnos y empresas",
+       "Profesorado en activo",
+       "intangible",
+       "casos reales para el aula",
+       "intangible",
+       "colaboración y profesores invitados"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Affiliated private higher education school",
+     "diu": "For a small higher education school (design, tourism, arts, health) affiliated to a university, offering degrees and masters taught by working professionals.",
+     "roles": [
+      "School academic management",
+      "Degree and master students",
+      "Working professional teachers",
+      "Affiliating university",
+      "University quality agency",
+      "Alumni and company network",
+      "Admissions and campus team"
+     ],
+     "centre": "School academic management",
+     "bona": "Students learn today's trade from those who practise it and leave with a network and commissions.",
+     "passos": [
+      "Map university, agency, students and alumni",
+      "Agree credits and degrees with the university",
+      "Hire working professionals",
+      "Open real projects with companies",
+      "Prepare accreditation with data"
+     ],
+     "pairs": [
+      [
+       "Affiliating university",
+       "School academic management",
+       "tangible",
+       "official degree and academic supervision",
+       "tangible",
+       "fee per student and regulatory compliance"
+      ],
+      [
+       "Degree and master students",
+       "School academic management",
+       "tangible",
+       "enrolment and payment per credit",
+       "tangible",
+       "place, campus spaces and tutoring service"
+      ],
+      [
+       "Working professional teachers",
+       "Degree and master students",
+       "tangible",
+       "lessons, workshops and final project",
+       "intangible",
+       "curiosity and own production projects"
+      ],
+      [
+       "University quality agency",
+       "School academic management",
+       "intangible",
+       "assessment report and criteria",
+       "intangible",
+       "data, report and improvement plan"
+      ],
+      [
+       "Alumni and company network",
+       "Degree and master students",
+       "intangible",
+       "internships, commissions and mentoring",
+       "intangible",
+       "young talent and on-time delivery"
+      ],
+      [
+       "Degree and master students",
+       "Alumni and company network",
+       "intangible",
+       "work shown on social media",
+       "intangible",
+       "visibility for the alumni network"
+      ],
+      [
+       "Admissions and campus team",
+       "School academic management",
+       "intangible",
+       "promotion and candidate support",
+       "tangible",
+       "campaign budget and schedule"
+      ],
+      [
+       "School academic management",
+       "Working professional teachers",
+       "tangible",
+       "per-subject contract and teacher training",
+       "intangible",
+       "trade experience and prestige"
+      ],
+      [
+       "Alumni and company network",
+       "Working professional teachers",
+       "intangible",
+       "real cases for the classroom",
+       "intangible",
+       "cooperation and guest teachers"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_53",
+   "ofici": {
+    "icona": "🚗",
+    "paraules": "autoescuela, carnet, permiso de conducir, teórico, prácticas, examen, coche de doble mando, profesor, autoescola, carnet de conduir, pràctiques, examen",
+    "veda": {
+     "clau": [
+      "**Professor → alumne: seguretat al volant.** Aprovar no és el mateix que saber conduir.",
+      "**Trànsit → autoescola: les places d'examen.** Sense data d'examen, l'alumne s'atura i se'n va.",
+      "**Alumne aprovat → amics: la recomanació.** El carnet es tria per qui l'ha tret."
+     ],
+     "falta": [
+      "El que l'alumne fa malament que no surt a l'examen",
+      "La revisió del cotxe de doble comandament"
+     ],
+     "preguntes": [
+      "Quantes classes pràctiques fa de mitjana un alumne?",
+      "Quant espereu per a una data d'examen?",
+      "Qui us recomana?"
+     ],
+     "senyals": [
+      "Aprovats a la primera",
+      "Places d'examen sense esperes llargues",
+      "Germans i amics que vénen recomanats"
+     ]
+    },
+    "ca": {
+     "nom": "Autoescola",
+     "diu": "Per a una autoescola de barri que prepara el teòric i les pràctiques del carnet de conduir i porta l'alumne fins a l'examen.",
+     "roles": [
+      "Propietària de l'autoescola",
+      "Alumnat que es treu el carnet",
+      "Professors de formació viària",
+      "Prefectura de trànsit",
+      "Taller i rènting del cotxe de doble comandament",
+      "Alumne aprovat que recomana",
+      "Plataforma de tests i teòric"
+     ],
+     "centre": "Propietària de l'autoescola",
+     "bona": "Que l'alumne aprovi sabent conduir amb seguretat i no només passant l'examen.",
+     "passos": [
+      "Dibuixar alumnes, professors i trànsit",
+      "Ordenar el teòric amb tests en línia",
+      "Planificar pràctiques per nivell",
+      "Reservar places d'examen a temps",
+      "Demanar la recomanació en aprovar"
+     ],
+     "pairs": [
+      [
+       "Alumnat que es treu el carnet",
+       "Propietària de l'autoescola",
+       "tangible",
+       "matrícula, pagament per classe i taxes",
+       "tangible",
+       "reserva de pràctiques, material i agenda"
+      ],
+      [
+       "Professors de formació viària",
+       "Alumnat que es treu el carnet",
+       "tangible",
+       "classes pràctiques al volant",
+       "intangible",
+       "confiança i avisos del que costa"
+      ],
+      [
+       "Prefectura de trànsit",
+       "Propietària de l'autoescola",
+       "tangible",
+       "places d'examen i normativa viària",
+       "tangible",
+       "presentació d'alumnes i compliment"
+      ],
+      [
+       "Prefectura de trànsit",
+       "Alumnat que es treu el carnet",
+       "tangible",
+       "examen pràctic i teòric",
+       "intangible",
+       "carnet de conduir"
+      ],
+      [
+       "Taller i rènting del cotxe de doble comandament",
+       "Propietària de l'autoescola",
+       "tangible",
+       "cotxe de doble comandament i manteniment",
+       "tangible",
+       "quota del rènting i assegurança"
+      ],
+      [
+       "Alumne aprovat que recomana",
+       "Alumnat que es treu el carnet",
+       "intangible",
+       "recomanació a amics i ressenya",
+       "intangible",
+       "descompte per a l'amic i comunitat d'exalumnes"
+      ],
+      [
+       "Propietària de l'autoescola",
+       "Professors de formació viària",
+       "tangible",
+       "hores, contracte i formació de professor",
+       "intangible",
+       "dedicació i qualitat a les classes"
+      ],
+      [
+       "Plataforma de tests i teòric",
+       "Propietària de l'autoescola",
+       "intangible",
+       "tests, continguts i dades de progrés",
+       "intangible",
+       "llicències pagades i difusió"
+      ],
+      [
+       "Professors de formació viària",
+       "Propietària de l'autoescola",
+       "intangible",
+       "com va cada alumne",
+       "intangible",
+       "decisió de quan presentar-lo"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Autoescuela",
+     "diu": "Para una autoescuela de barrio que prepara el teórico y las prácticas del permiso de conducir y lleva al alumno hasta el examen.",
+     "roles": [
+      "Propietaria de la autoescuela",
+      "Alumnado que se saca el carnet",
+      "Profesores de formación vial",
+      "Jefatura de tráfico",
+      "Taller y renting del coche de doble mando",
+      "Alumno aprobado que recomienda",
+      "Plataforma de test y teórico"
+     ],
+     "centre": "Propietaria de la autoescuela",
+     "bona": "Que el alumno apruebe sabiendo conducir con seguridad y no solo pasando el examen.",
+     "passos": [
+      "Dibujar alumnos, profesores y tráfico",
+      "Ordenar el teórico con test en línea",
+      "Planificar prácticas por nivel",
+      "Reservar plazas de examen a tiempo",
+      "Pedir la recomendación al aprobar"
+     ],
+     "pairs": [
+      [
+       "Alumnado que se saca el carnet",
+       "Propietaria de la autoescuela",
+       "tangible",
+       "matrícula, pago por clase y tasas",
+       "tangible",
+       "reserva de prácticas, material y agenda"
+      ],
+      [
+       "Profesores de formación vial",
+       "Alumnado que se saca el carnet",
+       "tangible",
+       "clases prácticas al volante",
+       "intangible",
+       "confianza y avisos de lo que cuesta"
+      ],
+      [
+       "Jefatura de tráfico",
+       "Propietaria de la autoescuela",
+       "tangible",
+       "plazas de examen y normativa vial",
+       "tangible",
+       "presentación de alumnos y cumplimiento"
+      ],
+      [
+       "Jefatura de tráfico",
+       "Alumnado que se saca el carnet",
+       "tangible",
+       "examen práctico y teórico",
+       "intangible",
+       "permiso de conducir"
+      ],
+      [
+       "Taller y renting del coche de doble mando",
+       "Propietaria de la autoescuela",
+       "tangible",
+       "coche de doble mando y mantenimiento",
+       "tangible",
+       "cuota del renting y seguro"
+      ],
+      [
+       "Alumno aprobado que recomienda",
+       "Alumnado que se saca el carnet",
+       "intangible",
+       "recomendación a amigos y reseña",
+       "intangible",
+       "descuento para el amigo y comunidad de exalumnos"
+      ],
+      [
+       "Propietaria de la autoescuela",
+       "Profesores de formación vial",
+       "tangible",
+       "horas, contrato y formación de profesor",
+       "intangible",
+       "dedicación y calidad en las clases"
+      ],
+      [
+       "Plataforma de test y teórico",
+       "Propietaria de la autoescuela",
+       "intangible",
+       "test, contenidos y datos de progreso",
+       "intangible",
+       "licencias pagadas y difusión"
+      ],
+      [
+       "Profesores de formación vial",
+       "Propietaria de la autoescuela",
+       "intangible",
+       "cómo va cada alumno",
+       "intangible",
+       "decisión de cuándo presentarlo"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Driving school",
+     "diu": "For a neighbourhood driving school that prepares the theory and practical lessons for the driving licence and takes the student to the exam.",
+     "roles": [
+      "Driving school owner",
+      "Students getting their licence",
+      "Road training instructors",
+      "Traffic authority",
+      "Garage and dual-control car leasing",
+      "Passed student who recommends",
+      "Theory test platform"
+     ],
+     "centre": "Driving school owner",
+     "bona": "Students pass knowing how to drive safely, not just how to pass the exam.",
+     "passos": [
+      "Map students, instructors and traffic authority",
+      "Order theory with online tests",
+      "Plan practical lessons by level",
+      "Book exam slots in time",
+      "Ask for a recommendation on passing"
+     ],
+     "pairs": [
+      [
+       "Students getting their licence",
+       "Driving school owner",
+       "tangible",
+       "enrolment, payment per lesson and fees",
+       "tangible",
+       "lesson booking, materials and schedule"
+      ],
+      [
+       "Road training instructors",
+       "Students getting their licence",
+       "tangible",
+       "practical driving lessons",
+       "intangible",
+       "confidence and notice of what is hard"
+      ],
+      [
+       "Traffic authority",
+       "Driving school owner",
+       "tangible",
+       "exam slots and road regulations",
+       "tangible",
+       "students presented and compliance"
+      ],
+      [
+       "Traffic authority",
+       "Students getting their licence",
+       "tangible",
+       "practical and theory exam",
+       "intangible",
+       "driving licence"
+      ],
+      [
+       "Garage and dual-control car leasing",
+       "Driving school owner",
+       "tangible",
+       "dual-control car and maintenance",
+       "tangible",
+       "leasing fee and insurance"
+      ],
+      [
+       "Passed student who recommends",
+       "Students getting their licence",
+       "intangible",
+       "recommendation to friends and review",
+       "intangible",
+       "discount for the friend and alumni community"
+      ],
+      [
+       "Driving school owner",
+       "Road training instructors",
+       "tangible",
+       "hours, contract and instructor training",
+       "intangible",
+       "dedication and quality in lessons"
+      ],
+      [
+       "Theory test platform",
+       "Driving school owner",
+       "intangible",
+       "tests, content and progress data",
+       "intangible",
+       "licences paid and promotion"
+      ],
+      [
+       "Road training instructors",
+       "Driving school owner",
+       "intangible",
+       "how each student is doing",
+       "intangible",
+       "decision on when to present them"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_61",
+   "ofici": {
+    "icona": "🧑‍🏫",
+    "paraules": "clases particulares, profesores, tutores, refuerzo, plataforma, academia, reserva, valoraciones, classes particulars, professors, reforç, plataforma, valoracions",
+    "veda": {
+     "clau": [
+      "**Família → plataforma: confiança per triar a cegues.** Les valoracions fan la feina del boca a boca.",
+      "**Tutor → plataforma: disponibilitat i bona feina.** Un bon tutor que se'n va s'emporta els alumnes.",
+      "**Escola → família: el problema que cal reforçar.** El tutor treballa millor si sap què diu l'escola."
+     ],
+     "falta": [
+      "Què passa quan família i tutor es tracten fora de la plataforma",
+      "La protecció de menors en classes a casa"
+     ],
+     "preguntes": [
+      "Quants tutors fan més de cinc classes a la setmana?",
+      "Què passa quan una família vol canviar de tutor?",
+      "Com comproveu els antecedents dels tutors?"
+     ],
+     "senyals": [
+      "Les famílies reserven el segon trimestre",
+      "Els tutors bons no marxen",
+      "Les valoracions són sinceres"
+     ]
+    },
+    "ca": {
+     "nom": "Plataforma de professors particulars",
+     "diu": "Per a una petita plataforma o acadèmia que posa en contacte famílies i estudiants amb professors particulars, cobra la reserva i respon si alguna cosa falla.",
+     "roles": [
+      "Fundadora i gerent de la plataforma",
+      "Famílies i estudiants",
+      "Professors particulars",
+      "Escola de l'alumne",
+      "Passarel·la de pagament",
+      "Registre d'antecedents i assegurances",
+      "Comunitat de tutors"
+     ],
+     "centre": "Fundadora i gerent de la plataforma",
+     "bona": "Que la família trobi el tutor que el seu fill necessita i el tutor tingui alumnes sense perseguir-los.",
+     "passos": [
+      "Dibuixar famílies, tutors i escola",
+      "Verificar cada tutor abans de publicar-lo",
+      "Ordenar reserva, pagament i cancel·lació",
+      "Demanar valoració després de cada classe",
+      "Cuidar els tutors que repeteixen"
+     ],
+     "pairs": [
+      [
+       "Famílies i estudiants",
+       "Fundadora i gerent de la plataforma",
+       "tangible",
+       "reserva i pagament per bo de classes",
+       "tangible",
+       "tutor verificat i canvi garantit"
+      ],
+      [
+       "Fundadora i gerent de la plataforma",
+       "Famílies i estudiants",
+       "intangible",
+       "seguiment i avís si alguna cosa falla",
+       "intangible",
+       "confiança i valoracions sinceres"
+      ],
+      [
+       "Professors particulars",
+       "Fundadora i gerent de la plataforma",
+       "intangible",
+       "disponibilitat i perfil a l'app",
+       "tangible",
+       "comissió baixa i cobrament a temps"
+      ],
+      [
+       "Professors particulars",
+       "Famílies i estudiants",
+       "tangible",
+       "classes de reforç i deures",
+       "intangible",
+       "opinió i progrés de l'alumne"
+      ],
+      [
+       "Escola de l'alumne",
+       "Famílies i estudiants",
+       "intangible",
+       "què li costa a l'alumne",
+       "intangible",
+       "sessió enfocada en el que importa"
+      ],
+      [
+       "Passarel·la de pagament",
+       "Fundadora i gerent de la plataforma",
+       "tangible",
+       "cobrament, facturació i devolucions",
+       "tangible",
+       "comissió per transacció"
+      ],
+      [
+       "Fundadora i gerent de la plataforma",
+       "Registre d'antecedents i assegurances",
+       "tangible",
+       "certificat d'antecedents i pòlissa",
+       "tangible",
+       "compliment de la normativa de menors"
+      ],
+      [
+       "Comunitat de tutors",
+       "Professors particulars",
+       "intangible",
+       "materials, consells i formació entre iguals",
+       "intangible",
+       "continguts i difusió entre tutors"
+      ],
+      [
+       "Famílies i estudiants",
+       "Professors particulars",
+       "intangible",
+       "ressenya del tutor al web",
+       "intangible",
+       "tutor que es queda i promoció del seu perfil"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Plataforma de profesores particulares",
+     "diu": "Para una pequeña plataforma o academia que pone en contacto a familias y estudiantes con profesores particulares, cobra la reserva y responde si algo falla.",
+     "roles": [
+      "Fundadora y gerente de la plataforma",
+      "Familias y estudiantes",
+      "Profesores particulares",
+      "Escuela del alumno",
+      "Pasarela de pago",
+      "Registro de antecedentes y seguros",
+      "Comunidad de tutores"
+     ],
+     "centre": "Fundadora y gerente de la plataforma",
+     "bona": "Que la familia encuentre al tutor que su hijo necesita y el tutor tenga alumnos sin perseguirlos.",
+     "passos": [
+      "Dibujar familias, tutores y escuela",
+      "Verificar a cada tutor antes de publicarlo",
+      "Ordenar reserva, pago y cancelación",
+      "Pedir valoración tras cada clase",
+      "Cuidar a los tutores que repiten"
+     ],
+     "pairs": [
+      [
+       "Familias y estudiantes",
+       "Fundadora y gerente de la plataforma",
+       "tangible",
+       "reserva y pago por bono de clases",
+       "tangible",
+       "tutor verificado y cambio garantizado"
+      ],
+      [
+       "Fundadora y gerente de la plataforma",
+       "Familias y estudiantes",
+       "intangible",
+       "seguimiento y aviso si algo falla",
+       "intangible",
+       "confianza y valoraciones sinceras"
+      ],
+      [
+       "Profesores particulares",
+       "Fundadora y gerente de la plataforma",
+       "intangible",
+       "disponibilidad y perfil en la app",
+       "tangible",
+       "comisión baja y cobro a tiempo"
+      ],
+      [
+       "Profesores particulares",
+       "Familias y estudiantes",
+       "tangible",
+       "clases de refuerzo y deberes",
+       "intangible",
+       "opinión y progreso del alumno"
+      ],
+      [
+       "Escuela del alumno",
+       "Familias y estudiantes",
+       "intangible",
+       "qué le cuesta al alumno",
+       "intangible",
+       "sesión enfocada en lo que importa"
+      ],
+      [
+       "Pasarela de pago",
+       "Fundadora y gerente de la plataforma",
+       "tangible",
+       "cobro, facturación y devoluciones",
+       "tangible",
+       "comisión por transacción"
+      ],
+      [
+       "Fundadora y gerente de la plataforma",
+       "Registro de antecedentes y seguros",
+       "tangible",
+       "certificado de antecedentes y póliza",
+       "tangible",
+       "cumplimiento de la normativa de menores"
+      ],
+      [
+       "Comunidad de tutores",
+       "Profesores particulares",
+       "intangible",
+       "materiales, consejos y formación entre iguales",
+       "intangible",
+       "contenidos y difusión entre tutores"
+      ],
+      [
+       "Familias y estudiantes",
+       "Profesores particulares",
+       "intangible",
+       "reseña del tutor en la web",
+       "intangible",
+       "tutor que se queda y promoción de su perfil"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Private tutoring platform",
+     "diu": "For a small platform or academy that connects families and students with private tutors, takes the booking payment and responds if something goes wrong.",
+     "roles": [
+      "Platform founder and manager",
+      "Families and students",
+      "Private tutors",
+      "Student's school",
+      "Payment gateway",
+      "Background check and insurance registry",
+      "Tutor community"
+     ],
+     "centre": "Platform founder and manager",
+     "bona": "The family finds the tutor their child needs and tutors get students without chasing them.",
+     "passos": [
+      "Map families, tutors and school",
+      "Verify each tutor before listing",
+      "Order booking, payment and cancellation",
+      "Ask for a rating after each lesson",
+      "Look after tutors who stay"
+     ],
+     "pairs": [
+      [
+       "Families and students",
+       "Platform founder and manager",
+       "tangible",
+       "booking and payment by lesson pack",
+       "tangible",
+       "verified tutor and guaranteed swap"
+      ],
+      [
+       "Platform founder and manager",
+       "Families and students",
+       "intangible",
+       "follow-up and alert if something fails",
+       "intangible",
+       "trust and honest ratings"
+      ],
+      [
+       "Private tutors",
+       "Platform founder and manager",
+       "intangible",
+       "availability and profile in the app",
+       "tangible",
+       "low commission and timely payout"
+      ],
+      [
+       "Private tutors",
+       "Families and students",
+       "tangible",
+       "catch-up lessons and homework",
+       "intangible",
+       "feedback and student progress"
+      ],
+      [
+       "Student's school",
+       "Families and students",
+       "intangible",
+       "what the student struggles with",
+       "intangible",
+       "session focused on what matters"
+      ],
+      [
+       "Payment gateway",
+       "Platform founder and manager",
+       "tangible",
+       "collection, invoicing and refunds",
+       "tangible",
+       "commission per transaction"
+      ],
+      [
+       "Platform founder and manager",
+       "Background check and insurance registry",
+       "tangible",
+       "background certificate and policy",
+       "tangible",
+       "compliance with child protection rules"
+      ],
+      [
+       "Tutor community",
+       "Private tutors",
+       "intangible",
+       "materials, tips and peer training",
+       "intangible",
+       "content and word among tutors"
+      ],
+      [
+       "Families and students",
+       "Private tutors",
+       "intangible",
+       "tutor review on the website",
+       "intangible",
+       "tutor who stays and profile promotion"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-85_69",
+   "ofici": {
+    "icona": "🧭",
+    "paraules": "orientación, psicopedagogía, evaluación, dislexia, altas capacidades, logopedia, apoyo escolar, orientació, psicopedagogia, avaluació, dislèxia, altes capacitats, logopèdia",
+    "veda": {
+     "clau": [
+      "**Gabinet → família: entendre què li passa.** L'informe posa paraules al que la família intuïa.",
+      "**Gabinet → escola: pautes que la mestra pot aplicar.** Sense coordinació, l'informe es queda al calaix.",
+      "**Pediatra → família: la derivació.** El primer pas sovint el fa la consulta."
+     ],
+     "falta": [
+      "El seguiment un curs després de l'informe",
+      "Com arriba l'informe a l'equip de l'escola pública"
+     ],
+     "preguntes": [
+      "Qui us deriva més famílies?",
+      "Com us coordineu amb l'escola de cada alumne?",
+      "Quant temps passa entre la primera trucada i l'informe?"
+     ],
+     "senyals": [
+      "Les escoles demanen reunió amb vosaltres",
+      "Les famílies tornen per a un germà",
+      "Els informes es fan servir a classe"
+     ]
+    },
+    "ca": {
+     "nom": "Gabinet d'orientació i suport educatiu",
+     "diu": "Per a un gabinet psicopedagògic privat que avalua dificultats d'aprenentatge, orienta famílies i es coordina amb les escoles.",
+     "roles": [
+      "Direcció del gabinet",
+      "Famílies que consulten",
+      "Escola de l'alumne",
+      "Equip de psicopedagogues i logopedes",
+      "Pediatria i salut mental infantil",
+      "Col·legi professional i asseguradora",
+      "Associació de famílies per la dislèxia"
+     ],
+     "centre": "Direcció del gabinet",
+     "bona": "Que la família entengui què li passa al seu fill i l'escola sàpiga què fer a classe el dilluns.",
+     "passos": [
+      "Dibuixar famílies, escola i qui deriva",
+      "Ordenar entrevista, proves i informe",
+      "Pactar amb la família què es comparteix amb l'escola",
+      "Coordinar pautes amb la tutora",
+      "Revisar al curs següent"
+     ],
+     "pairs": [
+      [
+       "Famílies que consulten",
+       "Direcció del gabinet",
+       "tangible",
+       "primera consulta i pagament de l'avaluació",
+       "tangible",
+       "informe elaborat i pla per escrit"
+      ],
+      [
+       "Direcció del gabinet",
+       "Famílies que consulten",
+       "tangible",
+       "sessions de suport i material de reeducació",
+       "intangible",
+       "confiança i constància de la família"
+      ],
+      [
+       "Escola de l'alumne",
+       "Direcció del gabinet",
+       "intangible",
+       "observació de l'aula i dades",
+       "intangible",
+       "pautes per aplicar a classe"
+      ],
+      [
+       "Direcció del gabinet",
+       "Equip de psicopedagogues i logopedes",
+       "intangible",
+       "direcció del cas i supervisió",
+       "intangible",
+       "hores, formació i revisió de qualitat"
+      ],
+      [
+       "Pediatria i salut mental infantil",
+       "Famílies que consulten",
+       "intangible",
+       "derivació i criteris mèdics",
+       "intangible",
+       "retorn de l'informe i col·laboració"
+      ],
+      [
+       "Col·legi professional i asseguradora",
+       "Direcció del gabinet",
+       "tangible",
+       "col·legiació, normativa i pòlissa",
+       "tangible",
+       "quota anual i compliment"
+      ],
+      [
+       "Associació de famílies per la dislèxia",
+       "Direcció del gabinet",
+       "intangible",
+       "famílies que busquen ajuda i difusió",
+       "intangible",
+       "xerrades gratuïtes i visibilitat"
+      ],
+      [
+       "Escola de l'alumne",
+       "Equip de psicopedagogues i logopedes",
+       "intangible",
+       "reunió de coordinació",
+       "intangible",
+       "agenda compartida i seguiment"
+      ],
+      [
+       "Famílies que consulten",
+       "Equip de psicopedagogues i logopedes",
+       "intangible",
+       "consentiment per compartir l'informe",
+       "intangible",
+       "protecció de dades del menor"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Gabinete de orientación y apoyo educativo",
+     "diu": "Para un gabinete psicopedagógico privado que evalúa dificultades de aprendizaje, orienta a familias y se coordina con las escuelas.",
+     "roles": [
+      "Dirección del gabinete",
+      "Familias que consultan",
+      "Escuela del alumno",
+      "Equipo de psicopedagogas y logopedas",
+      "Pediatría y salud mental infantil",
+      "Colegio profesional y aseguradora",
+      "Asociación de familias por la dislexia"
+     ],
+     "centre": "Dirección del gabinete",
+     "bona": "Que la familia entienda qué le pasa a su hijo y la escuela sepa qué hacer en clase el lunes.",
+     "passos": [
+      "Dibujar familias, escuela y quien deriva",
+      "Ordenar entrevista, pruebas e informe",
+      "Pactar con la familia qué se comparte con la escuela",
+      "Coordinar pautas con la tutora",
+      "Revisar al curso siguiente"
+     ],
+     "pairs": [
+      [
+       "Familias que consultan",
+       "Dirección del gabinete",
+       "tangible",
+       "primera consulta y pago de la evaluación",
+       "tangible",
+       "informe elaborado y plan por escrito"
+      ],
+      [
+       "Dirección del gabinete",
+       "Familias que consultan",
+       "tangible",
+       "sesiones de apoyo y material de reeducación",
+       "intangible",
+       "confianza y constancia de la familia"
+      ],
+      [
+       "Escuela del alumno",
+       "Dirección del gabinete",
+       "intangible",
+       "observación del aula y datos",
+       "intangible",
+       "pautas para aplicar en clase"
+      ],
+      [
+       "Dirección del gabinete",
+       "Equipo de psicopedagogas y logopedas",
+       "intangible",
+       "dirección del caso y supervisión",
+       "intangible",
+       "horas, formación y revisión de calidad"
+      ],
+      [
+       "Pediatría y salud mental infantil",
+       "Familias que consultan",
+       "intangible",
+       "derivación y criterios médicos",
+       "intangible",
+       "retorno del informe y colaboración"
+      ],
+      [
+       "Colegio profesional y aseguradora",
+       "Dirección del gabinete",
+       "tangible",
+       "colegiación, normativa y póliza",
+       "tangible",
+       "cuota anual y cumplimiento"
+      ],
+      [
+       "Asociación de familias por la dislexia",
+       "Dirección del gabinete",
+       "intangible",
+       "familias que buscan ayuda y difusión",
+       "intangible",
+       "charlas gratuitas y visibilidad"
+      ],
+      [
+       "Escuela del alumno",
+       "Equipo de psicopedagogas y logopedas",
+       "intangible",
+       "reunión de coordinación",
+       "intangible",
+       "agenda compartida y seguimiento"
+      ],
+      [
+       "Familias que consultan",
+       "Equipo de psicopedagogas y logopedas",
+       "intangible",
+       "consentimiento para compartir el informe",
+       "intangible",
+       "protección de datos del menor"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Educational guidance and support practice",
+     "diu": "For a private educational psychology practice that assesses learning difficulties, guides families and coordinates with schools.",
+     "roles": [
+      "Practice management",
+      "Consulting families",
+      "Student's school",
+      "Educational psychologists and speech therapists",
+      "Paediatrics and child mental health",
+      "Professional body and insurer",
+      "Dyslexia families association"
+     ],
+     "centre": "Practice management",
+     "bona": "The family understands what is happening with their child and the school knows what to do in class on Monday.",
+     "passos": [
+      "Map families, school and who refers",
+      "Order interview, tests and report",
+      "Agree with the family what is shared with the school",
+      "Coordinate guidelines with the tutor",
+      "Review the following school year"
+     ],
+     "pairs": [
+      [
+       "Consulting families",
+       "Practice management",
+       "tangible",
+       "first consultation and assessment fee",
+       "tangible",
+       "crafted report and written plan"
+      ],
+      [
+       "Practice management",
+       "Consulting families",
+       "tangible",
+       "support sessions and remedial materials",
+       "intangible",
+       "trust and family persistence"
+      ],
+      [
+       "Student's school",
+       "Practice management",
+       "intangible",
+       "classroom observation and data",
+       "intangible",
+       "guidelines to apply in class"
+      ],
+      [
+       "Practice management",
+       "Educational psychologists and speech therapists",
+       "intangible",
+       "case leadership and supervision",
+       "intangible",
+       "hours, training and quality review"
+      ],
+      [
+       "Paediatrics and child mental health",
+       "Consulting families",
+       "intangible",
+       "referral and medical criteria",
+       "intangible",
+       "report feedback and cooperation"
+      ],
+      [
+       "Professional body and insurer",
+       "Practice management",
+       "tangible",
+       "membership, regulations and policy",
+       "tangible",
+       "annual fee and compliance"
+      ],
+      [
+       "Dyslexia families association",
+       "Practice management",
+       "intangible",
+       "families seeking help and outreach",
+       "intangible",
+       "free talks and visibility"
+      ],
+      [
+       "Student's school",
+       "Educational psychologists and speech therapists",
+       "intangible",
+       "coordination meeting",
+       "intangible",
+       "shared schedule and follow-up"
+      ],
+      [
+       "Consulting families",
+       "Educational psychologists and speech therapists",
+       "intangible",
+       "consent to share the report",
+       "intangible",
+       "protection of the child's data"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-90_11",
+   "ofici": {
+    "icona": "✍️",
+    "paraules": "escritora, compositor, novela, canción, derechos de autor, editorial, royalties, encargo, escriptora, compositor, novel·la, cançó, drets d'autor, editorial",
+    "veda": {
+     "clau": [
+      "**Editorial → autora: l'avançament i la confiança.** Sense avançament no hi ha temps per escriure.",
+      "**Entitat de gestió → autor: els drets que es reparteixen.** Cobrar el que sona exigeix registrar-ho tot.",
+      "**Lectors i oients → autor: la comunitat que espera l'obra.** És la que omple les presentacions."
+     ],
+     "falta": [
+      "El registre de cada obra i qui en té els drets",
+      "Els ingressos de mesos sense llibre ni disc nous"
+     ],
+     "preguntes": [
+      "Quines obres teniu registrades i on?",
+      "Qui us encarrega obra: editorial, productora o institució?",
+      "On és la vostra comunitat de lectors o oients?"
+     ],
+     "senyals": [
+      "Els encàrrecs arriben sense buscar-los",
+      "La liquidació de drets cada any és clara",
+      "Les presentacions s'omplen"
+     ]
+    },
+    "ca": {
+     "nom": "Creació literària i composició musical",
+     "diu": "Per a una autora o un compositor autònom que viu d'escriure, compondre i cobrar els seus drets, amb editorial, productora o encàrrecs.",
+     "roles": [
+      "Autora propietària dels drets",
+      "Editorial o discogràfica",
+      "Entitat de gestió de drets",
+      "Productora o institució que encarrega",
+      "Lectors i oients",
+      "Gestoria i assessoria fiscal",
+      "Llibreries i sales de presentació"
+     ],
+     "centre": "Autora propietària dels drets",
+     "bona": "Que l'obra arribi a qui l'espera i cada vegada que sona o es ven l'autora cobri el que li toca.",
+     "passos": [
+      "Dibuixar editorial, entitat de drets i comunitat",
+      "Registrar cada obra i qui en té els drets",
+      "Pactar avançament i liquidació",
+      "Buscar encàrrecs d'obra",
+      "Cuidar la comunitat entre obra i obra"
+     ],
+     "pairs": [
+      [
+       "Editorial o discogràfica",
+       "Autora propietària dels drets",
+       "tangible",
+       "avançament i contracte d'edició",
+       "tangible",
+       "manuscrit o màster lliurat"
+      ],
+      [
+       "Autora propietària dels drets",
+       "Editorial o discogràfica",
+       "tangible",
+       "obra acabada i correccions",
+       "intangible",
+       "confiança i equip d'edició per a la següent"
+      ],
+      [
+       "Entitat de gestió de drets",
+       "Autora propietària dels drets",
+       "tangible",
+       "liquidació anual de drets",
+       "tangible",
+       "registre de cada obra"
+      ],
+      [
+       "Productora o institució que encarrega",
+       "Autora propietària dels drets",
+       "tangible",
+       "encàrrec pagat amb data",
+       "tangible",
+       "creació a mida i estrena"
+      ],
+      [
+       "Lectors i oients",
+       "Autora propietària dels drets",
+       "intangible",
+       "opinió, ressenyes i compra",
+       "intangible",
+       "obra nova i proximitat a les xarxes"
+      ],
+      [
+       "Autora propietària dels drets",
+       "Gestoria i assessoria fiscal",
+       "tangible",
+       "dades d'ingressos i factures",
+       "tangible",
+       "declaració i quota d'autònom"
+      ],
+      [
+       "Llibreries i sales de presentació",
+       "Lectors i oients",
+       "intangible",
+       "presentació i venda d'exemplars",
+       "intangible",
+       "difusió de l'acte i públic"
+      ],
+      [
+       "Editorial o discogràfica",
+       "Lectors i oients",
+       "tangible",
+       "producció, distribució i promoció",
+       "intangible",
+       "catàleg viu i lectors fidels"
+      ],
+      [
+       "Productora o institució que encarrega",
+       "Llibreries i sales de presentació",
+       "intangible",
+       "espai per a l'estrena",
+       "intangible",
+       "col·laboració i programació de la temporada"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Creación literaria y composición musical",
+     "diu": "Para una autora o un compositor autónomo que vive de escribir, componer y cobrar sus derechos, con editorial, productora o encargos.",
+     "roles": [
+      "Autora propietaria de los derechos",
+      "Editorial o discográfica",
+      "Entidad de gestión de derechos",
+      "Productora o institución que encarga",
+      "Lectores y oyentes",
+      "Gestoría y asesoría fiscal",
+      "Librerías y salas de presentación"
+     ],
+     "centre": "Autora propietaria de los derechos",
+     "bona": "Que la obra llegue a quien la espera y cada vez que suena o se vende la autora cobre lo que le toca.",
+     "passos": [
+      "Dibujar editorial, entidad de derechos y comunidad",
+      "Registrar cada obra y quién tiene los derechos",
+      "Pactar anticipo y liquidación",
+      "Buscar encargos de obra",
+      "Cuidar a la comunidad entre obra y obra"
+     ],
+     "pairs": [
+      [
+       "Editorial o discográfica",
+       "Autora propietaria de los derechos",
+       "tangible",
+       "anticipo y contrato de edición",
+       "tangible",
+       "manuscrito o máster entregado"
+      ],
+      [
+       "Autora propietaria de los derechos",
+       "Editorial o discográfica",
+       "tangible",
+       "obra terminada y correcciones",
+       "intangible",
+       "confianza y equipo de edición para la siguiente"
+      ],
+      [
+       "Entidad de gestión de derechos",
+       "Autora propietaria de los derechos",
+       "tangible",
+       "liquidación anual de derechos",
+       "tangible",
+       "registro de cada obra"
+      ],
+      [
+       "Productora o institución que encarga",
+       "Autora propietaria de los derechos",
+       "tangible",
+       "encargo pagado con fecha",
+       "tangible",
+       "creación a medida y estreno"
+      ],
+      [
+       "Lectores y oyentes",
+       "Autora propietaria de los derechos",
+       "intangible",
+       "opinión, reseñas y compra",
+       "intangible",
+       "obra nueva y cercanía en redes"
+      ],
+      [
+       "Autora propietaria de los derechos",
+       "Gestoría y asesoría fiscal",
+       "tangible",
+       "datos de ingresos y facturas",
+       "tangible",
+       "declaración y cuota de autónomo"
+      ],
+      [
+       "Librerías y salas de presentación",
+       "Lectores y oyentes",
+       "intangible",
+       "presentación y venta de ejemplares",
+       "intangible",
+       "difusión del evento y público"
+      ],
+      [
+       "Editorial o discográfica",
+       "Lectores y oyentes",
+       "tangible",
+       "producción, distribución y promoción",
+       "intangible",
+       "catálogo vivo y lectores fieles"
+      ],
+      [
+       "Productora o institución que encarga",
+       "Librerías y salas de presentación",
+       "intangible",
+       "espacio para el estreno",
+       "intangible",
+       "colaboración y programación de la temporada"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Literary writing and music composition",
+     "diu": "For a self-employed author or composer who lives from writing, composing and collecting rights, with a publisher, producer or commissions.",
+     "roles": [
+      "Author owning the rights",
+      "Publisher or record label",
+      "Rights management society",
+      "Commissioning producer or institution",
+      "Readers and listeners",
+      "Tax advisor",
+      "Bookshops and presentation venues"
+     ],
+     "centre": "Author owning the rights",
+     "bona": "The work reaches those waiting for it, and every time it plays or sells the author is paid her share.",
+     "passos": [
+      "Map publisher, rights society and community",
+      "Register each work and who holds the rights",
+      "Agree advance and royalty statement",
+      "Seek commissions",
+      "Nurture the community between works"
+     ],
+     "pairs": [
+      [
+       "Publisher or record label",
+       "Author owning the rights",
+       "tangible",
+       "advance and publishing contract",
+       "tangible",
+       "manuscript or master delivered"
+      ],
+      [
+       "Author owning the rights",
+       "Publisher or record label",
+       "tangible",
+       "finished work and revisions",
+       "intangible",
+       "trust and an editing team for the next one"
+      ],
+      [
+       "Rights management society",
+       "Author owning the rights",
+       "tangible",
+       "annual rights statement",
+       "tangible",
+       "registration of each work"
+      ],
+      [
+       "Commissioning producer or institution",
+       "Author owning the rights",
+       "tangible",
+       "paid commission with a date",
+       "tangible",
+       "bespoke creation and premiere"
+      ],
+      [
+       "Readers and listeners",
+       "Author owning the rights",
+       "intangible",
+       "feedback, reviews and purchases",
+       "intangible",
+       "new work and closeness on social media"
+      ],
+      [
+       "Author owning the rights",
+       "Tax advisor",
+       "tangible",
+       "income data and invoices",
+       "tangible",
+       "tax return and self-employed fee"
+      ],
+      [
+       "Bookshops and presentation venues",
+       "Readers and listeners",
+       "intangible",
+       "presentation and copy sales",
+       "intangible",
+       "event outreach and audience"
+      ],
+      [
+       "Publisher or record label",
+       "Readers and listeners",
+       "tangible",
+       "production, distribution and promotion",
+       "intangible",
+       "living catalogue and loyal readers"
+      ],
+      [
+       "Commissioning producer or institution",
+       "Bookshops and presentation venues",
+       "intangible",
+       "space for the premiere",
+       "intangible",
+       "cooperation and season programming"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-90_12",
+   "ofici": {
+    "icona": "🎨",
+    "paraules": "artista, pintura, escultura, obra gráfica, taller, galería, exposición, encargo, coleccionista, pintura, escultura, obra gràfica, galeria, exposició, col·leccionista",
+    "veda": {
+     "clau": [
+      "**Galeria → artista: context i compradors.** Una bona galeria ven el relat, no només l'obra.",
+      "**Col·leccionista → artista: fidelitat i nous contactes.** Qui compra la segona obra en porta d'altres.",
+      "**Sala municipal → artista: una exposició i visibilitat.** Sovint és el primer pas abans de la galeria."
+     ],
+     "falta": [
+      "El certificat d'autenticitat i l'inventari de l'obra",
+      "Què passa amb l'obra que no es ven"
+     ],
+     "preguntes": [
+      "Qui us ha comprat més d'una obra?",
+      "Quin percentatge us queda amb la galeria?",
+      "Quines convocatòries i beques us han funcionat?"
+     ],
+     "senyals": [
+      "Els col·leccionistes repeteixen",
+      "Les convocatòries us conviden",
+      "El taller té encàrrecs en cua"
+     ]
+    },
+    "ca": {
+     "nom": "Taller d'arts visuals",
+     "diu": "Per a una artista plàstica amb taller propi que crea pintura, escultura o obra gràfica, exposa i ven a col·leccionistes i per encàrrec.",
+     "roles": [
+      "Artista propietària del taller",
+      "Galeria que representa",
+      "Col·leccionistes i compradors",
+      "Sala municipal i convocatòries",
+      "Proveïdor de belles arts",
+      "Crítica i premsa cultural",
+      "Taller d'emmarcat i transport d'obra"
+     ],
+     "centre": "Artista propietària del taller",
+     "bona": "Que l'obra surti del taller amb la seva història explicada i arribi a qui la cuidarà.",
+     "passos": [
+      "Dibuixar galeria, col·leccionistes i convocatòries",
+      "Inventariar l'obra amb certificat",
+      "Pactar comissió i exclusivitat amb la galeria",
+      "Presentar-se a convocatòries i beques",
+      "Cuidar qui compra la segona obra"
+     ],
+     "pairs": [
+      [
+       "Galeria que representa",
+       "Artista propietària del taller",
+       "tangible",
+       "venda, context i relat de l'obra",
+       "tangible",
+       "comissió i exclusivitat pactades"
+      ],
+      [
+       "Artista propietària del taller",
+       "Galeria que representa",
+       "tangible",
+       "obra nova per a l'exposició",
+       "intangible",
+       "confiança i carrera a llarg termini"
+      ],
+      [
+       "Col·leccionistes i compradors",
+       "Artista propietària del taller",
+       "tangible",
+       "compra i encàrrec d'obra",
+       "intangible",
+       "certificat i proximitat amb l'artista"
+      ],
+      [
+       "Sala municipal i convocatòries",
+       "Artista propietària del taller",
+       "tangible",
+       "beca, sala i exposició",
+       "tangible",
+       "projecte i difusió del programa"
+      ],
+      [
+       "Proveïdor de belles arts",
+       "Artista propietària del taller",
+       "tangible",
+       "pigments, teles i material",
+       "tangible",
+       "compra regular i pagament al comptat"
+      ],
+      [
+       "Col·leccionistes i compradors",
+       "Galeria que representa",
+       "intangible",
+       "invitació a col·leccionistes i visita",
+       "intangible",
+       "obra venuda i prestigi"
+      ],
+      [
+       "Crítica i premsa cultural",
+       "Artista propietària del taller",
+       "intangible",
+       "crítica i ressenya de l'exposició",
+       "intangible",
+       "accés al taller i a l'equip d'ajudants"
+      ],
+      [
+       "Artista propietària del taller",
+       "Taller d'emmarcat i transport d'obra",
+       "tangible",
+       "obra per emmarcar i enviar",
+       "tangible",
+       "pagament per peça i contracte d'assegurança"
+      ],
+      [
+       "Sala municipal i convocatòries",
+       "Col·leccionistes i compradors",
+       "intangible",
+       "visibilitat al catàleg digital i al web",
+       "intangible",
+       "col·laboració i programació conjunta"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Taller de artes visuales",
+     "diu": "Para una artista plástica con taller propio que crea pintura, escultura u obra gráfica, expone y vende a coleccionistas y por encargo.",
+     "roles": [
+      "Artista propietaria del taller",
+      "Galería que representa",
+      "Coleccionistas y compradores",
+      "Sala municipal y convocatorias",
+      "Proveedor de bellas artes",
+      "Crítica y prensa cultural",
+      "Taller de enmarcado y transporte de obra"
+     ],
+     "centre": "Artista propietaria del taller",
+     "bona": "Que la obra salga del taller con su historia contada y llegue a quien la va a cuidar.",
+     "passos": [
+      "Dibujar galería, coleccionistas y convocatorias",
+      "Inventariar la obra con certificado",
+      "Pactar comisión y exclusividad con la galería",
+      "Presentarse a convocatorias y becas",
+      "Cuidar a quien compra la segunda obra"
+     ],
+     "pairs": [
+      [
+       "Galería que representa",
+       "Artista propietaria del taller",
+       "tangible",
+       "venta, contexto y relato de la obra",
+       "tangible",
+       "comisión y exclusividad pactadas"
+      ],
+      [
+       "Artista propietaria del taller",
+       "Galería que representa",
+       "tangible",
+       "obra nueva para la exposición",
+       "intangible",
+       "confianza y carrera a largo plazo"
+      ],
+      [
+       "Coleccionistas y compradores",
+       "Artista propietaria del taller",
+       "tangible",
+       "compra y encargo de obra",
+       "intangible",
+       "certificado y cercanía con la artista"
+      ],
+      [
+       "Sala municipal y convocatorias",
+       "Artista propietaria del taller",
+       "tangible",
+       "beca, sala y exposición",
+       "tangible",
+       "proyecto y difusión del programa"
+      ],
+      [
+       "Proveedor de bellas artes",
+       "Artista propietaria del taller",
+       "tangible",
+       "pigmentos, lienzos y material",
+       "tangible",
+       "compra regular y pago al contado"
+      ],
+      [
+       "Coleccionistas y compradores",
+       "Galería que representa",
+       "intangible",
+       "invitación a coleccionistas y visita",
+       "intangible",
+       "obra vendida y prestigio"
+      ],
+      [
+       "Crítica y prensa cultural",
+       "Artista propietaria del taller",
+       "intangible",
+       "crítica y reseña de la exposición",
+       "intangible",
+       "acceso al taller y al equipo de ayudantes"
+      ],
+      [
+       "Artista propietaria del taller",
+       "Taller de enmarcado y transporte de obra",
+       "tangible",
+       "obra para enmarcar y enviar",
+       "tangible",
+       "pago por pieza y contrato de seguro"
+      ],
+      [
+       "Sala municipal y convocatorias",
+       "Coleccionistas y compradores",
+       "intangible",
+       "visibilidad en el catálogo digital y la web",
+       "intangible",
+       "colaboración y programación conjunta"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Visual arts studio",
+     "diu": "For a visual artist with her own studio who creates painting, sculpture or prints, exhibits and sells to collectors and on commission.",
+     "roles": [
+      "Artist owning the studio",
+      "Representing gallery",
+      "Collectors and buyers",
+      "Municipal venue and open calls",
+      "Fine art supplier",
+      "Critics and arts press",
+      "Framing and artwork transport workshop"
+     ],
+     "centre": "Artist owning the studio",
+     "bona": "The work leaves the studio with its story told and reaches someone who will care for it.",
+     "passos": [
+      "Map gallery, collectors and open calls",
+      "Inventory the work with certificates",
+      "Agree commission and exclusivity with the gallery",
+      "Apply to open calls and grants",
+      "Look after those who buy a second work"
+     ],
+     "pairs": [
+      [
+       "Representing gallery",
+       "Artist owning the studio",
+       "tangible",
+       "sale, context and story of the work",
+       "tangible",
+       "agreed commission and exclusivity"
+      ],
+      [
+       "Artist owning the studio",
+       "Representing gallery",
+       "tangible",
+       "new work for the show",
+       "intangible",
+       "trust and a long-term career"
+      ],
+      [
+       "Collectors and buyers",
+       "Artist owning the studio",
+       "tangible",
+       "purchase and commission",
+       "intangible",
+       "certificate and closeness to the artist"
+      ],
+      [
+       "Municipal venue and open calls",
+       "Artist owning the studio",
+       "tangible",
+       "grant, venue and exhibition",
+       "tangible",
+       "project and programme outreach"
+      ],
+      [
+       "Fine art supplier",
+       "Artist owning the studio",
+       "tangible",
+       "pigments, canvases and materials",
+       "tangible",
+       "regular purchase and cash payment"
+      ],
+      [
+       "Collectors and buyers",
+       "Representing gallery",
+       "intangible",
+       "invitation to collectors and visit",
+       "intangible",
+       "work sold and prestige"
+      ],
+      [
+       "Critics and arts press",
+       "Artist owning the studio",
+       "intangible",
+       "review of the exhibition",
+       "intangible",
+       "access to the studio and its assistants"
+      ],
+      [
+       "Artist owning the studio",
+       "Framing and artwork transport workshop",
+       "tangible",
+       "work to frame and ship",
+       "tangible",
+       "payment per piece and insurance contract"
+      ],
+      [
+       "Municipal venue and open calls",
+       "Collectors and buyers",
+       "intangible",
+       "visibility in the digital catalogue and website",
+       "intangible",
+       "cooperation and joint programming"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-90_13",
+   "ofici": {
+    "icona": "🎭",
+    "paraules": "creación escénica, performance, instalación, residencia artística, videoarte, coreografía, dramaturgia, creació escènica, instal·lació, residència artística, coreografia, dramatúrgia",
+    "veda": {
+     "clau": [
+      "**Centre de creació → artista: temps i espai per crear.** La residència és el taller que no té.",
+      "**Programador → artista: la data i el caixet.** Sense gira, l'obra no viu.",
+      "**Públic de proximitat → artista: el procés compartit.** Els assajos oberts creen comunitat abans de l'estrena."
+     ],
+     "falta": [
+      "El dossier de l'obra al dia per a programadors",
+      "La cura del cos i el temps entre projectes"
+     ],
+     "preguntes": [
+      "En quins centres heu fet residència?",
+      "Quants bolos té una obra al cap d'un any?",
+      "Qui us coprodueix?"
+     ],
+     "senyals": [
+      "Els programadors truquen per a la peça següent",
+      "Les residències es repeteixen",
+      "Els assajos oberts s'omplen"
+     ]
+    },
+    "ca": {
+     "nom": "Creació escènica i interdisciplinària",
+     "diu": "Per a una artista o companyia petita que crea peces de performance, dansa, instal·lació o videoart i viu de residències, gires i coproduccions.",
+     "roles": [
+      "Direcció artística de la companyia",
+      "Centre de creació i residències",
+      "Programadors de festivals i teatres",
+      "Administració que dona ajuts a la creació",
+      "Públic de proximitat",
+      "Tècnics de llum i so",
+      "Distribuïdora i coproductora"
+     ],
+     "centre": "Direcció artística de la companyia",
+     "bona": "Que la peça tingui temps per néixer, públic que l'acompanyi i un any de vida en gira.",
+     "passos": [
+      "Dibuixar centres, programadors i qui finança",
+      "Demanar residència amb un projecte clar",
+      "Preparar dossier, vídeo i fitxa tècnica",
+      "Obrir assajos al públic del barri",
+      "Moure la peça un any sencer"
+     ],
+     "pairs": [
+      [
+       "Centre de creació i residències",
+       "Direcció artística de la companyia",
+       "intangible",
+       "espai, temps de creació i acompanyament",
+       "tangible",
+       "activitat oberta i memòria de residència"
+      ],
+      [
+       "Programadors de festivals i teatres",
+       "Direcció artística de la companyia",
+       "tangible",
+       "data de programació i caixet",
+       "tangible",
+       "peça estrenada i fitxa tècnica"
+      ],
+      [
+       "Administració que dona ajuts a la creació",
+       "Direcció artística de la companyia",
+       "tangible",
+       "ajut a la creació",
+       "tangible",
+       "justificació i compliment de la convocatòria"
+      ],
+      [
+       "Direcció artística de la companyia",
+       "Públic de proximitat",
+       "intangible",
+       "oferta d'assajos oberts",
+       "intangible",
+       "opinió del públic i comunitat"
+      ],
+      [
+       "Públic de proximitat",
+       "Programadors de festivals i teatres",
+       "tangible",
+       "entrades comprades",
+       "intangible",
+       "visibilitat i difusió boca-orella"
+      ],
+      [
+       "Tècnics de llum i so",
+       "Direcció artística de la companyia",
+       "tangible",
+       "muntatge tècnic i operació a la sala",
+       "tangible",
+       "contracte per bolo i hores pagades"
+      ],
+      [
+       "Distribuïdora i coproductora",
+       "Direcció artística de la companyia",
+       "tangible",
+       "distribució, gira i coproducció",
+       "tangible",
+       "percentatge del caixet i drets"
+      ],
+      [
+       "Centre de creació i residències",
+       "Públic de proximitat",
+       "intangible",
+       "residències amb escoles del barri",
+       "intangible",
+       "agenda de visites i participació"
+      ],
+      [
+       "Distribuïdora i coproductora",
+       "Administració que dona ajuts a la creació",
+       "intangible",
+       "dades de gira i públics",
+       "intangible",
+       "informe per renovar l'ajut"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Creación escénica e interdisciplinar",
+     "diu": "Para una artista o compañía pequeña que crea piezas de performance, danza, instalación o videoarte y vive de residencias, giras y coproducciones.",
+     "roles": [
+      "Dirección artística de la compañía",
+      "Centro de creación y residencias",
+      "Programadores de festivales y teatros",
+      "Administración que da ayudas a la creación",
+      "Público de proximidad",
+      "Técnicos de luz y sonido",
+      "Distribuidora y coproductora"
+     ],
+     "centre": "Dirección artística de la compañía",
+     "bona": "Que la pieza tenga tiempo para nacer, público que la acompañe y un año de vida en gira.",
+     "passos": [
+      "Dibujar centros, programadores y quién financia",
+      "Pedir residencia con un proyecto claro",
+      "Preparar dossier, vídeo y ficha técnica",
+      "Abrir ensayos al público del barrio",
+      "Mover la pieza un año entero"
+     ],
+     "pairs": [
+      [
+       "Centro de creación y residencias",
+       "Dirección artística de la compañía",
+       "intangible",
+       "espacio, tiempo de creación y acompañamiento",
+       "tangible",
+       "actividad abierta y memoria de residencia"
+      ],
+      [
+       "Programadores de festivales y teatros",
+       "Dirección artística de la compañía",
+       "tangible",
+       "fecha de programación y caché",
+       "tangible",
+       "pieza estrenada y ficha técnica"
+      ],
+      [
+       "Administración que da ayudas a la creación",
+       "Dirección artística de la compañía",
+       "tangible",
+       "ayuda a la creación",
+       "tangible",
+       "justificación y cumplimiento de la convocatoria"
+      ],
+      [
+       "Dirección artística de la compañía",
+       "Público de proximidad",
+       "intangible",
+       "oferta de ensayos abiertos",
+       "intangible",
+       "opinión del público y comunidad"
+      ],
+      [
+       "Público de proximidad",
+       "Programadores de festivales y teatros",
+       "tangible",
+       "entradas compradas",
+       "intangible",
+       "visibilidad y difusión boca a boca"
+      ],
+      [
+       "Técnicos de luz y sonido",
+       "Dirección artística de la compañía",
+       "tangible",
+       "montaje técnico y operación en sala",
+       "tangible",
+       "contrato por bolo y horas pagadas"
+      ],
+      [
+       "Distribuidora y coproductora",
+       "Dirección artística de la compañía",
+       "tangible",
+       "distribución, gira y coproducción",
+       "tangible",
+       "porcentaje del caché y derechos"
+      ],
+      [
+       "Centro de creación y residencias",
+       "Público de proximidad",
+       "intangible",
+       "residencias con escuelas del barrio",
+       "intangible",
+       "agenda de visitas y participación"
+      ],
+      [
+       "Distribuidora y coproductora",
+       "Administración que da ayudas a la creación",
+       "intangible",
+       "datos de gira y públicos",
+       "intangible",
+       "informe para renovar la ayuda"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Performing and interdisciplinary creation",
+     "diu": "For an artist or small company creating performance, dance, installation or video art pieces, living from residencies, tours and co-productions.",
+     "roles": [
+      "Company artistic director",
+      "Creation and residency centre",
+      "Festival and theatre programmers",
+      "Administration funding creation",
+      "Local audience",
+      "Light and sound technicians",
+      "Distributor and co-producer"
+     ],
+     "centre": "Company artistic director",
+     "bona": "The piece has time to be born, an audience that accompanies it and a year of life on tour.",
+     "passos": [
+      "Map centres, programmers and funders",
+      "Apply for a residency with a clear project",
+      "Prepare dossier, video and tech rider",
+      "Open rehearsals to the neighbourhood",
+      "Tour the piece for a whole year"
+     ],
+     "pairs": [
+      [
+       "Creation and residency centre",
+       "Company artistic director",
+       "intangible",
+       "space, creation time and support",
+       "tangible",
+       "open activity and residency report"
+      ],
+      [
+       "Festival and theatre programmers",
+       "Company artistic director",
+       "tangible",
+       "programming date and fee",
+       "tangible",
+       "premiered piece and tech rider"
+      ],
+      [
+       "Administration funding creation",
+       "Company artistic director",
+       "tangible",
+       "creation grant",
+       "tangible",
+       "justification and compliance with the call"
+      ],
+      [
+       "Company artistic director",
+       "Local audience",
+       "intangible",
+       "offer of open rehearsals",
+       "intangible",
+       "audience feedback and community"
+      ],
+      [
+       "Local audience",
+       "Festival and theatre programmers",
+       "tangible",
+       "tickets bought",
+       "intangible",
+       "visibility and word of mouth"
+      ],
+      [
+       "Light and sound technicians",
+       "Company artistic director",
+       "tangible",
+       "technical set-up and running the show",
+       "tangible",
+       "contract per gig and paid hours"
+      ],
+      [
+       "Distributor and co-producer",
+       "Company artistic director",
+       "tangible",
+       "distribution, touring and co-production",
+       "tangible",
+       "share of the fee and rights"
+      ],
+      [
+       "Creation and residency centre",
+       "Local audience",
+       "intangible",
+       "residencies with local schools",
+       "intangible",
+       "visit schedule and participation"
+      ],
+      [
+       "Distributor and co-producer",
+       "Administration funding creation",
+       "intangible",
+       "touring and audience data",
+       "intangible",
+       "report to renew the grant"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-91_12",
+   "ofici": {
+    "icona": "🗄️",
+    "paraules": "archivo, archivística, expurgo, digitalización, custodia, fondo documental, catálogo, consulta, arxiu, arxivística, esporgada, digitalització, custòdia, fons documental",
+    "veda": {
+     "clau": [
+      "**Arxivera → ajuntament: saber què es pot llençar i què no.** La taula d'avaluació estalvia metres i multes.",
+      "**Investigador → arxiu: preguntes que donen valor al fons.** Un fons que ningú consulta no es pot defensar.",
+      "**Família donant → arxiu: la memòria d'una casa.** Els fons privats arriben per confiança."
+     ],
+     "falta": [
+      "El pla de preservació digital a llarg termini",
+      "Qui decideix l'accés a documents amb dades personals"
+     ],
+     "preguntes": [
+      "Quins clients us encarreguen l'arxiu de gestió?",
+      "Quanta documentació digitalitzeu i en quin format?",
+      "Qui consulta els fons i per a què?"
+     ],
+     "senyals": [
+      "Els ajuntaments renoven el contracte",
+      "Les consultes creixen",
+      "Arriben donacions sense demanar-les"
+     ]
+    },
+    "ca": {
+     "nom": "Servei d'arxiu i gestió documental",
+     "diu": "Per a una petita empresa d'arxivística que organitza, custodia i digitalitza arxius d'ajuntaments, empreses i famílies, i atén qui els consulta.",
+     "roles": [
+      "Gerència del servei d'arxiu",
+      "Ajuntament i empreses clients",
+      "Investigadors i ciutadania que consulta",
+      "Famílies que donen fons",
+      "Proveïdor de capses i magatzem",
+      "Inspecció i normativa de transparència",
+      "Associació d'arxivers"
+     ],
+     "centre": "Gerència del servei d'arxiu",
+     "bona": "Que cada document es trobi en minuts i el que es guarda sigui el que de debò té valor.",
+     "passos": [
+      "Dibuixar clients, consultes i donants",
+      "Fer el quadre de classificació",
+      "Pactar la taula d'avaluació i l'esporgada",
+      "Digitalitzar el que més es consulta",
+      "Obrir la consulta amb regles clares"
+     ],
+     "pairs": [
+      [
+       "Ajuntament i empreses clients",
+       "Gerència del servei d'arxiu",
+       "tangible",
+       "contracte de servei i pagament per metre lineal",
+       "tangible",
+       "arxiu organitzat i esporgada legal"
+      ],
+      [
+       "Gerència del servei d'arxiu",
+       "Ajuntament i empreses clients",
+       "tangible",
+       "quadre de classificació i dades",
+       "intangible",
+       "confiança i continuïtat de l'encàrrec"
+      ],
+      [
+       "Investigadors i ciutadania que consulta",
+       "Gerència del servei d'arxiu",
+       "intangible",
+       "preguntes de recerca",
+       "intangible",
+       "atenció a sala i reproducció"
+      ],
+      [
+       "Famílies que donen fons",
+       "Gerència del servei d'arxiu",
+       "intangible",
+       "fons familiar en donació",
+       "tangible",
+       "custòdia, catàleg elaborat i reconeixement"
+      ],
+      [
+       "Proveïdor de capses i magatzem",
+       "Gerència del servei d'arxiu",
+       "tangible",
+       "capses, prestatgeries i espai de magatzem",
+       "tangible",
+       "compra i lloguer pagats"
+      ],
+      [
+       "Inspecció i normativa de transparència",
+       "Ajuntament i empreses clients",
+       "intangible",
+       "criteris d'accés i protecció de dades",
+       "intangible",
+       "compliment i transparència"
+      ],
+      [
+       "Gerència del servei d'arxiu",
+       "Associació d'arxivers",
+       "intangible",
+       "casos i mètode a les jornades",
+       "intangible",
+       "formació i xarxa de col·legues"
+      ],
+      [
+       "Associació d'arxivers",
+       "Investigadors i ciutadania que consulta",
+       "intangible",
+       "difusió de fons i exposicions",
+       "intangible",
+       "comunitat que fa servir l'arxiu"
+      ],
+      [
+       "Investigadors i ciutadania que consulta",
+       "Ajuntament i empreses clients",
+       "intangible",
+       "estudis publicats sobre el fons",
+       "intangible",
+       "visibilitat i valor de l'arxiu municipal"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Servicio de archivo y gestión documental",
+     "diu": "Para una pequeña empresa de archivística que organiza, custodia y digitaliza archivos de ayuntamientos, empresas y familias, y atiende a quien los consulta.",
+     "roles": [
+      "Gerencia del servicio de archivo",
+      "Ayuntamiento y empresas clientes",
+      "Investigadores y ciudadanía que consulta",
+      "Familias que donan fondos",
+      "Proveedor de cajas y almacén",
+      "Inspección y normativa de transparencia",
+      "Asociación de archiveros"
+     ],
+     "centre": "Gerencia del servicio de archivo",
+     "bona": "Que cada documento se encuentre en minutos y lo que se guarda sea lo que de verdad tiene valor.",
+     "passos": [
+      "Dibujar clientes, consultas y donantes",
+      "Hacer el cuadro de clasificación",
+      "Pactar la tabla de evaluación y el expurgo",
+      "Digitalizar lo que más se consulta",
+      "Abrir la consulta con reglas claras"
+     ],
+     "pairs": [
+      [
+       "Ayuntamiento y empresas clientes",
+       "Gerencia del servicio de archivo",
+       "tangible",
+       "contrato de servicio y pago por metro lineal",
+       "tangible",
+       "archivo organizado y expurgo legal"
+      ],
+      [
+       "Gerencia del servicio de archivo",
+       "Ayuntamiento y empresas clientes",
+       "tangible",
+       "cuadro de clasificación y datos",
+       "intangible",
+       "confianza y continuidad del encargo"
+      ],
+      [
+       "Investigadores y ciudadanía que consulta",
+       "Gerencia del servicio de archivo",
+       "intangible",
+       "preguntas de investigación",
+       "intangible",
+       "atención en sala y reproducción"
+      ],
+      [
+       "Familias que donan fondos",
+       "Gerencia del servicio de archivo",
+       "intangible",
+       "fondo familiar en donación",
+       "tangible",
+       "custodia, catálogo elaborado y reconocimiento"
+      ],
+      [
+       "Proveedor de cajas y almacén",
+       "Gerencia del servicio de archivo",
+       "tangible",
+       "cajas, estanterías y espacio de almacén",
+       "tangible",
+       "compra y alquiler pagados"
+      ],
+      [
+       "Inspección y normativa de transparencia",
+       "Ayuntamiento y empresas clientes",
+       "intangible",
+       "criterios de acceso y protección de datos",
+       "intangible",
+       "cumplimiento y transparencia"
+      ],
+      [
+       "Gerencia del servicio de archivo",
+       "Asociación de archiveros",
+       "intangible",
+       "casos y método en jornadas",
+       "intangible",
+       "formación y red de colegas"
+      ],
+      [
+       "Asociación de archiveros",
+       "Investigadores y ciudadanía que consulta",
+       "intangible",
+       "difusión de fondos y exposiciones",
+       "intangible",
+       "comunidad que usa el archivo"
+      ],
+      [
+       "Investigadores y ciudadanía que consulta",
+       "Ayuntamiento y empresas clientes",
+       "intangible",
+       "estudios publicados sobre el fondo",
+       "intangible",
+       "visibilidad y valor del archivo municipal"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Archive and records management service",
+     "diu": "For a small archival company that organises, stores and digitises archives for councils, businesses and families, and serves those who consult them.",
+     "roles": [
+      "Archive service management",
+      "Council and business clients",
+      "Researchers and citizens consulting",
+      "Families donating collections",
+      "Box and storage supplier",
+      "Inspection and transparency rules",
+      "Archivists association"
+     ],
+     "centre": "Archive service management",
+     "bona": "Every document is found in minutes and what is kept is what truly has value.",
+     "passos": [
+      "Map clients, enquiries and donors",
+      "Build the classification scheme",
+      "Agree the retention schedule and disposal",
+      "Digitise what is consulted most",
+      "Open access with clear rules"
+     ],
+     "pairs": [
+      [
+       "Council and business clients",
+       "Archive service management",
+       "tangible",
+       "service contract and payment per linear metre",
+       "tangible",
+       "organised archive and lawful disposal"
+      ],
+      [
+       "Archive service management",
+       "Council and business clients",
+       "tangible",
+       "classification scheme and data",
+       "intangible",
+       "trust and continuity of the contract"
+      ],
+      [
+       "Researchers and citizens consulting",
+       "Archive service management",
+       "intangible",
+       "research questions",
+       "intangible",
+       "reading room service and copies"
+      ],
+      [
+       "Families donating collections",
+       "Archive service management",
+       "intangible",
+       "family collection donated",
+       "tangible",
+       "custody, a crafted catalogue and recognition"
+      ],
+      [
+       "Box and storage supplier",
+       "Archive service management",
+       "tangible",
+       "boxes, shelving and storage space",
+       "tangible",
+       "purchase and rent paid"
+      ],
+      [
+       "Inspection and transparency rules",
+       "Council and business clients",
+       "intangible",
+       "access criteria and data protection",
+       "intangible",
+       "compliance and transparency"
+      ],
+      [
+       "Archive service management",
+       "Archivists association",
+       "intangible",
+       "cases and method at conferences",
+       "intangible",
+       "training and a network of colleagues"
+      ],
+      [
+       "Archivists association",
+       "Researchers and citizens consulting",
+       "intangible",
+       "outreach on collections and exhibitions",
+       "intangible",
+       "community that uses the archive"
+      ],
+      [
+       "Researchers and citizens consulting",
+       "Council and business clients",
+       "intangible",
+       "published studies on the collection",
+       "intangible",
+       "visibility and value of the municipal archive"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-91_22",
+   "ofici": {
+    "icona": "🏰",
+    "paraules": "monumento, castillo, conjunto histórico, visita guiada, concesión, restauración, patrimonio, entrada, monument, castell, visita guiada, concessió, restauració, patrimoni",
+    "veda": {
+     "clau": [
+      "**Ajuntament propietari → gestora: la concessió i el monument.** Qui el gestiona no n'és amo: respon del que en fa.",
+      "**Guia → visitant: la història explicada.** Sense relat, és una pedra més.",
+      "**Escoles → monument: visites que tornen.** El públic escolar sosté els mesos baixos."
+     ],
+     "falta": [
+      "El pla de conservació preventiva pagat amb les entrades",
+      "Qui viu al costat del monument i què en rep"
+     ],
+     "preguntes": [
+      "Què us demana la concessió a canvi?",
+      "Quantes visites escolars feu a l'any?",
+      "Què es restaura amb el que entra per taquilla?"
+     ],
+     "senyals": [
+      "Les escoles repeteixen",
+      "Els veïns hi porten les visites",
+      "L'ajuntament renova la concessió"
+     ]
+    },
+    "ca": {
+     "nom": "Gestió de monument i lloc històric",
+     "diu": "Per a una petita empresa o cooperativa que gestiona en concessió un castell, una església o un conjunt històric: visites, conservació i activitats.",
+     "roles": [
+      "Gerència de la concessió",
+      "Ajuntament propietari del monument",
+      "Guies i interpretació",
+      "Visitants i turistes",
+      "Escoles i grups",
+      "Veïns de l'entorn",
+      "Taller de restauració"
+     ],
+     "centre": "Gerència de la concessió",
+     "bona": "Que el monument es visiti, s'entengui i es conservi amb el que deixa qui el visita.",
+     "passos": [
+      "Dibuixar propietari, visitants i veïns",
+      "Llegir què demana la concessió",
+      "Escriure el relat de la visita",
+      "Ordenar escoles, grups i temporada",
+      "Destinar una part de l'entrada a conservar"
+     ],
+     "pairs": [
+      [
+       "Ajuntament propietari del monument",
+       "Gerència de la concessió",
+       "tangible",
+       "concessió i espais del monument",
+       "tangible",
+       "cànon i memòria de conservació"
+      ],
+      [
+       "Gerència de la concessió",
+       "Ajuntament propietari del monument",
+       "tangible",
+       "gestió, obertura i manteniment",
+       "tangible",
+       "compliment del plec i la normativa"
+      ],
+      [
+       "Guies i interpretació",
+       "Visitants i turistes",
+       "intangible",
+       "relat de la visita guiada",
+       "intangible",
+       "preguntes i curiositat del grup"
+      ],
+      [
+       "Visitants i turistes",
+       "Gerència de la concessió",
+       "tangible",
+       "entrades i reserves al web",
+       "tangible",
+       "visita, servei i record"
+      ],
+      [
+       "Escoles i grups",
+       "Gerència de la concessió",
+       "tangible",
+       "visita escolar amb material didàctic",
+       "tangible",
+       "pagament del grup i retorn del professor"
+      ],
+      [
+       "Veïns de l'entorn",
+       "Gerència de la concessió",
+       "intangible",
+       "paciència amb l'afluència i promoció",
+       "intangible",
+       "festes del barri al pati i col·laboració"
+      ],
+      [
+       "Taller de restauració",
+       "Gerència de la concessió",
+       "intangible",
+       "restauració i diagnosi de peces",
+       "intangible",
+       "encàrrec, pressupost i difusió de la feina"
+      ],
+      [
+       "Guies i interpretació",
+       "Gerència de la concessió",
+       "intangible",
+       "torns, formació i hores",
+       "intangible",
+       "contracte, equip i dades de visites"
+      ],
+      [
+       "Veïns de l'entorn",
+       "Visitants i turistes",
+       "intangible",
+       "històries i fotos del poble",
+       "intangible",
+       "ressenyes i comunicació de l'entorn"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Gestión de monumento y sitio histórico",
+     "diu": "Para una pequeña empresa o cooperativa que gestiona en concesión un castillo, una iglesia o un conjunto histórico: visitas, conservación y actividades.",
+     "roles": [
+      "Gerencia de la concesión",
+      "Ayuntamiento propietario del monumento",
+      "Guías e interpretación",
+      "Visitantes y turistas",
+      "Escuelas y grupos",
+      "Vecinos del entorno",
+      "Taller de restauración"
+     ],
+     "centre": "Gerencia de la concesión",
+     "bona": "Que el monumento se visite, se entienda y se conserve con lo que deja quien lo visita.",
+     "passos": [
+      "Dibujar propietario, visitantes y vecinos",
+      "Leer qué pide la concesión",
+      "Escribir el relato de la visita",
+      "Ordenar escuelas, grupos y temporada",
+      "Destinar una parte de la entrada a conservar"
+     ],
+     "pairs": [
+      [
+       "Ayuntamiento propietario del monumento",
+       "Gerencia de la concesión",
+       "tangible",
+       "concesión y espacios del monumento",
+       "tangible",
+       "canon y memoria de conservación"
+      ],
+      [
+       "Gerencia de la concesión",
+       "Ayuntamiento propietario del monumento",
+       "tangible",
+       "gestión, apertura y mantenimiento",
+       "tangible",
+       "cumplimiento del pliego y la normativa"
+      ],
+      [
+       "Guías e interpretación",
+       "Visitantes y turistas",
+       "intangible",
+       "relato de la visita guiada",
+       "intangible",
+       "preguntas y curiosidad del grupo"
+      ],
+      [
+       "Visitantes y turistas",
+       "Gerencia de la concesión",
+       "tangible",
+       "entradas y reservas en la web",
+       "tangible",
+       "visita, servicio y recuerdo"
+      ],
+      [
+       "Escuelas y grupos",
+       "Gerencia de la concesión",
+       "tangible",
+       "visita escolar con material didáctico",
+       "tangible",
+       "pago del grupo y retorno del profesor"
+      ],
+      [
+       "Vecinos del entorno",
+       "Gerencia de la concesión",
+       "intangible",
+       "paciencia con la afluencia y promoción",
+       "intangible",
+       "fiestas del barrio en el patio y colaboración"
+      ],
+      [
+       "Taller de restauración",
+       "Gerencia de la concesión",
+       "intangible",
+       "restauración y diagnóstico de piezas",
+       "intangible",
+       "encargo, presupuesto y difusión del trabajo"
+      ],
+      [
+       "Guías e interpretación",
+       "Gerencia de la concesión",
+       "intangible",
+       "turnos, formación y horas",
+       "intangible",
+       "contrato, equipo y datos de visitas"
+      ],
+      [
+       "Vecinos del entorno",
+       "Visitantes y turistas",
+       "intangible",
+       "historias y fotos del pueblo",
+       "intangible",
+       "reseñas y comunicación del entorno"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Monument and historic site management",
+     "diu": "For a small company or cooperative running a castle, church or historic site under concession: visits, conservation and activities.",
+     "roles": [
+      "Concession management",
+      "Council owning the monument",
+      "Guides and interpretation",
+      "Visitors and tourists",
+      "Schools and groups",
+      "Local residents",
+      "Restoration workshop"
+     ],
+     "centre": "Concession management",
+     "bona": "The monument is visited, understood and conserved with what visitors leave behind.",
+     "passos": [
+      "Map owner, visitors and residents",
+      "Read what the concession requires",
+      "Write the story of the visit",
+      "Organise schools, groups and season",
+      "Set aside part of each ticket for conservation"
+     ],
+     "pairs": [
+      [
+       "Council owning the monument",
+       "Concession management",
+       "tangible",
+       "concession and monument spaces",
+       "tangible",
+       "fee and conservation report"
+      ],
+      [
+       "Concession management",
+       "Council owning the monument",
+       "tangible",
+       "management, opening and maintenance",
+       "tangible",
+       "compliance with the tender and regulations"
+      ],
+      [
+       "Guides and interpretation",
+       "Visitors and tourists",
+       "intangible",
+       "story of the guided tour",
+       "intangible",
+       "questions and curiosity of the group"
+      ],
+      [
+       "Visitors and tourists",
+       "Concession management",
+       "tangible",
+       "tickets and web bookings",
+       "tangible",
+       "visit, service and memory"
+      ],
+      [
+       "Schools and groups",
+       "Concession management",
+       "tangible",
+       "school visit with teaching materials",
+       "tangible",
+       "group payment and teacher feedback"
+      ],
+      [
+       "Local residents",
+       "Concession management",
+       "intangible",
+       "patience with crowds and promotion",
+       "intangible",
+       "local festivities in the courtyard and cooperation"
+      ],
+      [
+       "Restoration workshop",
+       "Concession management",
+       "intangible",
+       "restoration and diagnosis of pieces",
+       "intangible",
+       "commission, budget and outreach on the work"
+      ],
+      [
+       "Guides and interpretation",
+       "Concession management",
+       "intangible",
+       "shifts, training and hours",
+       "intangible",
+       "contract, team and visitor data"
+      ],
+      [
+       "Local residents",
+       "Visitors and tourists",
+       "intangible",
+       "stories and photos from the village",
+       "intangible",
+       "reviews and local communication"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-91_41",
+   "ofici": {
+    "icona": "🌿",
+    "paraules": "jardín botánico, vivero, colección de plantas, centro de fauna, recuperación, educación ambiental, visita, jardí botànic, planter, col·lecció de plantes, centre de fauna, educació ambiental",
+    "veda": {
+     "clau": [
+      "**Jardí → escoles: la ciència que es toca.** La visita escolar és el que omple els dies feiners.",
+      "**Xarxa de jardins → jardí: llavors i intercanvi.** Cap col·lecció es manté sola.",
+      "**Voluntariat → jardí: mans i coneixement local.** Sovint saben noms de plantes que no surten als llibres."
+     ],
+     "falta": [
+      "El registre de cada planta i d'on ve",
+      "Què es fa amb els animals que no es poden alliberar"
+     ],
+     "preguntes": [
+      "Quantes visites escolars rebeu i en quins mesos?",
+      "Amb quins jardins o centres intercanvieu llavors?",
+      "Qui forma el voluntariat?"
+     ],
+     "senyals": [
+      "Les escoles reserven el curs següent",
+      "L'intercanvi de llavors és cada any",
+      "El voluntariat porta gent nova"
+     ]
+    },
+    "ca": {
+     "nom": "Jardí botànic i centre de fauna",
+     "diu": "Per a un jardí botànic petit o un centre de recuperació de fauna, privat o en conveni, que conserva col·leccions vives, educa i obre al públic.",
+     "roles": [
+      "Direcció del jardí",
+      "Administració ambiental que concerta",
+      "Visitants i escoles",
+      "Xarxa de jardins i centres",
+      "Voluntariat i amics del jardí",
+      "Planter i proveïdors de substrat",
+      "Botiga i cafeteria del jardí"
+     ],
+     "centre": "Direcció del jardí",
+     "bona": "Que la col·lecció viva creixi, es documenti i la gent surti sabent alguna cosa que no sabia.",
+     "passos": [
+      "Dibuixar administració, escoles i xarxa",
+      "Registrar cada planta o animal i el seu origen",
+      "Pactar el conveni de conservació",
+      "Programar visites per estació",
+      "Obrir el voluntariat amb formació"
+     ],
+     "pairs": [
+      [
+       "Administració ambiental que concerta",
+       "Direcció del jardí",
+       "tangible",
+       "conveni de conservació i subvenció",
+       "tangible",
+       "informes, cens i compliment de la normativa"
+      ],
+      [
+       "Direcció del jardí",
+       "Administració ambiental que concerta",
+       "tangible",
+       "recuperació de fauna i educació ambiental",
+       "tangible",
+       "permisos i llicència del centre"
+      ],
+      [
+       "Visitants i escoles",
+       "Direcció del jardí",
+       "tangible",
+       "entrades i reserves escolars",
+       "intangible",
+       "visita guiada i curiositat"
+      ],
+      [
+       "Xarxa de jardins i centres",
+       "Direcció del jardí",
+       "intangible",
+       "llavors, exemplars i intercanvi",
+       "intangible",
+       "col·laboració i dades de la col·lecció"
+      ],
+      [
+       "Voluntariat i amics del jardí",
+       "Direcció del jardí",
+       "intangible",
+       "hores, cures i saber local",
+       "intangible",
+       "formació i comunitat d'amics"
+      ],
+      [
+       "Planter i proveïdors de substrat",
+       "Direcció del jardí",
+       "tangible",
+       "plantes de planter, substrat i material",
+       "tangible",
+       "compra per temporada i pagament"
+      ],
+      [
+       "Direcció del jardí",
+       "Botiga i cafeteria del jardí",
+       "tangible",
+       "local en concessió i visitants",
+       "tangible",
+       "cànon i producció de records amb plantes"
+      ],
+      [
+       "Xarxa de jardins i centres",
+       "Voluntariat i amics del jardí",
+       "intangible",
+       "mètode de cultiu i jornades",
+       "intangible",
+       "mans per a l'intercanvi de llavors"
+      ],
+      [
+       "Visitants i escoles",
+       "Voluntariat i amics del jardí",
+       "intangible",
+       "opinió, ressenyes i difusió a les xarxes",
+       "intangible",
+       "activitats noves i campanyes per estació"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Jardín botánico y centro de fauna",
+     "diu": "Para un jardín botánico pequeño o un centro de recuperación de fauna, privado o en convenio, que conserva colecciones vivas, educa y abre al público.",
+     "roles": [
+      "Dirección del jardín",
+      "Administración ambiental que concierta",
+      "Visitantes y escuelas",
+      "Red de jardines y centros",
+      "Voluntariado y amigos del jardín",
+      "Vivero y proveedores de sustrato",
+      "Tienda y cafetería del jardín"
+     ],
+     "centre": "Dirección del jardín",
+     "bona": "Que la colección viva crezca, se documente y la gente salga sabiendo algo que no sabía.",
+     "passos": [
+      "Dibujar administración, escuelas y red",
+      "Registrar cada planta o animal y su origen",
+      "Pactar el convenio de conservación",
+      "Programar visitas por estación",
+      "Abrir el voluntariado con formación"
+     ],
+     "pairs": [
+      [
+       "Administración ambiental que concierta",
+       "Dirección del jardín",
+       "tangible",
+       "convenio de conservación y subvención",
+       "tangible",
+       "informes, censo y cumplimiento de la normativa"
+      ],
+      [
+       "Dirección del jardín",
+       "Administración ambiental que concierta",
+       "tangible",
+       "recuperación de fauna y educación ambiental",
+       "tangible",
+       "permisos y licencia del centro"
+      ],
+      [
+       "Visitantes y escuelas",
+       "Dirección del jardín",
+       "tangible",
+       "entradas y reservas escolares",
+       "intangible",
+       "visita guiada y curiosidad"
+      ],
+      [
+       "Red de jardines y centros",
+       "Dirección del jardín",
+       "intangible",
+       "semillas, ejemplares e intercambio",
+       "intangible",
+       "colaboración y datos de la colección"
+      ],
+      [
+       "Voluntariado y amigos del jardín",
+       "Dirección del jardín",
+       "intangible",
+       "horas, cuidados y saber local",
+       "intangible",
+       "formación y comunidad de amigos"
+      ],
+      [
+       "Vivero y proveedores de sustrato",
+       "Dirección del jardín",
+       "tangible",
+       "plantas de vivero, sustrato y material",
+       "tangible",
+       "compra por temporada y pago"
+      ],
+      [
+       "Dirección del jardín",
+       "Tienda y cafetería del jardín",
+       "tangible",
+       "local en concesión y visitantes",
+       "tangible",
+       "canon y producción de recuerdos con plantas"
+      ],
+      [
+       "Red de jardines y centros",
+       "Voluntariado y amigos del jardín",
+       "intangible",
+       "método de cultivo y jornadas",
+       "intangible",
+       "manos para el intercambio de semillas"
+      ],
+      [
+       "Visitantes y escuelas",
+       "Voluntariado y amigos del jardín",
+       "intangible",
+       "opinión, reseñas y difusión en redes",
+       "intangible",
+       "actividades nuevas y campañas por estación"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Botanical garden and wildlife centre",
+     "diu": "For a small botanical garden or wildlife rescue centre, private or under agreement, that keeps living collections, educates and opens to the public.",
+     "roles": [
+      "Garden management",
+      "Environmental authority under agreement",
+      "Visitors and schools",
+      "Network of gardens and centres",
+      "Volunteers and friends of the garden",
+      "Nursery and substrate suppliers",
+      "Garden shop and café"
+     ],
+     "centre": "Garden management",
+     "bona": "The living collection grows, is documented, and people leave knowing something they did not know.",
+     "passos": [
+      "Map authority, schools and network",
+      "Record each plant or animal and its origin",
+      "Agree the conservation agreement",
+      "Plan visits by season",
+      "Open volunteering with training"
+     ],
+     "pairs": [
+      [
+       "Environmental authority under agreement",
+       "Garden management",
+       "tangible",
+       "conservation agreement and grant",
+       "tangible",
+       "reports, census and regulatory compliance"
+      ],
+      [
+       "Garden management",
+       "Environmental authority under agreement",
+       "tangible",
+       "wildlife rescue and environmental education",
+       "tangible",
+       "permits and centre licence"
+      ],
+      [
+       "Visitors and schools",
+       "Garden management",
+       "tangible",
+       "tickets and school bookings",
+       "intangible",
+       "guided visit and curiosity"
+      ],
+      [
+       "Network of gardens and centres",
+       "Garden management",
+       "intangible",
+       "seeds, specimens and exchange",
+       "intangible",
+       "cooperation and collection data"
+      ],
+      [
+       "Volunteers and friends of the garden",
+       "Garden management",
+       "intangible",
+       "hours, care and local knowledge",
+       "intangible",
+       "training and a community of friends"
+      ],
+      [
+       "Nursery and substrate suppliers",
+       "Garden management",
+       "tangible",
+       "nursery plants, substrate and materials",
+       "tangible",
+       "seasonal purchase and payment"
+      ],
+      [
+       "Garden management",
+       "Garden shop and café",
+       "tangible",
+       "concession premises and visitors",
+       "tangible",
+       "fee and production of plant souvenirs"
+      ],
+      [
+       "Network of gardens and centres",
+       "Volunteers and friends of the garden",
+       "intangible",
+       "growing method and open days",
+       "intangible",
+       "hands for the seed exchange"
+      ],
+      [
+       "Visitors and schools",
+       "Volunteers and friends of the garden",
+       "intangible",
+       "feedback, reviews and social media outreach",
+       "intangible",
+       "new activities and seasonal campaigns"
+      ]
+     ]
+    }
+   }
+  },
+  {
+   "custom_id": "cnae-91_42",
+   "ofici": {
+    "icona": "🦉",
+    "paraules": "reserva natural, custodia del territorio, espacio protegido, guarda, seguimiento de especies, propietarios, voluntariado, reserva natural, custòdia del territori, espai protegit, guarda, seguiment d'espècies",
+    "veda": {
+     "clau": [
+      "**Propietari de la finca → entitat: l'acord de custòdia.** La reserva existeix perquè algú cedeix la terra.",
+      "**Pagès veí → reserva: pastura que manté l'hàbitat.** Sense ramat, el bosc es tanca.",
+      "**Voluntariat → entitat: dades de seguiment.** Els censos els fan mans que no cobren."
+     ],
+     "falta": [
+      "El pla de gestió de la freqüentació",
+      "El que la reserva retorna al poble més enllà de les visites"
+     ],
+     "preguntes": [
+      "Quants acords de custòdia teniu i fins quan?",
+      "Qui pastura o treballa dins la reserva?",
+      "Qui fa els censos i on van les dades?"
+     ],
+     "senyals": [
+      "Els propietaris renoven l'acord",
+      "Les espècies indicadores es mantenen",
+      "El poble defensa la reserva"
+     ]
+    },
+    "ca": {
+     "nom": "Reserva natural i custòdia del territori",
+     "diu": "Per a una entitat o cooperativa que gestiona una reserva natural amb acords de custòdia: conservació, seguiment d'espècies, ús públic i relació amb qui viu al costat.",
+     "roles": [
+      "Junta de l'entitat de custòdia",
+      "Propietaris de les finques",
+      "Administració ambiental",
+      "Voluntariat i naturalistes",
+      "Fundació o empresa que finança",
+      "Pastor i pagesos veïns",
+      "Visitants i escoles"
+     ],
+     "centre": "Junta de l'entitat de custòdia",
+     "bona": "Que la reserva conservi l'hàbitat perquè propietaris, pastors i visitants hi guanyen alguna cosa cuidant-la.",
+     "passos": [
+      "Dibuixar propietaris, administració i veïns",
+      "Signar o renovar els acords de custòdia",
+      "Pactar pastura i usos amb els veïns",
+      "Ordenar el seguiment d'espècies",
+      "Regular l'afluència de visitants"
+     ],
+     "pairs": [
+      [
+       "Propietaris de les finques",
+       "Junta de l'entitat de custòdia",
+       "intangible",
+       "acord de custòdia i accés a la finca",
+       "intangible",
+       "pla de gestió i reconeixement"
+      ],
+      [
+       "Administració ambiental",
+       "Junta de l'entitat de custòdia",
+       "tangible",
+       "subvenció i normativa de protecció",
+       "tangible",
+       "memòria, censos i compliment"
+      ],
+      [
+       "Junta de l'entitat de custòdia",
+       "Voluntariat i naturalistes",
+       "intangible",
+       "formació i sortides de seguiment",
+       "intangible",
+       "compromís i comunitat naturalista"
+      ],
+      [
+       "Voluntariat i naturalistes",
+       "Junta de l'entitat de custòdia",
+       "intangible",
+       "dades de censos i espècies",
+       "intangible",
+       "informe a la plataforma i difusió"
+      ],
+      [
+       "Fundació o empresa que finança",
+       "Junta de l'entitat de custòdia",
+       "tangible",
+       "donació o patrocini amb objectiu",
+       "tangible",
+       "informe d'impacte i visibilitat"
+      ],
+      [
+       "Pastor i pagesos veïns",
+       "Junta de l'entitat de custòdia",
+       "intangible",
+       "pastura que manté l'hàbitat",
+       "tangible",
+       "permís de pastura i ajut per servei"
+      ],
+      [
+       "Junta de l'entitat de custòdia",
+       "Visitants i escoles",
+       "tangible",
+       "itinerari guiat i material de visita",
+       "tangible",
+       "entrada o aportació i respecte"
+      ],
+      [
+       "Voluntariat i naturalistes",
+       "Administració ambiental",
+       "intangible",
+       "sessions d'educació ambiental",
+       "intangible",
+       "col·laboració de les escoles i noves mans"
+      ],
+      [
+       "Visitants i escoles",
+       "Pastor i pagesos veïns",
+       "intangible",
+       "producte local de la reserva",
+       "intangible",
+       "compra i promoció del poble"
+      ]
+     ]
+    },
+    "es": {
+     "nom": "Reserva natural y custodia del territorio",
+     "diu": "Para una entidad o cooperativa que gestiona una reserva natural con acuerdos de custodia: conservación, seguimiento de especies, uso público y relación con quien vive al lado.",
+     "roles": [
+      "Junta de la entidad de custodia",
+      "Propietarios de las fincas",
+      "Administración ambiental",
+      "Voluntariado y naturalistas",
+      "Fundación o empresa que financia",
+      "Pastor y agricultores vecinos",
+      "Visitantes y escuelas"
+     ],
+     "centre": "Junta de la entidad de custodia",
+     "bona": "Que la reserva conserve el hábitat porque propietarios, pastores y visitantes ganan algo cuidándola.",
+     "passos": [
+      "Dibujar propietarios, administración y vecinos",
+      "Firmar o renovar los acuerdos de custodia",
+      "Pactar pastoreo y usos con los vecinos",
+      "Ordenar el seguimiento de especies",
+      "Regular la afluencia de visitantes"
+     ],
+     "pairs": [
+      [
+       "Propietarios de las fincas",
+       "Junta de la entidad de custodia",
+       "intangible",
+       "acuerdo de custodia y acceso a la finca",
+       "intangible",
+       "plan de gestión y reconocimiento"
+      ],
+      [
+       "Administración ambiental",
+       "Junta de la entidad de custodia",
+       "tangible",
+       "subvención y normativa de protección",
+       "tangible",
+       "memoria, censos y cumplimiento"
+      ],
+      [
+       "Junta de la entidad de custodia",
+       "Voluntariado y naturalistas",
+       "intangible",
+       "formación y salidas de seguimiento",
+       "intangible",
+       "compromiso y comunidad naturalista"
+      ],
+      [
+       "Voluntariado y naturalistas",
+       "Junta de la entidad de custodia",
+       "intangible",
+       "datos de censos y especies",
+       "intangible",
+       "informe en la plataforma y difusión"
+      ],
+      [
+       "Fundación o empresa que financia",
+       "Junta de la entidad de custodia",
+       "tangible",
+       "donación o patrocinio con objetivo",
+       "tangible",
+       "informe de impacto y visibilidad"
+      ],
+      [
+       "Pastor y agricultores vecinos",
+       "Junta de la entidad de custodia",
+       "intangible",
+       "pasto que mantiene el hábitat",
+       "tangible",
+       "permiso de pastoreo y ayuda por servicio"
+      ],
+      [
+       "Junta de la entidad de custodia",
+       "Visitantes y escuelas",
+       "tangible",
+       "itinerario guiado y material de visita",
+       "tangible",
+       "entrada o aportación y respeto"
+      ],
+      [
+       "Voluntariado y naturalistas",
+       "Administración ambiental",
+       "intangible",
+       "sesiones de educación ambiental",
+       "intangible",
+       "colaboración de las escuelas y nuevas manos"
+      ],
+      [
+       "Visitantes y escuelas",
+       "Pastor y agricultores vecinos",
+       "intangible",
+       "producto local de la reserva",
+       "intangible",
+       "compra y promoción del pueblo"
+      ]
+     ]
+    },
+    "en": {
+     "nom": "Nature reserve and land stewardship",
+     "diu": "For an association or cooperative running a nature reserve through stewardship agreements: conservation, species monitoring, public use and relations with neighbours.",
+     "roles": [
+      "Stewardship association board",
+      "Landowners",
+      "Environmental authority",
+      "Volunteers and naturalists",
+      "Funding foundation or company",
+      "Neighbouring shepherd and farmers",
+      "Visitors and schools"
+     ],
+     "centre": "Stewardship association board",
+     "bona": "The reserve conserves the habitat because landowners, shepherds and visitors gain something by caring for it.",
+     "passos": [
+      "Map landowners, authority and neighbours",
+      "Sign or renew stewardship agreements",
+      "Agree grazing and uses with neighbours",
+      "Organise species monitoring",
+      "Manage visitor numbers"
+     ],
+     "pairs": [
+      [
+       "Landowners",
+       "Stewardship association board",
+       "intangible",
+       "stewardship agreement and land access",
+       "intangible",
+       "management plan and recognition"
+      ],
+      [
+       "Environmental authority",
+       "Stewardship association board",
+       "tangible",
+       "grant and protection rules",
+       "tangible",
+       "report, census and compliance"
+      ],
+      [
+       "Stewardship association board",
+       "Volunteers and naturalists",
+       "intangible",
+       "training and monitoring outings",
+       "intangible",
+       "commitment and a naturalist community"
+      ],
+      [
+       "Volunteers and naturalists",
+       "Stewardship association board",
+       "intangible",
+       "census and species data",
+       "intangible",
+       "report on the platform and outreach"
+      ],
+      [
+       "Funding foundation or company",
+       "Stewardship association board",
+       "tangible",
+       "donation or sponsorship with a goal",
+       "tangible",
+       "impact report and visibility"
+      ],
+      [
+       "Neighbouring shepherd and farmers",
+       "Stewardship association board",
+       "intangible",
+       "grazing that keeps the habitat",
+       "tangible",
+       "grazing permit and payment for the service"
+      ],
+      [
+       "Stewardship association board",
+       "Visitors and schools",
+       "tangible",
+       "guided route and visit materials",
+       "tangible",
+       "ticket or contribution and respect"
+      ],
+      [
+       "Volunteers and naturalists",
+       "Environmental authority",
+       "intangible",
+       "environmental education sessions",
+       "intangible",
+       "school cooperation and new hands"
+      ],
+      [
+       "Visitors and schools",
+       "Neighbouring shepherd and farmers",
+       "intangible",
+       "local produce from the reserve",
+       "intangible",
+       "purchases and promotion of the village"
+      ]
+     ]
+    }
+   }
+  }
+ ]
+}
