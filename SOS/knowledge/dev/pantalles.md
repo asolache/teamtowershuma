@@ -53,7 +53,7 @@ Alçada de la pàgina sencera en pantalles, a tauleta apaïsada 1180 × 820:
 | `SOS/ia.html` | 8,9 | pantalles d'1 a 2 | pilot ✓ |
 | `SOS/escola.html` | 9,0 | pantalles d'1 a 2,3 | pilot ✓ |
 | `SOS/vedes.html` | 178 | pantalles d'1 a 1,4: filtre fix a dalt; índex i vedes, llistes que llisquen | guardià ✓ |
-| `SOS/blog.html` | 75 | — | cua · llista d'entrades + lectura d'una |
+| `SOS/blog.html` | 75 | Entrades (la llista llisca, 1,6) · Lectura d'una (fins a 5,6) · Avisa'm · Per on començar | guardià ✓ |
 | `SOS/formacio.html` | 51 | — | cua (catàleg formatiu, fil «Evolucionar el catálogo») |
 | `SOS/vna.html` | 29 | — | cua |
 | `cataleg.html` | 16,5 | — | cua (i18n: noms amb `data-pantalla-nom`) |
