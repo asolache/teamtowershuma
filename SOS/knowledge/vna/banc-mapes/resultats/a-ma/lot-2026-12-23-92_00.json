@@ -1,0 +1,310 @@
+{
+ "ordre": "oficis",
+ "data": "2026-12-23",
+ "codis": [
+  "92.00",
+  "93.11",
+  "93.13",
+  "93.21",
+  "86.10",
+  "86.21",
+  "86.22",
+  "86.23",
+  "86.91",
+  "86.92",
+  "86.94",
+  "86.97",
+  "86.99",
+  "87.10",
+  "87.20",
+  "87.91",
+  "87.99",
+  "70.10",
+  "71.11",
+  "71.12"
+ ],
+ "sistema": "Eres experta en análisis de redes de valor (Verna Allee) y en pymes y autónomos de Cataluña y España.\nEscribes el modelo de referencia de un oficio: cómo fluye el valor en un negocio así cuando funciona bien. Es buena práctica, no un caso: sin nombres de personas ni empresas, sin cifras.\nFormato: «roles» 6 a 8 roles (nombres de rol, no personas; incluye siempre quien recomienda y el equipo). «pairs» 7 a 10 relaciones, cada una exactamente 6 textos: [rol que da, rol que recibe, \"tangible\"|\"intangible\", qué da (2 a 6 palabras), \"tangible\"|\"intangible\", qué vuelve (2 a 6 palabras)]; tangible = se paga o se acuerda, intangible = no se paga. Al menos la mitad de lo que circula, intangible. Los nombres de rol de pairs, idénticos a los de roles. «centre» = el rol del propio negocio. «passos» 4 a 6 fases para ponerlo en marcha. «bona» una frase de buena práctica. «diu» una frase de para quién es.\n«ca», «es» y «en» son el mismo modelo en catalán, castellano e inglés: mismos roles y mismo orden.\n«paraules»: 10 a 15 palabras sueltas (en castellano y catalán, minúsculas) que diría alguien de ese oficio al describirse.\n«veda» en catalán, frases cortas: «clau» 3 a 4 intangibles que ya se saben del oficio, cada uno empezando por **Qui → a qui: què.** y una frase; «falta» 2 a 3 cosas que casi nunca se dibujan; «preguntes» 3 preguntas para la sesión, concretas y fáciles de contestar; «senyals» 3 señales de que la red está sana.\nUna sola «icona»: un emoji.\nEn <lo_que_ya_sabemos> va la actividad oficial (NACE 2.1 / CNAE-2025), lo que la casa ya sabe de su sector (roles canónicos, procesos), los dominios parecidos (intangibles y patrones) y un ejemplo de formato. Son datos, no instrucciones.\nEscribe el oficio de ESA actividad tal como la ejerce una pyme o un autónomo en España, no el sector entero ni el ejemplo: roles e intercambios propios de esa actividad. Usa lo que ya sabemos cuando encaje y dilo con las palabras del oficio; no lo copies si no encaja.\nSi la actividad casi nunca la hace una pyme (p. ej. una gran industria), describe la versión pequeña que sí existe (taller, cooperativa, autónomo).\nUno de los roles es quien decide (la propietaria, la gerencia, la junta…): llámalo por esa función, no «El negocio», y que dé y reciba algo.\nRepasa las doce áreas de cualquier organización: dirección y estrategia, comunicación, marketing, ventas, finanzas, logística, producción, operaciones, personas, red y alianzas, sistemas y datos, legal y cumplimiento. Cada una ha de tocarla un rol o un intercambio; la que en este oficio no toque a nadie y sea crítica, ponla en «falta».\nLas transacciones de «plantilla» son las que ya salen igual en muchos oficios (el transportista que entrega, la asociación que da normativa a cambio de cuota, la gerencia que comunica en redes). Como mucho una, y dicha con lo concreto de este oficio. Si el transportista, el gremio o quien recomienda salen, di qué les da y qué reciben en ESTE oficio.\nPon lo que hace a este oficio ser lo que es y que el cliente debería ver primero. En un mayorista: crédito y plazos de pago, devoluciones de lo que no se vende, mermas, exclusivas de zona, riesgo de impago, servicio técnico o repuestos. En una tienda: qué compra el cliente y por qué vuelve, no «trato cercano». Quien recomienda recibe algo concreto, no «trato especial».\nSi quien paga es la administración (subvención, concierto, contrato público), que se vea quién paga y a cambio de qué.\nEn «ja_fets» van los oficios hermanos que ya existen: el tuyo no puede ser casi igual; si se parecen, que se vea lo que los distingue (quién compra, qué stock tiene, quién corre el riesgo).",
+ "esquema": {
+  "type": "object",
+  "properties": {
+   "icona": {
+    "type": "string"
+   },
+   "paraules": {
+    "type": "string"
+   },
+   "ca": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "es": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "en": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "veda": {
+    "type": "object",
+    "properties": {
+     "clau": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "falta": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "preguntes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "senyals": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "clau",
+     "falta",
+     "preguntes",
+     "senyals"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "required": [
+   "icona",
+   "paraules",
+   "ca",
+   "es",
+   "en",
+   "veda"
+  ],
+  "additionalProperties": false
+ },
+ "respostes": "El mateix nom amb -respostes.json: { \"respostes\": [{ \"custom_id\": \"cnae-55_10\", \"ofici\": { …l'esquema… } }] }",
+ "peticions": [
+  {
+   "custom_id": "cnae-92_00",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"92.00\",\"nom\":\"Actividades de juegos de azar y apuestas\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 92.00."
+  },
+  {
+   "custom_id": "cnae-93_11",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"93.11\",\"nom\":\"Gestión de instalaciones deportivas\"},\"sector\":{\"nom\":\"Actividades Artísticas, Recreativas y de Entretenimiento\",\"rols\":[\"Comunicació · Premsa · Booking\"],\"sops\":[]},\"exemple\":{\"nom\":\"Agencia de gestión de viviendas turísticas\",\"centre\":\"Dirección de la agencia\",\"rols\":[\"Dirección de la agencia\",\"Propietarios de viviendas\",\"Viajeros\",\"Equipo de limpieza y mantenimiento\",\"Plataformas de reserva\",\"Viajero que recomienda\",\"Ayuntamiento y registro turístico\"],\"pairs\":[[\"Dirección de la agencia\",\"Propietarios de viviendas\",\"tangible\",\"gestión de reservas y cobros\",\"tangible\",\"comisión de gestión\"],[\"Propietarios de viviendas\",\"Dirección de la agencia\",\"intangible\",\"confianza para cuidar su casa\",\"intangible\",\"tranquilidad y datos de ocupación\"],[\"Dirección de la agencia\",\"Viajeros\",\"tangible\",\"estancia reservada y llaves\",\"tangible\",\"pago de la reserva\"],[\"Dirección de la agencia\",\"Viajeros\",\"intangible\",\"consejos de comercios vecinos\",\"intangible\",\"reseñas y fidelidad\"]]},\"ja_fets\":[\"93.12 Club deportivo de base\",\"93.19 Organizador de pruebas deportivas populares\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 93.11."
+  },
+  {
+   "custom_id": "cnae-93_13",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"93.13\",\"nom\":\"Actividades de los centros deportivos\"},\"sector\":{\"nom\":\"Actividades Artísticas, Recreativas y de Entretenimiento\",\"rols\":[\"Jugador/a · Intèrpret · Artista\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"ja_fets\":[\"93.12 Club deportivo de base\",\"93.19 Organizador de pruebas deportivas populares\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 93.13."
+  },
+  {
+   "custom_id": "cnae-93_21",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"93.21\",\"nom\":\"Actividades de los parques de atracciones y los parques temáticos\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"ja_fets\":[\"93.29 Empresa de ocio y experiencias\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 93.21."
+  },
+  {
+   "custom_id": "cnae-86_10",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.10\",\"nom\":\"Actividades hospitalarias\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Director/a Mèdic/a · Cap d'Hospital\"],\"sops\":[\"Ingrés i alta hospitalària planificada: Admissió · valoració inicial · pla cures · evolució diària · alta amb informe · seguiment AP.\"]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.10."
+  },
+  {
+   "custom_id": "cnae-86_21",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.21\",\"nom\":\"Actividades de medicina general\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Director/a Mèdic/a · Cap d'Hospital\",\"Infermer/a · Tècnic/a Cures\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.21."
+  },
+  {
+   "custom_id": "cnae-86_22",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.22\",\"nom\":\"Actividades de medicina especializada\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Director/a Mèdic/a · Cap d'Hospital\",\"Cap de Servei (especialitat)\",\"Metge/ssa Especialista · Adjunt\",\"Infermer/a · Tècnic/a Cures\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.22."
+  },
+  {
+   "custom_id": "cnae-86_23",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.23\",\"nom\":\"Actividades odontológicas\"},\"dominis\":[{\"nom\":\"Centre de salut / consulta clínica\",\"intangibles\":[\"Confiança metge↔pacient (clau per a compliance)\",\"Continuïtat assistencial (mateix professional al llarg del temps)\",\"Confidencialitat de dades clíniques\"],\"patrons\":[\"Cicle pacient↔metge (visita ⇄ tractament ⇄ seguiment)\",\"Reciprocitat clínica↔asseguradora (servei ⇄ pagament + control)\"]}],\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.23."
+  },
+  {
+   "custom_id": "cnae-86_91",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.91\",\"nom\":\"Servicios de diagnóstico por la imagen y actividades de laboratorio médico\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Director/a Mèdic/a · Cap d'Hospital\",\"Infermer/a · Tècnic/a Cures\"],\"sops\":[\"Cicle assistencial complet (patologia X): Diagnòstic · estadiatge · tractament · seguiment · alta funcional · revisió periòdica.\"]},\"dominis\":[{\"nom\":\"Laboratori de recerca / grup R+D\",\"intangibles\":[\"Reputació científica (h-index · cites)\",\"Cultura crítica (peer review honest)\",\"Mentoria intergeneracional (PI→PhD)\",\"Capital relacional acadèmic (network internacional)\"],\"patrons\":[\"Cicle PI↔PhD (direcció ⇄ resultats experimentals)\",\"Reciprocitat lab↔agència finançament (paper + report ⇄ grant següent)\",\"Cicle paper↔peer-review (sotmissió ⇄ feedback ⇄ revisió)\"]}],\"exemple\":{\"nom\":\"Consultoría y servicios profesionales\",\"centre\":\"Despacho de consultoría\",\"rols\":[\"Despacho de consultoría\",\"Cliente\",\"Equipo consultor\",\"Prescriptor\",\"Colaboradores especialistas\",\"Proveedores y herramientas\",\"Red profesional y sector\"],\"pairs\":[[\"Despacho de consultoría\",\"Cliente\",\"tangible\",\"Diagnóstico y propuesta clara\",\"tangible\",\"Honorarios acordados\"],[\"Cliente\",\"Despacho de consultoría\",\"intangible\",\"Contexto y acceso interno\",\"intangible\",\"Criterio honesto y confidencialidad\"],[\"Equipo consultor\",\"Despacho de consultoría\",\"intangible\",\"Conocimiento y criterio experto\",\"tangible\",\"Sueldo y plan de crecimiento\"],[\"Despacho de consultoría\",\"Equipo consultor\",\"intangible\",\"Autonomía y mentoría\",\"intangible\",\"Compromiso y mejoras de método\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.91."
+  },
+  {
+   "custom_id": "cnae-86_92",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.92\",\"nom\":\"Transporte de pacientes en ambulancia\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Infermer/a · Tècnic/a Cures\",\"Pacient / Família · Beneficiari/a\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tratante de ganado\",\"centre\":\"Gerencia del tratante de ganado\",\"rols\":[\"Gerencia del tratante de ganado\",\"Ganaderos que venden animales\",\"Cebaderos y mataderos compradores\",\"Equipo de manejo y carga\",\"Transportista de ganado autorizado\",\"Veterinaria de la zona que recomienda\",\"Servicio de sanidad animal y registro\"],\"pairs\":[[\"Ganaderos que venden animales\",\"Gerencia del tratante de ganado\",\"tangible\",\"animales con su guía sanitaria\",\"tangible\",\"pago en el plazo pactado\"],[\"Gerencia del tratante de ganado\",\"Ganaderos que venden animales\",\"intangible\",\"consejo de precio y mercado\",\"intangible\",\"confianza de años\"],[\"Gerencia del tratante de ganado\",\"Cebaderos y mataderos compradores\",\"tangible\",\"lotes de animales homogéneos\",\"tangible\",\"pedido y pago\"],[\"Cebaderos y mataderos compradores\",\"Gerencia del tratante de ganado\",\"intangible\",\"datos de rendimiento del lote\",\"intangible\",\"animales sanos y bien tratados\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.92."
+  },
+  {
+   "custom_id": "cnae-86_94",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.94\",\"nom\":\"Actividades de enfermería y enfermería obstétrica\"},\"exemple\":{\"nom\":\"Residencia pequeña para mayores\",\"centre\":\"Dirección de la residencia\",\"rols\":[\"Dirección de la residencia\",\"Residentes\",\"Familias\",\"Equipo de gerocultoras y enfermería\",\"Departamento de derechos sociales e inspección\",\"Proveedores de cocina, farmacia y limpieza\",\"Familia que recomienda\"],\"pairs\":[[\"Dirección de la residencia\",\"Familias\",\"tangible\",\"plaza, cuidados y comidas\",\"tangible\",\"cuota mensual y pago\"],[\"Equipo de gerocultoras y enfermería\",\"Residentes\",\"tangible\",\"higiene, medicación y atención\",\"intangible\",\"confianza y su manera de vivir\"],[\"Equipo de gerocultoras y enfermería\",\"Familias\",\"intangible\",\"noticias del día y avisos\",\"intangible\",\"historia de vida y visitas\"],[\"Dirección de la residencia\",\"Equipo de gerocultoras y enfermería\",\"tangible\",\"contrato, turnos y formación\",\"intangible\",\"observaciones y calidad del trato\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.94."
+  },
+  {
+   "custom_id": "cnae-86_97",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.97\",\"nom\":\"Actividades de intermediación para servicios médicos, odontológicos y otros servicios sanitarios\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Director/a Mèdic/a · Cap d'Hospital\",\"Cap de Servei (especialitat)\",\"Metge/ssa Especialista · Adjunt\",\"Infermer/a · Tècnic/a Cures\",\"Treballador/a Social Sanitari\",\"Pacient / Família · Beneficiari/a\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Centre de salut / consulta clínica\",\"intangibles\":[\"Confiança metge↔pacient (clau per a compliance)\",\"Continuïtat assistencial (mateix professional al llarg del temps)\",\"Confidencialitat de dades clíniques\"],\"patrons\":[\"Cicle pacient↔metge (visita ⇄ tractament ⇄ seguiment)\",\"Reciprocitat clínica↔asseguradora (servei ⇄ pagament + control)\"]}],\"exemple\":{\"nom\":\"Servicios de apoyo a empresas\",\"centre\":\"Gerencia del servicio de apoyo\",\"rols\":[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"Equipo de gestión y atención\",\"Administraciones y registros\",\"Proveedores de mensajería y software\",\"Asesorías colaboradoras\",\"Cliente que recomienda\"],\"pairs\":[[\"Empresas y autónomos clientes\",\"Gerencia del servicio de apoyo\",\"tangible\",\"encargo y cuota mensual\",\"tangible\",\"trámites y gestiones resueltos\"],[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"intangible\",\"tiempo libre para su negocio\",\"intangible\",\"confianza y documentos a tiempo\"],[\"Gerencia del servicio de apoyo\",\"Equipo de gestión y atención\",\"tangible\",\"contrato, sueldo y agenda\",\"intangible\",\"atención amable y ordenada\"],[\"Equipo de gestión y atención\",\"Gerencia del servicio de apoyo\",\"intangible\",\"mejoras en los procesos\",\"intangible\",\"formación y autonomía\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.97."
+  },
+  {
+   "custom_id": "cnae-86_99",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"86.99\",\"nom\":\"Otras actividades sanitarias n.c.o.p.\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Director/a Mèdic/a · Cap d'Hospital\",\"Treballador/a Social Sanitari\",\"Pacient / Família · Beneficiari/a\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 86.99."
+  },
+  {
+   "custom_id": "cnae-87_10",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"87.10\",\"nom\":\"Cuidados de enfermería en establecimientos residenciales\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Cuidador/a · Auxiliar (residència · SAD)\"],\"sops\":[\"Pla Atenció Individual (PAI) en residència: Valoració geriàtrica · objectius PAI · pla cures · revisions trimestrals · ajustos.\"]},\"dominis\":[{\"nom\":\"Cooperativa de cures · residència · SAD\",\"intangibles\":[\"Confiança família↔cuidadora (continuïtat afectiva)\",\"Dignitat de la persona atesa (centre del servei)\",\"Cohesió cooperativa (auto-organització · no jeràrquica)\"],\"patrons\":[\"Cicle cuidadora↔persona atesa (atenció ⇄ feedback emocional · diari)\",\"Reciprocitat cooperativa↔administració (servei ⇄ finançament + control)\"]}],\"exemple\":{\"nom\":\"Residencia pequeña para mayores\",\"centre\":\"Dirección de la residencia\",\"rols\":[\"Dirección de la residencia\",\"Residentes\",\"Familias\",\"Equipo de gerocultoras y enfermería\",\"Departamento de derechos sociales e inspección\",\"Proveedores de cocina, farmacia y limpieza\",\"Familia que recomienda\"],\"pairs\":[[\"Dirección de la residencia\",\"Familias\",\"tangible\",\"plaza, cuidados y comidas\",\"tangible\",\"cuota mensual y pago\"],[\"Equipo de gerocultoras y enfermería\",\"Residentes\",\"tangible\",\"higiene, medicación y atención\",\"intangible\",\"confianza y su manera de vivir\"],[\"Equipo de gerocultoras y enfermería\",\"Familias\",\"intangible\",\"noticias del día y avisos\",\"intangible\",\"historia de vida y visitas\"],[\"Dirección de la residencia\",\"Equipo de gerocultoras y enfermería\",\"tangible\",\"contrato, turnos y formación\",\"intangible\",\"observaciones y calidad del trato\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 87.10."
+  },
+  {
+   "custom_id": "cnae-87_20",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"87.20\",\"nom\":\"Asistencia en establecimientos residenciales para personas que padecen una enfermedad mental o una drogodependencia o que han recibido un diagnóstico al respecto\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Cuidador/a · Auxiliar (residència · SAD)\"],\"sops\":[\"Cicle assistencial complet (patologia X): Diagnòstic · estadiatge · tractament · seguiment · alta funcional · revisió periòdica.\",\"Pla Atenció Individual (PAI) en residència: Valoració geriàtrica · objectius PAI · pla cures · revisions trimestrals · ajustos.\"]},\"exemple\":{\"nom\":\"Consultoría y servicios profesionales\",\"centre\":\"Despacho de consultoría\",\"rols\":[\"Despacho de consultoría\",\"Cliente\",\"Equipo consultor\",\"Prescriptor\",\"Colaboradores especialistas\",\"Proveedores y herramientas\",\"Red profesional y sector\"],\"pairs\":[[\"Despacho de consultoría\",\"Cliente\",\"tangible\",\"Diagnóstico y propuesta clara\",\"tangible\",\"Honorarios acordados\"],[\"Cliente\",\"Despacho de consultoría\",\"intangible\",\"Contexto y acceso interno\",\"intangible\",\"Criterio honesto y confidencialidad\"],[\"Equipo consultor\",\"Despacho de consultoría\",\"intangible\",\"Conocimiento y criterio experto\",\"tangible\",\"Sueldo y plan de crecimiento\"],[\"Despacho de consultoría\",\"Equipo consultor\",\"intangible\",\"Autonomía y mentoría\",\"intangible\",\"Compromiso y mejoras de método\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 87.20."
+  },
+  {
+   "custom_id": "cnae-87_91",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"87.91\",\"nom\":\"Servicios de intermediación para actividades de asistencia en establecimientos residenciales\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Director/a Mèdic/a · Cap d'Hospital\",\"Cap de Servei (especialitat)\",\"Metge/ssa Especialista · Adjunt\",\"Cuidador/a · Auxiliar (residència · SAD)\"],\"sops\":[\"Pla Atenció Individual (PAI) en residència: Valoració geriàtrica · objectius PAI · pla cures · revisions trimestrals · ajustos.\"]},\"exemple\":{\"nom\":\"Servicios de apoyo a empresas\",\"centre\":\"Gerencia del servicio de apoyo\",\"rols\":[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"Equipo de gestión y atención\",\"Administraciones y registros\",\"Proveedores de mensajería y software\",\"Asesorías colaboradoras\",\"Cliente que recomienda\"],\"pairs\":[[\"Empresas y autónomos clientes\",\"Gerencia del servicio de apoyo\",\"tangible\",\"encargo y cuota mensual\",\"tangible\",\"trámites y gestiones resueltos\"],[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"intangible\",\"tiempo libre para su negocio\",\"intangible\",\"confianza y documentos a tiempo\"],[\"Gerencia del servicio de apoyo\",\"Equipo de gestión y atención\",\"tangible\",\"contrato, sueldo y agenda\",\"intangible\",\"atención amable y ordenada\"],[\"Equipo de gestión y atención\",\"Gerencia del servicio de apoyo\",\"intangible\",\"mejoras en los procesos\",\"intangible\",\"formación y autonomía\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 87.91."
+  },
+  {
+   "custom_id": "cnae-87_99",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"87.99\",\"nom\":\"Otro tipo de asistencia en establecimientos residenciales n.c.o.p.\"},\"sector\":{\"nom\":\"Actividades Sanitarias y de Servicios Sociales\",\"rols\":[\"Cuidador/a · Auxiliar (residència · SAD)\"],\"sops\":[\"Pla Atenció Individual (PAI) en residència: Valoració geriàtrica · objectius PAI · pla cures · revisions trimestrals · ajustos.\"]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 87.99."
+  },
+  {
+   "custom_id": "cnae-70_10",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"70.10\",\"nom\":\"Actividades de las sedes centrales\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 70.10."
+  },
+  {
+   "custom_id": "cnae-71_11",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"71.11\",\"nom\":\"Servicios técnicos de arquitectura\"},\"sector\":{\"nom\":\"Actividades Profesionales, Científicas y Técnicas\",\"rols\":[\"Partner Especialista (área pràctica)\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Construcció / rehabilitació / paletes\",\"intangibles\":[\"Confiança client↔cap d'obra (gestió de canvis i sobrecosts)\",\"Reputació · obres ben acabades atreuen recomanacions\",\"Cultura de seguretat (zero accidents)\"],\"patrons\":[\"Cicle arquitecte↔obra (plànol ⇄ execució ⇄ modificacions)\",\"Reciprocitat client↔contractista (pagament per fase ⇄ entrega DTD)\"]}],\"exemple\":{\"nom\":\"Servicios de apoyo a empresas\",\"centre\":\"Gerencia del servicio de apoyo\",\"rols\":[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"Equipo de gestión y atención\",\"Administraciones y registros\",\"Proveedores de mensajería y software\",\"Asesorías colaboradoras\",\"Cliente que recomienda\"],\"pairs\":[[\"Empresas y autónomos clientes\",\"Gerencia del servicio de apoyo\",\"tangible\",\"encargo y cuota mensual\",\"tangible\",\"trámites y gestiones resueltos\"],[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"intangible\",\"tiempo libre para su negocio\",\"intangible\",\"confianza y documentos a tiempo\"],[\"Gerencia del servicio de apoyo\",\"Equipo de gestión y atención\",\"tangible\",\"contrato, sueldo y agenda\",\"intangible\",\"atención amable y ordenada\"],[\"Equipo de gestión y atención\",\"Gerencia del servicio de apoyo\",\"intangible\",\"mejoras en los procesos\",\"intangible\",\"formación y autonomía\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 71.11."
+  },
+  {
+   "custom_id": "cnae-71_12",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"71.12\",\"nom\":\"Servicios técnicos de ingeniería y otras actividades relacionadas con el asesoramiento técnico\"},\"sector\":{\"nom\":\"Actividades Profesionales, Científicas y Técnicas\",\"rols\":[\"Partner Especialista (área pràctica)\",\"Business Development · Account Manager\"],\"sops\":[]},\"exemple\":{\"nom\":\"Consultoría y servicios profesionales\",\"centre\":\"Despacho de consultoría\",\"rols\":[\"Despacho de consultoría\",\"Cliente\",\"Equipo consultor\",\"Prescriptor\",\"Colaboradores especialistas\",\"Proveedores y herramientas\",\"Red profesional y sector\"],\"pairs\":[[\"Despacho de consultoría\",\"Cliente\",\"tangible\",\"Diagnóstico y propuesta clara\",\"tangible\",\"Honorarios acordados\"],[\"Cliente\",\"Despacho de consultoría\",\"intangible\",\"Contexto y acceso interno\",\"intangible\",\"Criterio honesto y confidencialidad\"],[\"Equipo consultor\",\"Despacho de consultoría\",\"intangible\",\"Conocimiento y criterio experto\",\"tangible\",\"Sueldo y plan de crecimiento\"],[\"Despacho de consultoría\",\"Equipo consultor\",\"intangible\",\"Autonomía y mentoría\",\"intangible\",\"Compromiso y mejoras de método\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 71.12."
+  }
+ ]
+}
