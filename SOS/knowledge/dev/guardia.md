@@ -175,7 +175,7 @@ per setmana, la volta sencera en sis setmanes)
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
   [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [x] persones (#464) ·
-  [x] xarxa i aliances (#469) · [x] sistemes i dades (#475) · [ ] legal i compliment
+  [x] xarxa i aliances (#469) · [x] sistemes i dades (#475) · [x] legal i compliment (#479)
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
     rol; el pla de negoci de la casa (ara a `Teamtowers-estrategia/negocio-huma/formacio-mentoria.md`, privat) i els altres
@@ -435,6 +435,41 @@ per setmana, la volta sencera en sis setmanes)
     peça a part). Per a la cua D: a cada ofici, amb què porta el registre
     (reserves, comandes, historial, estoc) i qui l'hi manté, amb el que dona
     i rep, o `arees.systems: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **legal i compliment** (24/12/2026, dijous · #479, va sobre el #475;
+  amb aquest torn la primera volta de les dotze àrees és sencera):
+  - Documents: només 3 del tronc comú portaven el rol (`vision/tokenitzacio-actius.md`
+    i els sectors habitatge i territori). Hi faltaven dos. El registre
+    d'activitats de tractament (`legal/registro-actividades.md`, art. 30 RGPD),
+    el document més legal de la casa, no era al cervell perquè `rgpd.js` el
+    genera sense capçalera: ara el generador n'hi posa una (informe, `legal` i
+    `sistemas`, vigent, pública) i el fitxer entra a `cervell.json`;
+    `rgpd.js --check` segueix en verd. I `vna/sectors/servei_tecnic.md`, on els
+    clients institucionals donen «licitacions i marc de contractació» i la xarxa
+    de partners rep «contractes marc»: ara porta `legal`, sense canviar res més.
+    La plantilla `legal/encargo-cliente.md` es queda sense capçalera a propòsit:
+    `rgpd.js --encargo` la copia tal qual al contracte del client. Cap enllaç
+    relatiu mort; `cervell.js --check` en verd, 57 documents.
+  - VNA (`MapaValor.arees` sobre les 155 peces de `base.json` amb
+    transaccions): 139 cobreixen l'àrea (sobretot per «normativa», «contrat»,
+    «ayuntamiento», «cumplimiento»), 16 no: 6 de 7 models (tots menys servei
+    tècnic), 2 de 14 sectors (alimentació i cures) i 8 de 134 oficis, tots dels
+    primers escrits a mà (estudi creatiu, casa rural, coworking, experiències
+    turístiques, celler, esdeveniments, botiga, taller). Els oficis generats hi
+    són tots, però 23 de 120 només per la «normativa» que dona el gremi o
+    l'associació per la quota: la transacció de plantilla que va veure la
+    jutgessa del 19/12. Habitatge i territori, que diuen legal a la capçalera,
+    també ho diuen al mapa. El legal hi és amb un altre nom: «garantía»
+    (taller, servei de proximitat), «consentimiento» (cura social),
+    «propiedad del local» (coworking), «condiciones» (taller). En una casa
+    rural, un celler o un esdeveniment hi ha llicències, registre sanitari i
+    assegurances que el mapa no diu. Es podria afegir «garant», «consentim»,
+    «propietat/propiedad», «condici», «sanitari», «registre/registro» i
+    «gestoria» a les paraules de legal (canvi del motor, peça a part). Per a
+    la cua D: a cada ofici, què l'obliga (llicència, registre sanitari,
+    assegurança, contracte, dades personals) i qui l'hi demana o l'hi revisa,
+    amb el que dona i rep, i no la normativa del gremi per la quota; o
+    `arees.legal: "no-aplica"` si de debò no n'hi ha.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 

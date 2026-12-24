@@ -38,6 +38,11 @@ const ENC = Object.fromEntries(T.encargados.map(e => [e.id, e]));
 
 function registre() {
   const r = T.responsable, L = [];
+  // La capçalera del cervell (tronc comú): així el registre entra al cervell amb
+  // l'àrea legal. Només aquí: la plantilla d'encàrrec no en porta perquè
+  // `--encargo` la copia tal qual al contracte del client.
+  L.push('---', 'tipo: informe', 'de: casa', 'rol: [legal, sistemas]', 'fase: sostiene',
+    'visible: pública', 'estado: vigente', 'etiquetas: [rgpd, proteccion-de-datos]', '---', '');
   L.push('# Registro de actividades de tratamiento', '');
   L.push('*Art. 30 RGPD. Generado por `node SOS/tools/rgpd.js` desde `tratamientos.json`: no se edita a mano.*', '');
   L.push('## Responsable', '');

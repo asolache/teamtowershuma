@@ -1,3 +1,13 @@
+---
+tipo: informe
+de: casa
+rol: [legal, sistemas]
+fase: sostiene
+visible: pública
+estado: vigente
+etiquetas: [rgpd, proteccion-de-datos]
+---
+
 # Registro de actividades de tratamiento
 
 *Art. 30 RGPD. Generado por `node SOS/tools/rgpd.js` desde `tratamientos.json`: no se edita a mano.*
