@@ -35,8 +35,8 @@ que es pugui fer, agafa la peça següent de la cola A–C.
 
 | Nit | Cola | Model |
 |---|---|---|
-| dilluns, dimecres, divendres | **D · Oficis VNA**: un lot de 10 classes de `pendents` | Sonnet |
-| dimarts | **A–C** (la de sempre) | el de la tasca |
+| dilluns, dimarts, dimecres, divendres | **D · Oficis VNA**: un lot de **20** classes de `pendents` | Sonnet |
+| dimarts, si A–C torna a tenir peça | **A–C** (la de sempre) | el de la tasca |
 | dijous i diumenge | **E · L'àrea de torn** del cervell | Sonnet |
 | dissabte | **D · La jutgessa**: nota a cegues dels oficis de la setmana | Opus |
 
@@ -44,6 +44,21 @@ Els oficis els escriu la mateixa sessió amb el saldo del pla: no cal la clau de
 l'API ni cap crèdit. Cada ofici passa per `salutOfici` (sota 70 es descarta) i
 entra a `base/oficis-generats.json` com a **esborrany**: una persona el revisa
 abans que el vegi un client.
+
+**Esprint d'oficis (l'Álvaro, 19/12/2026).** «Si hay como 600 puestos y llevamos
+90, hacer un sprint para que suba un poco más rápido». Des d'aquest dia els lots
+són de 20 i també surten el dimarts mentre la cua A–C no tingui peça (espera el
+#430): 80 oficis per setmana, i els 512 que queden, en unes sis setmanes i mitja.
+A més, quan l'Álvaro té el pla lliure de dia, un fil pot fer un esprint de 30
+(`oficis --lot 30 --a-ma`). La qualitat no baixa: `ingereixOficis` ara descarta
+el que és **casi igual** a un ofici que ja hi és (paraules en comú ≥ 0,45; el
+46.42 i el 46.16 en fan 0,52) i el que porta **més d'una transacció de plantilla**
+(una que ja surt semblant en 5 oficis o més: el transportista que entrega, el
+gremi que dona normativa per la quota, la gerència que comunica a les xarxes).
+El context de cada classe porta els germans ja fets (`ja_fets`) i les plantilles
+(`plantilla`), i el prompt demana el que és propi de l'ofici (en un majorista:
+crèdit, devolucions, mermes, exclusives, impagament) i qui paga quan paga
+l'administració. És el que va dir la jutgessa del 19/12 (#472).
 
 **Que no pari (l'Álvaro, 02/12/2026).** L'ordre de `pendents` el marquen els
 quatre focus del negoci (`FOCUS` a `build-base-vna.js`): lot A Fent Pinya,
@@ -82,8 +97,8 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
    - [x] `SOS/uneix-te.html` · nou pantalles, de 2,2 alçades com a molt, noms en català (#400)
    - [x] `SOS/compra.html` · Inici i les set pestanyes pròpies, ara de `pantalla.js`; taules, comanda i mapes llisquen (≤ 2,9 alçades) (#406)
 5. [x] Pantalles de més de 3 alçades a conecta/ia/escola: a `conecta/` els flujos (4,1) i el catàleg (5,7) ara són llistes que llisquen (1,5); ia i escola ja hi cabien; el test exigeix ≤ 3 (#397)
-6. [ ] `SOS/blog.html`: llista d'entrades que llisca i una entrada per pantalla
-   - Saltada el 24/11/2026: el PR #430 toca `SOS/blog.html`.
+6. [x] `SOS/blog.html`: llista d'entrades que llisca i una entrada per pantalla. Quatre pantalles: Entrades (la llista, feta sola dels `<article>`, bilingüe i amb la data; llisca ella, 1,6 alçades) · Lectura (una entrada: la de l'URL o la més nova, amb «Més nova · Totes · Més antiga») · Avisa'm · Per on començar. **Una entrada nova va dins de `<section id="lectura">`, la primera.** La més llarga, la tanda del 22/10 20:00, fa 5,6 alçades: és una sola lectura. `test-blog-pantalles.mjs` (#477)
+   - Saltada el 24/11/2026: el PR #430 toca `SOS/blog.html`; el #430 es va mergejar el 17/12.
 7. [x] `SOS/vedes.html`: filtre fix a dalt; Inici · Índex · Les vedes · Context; índex i vedes llisquen (≤ 1,4 alçades) (#431)
 8. [ ] Quan n'hi hagi 8 o més: el `<script>` dins de les marques de `build-nav.js`
 
@@ -121,7 +136,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     peticions del lot a `banc-mapes/resultats/a-ma/`, i `--ingereix <fitxer>`
     fa passar les respostes pel mateix camí (salut, descartats, `build-base-vna.js`).
     Test que ho cobreixi. (#405)
-16. [ ] Lots de 10 en l'ordre de `pendents` (des del 02/12/2026, els focus A–E; abans, l'hostaleria 55.x).
+16. [ ] Lots de 20 (fins al 19/12/2026, de 10) en l'ordre de `pendents` (des del 02/12/2026, els focus A–E; abans, l'hostaleria 55.x).
     Marca aquí el lot i el PR: «lot N · codis · entrats/descartats (#457)».
     Cada ofici diu les àrees que li falten (`arees_falten`, de `MapaValor.arees`):
     una àrea crítica que falta va a «falta», o l'ofici no entra.
@@ -135,6 +150,10 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] lot 8 · la resta del catàleg (majoristes d'alimentació i tèxtil) · 46.24 46.31 46.32 46.33 46.35 46.36 46.37 46.38 46.39 46.41 · 10/0 · salut 100, les dotze àrees i qui decideix a tots; va sobre el #465 (#467)
     - [x] lot 9 · la resta del catàleg (majoristes de llar, salut, tecnologia i maquinària agrícola) · 46.42 46.43 46.44 46.45 46.46 46.47 46.48 46.49 46.50 46.61 · 10/0 · salut 100, les dotze àrees i qui decideix a tots (#471)
     - Nota: `test-vna` ja falla a main (els dotze textos de la pinya de la portada); no és d'aquest lot.
+    - [x] lot 10 · esprint de dia (19/12/2026), 30 classes · la resta del catàleg (majoristes de maquinària, vehicles, combustibles, metalls, materials, química i residus; botigues de pa, peix, tabac, informàtica, teixits, ferreteria, terres, electrodomèstics, mobles, llibres, premsa i esports) · 46.62–46.90 i 47.12–47.63 · 30/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat i cap amb més d'una transacció de plantilla; va sobre el #472 (#474)
+    - [x] lot 11 · segon esprint de dia (21/12/2026, l'Álvaro: «Mete otro sprint»), 30 classes · botigues (joguines, música, roba, sabates, farmàcia, ortopèdia, perfumeria, floristeria, joieria, òptica, segona mà, cotxes, pneumàtics, motos), plataformes i agents de venda, associacions empresarials, sindicats, comunitats religioses i agrupacions locals de partit, tallers de reparació (informàtica, electrònica, electrodomèstics, calçat, mobles, rellotges, motos), central d'avisos, tintoreria i estètica · 47.64–47.92, 94.11–94.92, 95.10–95.40, 96.10, 96.22 · 30/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat i cap amb més d'una plantilla (#474)
+    - [x] lot 12 · el primer de 20 (dilluns 21/12/2026, nit) · serveis personals (funerària, agència de cuidadores, treball de la llar, encàrrecs), tot l'ensenyament (escola bressol, primària, institut, FP, certificats de professionalitat, escola superior, autoescola, plataforma de tutors, gabinet d'orientació), creació (literària i musical, arts visuals, escènica) i patrimoni i natura (arxius, monuments, jardí botànic, reserva natural) · 96.30 96.40 96.91 96.99 85.10 85.20 85.31 85.32 85.33 85.40 85.53 85.61 85.69 90.11 90.12 90.13 91.12 91.22 91.41 91.42 · 20/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat ni cap transacció de plantilla; on paga l'administració (concert, subvenció, concessió, servei d'ocupació) es diu a canvi de què; va sobre el #474 (#476)
+    - [x] lot 13 · el segon de 20 (dimecres 23/12/2026, nit) · joc i apostes, esport (gestora de poliesportiu en concessió, gimnàs de barri, parc d'aventura), salut (clínica quirúrgica petita, medicina de família, especialista, clínica dental, laboratori d'anàlisis, ambulàncies, llevadora, plataforma de cites, podologia), residències (convalescència, comunitat terapèutica, assessoria per buscar residència, pisos per a joves extutelats), oficina central d'un grup familiar, estudi d'arquitectura i enginyeria de projectes · 92.00 93.11 93.13 93.21 86.10 86.21 86.22 86.23 86.91 86.92 86.94 86.97 86.99 87.10 87.20 87.91 87.99 70.10 71.11 71.12 · 20/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat ni cap transacció de plantilla; on paga l'administració (concessió, concert, contracte de zona, places contractades) es diu a canvi de què; va sobre el #476 (#478)
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
     També mira les dotze àrees: les que falten, ¿són de debò fora de l'ofici?
@@ -144,6 +163,9 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
 18. [ ] Cada 4 lots: la cobertura de `base.json` (exacta / aproximada /
     només sector) en una línia aquí, per veure si el client ha de triar menys.
     - [x] 07/12/2026, després del lot 4: de 651 classes, 59 exactes, 318 aproximades i 274 només sector (cap sense res); 40 oficis generats a la base, tots esborrany (#457)
+    - [x] 19/12/2026, després del lot 10: 139 exactes, 374 aproximades i 138 només sector; 120 oficis generats, tots esborrany (#474)
+    - [x] 21/12/2026, després del lot 11: 169 exactes, 356 aproximades i 126 només sector; 150 oficis generats, tots esborrany (#474)
+    - [x] 23/12/2026, després del lot 13: 209 exactes, 349 aproximades i 93 només sector; 190 oficis generats, tots esborrany (#478)
     - [x] 18/12/2026, després del lot 9 (la del lot 8 no es va fer): de 651 classes, 109 exactes, 359 aproximades i 183 només sector (cap sense res); 90 oficis generats a la base, tots esborrany (#471)
 19. [ ] Qui decideix (`MapaValor.decideix`, 22/11/2026): a cada ofici i model
     sense ningú que decideixi, el rol que ho fa (propietària, gerència, junta)
@@ -158,7 +180,7 @@ per setmana, la volta sencera en sis setmanes)
   línia aquí.
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
   [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [x] persones (#464) ·
-  [x] xarxa i aliances (#469) · [ ] sistemes i dades · [ ] legal i compliment
+  [x] xarxa i aliances (#469) · [x] sistemes i dades (#475) · [x] legal i compliment (#479)
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
     rol; el pla de negoci de la casa (ara a `Teamtowers-estrategia/negocio-huma/formacio-mentoria.md`, privat) i els altres
@@ -391,10 +413,73 @@ per setmana, la volta sencera en sis setmanes)
     altres negocis del poble, qui li deriva clients) amb el que dona i rep, o
     `arees.network: "no-aplica"` si de debò no n'hi ha.
 
+- Torn de **sistemes i dades** (20/12/2026, diumenge · #475, va sobre el #474):
+  - Documents: 20 del tronc comú porten el rol (la cartera de `dev/`, els dos de
+    `cervell/`, frontera Molekulon, mapa del kanban amb IA, quatre de `vision/`
+    i els sectors README, digitalització i producte digital). Hi faltaven dos:
+    `vision/tokenitzacio-actius.md`, que és un registre d'apunts signats (qui té
+    quin dret sobre quin actiu, comptabilitat de triple entrada, el «notari del
+    poble»), i `vision/guia-i-flux-de-valor.md`, «que l'eina s'expliqui sola»: la
+    guia que viu dins l'app del SOS. Ara porten `sistemas`, sense canviar res
+    més. Cap enllaç relatiu mort als dos; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 155 peces de `base.json` amb
+    transaccions, l'esprint del #474 inclòs): 136 cobreixen l'àrea (sobretot per
+    «datos», «plataforma», «digital», «app»), 19 no: 4 de 7 models (negoci,
+    servei de proximitat, producte artesà, servei tècnic), 7 de 14 sectors
+    (dinamització comercial, habitatge, alimentació, cultura, joventut,
+    acollida, territori) i 8 de 134 oficis, tots dels primers escrits a mà
+    (estudi creatiu, productora cultural, escola d'idiomes, formació de
+    professionals, celler, restaurant, botiga, salut autònoma). Els oficis
+    generats hi són tots. Digitalització i producte digital, que diuen
+    sistemes a la capçalera, també ho diuen al mapa. Les dades hi són amb un
+    altre nom: «trazabilidad» (alimentació, producte artesà), «seguimiento»
+    (servei tècnic, acollida, escola d'idiomes, salut autònoma), «agenda» i
+    «programación» (productora cultural), «informe» i «ficha» (celler). Es
+    podria afegir «trazab/traçab», «registr», «seguim/seguiment», «inventari»,
+    «historial» i «fitxa/ficha» a les paraules de sistemes (canvi del motor,
+    peça a part). Per a la cua D: a cada ofici, amb què porta el registre
+    (reserves, comandes, historial, estoc) i qui l'hi manté, amb el que dona
+    i rep, o `arees.systems: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **legal i compliment** (24/12/2026, dijous · #479, va sobre el #475;
+  amb aquest torn la primera volta de les dotze àrees és sencera):
+  - Documents: només 3 del tronc comú portaven el rol (`vision/tokenitzacio-actius.md`
+    i els sectors habitatge i territori). Hi faltaven dos. El registre
+    d'activitats de tractament (`legal/registro-actividades.md`, art. 30 RGPD),
+    el document més legal de la casa, no era al cervell perquè `rgpd.js` el
+    genera sense capçalera: ara el generador n'hi posa una (informe, `legal` i
+    `sistemas`, vigent, pública) i el fitxer entra a `cervell.json`;
+    `rgpd.js --check` segueix en verd. I `vna/sectors/servei_tecnic.md`, on els
+    clients institucionals donen «licitacions i marc de contractació» i la xarxa
+    de partners rep «contractes marc»: ara porta `legal`, sense canviar res més.
+    La plantilla `legal/encargo-cliente.md` es queda sense capçalera a propòsit:
+    `rgpd.js --encargo` la copia tal qual al contracte del client. Cap enllaç
+    relatiu mort; `cervell.js --check` en verd, 57 documents.
+  - VNA (`MapaValor.arees` sobre les 155 peces de `base.json` amb
+    transaccions): 139 cobreixen l'àrea (sobretot per «normativa», «contrat»,
+    «ayuntamiento», «cumplimiento»), 16 no: 6 de 7 models (tots menys servei
+    tècnic), 2 de 14 sectors (alimentació i cures) i 8 de 134 oficis, tots dels
+    primers escrits a mà (estudi creatiu, casa rural, coworking, experiències
+    turístiques, celler, esdeveniments, botiga, taller). Els oficis generats hi
+    són tots, però 23 de 120 només per la «normativa» que dona el gremi o
+    l'associació per la quota: la transacció de plantilla que va veure la
+    jutgessa del 19/12. Habitatge i territori, que diuen legal a la capçalera,
+    també ho diuen al mapa. El legal hi és amb un altre nom: «garantía»
+    (taller, servei de proximitat), «consentimiento» (cura social),
+    «propiedad del local» (coworking), «condiciones» (taller). En una casa
+    rural, un celler o un esdeveniment hi ha llicències, registre sanitari i
+    assegurances que el mapa no diu. Es podria afegir «garant», «consentim»,
+    «propietat/propiedad», «condici», «sanitari», «registre/registro» i
+    «gestoria» a les paraules de legal (canvi del motor, peça a part). Per a
+    la cua D: a cada ofici, què l'obliga (llicència, registre sanitari,
+    assegurança, contracte, dades personals) i qui l'hi demana o l'hi revisa,
+    amb el que dona i rep, i no la normativa del gremi per la quota; o
+    `arees.legal: "no-aplica"` si de debò no n'hi ha.
+
 ## Esperen l'Álvaro (el guardià no les toca)
 
 - `mapa-web/`: és de venda; ¿fa de «landing» amb scroll o va en pantalles?
 - `negoci/trajectoria.md`: ¿pública sense els noms de clients que atura el sedàs, o es queda privada? (#439)
 - `SOS/formacio.html`: la porta el fil del catàleg formatiu.
 - `knowledge-base/stakeholders.html` («Stakeholders Dashboard», en anglès, de la generació anterior): publicada, sense cap enllaç que hi porti i sense estils (`styles.css` no existeix). ¿Es retira amb un 301 com les catorze de l'01/10? Fins llavors, `test-enllacos.mjs` la té apartada.
-- El PR #430 (logo amb «Humà» a la barra i el peu), obert des del 24/11, bloqueja tota la cua A–C (15/12/2026): ¿es mergeja en una tanda, o es tanca i se'n treu el logo en un PR més petit perquè la cua torni a córrer?
+- ~~El PR #430 bloqueja tota la cua A–C~~: mergejat el 17/12/2026; la cua torna a córrer (A6, 22/12).

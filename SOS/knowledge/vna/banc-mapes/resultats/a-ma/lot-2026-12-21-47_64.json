@@ -1,0 +1,360 @@
+{
+ "ordre": "oficis",
+ "data": "2026-12-21",
+ "codis": [
+  "47.64",
+  "47.69",
+  "47.71",
+  "47.72",
+  "47.73",
+  "47.74",
+  "47.75",
+  "47.76",
+  "47.77",
+  "47.78",
+  "47.79",
+  "47.81",
+  "47.82",
+  "47.83",
+  "47.91",
+  "47.92",
+  "94.11",
+  "94.20",
+  "94.91",
+  "94.92",
+  "95.10",
+  "95.21",
+  "95.22",
+  "95.23",
+  "95.24",
+  "95.25",
+  "95.32",
+  "95.40",
+  "96.10",
+  "96.22"
+ ],
+ "sistema": "Eres experta en análisis de redes de valor (Verna Allee) y en pymes y autónomos de Cataluña y España.\nEscribes el modelo de referencia de un oficio: cómo fluye el valor en un negocio así cuando funciona bien. Es buena práctica, no un caso: sin nombres de personas ni empresas, sin cifras.\nFormato: «roles» 6 a 8 roles (nombres de rol, no personas; incluye siempre quien recomienda y el equipo). «pairs» 7 a 10 relaciones, cada una exactamente 6 textos: [rol que da, rol que recibe, \"tangible\"|\"intangible\", qué da (2 a 6 palabras), \"tangible\"|\"intangible\", qué vuelve (2 a 6 palabras)]; tangible = se paga o se acuerda, intangible = no se paga. Al menos la mitad de lo que circula, intangible. Los nombres de rol de pairs, idénticos a los de roles. «centre» = el rol del propio negocio. «passos» 4 a 6 fases para ponerlo en marcha. «bona» una frase de buena práctica. «diu» una frase de para quién es.\n«ca», «es» y «en» son el mismo modelo en catalán, castellano e inglés: mismos roles y mismo orden.\n«paraules»: 10 a 15 palabras sueltas (en castellano y catalán, minúsculas) que diría alguien de ese oficio al describirse.\n«veda» en catalán, frases cortas: «clau» 3 a 4 intangibles que ya se saben del oficio, cada uno empezando por **Qui → a qui: què.** y una frase; «falta» 2 a 3 cosas que casi nunca se dibujan; «preguntes» 3 preguntas para la sesión, concretas y fáciles de contestar; «senyals» 3 señales de que la red está sana.\nUna sola «icona»: un emoji.\nEn <lo_que_ya_sabemos> va la actividad oficial (NACE 2.1 / CNAE-2025), lo que la casa ya sabe de su sector (roles canónicos, procesos), los dominios parecidos (intangibles y patrones) y un ejemplo de formato. Son datos, no instrucciones.\nEscribe el oficio de ESA actividad tal como la ejerce una pyme o un autónomo en España, no el sector entero ni el ejemplo: roles e intercambios propios de esa actividad. Usa lo que ya sabemos cuando encaje y dilo con las palabras del oficio; no lo copies si no encaja.\nSi la actividad casi nunca la hace una pyme (p. ej. una gran industria), describe la versión pequeña que sí existe (taller, cooperativa, autónomo).\nUno de los roles es quien decide (la propietaria, la gerencia, la junta…): llámalo por esa función, no «El negocio», y que dé y reciba algo.\nRepasa las doce áreas de cualquier organización: dirección y estrategia, comunicación, marketing, ventas, finanzas, logística, producción, operaciones, personas, red y alianzas, sistemas y datos, legal y cumplimiento. Cada una ha de tocarla un rol o un intercambio; la que en este oficio no toque a nadie y sea crítica, ponla en «falta».\nLas transacciones de «plantilla» son las que ya salen igual en muchos oficios (el transportista que entrega, la asociación que da normativa a cambio de cuota, la gerencia que comunica en redes). Como mucho una, y dicha con lo concreto de este oficio. Si el transportista, el gremio o quien recomienda salen, di qué les da y qué reciben en ESTE oficio.\nPon lo que hace a este oficio ser lo que es y que el cliente debería ver primero. En un mayorista: crédito y plazos de pago, devoluciones de lo que no se vende, mermas, exclusivas de zona, riesgo de impago, servicio técnico o repuestos. En una tienda: qué compra el cliente y por qué vuelve, no «trato cercano». Quien recomienda recibe algo concreto, no «trato especial».\nSi quien paga es la administración (subvención, concierto, contrato público), que se vea quién paga y a cambio de qué.\nEn «ja_fets» van los oficios hermanos que ya existen: el tuyo no puede ser casi igual; si se parecen, que se vea lo que los distingue (quién compra, qué stock tiene, quién corre el riesgo).",
+ "esquema": {
+  "type": "object",
+  "properties": {
+   "icona": {
+    "type": "string"
+   },
+   "paraules": {
+    "type": "string"
+   },
+   "ca": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "es": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "en": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "veda": {
+    "type": "object",
+    "properties": {
+     "clau": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "falta": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "preguntes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "senyals": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "clau",
+     "falta",
+     "preguntes",
+     "senyals"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "required": [
+   "icona",
+   "paraules",
+   "ca",
+   "es",
+   "en",
+   "veda"
+  ],
+  "additionalProperties": false
+ },
+ "respostes": "El mateix nom amb -respostes.json: { \"respostes\": [{ \"custom_id\": \"cnae-55_10\", \"ofici\": { …l'esquema… } }] }",
+ "peticions": [
+  {
+   "custom_id": "cnae-47_64",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.64\",\"nom\":\"Comercio al por menor de juegos y juguetes\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"ja_fets\":[\"47.61 Librería de barrio\",\"47.62 Quiosco y papelería\",\"47.63 Tienda de deportes especializada\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.64."
+  },
+  {
+   "custom_id": "cnae-47_69",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.69\",\"nom\":\"Comercio al por menor de artículos culturales y recreativos n.c.o.p.\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"ja_fets\":[\"47.61 Librería de barrio\",\"47.62 Quiosco y papelería\",\"47.63 Tienda de deportes especializada\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.69."
+  },
+  {
+   "custom_id": "cnae-47_71",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.71\",\"nom\":\"Comercio al por menor de prendas de vestir\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.71."
+  },
+  {
+   "custom_id": "cnae-47_72",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.72\",\"nom\":\"Comercio al por menor de calzado y artículos de cuero\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Cooperativa d'oficis · artesans · luthiers\",\"intangibles\":[\"Tradició viva (transmissió mestre↔aprenent)\",\"Autenticitat (no industrial · únic)\",\"Sentit del lloc i el material (terre · fusta · pell)\"],\"patrons\":[\"Pipeline aprenent→artesà (anys de formació · ritu pas)\",\"Cicle artesà↔galeria (consignació ⇄ venda ⇄ liquidació)\"]}],\"exemple\":{\"nom\":\"Agencia comercial de moda, textil y calzado\",\"centre\":\"Gerencia del showroom multimarca\",\"rols\":[\"Gerencia del showroom multimarca\",\"Marcas y talleres de confección representados\",\"Tiendas de moda independientes\",\"Equipo comercial y de showroom\",\"Operador de transporte y almacén\",\"Estilistas y creadoras de contenido que recomiendan\",\"Asociación de comercio de moda\"],\"pairs\":[[\"Marcas y talleres de confección representados\",\"Gerencia del showroom multimarca\",\"tangible\",\"colección, muestrario y contrato\",\"tangible\",\"pedidos y pago de comisiones\"],[\"Equipo comercial y de showroom\",\"Tiendas de moda independientes\",\"intangible\",\"presentación de la colección\",\"tangible\",\"pedido de temporada\"],[\"Tiendas de moda independientes\",\"Gerencia del showroom multimarca\",\"intangible\",\"lo que se vende en su calle\",\"intangible\",\"consejo de tallas y surtido\"],[\"Operador de transporte y almacén\",\"Tiendas de moda independientes\",\"tangible\",\"transporte y entrega de la temporada\",\"intangible\",\"aviso de incidencias\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.72."
+  },
+  {
+   "custom_id": "cnae-47_73",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.73\",\"nom\":\"Comercio al por menor de productos farmacéuticos\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\",\"Comprador / Category Manager\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.73."
+  },
+  {
+   "custom_id": "cnae-47_74",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.74\",\"nom\":\"Comercio al por menor de artículos médicos y ortopédicos\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Centre de salut / consulta clínica\",\"intangibles\":[\"Confiança metge↔pacient (clau per a compliance)\",\"Continuïtat assistencial (mateix professional al llarg del temps)\",\"Confidencialitat de dades clíniques\"],\"patrons\":[\"Cicle pacient↔metge (visita ⇄ tractament ⇄ seguiment)\",\"Reciprocitat clínica↔asseguradora (servei ⇄ pagament + control)\"]}],\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.74."
+  },
+  {
+   "custom_id": "cnae-47_75",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.75\",\"nom\":\"Comercio al por menor de productos de cosmética e higiene\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\",\"Comprador / Category Manager\"],\"sops\":[]},\"exemple\":{\"nom\":\"Agencia comercial de productos especializados\",\"centre\":\"Gerencia de la agencia especializada\",\"rols\":[\"Gerencia de la agencia especializada\",\"Laboratorios y fabricantes representados\",\"Tiendas especializadas y farmacias\",\"Equipo comercial y de formación\",\"Almacén y mensajería de reposición\",\"Profesionales que recomiendan al público\",\"Colegio profesional y normativa sanitaria\"],\"pairs\":[[\"Laboratorios y fabricantes representados\",\"Gerencia de la agencia especializada\",\"tangible\",\"contrato de agencia y catálogo\",\"tangible\",\"pedidos y pago de comisiones\"],[\"Equipo comercial y de formación\",\"Tiendas especializadas y farmacias\",\"intangible\",\"formación al personal de tienda\",\"tangible\",\"pedido y reposición\"],[\"Almacén y mensajería de reposición\",\"Tiendas especializadas y farmacias\",\"tangible\",\"envío rápido de reposición\",\"intangible\",\"aviso de roturas de stock\"],[\"Profesionales que recomiendan al público\",\"Tiendas especializadas y farmacias\",\"intangible\",\"recomendación al cliente final\",\"intangible\",\"muestras y novedades\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.75."
+  },
+  {
+   "custom_id": "cnae-47_76",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.76\",\"nom\":\"Comercio al por menor de flores, plantas, fertilizantes, animales de compañía y alimentos para estos\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Companyia / festival / producció artística\",\"intangibles\":[\"Reconeixement crític (premsa · premis)\",\"Lleialtat de subscriptors (renovació anual)\",\"Reputació artística (qualitat percebuda)\"],\"patrons\":[\"Cicle artista↔dramaturgia (creació ⇄ revisió · per producció)\",\"Reciprocitat companyia↔públic (espectacle ⇄ assistència+feedback)\"]}],\"exemple\":{\"nom\":\"Mayorista de flores y plantas\",\"centre\":\"Propietaria del puesto mayorista\",\"rols\":[\"Propietaria del puesto mayorista\",\"Viveros y productores de flor\",\"Floristerías y paisajistas clientes\",\"Equipo de cámara y reparto\",\"Transportista refrigerado\",\"Organizadores de bodas que recomiendan\",\"Mercado de flor y sanidad vegetal\"],\"pairs\":[[\"Viveros y productores de flor\",\"Propietaria del puesto mayorista\",\"tangible\",\"flor y planta de temporada\",\"tangible\",\"pedido y pago semanal\"],[\"Propietaria del puesto mayorista\",\"Viveros y productores de flor\",\"intangible\",\"lo que pide el mercado\",\"intangible\",\"primeras flores de la temporada\"],[\"Propietaria del puesto mayorista\",\"Floristerías y paisajistas clientes\",\"tangible\",\"flor fresca y reparto\",\"tangible\",\"pedido y pago\"],[\"Floristerías y paisajistas clientes\",\"Propietaria del puesto mayorista\",\"intangible\",\"encargos de eventos con tiempo\",\"intangible\",\"consejo de variedades y duración\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.76."
+  },
+  {
+   "custom_id": "cnae-47_77",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.77\",\"nom\":\"Comercio al por menor de artículos de relojería y joyería\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Mayorista de relojería y joyería para joyerías de barrio\",\"centre\":\"Gerencia del mayorista\",\"rols\":[\"Gerencia del mayorista\",\"Marcas y talleres de joyería y relojería\",\"Joyerías y relojerías de barrio\",\"Equipo comercial y de servicio técnico\",\"Transporte de valores asegurado\",\"Joyeros artesanos que recomiendan\",\"Gremio de joyeros y relojeros\"],\"pairs\":[[\"Marcas y talleres de joyería y relojería\",\"Gerencia del mayorista\",\"tangible\",\"colecciones, garantías y certificados\",\"tangible\",\"pago y factura\"],[\"Gerencia del mayorista\",\"Joyerías y relojerías de barrio\",\"tangible\",\"joyas y relojes en depósito o compra\",\"tangible\",\"pedido y pago\"],[\"Joyerías y relojerías de barrio\",\"Gerencia del mayorista\",\"intangible\",\"qué regalan sus clientes\",\"intangible\",\"consejo de colección y escaparate\"],[\"Gerencia del mayorista\",\"Equipo comercial y de servicio técnico\",\"tangible\",\"sueldo y formación en producto\",\"intangible\",\"servicio técnico y reparaciones\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.77."
+  },
+  {
+   "custom_id": "cnae-47_78",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.78\",\"nom\":\"Comercio al por menor de otros productos nuevos\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\",\"Comprador / Category Manager\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.78."
+  },
+  {
+   "custom_id": "cnae-47_79",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.79\",\"nom\":\"Comercio al por menor de artículos de segunda mano\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\",\"Planificador de Aprovisionamiento\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.79."
+  },
+  {
+   "custom_id": "cnae-47_81",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.81\",\"nom\":\"Comercio al por menor de vehículos de motor\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Compraventa mayorista de vehículos\",\"centre\":\"Gerencia de la compraventa\",\"rols\":[\"Gerencia de la compraventa\",\"Rentings y flotas de empresa\",\"Concesionarios y compraventas clientes\",\"Equipo de tasación y logística\",\"Taller de reacondicionamiento\",\"Gestoría de tráfico\",\"Comercial de concesionario que recomienda\"],\"pairs\":[[\"Rentings y flotas de empresa\",\"Gerencia de la compraventa\",\"tangible\",\"lotes de coches de fin de contrato\",\"tangible\",\"pago al contado en plazo\"],[\"Equipo de tasación y logística\",\"Rentings y flotas de empresa\",\"intangible\",\"tasación honesta por coche\",\"intangible\",\"socio preferente en los lotes\"],[\"Gerencia de la compraventa\",\"Concesionarios y compraventas clientes\",\"tangible\",\"coches revisados con historial\",\"tangible\",\"pedido y pago por unidad\"],[\"Concesionarios y compraventas clientes\",\"Gerencia de la compraventa\",\"intangible\",\"qué modelos se venden en su zona\",\"intangible\",\"reserva de coches a medida\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.81."
+  },
+  {
+   "custom_id": "cnae-47_82",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.82\",\"nom\":\"Comercio al por menor de repuestos y accesorios de vehículos de motor\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Compraventa mayorista de vehículos\",\"centre\":\"Gerencia de la compraventa\",\"rols\":[\"Gerencia de la compraventa\",\"Rentings y flotas de empresa\",\"Concesionarios y compraventas clientes\",\"Equipo de tasación y logística\",\"Taller de reacondicionamiento\",\"Gestoría de tráfico\",\"Comercial de concesionario que recomienda\"],\"pairs\":[[\"Rentings y flotas de empresa\",\"Gerencia de la compraventa\",\"tangible\",\"lotes de coches de fin de contrato\",\"tangible\",\"pago al contado en plazo\"],[\"Equipo de tasación y logística\",\"Rentings y flotas de empresa\",\"intangible\",\"tasación honesta por coche\",\"intangible\",\"socio preferente en los lotes\"],[\"Gerencia de la compraventa\",\"Concesionarios y compraventas clientes\",\"tangible\",\"coches revisados con historial\",\"tangible\",\"pedido y pago por unidad\"],[\"Concesionarios y compraventas clientes\",\"Gerencia de la compraventa\",\"intangible\",\"qué modelos se venden en su zona\",\"intangible\",\"reserva de coches a medida\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.82."
+  },
+  {
+   "custom_id": "cnae-47_83",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.83\",\"nom\":\"Comercio al por menor de motocicletas, y repuestos y accesorios de motocicletas\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Taller de reparación\",\"centre\":\"Taller\",\"rols\":[\"Taller\",\"Cliente\",\"Equipo técnico\",\"Proveedor de repuestos\",\"Quien recomienda\",\"Fabricante o servicio oficial\",\"Comunidad de barrio\"],\"pairs\":[[\"Taller\",\"Cliente\",\"tangible\",\"Reparación con garantía\",\"tangible\",\"Pago de la reparación\"],[\"Taller\",\"Cliente\",\"intangible\",\"Diagnóstico honesto y explicado\",\"intangible\",\"Confianza para volver\"],[\"Quien recomienda\",\"Taller\",\"intangible\",\"Clientes nuevos de confianza\",\"intangible\",\"Reputación de buen consejo\"],[\"Equipo técnico\",\"Taller\",\"tangible\",\"Horas de trabajo cualificado\",\"tangible\",\"Sueldo y condiciones estables\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.83."
+  },
+  {
+   "custom_id": "cnae-47_91",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.91\",\"nom\":\"Actividades de servicios de intermediación para el comercio al por menor no especializado\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Servicios de apoyo a empresas\",\"centre\":\"Gerencia del servicio de apoyo\",\"rols\":[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"Equipo de gestión y atención\",\"Administraciones y registros\",\"Proveedores de mensajería y software\",\"Asesorías colaboradoras\",\"Cliente que recomienda\"],\"pairs\":[[\"Empresas y autónomos clientes\",\"Gerencia del servicio de apoyo\",\"tangible\",\"encargo y cuota mensual\",\"tangible\",\"trámites y gestiones resueltos\"],[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"intangible\",\"tiempo libre para su negocio\",\"intangible\",\"confianza y documentos a tiempo\"],[\"Gerencia del servicio de apoyo\",\"Equipo de gestión y atención\",\"tangible\",\"contrato, sueldo y agenda\",\"intangible\",\"atención amable y ordenada\"],[\"Equipo de gestión y atención\",\"Gerencia del servicio de apoyo\",\"intangible\",\"mejoras en los procesos\",\"intangible\",\"formación y autonomía\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.91."
+  },
+  {
+   "custom_id": "cnae-47_92",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"47.92\",\"nom\":\"Actividades de servicios de intermediación para el comercio al por menor especializado\"},\"sector\":{\"nom\":\"Comercio al por Mayor y Menor\",\"rols\":[\"Director Comercial / de Tienda\"],\"sops\":[]},\"exemple\":{\"nom\":\"Servicios de apoyo a empresas\",\"centre\":\"Gerencia del servicio de apoyo\",\"rols\":[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"Equipo de gestión y atención\",\"Administraciones y registros\",\"Proveedores de mensajería y software\",\"Asesorías colaboradoras\",\"Cliente que recomienda\"],\"pairs\":[[\"Empresas y autónomos clientes\",\"Gerencia del servicio de apoyo\",\"tangible\",\"encargo y cuota mensual\",\"tangible\",\"trámites y gestiones resueltos\"],[\"Gerencia del servicio de apoyo\",\"Empresas y autónomos clientes\",\"intangible\",\"tiempo libre para su negocio\",\"intangible\",\"confianza y documentos a tiempo\"],[\"Gerencia del servicio de apoyo\",\"Equipo de gestión y atención\",\"tangible\",\"contrato, sueldo y agenda\",\"intangible\",\"atención amable y ordenada\"],[\"Equipo de gestión y atención\",\"Gerencia del servicio de apoyo\",\"intangible\",\"mejoras en los procesos\",\"intangible\",\"formación y autonomía\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 47.92."
+  },
+  {
+   "custom_id": "cnae-94_11",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"94.11\",\"nom\":\"Actividades de organizaciones empresariales y patronales\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Director Artístico / Cultural\",\"Deportista / Artista Profesional\",\"Responsable de Patrocinios e Imagen de Marca\"],\"sops\":[]},\"exemple\":{\"nom\":\"Cocina de comedores colectivos\",\"centre\":\"Gerencia de la cocina colectiva\",\"rols\":[\"Gerencia de la cocina colectiva\",\"Centros contratantes\",\"Comensales\",\"Familias\",\"Equipo de cocina y monitores de comedor\",\"Proveedores de proximidad\",\"Administración sanitaria\"],\"pairs\":[[\"Centros contratantes\",\"Gerencia de la cocina colectiva\",\"tangible\",\"contrato de servicio y pago\",\"tangible\",\"menús diarios servidos\"],[\"Centros contratantes\",\"Gerencia de la cocina colectiva\",\"intangible\",\"confianza y continuidad\",\"intangible\",\"informes de calidad con datos\"],[\"Gerencia de la cocina colectiva\",\"Equipo de cocina y monitores de comedor\",\"tangible\",\"contrato, turnos y formación\",\"tangible\",\"elaboración y servicio de comidas\"],[\"Equipo de cocina y monitores de comedor\",\"Comensales\",\"intangible\",\"acompañamiento a la hora de comer\",\"intangible\",\"gusto por los platos y respeto\"]]},\"ja_fets\":[\"94.12 Asociación profesional\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 94.11."
+  },
+  {
+   "custom_id": "cnae-94_20",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"94.20\",\"nom\":\"Actividades sindicales\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Responsable de Patrocinios e Imagen de Marca\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 94.20."
+  },
+  {
+   "custom_id": "cnae-94_91",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"94.91\",\"nom\":\"Actividades de organizaciones religiosas\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Director Artístico / Cultural\",\"Deportista / Artista Profesional\",\"Responsable de Patrocinios e Imagen de Marca\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Comunitat religiosa / espiritual\",\"intangibles\":[\"Fe / sentit de pertinença espiritual\",\"Tradició viva transmesa entre generacions\",\"Sentit de servei / amor incondicional\",\"Autoritat espiritual del líder (no només institucional)\"],\"patrons\":[\"Cicle líder↔fidels (predicació ⇄ adhesió + donació · setmanal)\",\"Reciprocitat comunitat↔voluntariat (acollida ⇄ servei)\",\"Pipeline mentor↔nou cercador (acompanyament ⇄ creixement espiritual)\"]}],\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"ja_fets\":[\"94.99 Asociación cultural y popular\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 94.91."
+  },
+  {
+   "custom_id": "cnae-94_92",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"94.92\",\"nom\":\"Actividades de organizaciones políticas\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Director Artístico / Cultural\",\"Deportista / Artista Profesional\",\"Responsable de Patrocinios e Imagen de Marca\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"ja_fets\":[\"94.99 Asociación cultural y popular\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 94.92."
+  },
+  {
+   "custom_id": "cnae-95_10",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"95.10\",\"nom\":\"Reparación y mantenimiento de ordenadores y equipos de comunicación\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Entrenador / Director Técnico Deportivo\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de informática y móviles con servicio técnico\",\"centre\":\"Propietaria de la tienda\",\"rols\":[\"Propietaria de la tienda\",\"Mayoristas de informática\",\"Particulares clientes\",\"Pequeñas empresas clientes\",\"Equipo de taller técnico\",\"Cliente fiel que recomienda\",\"Punto limpio y gestor de residuos\"],\"pairs\":[[\"Mayoristas de informática\",\"Propietaria de la tienda\",\"tangible\",\"equipos y stock en 24 horas\",\"tangible\",\"pedido y pago a quince días\"],[\"Propietaria de la tienda\",\"Particulares clientes\",\"tangible\",\"equipo montado y configurado\",\"tangible\",\"pago de la compra\"],[\"Equipo de taller técnico\",\"Particulares clientes\",\"tangible\",\"reparación con diagnóstico\",\"intangible\",\"datos salvados y tranquilidad\"],[\"Propietaria de la tienda\",\"Pequeñas empresas clientes\",\"tangible\",\"contrato de mantenimiento informático\",\"tangible\",\"cuota mensual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 95.10."
+  },
+  {
+   "custom_id": "cnae-95_21",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"95.21\",\"nom\":\"Reparación y mantenimiento de aparatos electrónicos de consumo\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Deportista / Artista Profesional\"],\"sops\":[]},\"exemple\":{\"nom\":\"Mayorista de relojería y joyería para joyerías de barrio\",\"centre\":\"Gerencia del mayorista\",\"rols\":[\"Gerencia del mayorista\",\"Marcas y talleres de joyería y relojería\",\"Joyerías y relojerías de barrio\",\"Equipo comercial y de servicio técnico\",\"Transporte de valores asegurado\",\"Joyeros artesanos que recomiendan\",\"Gremio de joyeros y relojeros\"],\"pairs\":[[\"Marcas y talleres de joyería y relojería\",\"Gerencia del mayorista\",\"tangible\",\"colecciones, garantías y certificados\",\"tangible\",\"pago y factura\"],[\"Gerencia del mayorista\",\"Joyerías y relojerías de barrio\",\"tangible\",\"joyas y relojes en depósito o compra\",\"tangible\",\"pedido y pago\"],[\"Joyerías y relojerías de barrio\",\"Gerencia del mayorista\",\"intangible\",\"qué regalan sus clientes\",\"intangible\",\"consejo de colección y escaparate\"],[\"Gerencia del mayorista\",\"Equipo comercial y de servicio técnico\",\"tangible\",\"sueldo y formación en producto\",\"intangible\",\"servicio técnico y reparaciones\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 95.21."
+  },
+  {
+   "custom_id": "cnae-95_22",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"95.22\",\"nom\":\"Reparación y mantenimiento de electrodomésticos y de equipos para el hogar y el jardín\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Entrenador / Director Técnico Deportivo\"],\"sops\":[]},\"exemple\":{\"nom\":\"Empresa de jardinería\",\"centre\":\"Propietaria de la empresa de jardinería\",\"rols\":[\"Propietaria de la empresa de jardinería\",\"Clientes particulares y comunidades de vecinos\",\"Equipo de jardineros\",\"Viveros y proveedores de material\",\"Ayuntamiento y normativa de poda\",\"Gestoría y aseguradora\",\"Vecino que recomienda\"],\"pairs\":[[\"Propietaria de la empresa de jardinería\",\"Clientes particulares y comunidades de vecinos\",\"tangible\",\"mantenimiento y diseño del jardín\",\"tangible\",\"presupuesto aceptado y pago\"],[\"Equipo de jardineros\",\"Clientes particulares y comunidades de vecinos\",\"intangible\",\"consejos de riego y cuidado\",\"intangible\",\"confianza y acceso a casa\"],[\"Propietaria de la empresa de jardinería\",\"Equipo de jardineros\",\"tangible\",\"sueldo, formación y agenda digital\",\"intangible\",\"oficio y avisos del jardín\"],[\"Viveros y proveedores de material\",\"Propietaria de la empresa de jardinería\",\"tangible\",\"plantas, sustrato y suministros\",\"tangible\",\"pedido y pago\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 95.22."
+  },
+  {
+   "custom_id": "cnae-95_23",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"95.23\",\"nom\":\"Reparación y mantenimiento de calzado y artículos de cuero\"},\"exemple\":{\"nom\":\"Mayorista de relojería y joyería para joyerías de barrio\",\"centre\":\"Gerencia del mayorista\",\"rols\":[\"Gerencia del mayorista\",\"Marcas y talleres de joyería y relojería\",\"Joyerías y relojerías de barrio\",\"Equipo comercial y de servicio técnico\",\"Transporte de valores asegurado\",\"Joyeros artesanos que recomiendan\",\"Gremio de joyeros y relojeros\"],\"pairs\":[[\"Marcas y talleres de joyería y relojería\",\"Gerencia del mayorista\",\"tangible\",\"colecciones, garantías y certificados\",\"tangible\",\"pago y factura\"],[\"Gerencia del mayorista\",\"Joyerías y relojerías de barrio\",\"tangible\",\"joyas y relojes en depósito o compra\",\"tangible\",\"pedido y pago\"],[\"Joyerías y relojerías de barrio\",\"Gerencia del mayorista\",\"intangible\",\"qué regalan sus clientes\",\"intangible\",\"consejo de colección y escaparate\"],[\"Gerencia del mayorista\",\"Equipo comercial y de servicio técnico\",\"tangible\",\"sueldo y formación en producto\",\"intangible\",\"servicio técnico y reparaciones\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 95.23."
+  },
+  {
+   "custom_id": "cnae-95_24",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"95.24\",\"nom\":\"Reparación y mantenimiento de muebles y artículos de menaje\"},\"exemple\":{\"nom\":\"Tienda de muebles, iluminación y hogar\",\"centre\":\"Propietaria de la tienda\",\"rols\":[\"Propietaria de la tienda\",\"Fabricantes y talleres de carpintería\",\"Hogares clientes\",\"Equipo de montaje\",\"Interiorista que recomienda\",\"Promotoras de vivienda\",\"Asociación de comercio del mueble\"],\"pairs\":[[\"Fabricantes y talleres de carpintería\",\"Propietaria de la tienda\",\"tangible\",\"muebles a medida y exposición\",\"tangible\",\"pedido firme y pago\"],[\"Propietaria de la tienda\",\"Fabricantes y talleres de carpintería\",\"intangible\",\"medidas y gustos del cliente\",\"intangible\",\"diseño y producción ajustados\"],[\"Propietaria de la tienda\",\"Hogares clientes\",\"tangible\",\"proyecto de salón o dormitorio\",\"tangible\",\"señal y pago a la entrega\"],[\"Equipo de montaje\",\"Hogares clientes\",\"tangible\",\"entrega y montaje en casa\",\"intangible\",\"casa lista el día pactado\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 95.24."
+  },
+  {
+   "custom_id": "cnae-95_25",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"95.25\",\"nom\":\"Reparación y mantenimiento de relojes y joyería\"},\"exemple\":{\"nom\":\"Mayorista de relojería y joyería para joyerías de barrio\",\"centre\":\"Gerencia del mayorista\",\"rols\":[\"Gerencia del mayorista\",\"Marcas y talleres de joyería y relojería\",\"Joyerías y relojerías de barrio\",\"Equipo comercial y de servicio técnico\",\"Transporte de valores asegurado\",\"Joyeros artesanos que recomiendan\",\"Gremio de joyeros y relojeros\"],\"pairs\":[[\"Marcas y talleres de joyería y relojería\",\"Gerencia del mayorista\",\"tangible\",\"colecciones, garantías y certificados\",\"tangible\",\"pago y factura\"],[\"Gerencia del mayorista\",\"Joyerías y relojerías de barrio\",\"tangible\",\"joyas y relojes en depósito o compra\",\"tangible\",\"pedido y pago\"],[\"Joyerías y relojerías de barrio\",\"Gerencia del mayorista\",\"intangible\",\"qué regalan sus clientes\",\"intangible\",\"consejo de colección y escaparate\"],[\"Gerencia del mayorista\",\"Equipo comercial y de servicio técnico\",\"tangible\",\"sueldo y formación en producto\",\"intangible\",\"servicio técnico y reparaciones\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 95.25."
+  },
+  {
+   "custom_id": "cnae-95_32",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"95.32\",\"nom\":\"Reparación y mantenimiento del motocicletas\"},\"exemple\":{\"nom\":\"Mayorista de relojería y joyería para joyerías de barrio\",\"centre\":\"Gerencia del mayorista\",\"rols\":[\"Gerencia del mayorista\",\"Marcas y talleres de joyería y relojería\",\"Joyerías y relojerías de barrio\",\"Equipo comercial y de servicio técnico\",\"Transporte de valores asegurado\",\"Joyeros artesanos que recomiendan\",\"Gremio de joyeros y relojeros\"],\"pairs\":[[\"Marcas y talleres de joyería y relojería\",\"Gerencia del mayorista\",\"tangible\",\"colecciones, garantías y certificados\",\"tangible\",\"pago y factura\"],[\"Gerencia del mayorista\",\"Joyerías y relojerías de barrio\",\"tangible\",\"joyas y relojes en depósito o compra\",\"tangible\",\"pedido y pago\"],[\"Joyerías y relojerías de barrio\",\"Gerencia del mayorista\",\"intangible\",\"qué regalan sus clientes\",\"intangible\",\"consejo de colección y escaparate\"],[\"Gerencia del mayorista\",\"Equipo comercial y de servicio técnico\",\"tangible\",\"sueldo y formación en producto\",\"intangible\",\"servicio técnico y reparaciones\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 95.32."
+  },
+  {
+   "custom_id": "cnae-95_40",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"95.40\",\"nom\":\"Actividades de intermediación para reparación y mantenimiento de ordenadores, artículos personales y enseres domésticos y vehículos de motor y motocicletas\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Responsable de Patrocinios e Imagen de Marca\",\"Entrenador Personal / Terapeuta\",\"Gestor de Derechos y Contenidos Digitales\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de informática y móviles con servicio técnico\",\"centre\":\"Propietaria de la tienda\",\"rols\":[\"Propietaria de la tienda\",\"Mayoristas de informática\",\"Particulares clientes\",\"Pequeñas empresas clientes\",\"Equipo de taller técnico\",\"Cliente fiel que recomienda\",\"Punto limpio y gestor de residuos\"],\"pairs\":[[\"Mayoristas de informática\",\"Propietaria de la tienda\",\"tangible\",\"equipos y stock en 24 horas\",\"tangible\",\"pedido y pago a quince días\"],[\"Propietaria de la tienda\",\"Particulares clientes\",\"tangible\",\"equipo montado y configurado\",\"tangible\",\"pago de la compra\"],[\"Equipo de taller técnico\",\"Particulares clientes\",\"tangible\",\"reparación con diagnóstico\",\"intangible\",\"datos salvados y tranquilidad\"],[\"Propietaria de la tienda\",\"Pequeñas empresas clientes\",\"tangible\",\"contrato de mantenimiento informático\",\"tangible\",\"cuota mensual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 95.40."
+  },
+  {
+   "custom_id": "cnae-96_10",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"96.10\",\"nom\":\"Lavado y limpieza de prendas de tela y de piel\"},\"exemple\":{\"nom\":\"Distribuidora de menaje y limpieza para hostelería\",\"centre\":\"Gerencia de la distribuidora\",\"rols\":[\"Gerencia de la distribuidora\",\"Fabricantes de vajilla y productos de limpieza\",\"Bares, restaurantes y hoteles\",\"Equipo comercial y de reparto\",\"Transportista de mercancía\",\"Cocineros y jefes de sala que recomiendan\",\"Asociación de distribuidores de hostelería\"],\"pairs\":[[\"Fabricantes de vajilla y productos de limpieza\",\"Gerencia de la distribuidora\",\"tangible\",\"vajilla, cristalería y químicos\",\"tangible\",\"pago y factura\"],[\"Gerencia de la distribuidora\",\"Bares, restaurantes y hoteles\",\"tangible\",\"reposición de vajilla y limpieza\",\"tangible\",\"pedido y pago\"],[\"Bares, restaurantes y hoteles\",\"Gerencia de la distribuidora\",\"intangible\",\"roturas y consumos de cada local\",\"intangible\",\"consejo de dosis y piezas\"],[\"Gerencia de la distribuidora\",\"Equipo comercial y de reparto\",\"tangible\",\"sueldo y formación en producto\",\"intangible\",\"atención en cada ruta\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 96.10."
+  },
+  {
+   "custom_id": "cnae-96_22",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"96.22\",\"nom\":\"Actividades de cuidados de belleza y otras actividades de tratamiento de belleza\"},\"sector\":{\"nom\":\"Otros Servicios\",\"rols\":[\"Responsable de Patrocinios e Imagen de Marca\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Cooperativa de cures · residència · SAD\",\"intangibles\":[\"Confiança família↔cuidadora (continuïtat afectiva)\",\"Dignitat de la persona atesa (centre del servei)\",\"Cohesió cooperativa (auto-organització · no jeràrquica)\"],\"patrons\":[\"Cicle cuidadora↔persona atesa (atenció ⇄ feedback emocional · diari)\",\"Reciprocitat cooperativa↔administració (servei ⇄ finançament + control)\"]}],\"exemple\":{\"nom\":\"Salud autónoma (fisioterapia, psicología, nutrición)\",\"centre\":\"Profesional de salud\",\"rols\":[\"Profesional de salud\",\"Paciente\",\"Profesional que deriva\",\"Equipo de consulta\",\"Familia o cuidador\",\"Mutua o aseguradora\",\"Colegio y formación\"],\"pairs\":[[\"Profesional de salud\",\"Paciente\",\"tangible\",\"sesiones y plan de tratamiento\",\"tangible\",\"pago por sesión\"],[\"Paciente\",\"Profesional de salud\",\"intangible\",\"confianza y relato honesto\",\"intangible\",\"escucha sin juicio\"],[\"Profesional que deriva\",\"Profesional de salud\",\"intangible\",\"derivación de pacientes adecuados\",\"intangible\",\"informe de evolución claro\"],[\"Equipo de consulta\",\"Profesional de salud\",\"tangible\",\"agenda y recepción gestionadas\",\"tangible\",\"tarifa o sueldo acordado\"]]},\"ja_fets\":[\"96.21 Peluquería y barbería de barrio\",\"96.23 Spa y circuito de aguas\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"harina y suministro semanal / pedido y pago\",\"prescripción en proyectos / fichas técnicas y muestras\",\"comunicación de normativa y certificados / confianza en la marca\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 96.22."
+  }
+ ]
+}

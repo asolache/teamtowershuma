@@ -1,7 +1,7 @@
 ---
 tipo: plan
 de: casa
-rol: [finanzas, legal]
+rol: [finanzas, legal, sistemas]
 fase: crea
 visible: privada
 estado: borrador

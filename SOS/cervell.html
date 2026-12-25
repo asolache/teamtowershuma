@@ -115,6 +115,11 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
 .surt article{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:14px 16px}
 .surt h3{font-size:1rem;margin:0 0 4px}.surt p{font-size:.9rem;color:var(--muted);margin:0 0 10px}
 .surt button{background:var(--card);color:var(--text);border-color:var(--border-strong)}
+.soc-porta{display:block;margin:4px 0 12px;padding:12px 16px;border:1px solid var(--border-strong);border-radius:14px;background:var(--card);color:var(--text);text-decoration:none}
+.soc-porta b{display:block;font-size:1.02rem}
+.soc-porta span{display:block;color:var(--muted);font-size:.92rem;margin:2px 0 6px}
+.soc-porta em{font-style:normal;font-weight:600;color:var(--blue)}
+.soc-porta:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .vistes{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0 10px}
 .vistes button{font:600 .95rem inherit;font-family:inherit;min-height:44px;padding:8px 18px;border-radius:999px;border:1px solid var(--border-strong);background:var(--card);color:var(--text);cursor:pointer}
 .vistes button[aria-selected="true"]{background:var(--text);color:var(--bg);border-color:var(--text)}
@@ -267,6 +272,9 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
   <p class="lead">Al centre, la cultura del projecte: el que ha après i com vol treballar. Al voltant, les seves àrees amb els documents.</p>
   <p class="estat" id="estat" aria-live="polite"></p>
   <p class="altre-l"><a href="#altre">Mira un altre cervell o entra amb GitHub ↓</a></p>
+  <!-- L'Álvaro (21/12/2026): que des del cervell de TeamTowers Humà es vegi on és el coneixement
+       dels oficis i dels rols. La porta obre la pestanya «Qui fa què» (societat.js). -->
+  <a class="soc-porta" id="socPorta" href="#societat"><b>La biblioteca d'oficis i rols</b><span>Cada sector, els seus oficis, els rols de cada ofici i què es donen l'un a l'altre. Hi entra un lot d'oficis nous cada setmana.</span><em>Obre «Qui fa què» →</em></a>
   <!-- Les mateixes vedes de diverses maneres, per pensar-hi amb els ulls: el
        dibuix és de cervell/vista.js (3D) i cervell/pla.js (la resta), els
        mateixos que fan servir la portada i les webs filles. -->
@@ -592,6 +600,9 @@ body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans,syst
   else if (hs) { ara = 'societat'; RUTA_SOC = hs[1] || ''; }
   else if (DIU[vh]) ara = vh;
   if (ara === 'societat') mostra('societat');
+  document.getElementById('socPorta').addEventListener('click', function (e) {
+    e.preventDefault(); mostra('societat'); document.querySelector('.vistes').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
   llegeix(q);
 })();
 </script>

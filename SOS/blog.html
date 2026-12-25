@@ -147,9 +147,39 @@ html:not([lang="es"]) .l-es,html[lang="es"] .l-ca{display:none}
 article figure{margin:1rem 0 1.4rem}
 article figure img{display:block;width:100%;height:auto;border-radius:10px;border:1px solid rgba(21,19,15,.08)}
 article figcaption{color:var(--muted);font-size:var(--t0);margin-top:.4rem}
+/* Pantalles, no rotlles (guardia.md, A6 · 22/12/2026): la llista de les
+   entrades, que llisca ella, i la lectura d'una sola. Tot penja de
+   html.tt-pant-on (SOS/lib/pantalla.js): sense JS, o en imprimir, el blog és
+   el rotlle de sempre, amb totes les entrades una sota l'altra. */
+.bl-cap{font-size:var(--t2);margin:1.6rem 0 .6rem}
+.bl-llista{list-style:none;margin:0;padding:0;display:grid;gap:.4rem}
+.bl-llista:empty,.bl-cap:has(+.bl-llista:empty){display:none}
+.bl-llista a{display:flex;justify-content:space-between;align-items:baseline;gap:1rem;min-height:44px;
+  padding:.6rem .9rem;background:var(--card);border:1px solid var(--border);border-radius:10px;
+  color:var(--text);text-decoration:none;line-height:1.4}
+.bl-llista a:hover,.bl-llista a:focus-visible{border-color:var(--indigo)}
+.bl-llista a:focus-visible{outline:2px solid var(--indigo);outline-offset:2px}
+.bl-llista a[aria-current]{border-color:var(--indigo);box-shadow:inset 3px 0 0 var(--indigo)}
+.bl-llista time{flex:none;color:var(--muted);font-family:var(--mono);font-size:var(--t0)}
+html.tt-pant-on .bl-llista{max-height:max(18rem,calc(100dvh - 24rem));overflow-y:auto;overscroll-behavior:contain;padding:.2rem}
+html.tt-pant-on #lectura>article.bl-fora{display:none}
+.bl-veins{display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;margin:0 0 1.5rem}
+.bl-veins a{display:inline-flex;align-items:center;min-height:44px;padding:.3rem .9rem;border:1px solid var(--border);
+  border-radius:10px;background:var(--card);color:var(--indigo);text-decoration:none;font-size:var(--t0);font-weight:600}
+.bl-veins a:hover,.bl-veins a:focus-visible{border-color:var(--indigo)}
+.bl-veins [hidden]{display:none}
+html.tt-pant-on #entrades header{padding:1.2rem 0 .4rem}
+html.tt-pant-on #entrades header h1{font-size:var(--t3)}
+@media(max-width:620px){
+  html.tt-pant-on #entrades header p{font-size:var(--t0);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+  .bl-veins{display:grid;grid-template-columns:1fr 1fr}
+  .bl-veins a{justify-content:center}
+  .bl-veins a[href="#entrades"]{grid-column:1/-1;order:3}
+}
+@media print{.bl-llista,.bl-cap,.bl-veins{display:none!important}}
 </style>
 </head>
-<body>
+<body data-pantalla>
 <!--TT-NAV-->
 <style>
 /* GENERAT per SOS/tools/build-nav.js · no s'edita a mà, i cap pàgina en declara
@@ -279,6 +309,13 @@ article figcaption{color:var(--muted);font-size:var(--t0);margin-top:.4rem}
 </script>
 <!--/TT-NAV-->
 
+<main class="wrap">
+
+<!-- Pantalles (guardia.md, A6): «Entrades» és la llista, que fa sola
+     l'script del final a partir dels <article> de «Lectura»; «Lectura» n'ensenya
+     una. **Una entrada nova va dins de <section id="lectura">, la primera**:
+     la més nova a dalt, com sempre. La llista no s'escriu a mà. -->
+<section id="entrades" data-pantalla-nom-ca="Entrades" data-pantalla-nom-es="Entradas">
 <header>
 <div class="l-ca" lang="ca">
 <h1>Blog de TeamTowers Humà · el que construïm, explicat</h1>
@@ -289,8 +326,76 @@ article figcaption{color:var(--muted);font-size:var(--t0);margin-top:.4rem}
 <p>Todos los proyectos de TeamTowers Humà en un solo sitio: los <strong>mapas de valor</strong>, las <strong>webs vivas</strong> de los clientes, el <strong>SOS</strong> y la red. Un post por semana, con lo construido agrupado por las líneas del plan y explicado para quien lo usa, con el enlace y la imagen de cada vista. Leídos en orden, forman el manual del sistema.</p>
 </div>
 </header>
+<h2 class="bl-cap" id="bl-cap"><span class="l-ca" lang="ca">Totes les entrades</span><span class="l-es" lang="es">Todas las entradas</span></h2>
+<ol class="bl-llista" id="bl-llista" aria-labelledby="bl-cap"></ol>
+</section>
 
-<main class="wrap">
+<section id="lectura" data-pantalla-nom-ca="Lectura" data-pantalla-nom-es="Lectura">
+
+<article id="post-setmana-2026-12-25" class="tanda setmana" data-setmana="2026-12-25">
+<div class="l-ca" lang="ca">
+<h2>🏰 Del 18 al 25 de desembre: el blog en pantalles, les dotze àrees del cervell i un esprint d'oficis</h2>
+<div class="meta">
+<span class="tag" data-rol="people">Persones</span>
+<span class="tag" data-rol="marketing">Màrqueting</span>
+<span class="tag" data-rol="systems">Sistemes</span>
+<span class="tag">setmana</span>
+<span class="tag">pla</span>
+<span>25 de desembre de 2026</span>
+</div>
+<p class="lead">El blog ja no és un rotllo llarg: té una llista d'entrades i les llegeixes d'una en una. El cervell acaba la primera volta per les dotze àrees, i la base d'oficis fa un salt gran amb un filtre nou perquè cap ofici no sigui una còpia d'un altre.</p>
+
+<div class="who"><strong>Per a qui:</strong> qui llegeix el blog des del mòbil, qui vol saber què necessita la seva organització abans de demanar res, qui busca el seu ofici a la base, i qui segueix com aprèn la casa.</div>
+
+<h3>1 · Events Penedès</h3>
+<p><strong>Un aprenentatge nou, proposat.</strong> El cervell d'Events Penedès ha après una cosa nova i l'ha pujat a la casa com a proposta. Quan s'adopti, s'hi escriurà la lliçó sense res del client.</p>
+
+<h3>2 · TeamTowers Humà: la consultoria</h3>
+<p><strong>El diagnòstic pregunta qui no té porta.</strong> Si el que voleu és que el negoci funcioni cada dia, el diagnòstic us pregunta quins rols de la vostra xarxa avui no troben res per a ells: qui compra, qui revèn, qui us subministra, qui hi treballa, qui us acull i qui us recomana. L'esborrany del mapa i de la web comença per aquests.</p>
+<p><strong>Un esprint d'oficis, amb filtre.</strong> La base ha crescut amb un centenar d'oficis nous: majoristes i botigues, serveis personals, ensenyament, creació, patrimoni, esport, salut i residències. El que va dir la jutgessa ara és al codi: un ofici gairebé igual a un altre no entra, ni tampoc el que porta transaccions de plantilla. I quan paga l'administració, el mapa diu a canvi de què. Tots entren com a esborrany: una persona els revisa abans que els vegi un client.</p>
+
+<h3>3 · TeamTowers Humà: com treballem</h3>
+<p><strong>El blog, en pantalles.</strong> Primer la llista de totes les entrades, després la lectura d'una sola, amb «Més recent · Totes · Més antiga» al final. Els enllaços de sempre continuen funcionant.</p>
+<figure><img src="media/blog/2026-12-25/blog.jpg" alt="La pantalla «Entrades» del blog: les pestanyes Entrades, Lectura, Avisa'm i Primer veus on ets, i la llista de totes les entrades amb la data" loading="lazy" width="1024" height="476"><figcaption>On és: teamtowershuma.com/SOS/blog.html</figcaption></figure>
+<p><strong>Les dotze àrees, la primera volta feta.</strong> Sistemes i dades i, per acabar, legal i compliment ja tenen els seus documents dins del cervell, també el registre de protecció de dades. Cada àrea ha revisat quins mapes la cobreixen i quines paraules cal ensenyar al motor.</p>
+
+<h3>4 · El SOS: la comunitat organitzada</h3>
+<p><strong>Més vida de barri a la base.</strong> L'escola bressol, l'autoescola, l'arxiu, el jardí botànic, el poliesportiu, el metge de família o la llevadora: oficis que fan comunitat, cadascun amb qui decideix i, quan hi entra l'administració, què dona i què rep.</p>
+
+<p><em>Ningú no arriba a dalt sol. Bon Nadal.</em></p>
+</div>
+<div class="l-es" lang="es">
+<h2>🏰 Del 18 al 25 de diciembre: el blog en pantallas, las doce áreas del cerebro y un esprint de oficios</h2>
+<div class="meta">
+<span class="tag" data-rol="people">Personas</span>
+<span class="tag" data-rol="marketing">Marketing</span>
+<span class="tag" data-rol="systems">Sistemas</span>
+<span class="tag">semana</span>
+<span class="tag">plan</span>
+<span>25 de diciembre de 2026</span>
+</div>
+<p class="lead">El blog ya no es un rollo largo: tiene una lista de entradas y las lees de una en una. El cerebro termina la primera vuelta por las doce áreas, y la base de oficios da un salto grande con un filtro nuevo para que ningún oficio sea una copia de otro.</p>
+
+<div class="who"><strong>Para quién:</strong> quien lee el blog desde el móvil, quien quiere saber qué necesita su organización antes de pedir nada, quien busca su oficio en la base, y quien sigue cómo aprende la casa.</div>
+
+<h3>1 · Events Penedès</h3>
+<p><strong>Un aprendizaje nuevo, propuesto.</strong> El cerebro de Events Penedès ha aprendido algo nuevo y lo ha subido a la casa como propuesta. Cuando se adopte, se escribirá la lección sin nada del cliente.</p>
+
+<h3>2 · TeamTowers Humà: la consultoría</h3>
+<p><strong>El diagnóstico pregunta quién no tiene puerta.</strong> Si lo que queréis es que el negocio funcione cada día, el diagnóstico os pregunta qué roles de vuestra red hoy no encuentran nada para ellos: quien compra, quien revende, quien os suministra, quien trabaja, quien os acoge y quien os recomienda. El borrador del mapa y de la web empieza por esos.</p>
+<p><strong>Un esprint de oficios, con filtro.</strong> La base ha crecido con un centenar de oficios nuevos: mayoristas y tiendas, servicios personales, enseñanza, creación, patrimonio, deporte, salud y residencias. Lo que dijo la jueza ya está en el código: un oficio casi igual a otro no entra, ni tampoco el que trae transacciones de plantilla. Y cuando paga la administración, el mapa dice a cambio de qué. Todos entran como borrador: una persona los revisa antes de que los vea un cliente.</p>
+
+<h3>3 · TeamTowers Humà: cómo trabajamos</h3>
+<p><strong>El blog, en pantallas.</strong> Primero la lista de todas las entradas, después la lectura de una sola, con «Más reciente · Todas · Más antigua» al final. Los enlaces de siempre siguen funcionando.</p>
+<figure><img src="media/blog/2026-12-25/blog.jpg" alt="La pantalla «Entradas» del blog: las pestañas Entradas, Lectura, Avísame y Por dónde empezar, y la lista de todas las entradas con la fecha" loading="lazy" width="1024" height="476"><figcaption>Dónde está: teamtowershuma.com/SOS/blog.html</figcaption></figure>
+<p><strong>Las doce áreas, la primera vuelta hecha.</strong> Sistemas y datos y, para terminar, legal y cumplimiento ya tienen sus documentos dentro del cerebro, también el registro de protección de datos. Cada área ha revisado qué mapas la cubren y qué palabras hay que enseñar al motor.</p>
+
+<h3>4 · El SOS: la comunidad organizada</h3>
+<p><strong>Más vida de barrio en la base.</strong> La escuela infantil, la autoescuela, el archivo, el jardín botánico, el polideportivo, la medicina de familia o la matrona: oficios que hacen comunidad, cada uno con quién decide y, cuando entra la administración, qué da y qué recibe.</p>
+
+<p><em>Nadie llega arriba solo. Feliz Navidad.</em></p>
+</div>
+</article>
 
 <article id="post-setmana-2026-12-18" class="tanda setmana" data-setmana="2026-12-18">
 <div class="l-ca" lang="ca">
@@ -3579,6 +3684,9 @@ article figcaption{color:var(--muted);font-size:var(--t0);margin-top:.4rem}
 </div>
 </article>
 
+</section>
+
+<section id="avisa" data-pantalla-nom-ca="Avisa'm" data-pantalla-nom-es="Avísame">
 <article id="contacte">
 <div class="l-ca" lang="ca">
 <h2>📬 Vols que t'avisem de les noves entrades?</h2>
@@ -3599,6 +3707,7 @@ article figcaption{color:var(--muted);font-size:var(--t0);margin-top:.4rem}
 </div>
 </div>
 </article>
+</section>
 
 <!--TT-EMBUT-->
 <!-- GENERAT per SOS/tools/build-embut.js · no s'edita a mà. Les tres portes
@@ -3798,6 +3907,63 @@ function blAplicaLang(l) {
   });
   blAplicaLang(l);
 })();
+/* ══ LA LLISTA I LA LECTURA (guardia.md, A6 · 22/12/2026) ════════════════
+   La llista d'«Entrades» surt dels <article id> de «Lectura»: el títol en
+   les dues llengües i la data de la tanda o de la setmana, si en té. A
+   «Lectura» se'n veu una: la que diu l'URL (`#post-…`, o l'id de qualsevol
+   cosa de dins), i si no en diu cap, la més nova. Els enllaços de sempre a
+   `blog.html#post-…` obren aquella entrada. Va abans de pantalla.js, que és
+   `defer`: quan obre la pantalla, l'entrada ja és la bona. */
+(function () {
+  var lec = document.getElementById('lectura'), ol = document.getElementById('bl-llista');
+  if (!lec || !ol) return;
+  var arts = [].filter.call(lec.children, function (a) { return a.tagName === 'ARTICLE' && a.id; });
+  if (!arts.length) return;
+  function titol(a, l) {
+    var h = a.querySelector('.l-' + l + ' h2') || a.querySelector('h2');
+    return h ? h.textContent.replace(/\s+/g, ' ').trim() : a.id;
+  }
+  function data(a) {
+    var m = /^(\d{4})-(\d\d)-(\d\d)/.exec(a.getAttribute('data-setmana') || a.getAttribute('data-tanda') || '');
+    return m ? { iso: m[1] + '-' + m[2] + '-' + m[3], txt: m[3] + '/' + m[2] + '/' + m[1] } : null;
+  }
+  function span(l, t) { var s = document.createElement('span'); s.className = 'l-' + l; s.lang = l; s.textContent = t; return s; }
+  var links = arts.map(function (a) {
+    var li = document.createElement('li'), x = document.createElement('a'), d = data(a);
+    x.href = '#' + a.id;
+    var t = document.createElement('span');
+    t.appendChild(span('ca', titol(a, 'ca'))); t.appendChild(span('es', titol(a, 'es')));
+    x.appendChild(t);
+    if (d) { var tm = document.createElement('time'); tm.dateTime = d.iso; tm.textContent = d.txt; x.appendChild(tm); }
+    li.appendChild(x); ol.appendChild(li);
+    return x;
+  });
+  /* «Més nova · Totes · Més antiga», sota l'entrada que es llegeix. */
+  var veins = document.createElement('nav');
+  veins.className = 'bl-veins';
+  veins.setAttribute('aria-label', 'Entrades veïnes');
+  function boto(href, ca, es) { var x = document.createElement('a'); x.href = href; x.appendChild(span('ca', ca)); x.appendChild(span('es', es)); veins.appendChild(x); return x; }
+  var aNova = boto('#', '← Més nova', '← Más reciente');
+  boto('#entrades', 'Totes les entrades', 'Todas las entradas');
+  var aVella = boto('#', 'Més antiga →', 'Más antigua →');
+  lec.appendChild(veins);
+  function posa(a) {
+    var i = arts.indexOf(a);
+    arts.forEach(function (x, k) { x.classList.toggle('bl-fora', k !== i); });
+    links.forEach(function (x, k) { if (k === i) x.setAttribute('aria-current', 'true'); else x.removeAttribute('aria-current'); });
+    aNova.hidden = i === 0; if (i > 0) aNova.href = '#' + arts[i - 1].id;
+    aVella.hidden = i === arts.length - 1; if (i < arts.length - 1) aVella.href = '#' + arts[i + 1].id;
+  }
+  function deHash() {
+    var id = decodeURIComponent(location.hash.slice(1)), e = id && document.getElementById(id);
+    var a = e && e.closest && e.closest('#lectura > article');
+    if (a && arts.indexOf(a) >= 0) posa(a);
+  }
+  posa(arts[0]);
+  deHash();
+  window.addEventListener('hashchange', deHash);
+})();
 </script>
+<script src="/SOS/lib/pantalla.js" defer></script>
 </body>
 </html>
