@@ -97,8 +97,8 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
    - [x] `SOS/uneix-te.html` · nou pantalles, de 2,2 alçades com a molt, noms en català (#400)
    - [x] `SOS/compra.html` · Inici i les set pestanyes pròpies, ara de `pantalla.js`; taules, comanda i mapes llisquen (≤ 2,9 alçades) (#406)
 5. [x] Pantalles de més de 3 alçades a conecta/ia/escola: a `conecta/` els flujos (4,1) i el catàleg (5,7) ara són llistes que llisquen (1,5); ia i escola ja hi cabien; el test exigeix ≤ 3 (#397)
-6. [ ] `SOS/blog.html`: llista d'entrades que llisca i una entrada per pantalla
-   - Saltada el 24/11/2026: el PR #430 toca `SOS/blog.html`.
+6. [x] `SOS/blog.html`: llista d'entrades que llisca i una entrada per pantalla. Quatre pantalles: Entrades (la llista, feta sola dels `<article>`, bilingüe i amb la data; llisca ella, 1,6 alçades) · Lectura (una entrada: la de l'URL o la més nova, amb «Més nova · Totes · Més antiga») · Avisa'm · Per on començar. **Una entrada nova va dins de `<section id="lectura">`, la primera.** La més llarga, la tanda del 22/10 20:00, fa 5,6 alçades: és una sola lectura. `test-blog-pantalles.mjs` (#477)
+   - Saltada el 24/11/2026: el PR #430 toca `SOS/blog.html`; el #430 es va mergejar el 17/12.
 7. [x] `SOS/vedes.html`: filtre fix a dalt; Inici · Índex · Les vedes · Context; índex i vedes llisquen (≤ 1,4 alçades) (#431)
 8. [ ] Quan n'hi hagi 8 o més: el `<script>` dins de les marques de `build-nav.js`
 
@@ -445,4 +445,4 @@ per setmana, la volta sencera en sis setmanes)
 - `negoci/trajectoria.md`: ¿pública sense els noms de clients que atura el sedàs, o es queda privada? (#439)
 - `SOS/formacio.html`: la porta el fil del catàleg formatiu.
 - `knowledge-base/stakeholders.html` («Stakeholders Dashboard», en anglès, de la generació anterior): publicada, sense cap enllaç que hi porti i sense estils (`styles.css` no existeix). ¿Es retira amb un 301 com les catorze de l'01/10? Fins llavors, `test-enllacos.mjs` la té apartada.
-- El PR #430 (logo amb «Humà» a la barra i el peu), obert des del 24/11, bloqueja tota la cua A–C (15/12/2026): ¿es mergeja en una tanda, o es tanca i se'n treu el logo en un PR més petit perquè la cua torni a córrer?
+- ~~El PR #430 bloqueja tota la cua A–C~~: mergejat el 17/12/2026; la cua torna a córrer (A6, 22/12).

@@ -35,7 +35,10 @@ const PILOTS = [
   { url: 'SOS/compra.html', primer: 'Inici', dins: 'btnTanca' },
   // Els vedes: una llista (178 alçades). Filtre fix a dalt; l'índex i les
   // vedes llisquen elles. Una veda per l'URL obre la pantalla on viu.
-  { url: 'SOS/vedes.html', primer: 'Inici', min: 4, dins: 'veda-83' }
+  { url: 'SOS/vedes.html', primer: 'Inici', min: 4, dins: 'veda-83' },
+  // El blog (75 alçades): la llista d'entrades, que llisca ella, i la lectura
+  // d'una sola. Una entrada per l'URL obre «Lectura» amb aquella i prou.
+  { url: 'SOS/blog.html', primer: 'Entrades', min: 4, dins: 'post-tanda-2026-11-05-13' }
 ];
 for (const P of PILOTS) {
   for (const [nom, vp] of [['tauleta', { width: 1180, height: 820 }], ['mòbil', { width: 390, height: 844 }]]) {

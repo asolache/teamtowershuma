@@ -17,7 +17,7 @@ const srv = await serve(join(DIR, '..', '..'), 0), BASE = 'http://127.0.0.1:' + 
 const b = await chromium.launch(Object.assign({ args: ['--no-sandbox'] }, process.env.SOS_CHROMIUM ? { executablePath: process.env.SOS_CHROMIUM } : {}));
 
 const PAGINES = ['SOS/aigua.html', 'SOS/certificacio.html', 'SOS/compra.html', 'SOS/escola.html',
-  'SOS/ia.html', 'SOS/uneix-te.html', 'SOS/vedes.html', 'SOS/visio.html', 'SOS/vna.html',
+  'SOS/blog.html', 'SOS/ia.html', 'SOS/uneix-te.html', 'SOS/vedes.html', 'SOS/visio.html', 'SOS/vna.html',
   'cataleg.html', 'conecta/index.html', 'premsa.html', 'qui-som.html'];
 const QUE = '.tt-pant-tabs a, .tt-pant-pag a, .tt-mp-x';
 let creus = 0;
