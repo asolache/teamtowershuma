@@ -13,7 +13,7 @@ La cosa mateixa: el que fa servir la gent. Una sola font de veritat per cada cos
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 679 · 32292 KB |
+| `SOS/` | L'aplicació i tot el que se serveix: una pàgina per cosa, autocontingudes | 679 · 32295 KB |
 | `SOS/atles/` | Dades geogràfiques i institucionals del territori | 5 · 15 KB |
 | `SOS/canal/` | Paquets de canal per tema, xifrats | 2 · 2 KB |
 | `SOS/cervell/` | El motor del cervell de cadascú: el lector del codex, les forces, el 3D per koshas, la vista, l'explorador d'una pàgina sencera i l'exportació (IA, HTML i SCORM). El fan servir `cervell.html` i les webs filles | 12 · 204 KB |
@@ -49,9 +49,9 @@ El que sabem i encara no és obra. Es cita, no es copia.
 
 | carpeta | què hi entra | fitxers |
 |---|---|---|
-| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 270 · 9809 KB |
+| `SOS/knowledge/` | El que sabem: llei, referents, visió, negoci i aquest mapa | 270 · 9812 KB |
 | `SOS/knowledge/cervell/` | El cervell reutilitzable: el model, la plantilla per a un projecte nou i com s'hi instal·la | 19 · 77 KB |
-| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1399 KB |
+| `SOS/knowledge/dev/` | El backlog i la guia d'estil per a qui hi escriu | 15 · 1401 KB |
 | `SOS/knowledge/for-ai/` | El contracte de treball per a una IA que hi contribueix | 2 · 18 KB |
 | `SOS/knowledge/formacio/` | La formació: la pràctica a la comunitat de cada mòdul, l'evidència i el que en revisa la IA tutora (build-certificacio.js) | 2 · 50 KB |
 | `SOS/knowledge/legal/` | Protecció de dades: els tractaments, el registre d'activitats que en surt i la plantilla d'encàrrec amb cada client (rgpd.js) | 3 · 20 KB |
@@ -105,6 +105,7 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 | [`SOS/knowledge/dev/pantalles.md`](dev/pantalles.md) | decisió | sistemes i dades | TeamTowers Huma i SOS | vigent | privada | pantalles |
 | [`SOS/knowledge/dev/pla-disseny.md`](dev/pla-disseny.md) | pla | sistemes i dades, màrqueting | TeamTowers Huma i SOS | vigent | pública | disseny-web |
 | [`SOS/knowledge/dev/pla-millora-sos.md`](dev/pla-millora-sos.md) | pla | sistemes i dades | TeamTowers Huma i SOS | vigent | pública | backlog |
+| [`SOS/knowledge/legal/registro-actividades.md`](legal/registro-actividades.md) | informe | legal i compliment, sistemes i dades | La casa | vigent | pública | rgpd, proteccion-de-datos |
 | [`SOS/knowledge/negoci/arquitectura-portades.md`](negoci/arquitectura-portades.md) | informe | màrqueting, comunicació | TeamTowers Huma i SOS | vigent | pública | portada, embut, mesura |
 | [`SOS/knowledge/negoci/equip-gestor-v1.md`](negoci/equip-gestor-v1.md) | pla | persones, xarxa i aliances | TeamTowers Huma i SOS | esborrany | pública | territori, equip-gestor, formacio |
 | [`SOS/knowledge/negoci/frontera-molekulon.md`](negoci/frontera-molekulon.md) | decisió | sistemes i dades, màrqueting | La casa | vigent | pública | molekulon, redireccions, menu |
@@ -147,11 +148,11 @@ Els documents estratègics, amb el tronc comú de `taxonomia-universal.json` i l
 | [`SOS/knowledge/vna/sectors/producte_artesa.md`](vna/sectors/producte_artesa.md) | model | producció, logística, vendes, màrqueting | La casa | esborrany | pública | veda, mapa-de-valor, producte-artesa |
 | [`SOS/knowledge/vna/sectors/producte_digital.md`](vna/sectors/producte_digital.md) | model | sistemes i dades, producció, màrqueting, operacions | La casa | esborrany | pública | veda, mapa-de-valor, producte-digital |
 | [`SOS/knowledge/vna/sectors/servei_proximitat.md`](vna/sectors/servei_proximitat.md) | model | operacions, màrqueting, persones | La casa | esborrany | pública | veda, mapa-de-valor, servei-proximitat |
-| [`SOS/knowledge/vna/sectors/servei_tecnic.md`](vna/sectors/servei_tecnic.md) | model | vendes, operacions, màrqueting, xarxa i aliances | La casa | esborrany | pública | veda, mapa-de-valor, servei-tecnic |
+| [`SOS/knowledge/vna/sectors/servei_tecnic.md`](vna/sectors/servei_tecnic.md) | model | vendes, operacions, màrqueting, xarxa i aliances, legal i compliment | La casa | esborrany | pública | veda, mapa-de-valor, servei-tecnic |
 | [`SOS/knowledge/vna/sectors/territori.md`](vna/sectors/territori.md) | model | operacions, xarxa i aliances, legal i compliment | La casa | esborrany | pública | veda, mapa-de-valor, territori |
 | [`SOS/knowledge/vna/sectors/turisme.md`](vna/sectors/turisme.md) | model | màrqueting, vendes, xarxa i aliances, operacions | La casa | esborrany | pública | veda, mapa-de-valor, turisme |
 
-**Etiquetes i el rol d'on pengen:** acollida → sense rol (1) · alimentacio → sense rol (1) · auditoria → lliure (1) · automatitzacio → sistemes i dades (1) · backlog → sistemes i dades (3) · boreal → xarxa i aliances (2) · certificacio → persones (1) · cervell → sistemes i dades (2) · creixement → direcció i estratègia (1) · crm → vendes (1) · cultura → sense rol (1) · cura-social → sense rol (1) · cures → persones (1) · digitalitzacio → sense rol (1) · dinamitzacio-comercial → sense rol (1) · disseny-web → màrqueting (1) · dossier → persones (1) · economia-circular → sense rol (1) · embut → vendes (2) · energia → sense rol (1) · equip-gestor → persones (1) · espai-client → vendes (1) · estructura → sistemes i dades (1) · fons-cooperatiu → finances (1) · formacio → persones (4) · guardia → sistemes i dades (1) · guia → operacions (2) · habitatge → sense rol (1) · ia → sistemes i dades (1) · joventut → sense rol (1) · kanban → operacions (1) · mapa-de-valor → direcció i estratègia (26) · mapa-viu → sistemes i dades (1) · marca → comunicació (2) · menu → màrqueting (1) · mesura → lliure (1) · mobilitat → sense rol (1) · molekulon → xarxa i aliances (4) · muntatge → sistemes i dades (1) · navegacio → sistemes i dades (1) · negoci → sense rol (1) · noms-oficials → comunicació (1) · ocupacio → sense rol (1) · pagament → vendes (1) · pantalles → sistemes i dades (1) · portada → màrqueting (2) · producte-artesa → sense rol (1) · producte-digital → sense rol (1) · redireccions → sistemes i dades (1) · sector-public → xarxa i aliances (1) · servei-proximitat → sense rol (1) · servei-tecnic → sense rol (1) · taulers → producció (1) · territori → xarxa i aliances (3) · turisme → sense rol (1) · ux → sistemes i dades (1) · veda → sense rol (21) · web3 → sistemes i dades (2) · xarxes → comunicació (1)
+**Etiquetes i el rol d'on pengen:** acollida → sense rol (1) · alimentacio → sense rol (1) · auditoria → lliure (1) · automatitzacio → sistemes i dades (1) · backlog → sistemes i dades (3) · boreal → xarxa i aliances (2) · certificacio → persones (1) · cervell → sistemes i dades (2) · creixement → direcció i estratègia (1) · crm → vendes (1) · cultura → sense rol (1) · cura-social → sense rol (1) · cures → persones (1) · digitalitzacio → sense rol (1) · dinamitzacio-comercial → sense rol (1) · disseny-web → màrqueting (1) · dossier → persones (1) · economia-circular → sense rol (1) · embut → vendes (2) · energia → sense rol (1) · equip-gestor → persones (1) · espai-client → vendes (1) · estructura → sistemes i dades (1) · fons-cooperatiu → finances (1) · formacio → persones (4) · guardia → sistemes i dades (1) · guia → operacions (2) · habitatge → sense rol (1) · ia → sistemes i dades (1) · joventut → sense rol (1) · kanban → operacions (1) · mapa-de-valor → direcció i estratègia (26) · mapa-viu → sistemes i dades (1) · marca → comunicació (2) · menu → màrqueting (1) · mesura → lliure (1) · mobilitat → sense rol (1) · molekulon → xarxa i aliances (4) · muntatge → sistemes i dades (1) · navegacio → sistemes i dades (1) · negoci → sense rol (1) · noms-oficials → comunicació (1) · ocupacio → sense rol (1) · pagament → vendes (1) · pantalles → sistemes i dades (1) · portada → màrqueting (2) · producte-artesa → sense rol (1) · producte-digital → sense rol (1) · proteccion-de-datos → sense rol (1) · redireccions → sistemes i dades (1) · rgpd → legal i compliment (1) · sector-public → xarxa i aliances (1) · servei-proximitat → sense rol (1) · servei-tecnic → sense rol (1) · taulers → producció (1) · territori → xarxa i aliances (3) · turisme → sense rol (1) · ux → sistemes i dades (1) · veda → sense rol (21) · web3 → sistemes i dades (2) · xarxes → comunicació (1)
 
 **Candidates: es repeteixen i no pengen de cap rol. Decideix a la folksonomia si pugen a un rol o queden lliures:** veda
 
