@@ -86,6 +86,6 @@ Per ordre. Una línia = una peça petita, un PR, que espera la tanda.
 6. [ ] `SOS/formacio.html` — coordinar amb el fil del catàleg formatiu
 7. [ ] `SOS/uneix-te.html`, `SOS/compra.html`, `premsa.html`, `avis-legal.html`
 8. [x] Pantalles de més de 3 alçades a les pàgines pilot: partir o fer llista (classe `.llisca` a `conecta/`)
-9. [ ] Quan n'hi hagi 8 o més: posar el `<script>` dins de les marques de
+9. [x] Quan n'hi hagi 8 o més: posar el `<script>` dins de les marques de
        `build-nav.js` (un sol lloc) i que cada pàgina només porti `data-pantalla`
 10. [ ] `cliente/` i l'app `SOS/index.html`: només quan els seus fils hi diguin sí

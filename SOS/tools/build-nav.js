@@ -883,7 +883,21 @@ const PEU_CSS = `<style>
 }
 </style>`;
 
-function peu(pagina) {
+/* ══ Les pantalles, en un sol lloc (guardia.md A8, 27/12/2026) ═══════════
+   Quinze pàgines porten `<body data-pantalla>` i cadascuna escrivia el seu
+   `<script src="…/pantalla.js">` a mà, unes amb el camí absolut i altres amb
+   el relatiu. Ara el posa el peu: la pàgina només diu `data-pantalla` i el
+   peu hi afegeix la peça, al final del bloc i amb `defer`, que és on ja anava
+   (els scripts en línia corren abans igual; els `defer` que van darrere, com
+   `modul-pantalla.js`, segueixen anant després).
+   `/cliente/` es queda amb el seu: el porta el seu fil i el guardià no el toca. */
+/* Al SOS, el camí relatiu, com hi era: els tests obren les pàgines amb
+   `file://` i allà `/SOS/` no és enlloc. */
+const PANTALLA = lloc => `<script src="${lloc ? '/SOS/' : ''}lib/pantalla.js" defer></script>`;
+const PANTALLA_PROPIA = ['/cliente/'];
+const ambPantalla = (html, pagina) => /<body\b[^>]*\sdata-pantalla\b/.test(html) && PANTALLA_PROPIA.indexOf(pagina) < 0;
+
+function peu(pagina, o = {}) {
   const lloc = esLloc(pagina), ll = llenguaDe(pagina);
   /* Les claus són **les de la barra** (`nv.g.*`, `nv.t.*`): el peu no porta cap
      text que la barra no tingui ja traduït, i per tant no hi ha cap clau nova
@@ -929,6 +943,7 @@ function peu(pagina) {
        perfil. El formulario oculto es el que Netlify detecta al desplegar. */
     /* Al SOS, només el guió: el camí («paso N de M») i el contacte comú. */
     + (lloc ? RECORRIDO + '\n' : '<script src="/SOS/lib/recorrido.js" defer></script>\n')
+    + (o.pantalla ? PANTALLA(lloc) + '\n' : '')
     + P_TANCA;
 }
 const RECORRIDO = '<form name="contacto" data-netlify="true" netlify-honeypot="bot-field" hidden>'
@@ -963,7 +978,7 @@ function posa(html, pagina) {
 function posaPeu(html, pagina) {
   const i = html.indexOf(P_OBRE), j = html.indexOf(P_TANCA);
   if (i < 0 || j <= i) return null;
-  return html.slice(0, i) + peu(pagina) + html.slice(j + P_TANCA.length);
+  return html.slice(0, i) + peu(pagina, { pantalla: ambPantalla(html, pagina) }) + html.slice(j + P_TANCA.length);
 }
 
 /* Un menú nou substitueix el que hi havia. Els `<nav class="top">` i els menús
@@ -1189,6 +1204,29 @@ if (CHECK) {
     if (nou !== html) bad(`${APP} no porta la llista d'eines declarada, o l'ha canviada pel seu compte`);
     else ok(`i l'aplicació porta la mateixa llista de destins que les pàgines`);
   } else if (nou !== html) { writeFileSync(f, nou); tocades++; }
+}
+
+/* I les pantalles, en un sol lloc (A8): una pàgina amb `data-pantalla` no
+   escriu el seu `<script>` de `pantalla.js`, que ja el posa el peu. Dos vol dir
+   la peça carregada dues vegades, i cap, una pàgina que diu pantalles i
+   llisca sencera. */
+if (CHECK) {
+  const TOTES = PORTADES.map(p => [join(ARREL, p), p]).concat(PAGINES.map(p => [join(SOS, p), p]),
+    Object.entries(CARPETES).map(([a, p]) => [join(ARREL, p), a]));
+  const mal = [];
+  let n = 0;
+  TOTES.forEach(([f, nom]) => {
+    if (!existsSync(f)) return;
+    const src = readFileSync(f, 'utf8');
+    if (!ambPantalla(src, nom)) return;
+    n++;
+    const pi = src.indexOf(P_OBRE), pj = src.indexOf(P_TANCA);
+    const fora = pi >= 0 && pj > pi ? src.slice(0, pi) + src.slice(pj + P_TANCA.length) : src;
+    if (/<script[^>]*\bsrc="[^"]*lib\/pantalla\.js"/.test(fora)) mal.push(nom);
+  });
+  if (!mal.length) ok(`les ${n} pàgines amb data-pantalla carreguen pantalla.js des del peu, i només des d'allà`);
+  else bad(`${mal.join(', ')}: porta${mal.length === 1 ? '' : 'en'} el seu <script> de pantalla.js fora del peu — `
+    + 'ja el posa el peu; treu-lo de la pàgina');
 }
 
 /* ══ LES QUATRE GUARDES DE LA BARRA ÚNICA (04/10/2026) ═══════════════════
