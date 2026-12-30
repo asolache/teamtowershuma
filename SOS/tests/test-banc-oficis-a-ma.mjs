@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import assert from 'node:assert/strict';
 import { BASE, BANC, GENERATS, codisLot, escriuLotAMa, respostesDeFitxer, ingereixOficis, llegeixResposta, plantilles, originalitat, contextClasse } from '../tools/banc-mapes.mjs';
+import { expandeix, comprova } from '../tools/lot-compacte.mjs';
 
 const J = f => JSON.parse(readFileSync(f, 'utf8'));
 const base = J(BASE), antic = J(join(BANC, '..', 'base', 'fonts', 'sos-antic.json'));
@@ -66,5 +67,20 @@ ingereixOficis([{ id: 'cnae-46_42', o: o4642, model: 'prova' }], base, g2, '2026
 ok(/^casi igual a 46\.16/.test((g2.descartats[0] || {}).motiu || ''), 'el casi duplicat es descarta amb el motiu');
 const ctx = contextClasse('46.62', base, antic, real);
 ok(ctx.ja_fets && ctx.ja_fets.some(t => t.startsWith('46.61')) && ctx.plantilla.length, 'el context porta els germans ja fets i les plantilles');
+
+/* 4 · el format compacte (30/12/2026): cada text un sol cop com «es|ca|en» i els rols per posició */
+const compacte = { c: '99.99', i: '🧪', p: 'prova', n: 'Taller de prueba|Taller de prova|Test workshop', d: 'Para un taller de prueba.|Per a un taller de prova.|For a test workshop.',
+  r: ['Gerencia del taller|Gerència del taller|Workshop management', 'Clientes del barrio|Clients del barri|Local customers'],
+  x: [[1, 0, 't', 'pedido de arreglo|comanda d\'arranjament|repair order', 'i', 'consejo de uso|consell d\'ús|advice on use']],
+  s: ['Abrir|Obrir|Open'], b: 'Avisar antes.|Avisar abans.|Give notice first.', v: { c: ['**Client → gerència: el boca-orella.** Porta feina.'], f: [], q: [], s: [] } };
+const [exp] = expandeix([compacte]);
+ok(exp.custom_id === 'cnae-99_99' && exp.ofici.ca.centre === 'Gerència del taller' && exp.ofici.en.roles[1] === 'Local customers', 'el compacte es desplega a les tres llengües');
+ok(JSON.stringify(exp.ofici.es.pairs[0]) === JSON.stringify(['Clientes del barrio', 'Gerencia del taller', 'tangible', 'pedido de arreglo', 'intangible', 'consejo de uso']), 'i cada transacció porta els noms dels rols');
+let peta = false; try { expandeix([Object.assign({}, compacte, { n: 'només una llengua' })]); } catch (e) { peta = true; }
+ok(peta, 'un text sense les tres llengües no passa');
+const [c1] = comprova([exp], real);
+ok(c1.avisos.some(a => a.startsWith('regla ')) && c1.avisos.some(a => a.startsWith('àrees')) && c1.avisos.some(a => a.startsWith('rols i transaccions')), 'la comprovació avisa de la salut, les àrees i la mida abans d\'ingerir');
+const [c2] = comprova([{ custom_id: 'cnae-46_42', ofici: o4642 }], sense);
+ok(c2.avisos.some(a => a.startsWith('casi igual a 46.16')), 'i del casi duplicat');
 
 console.log('✓ oficis a mà · ' + n + ' comprovacions');

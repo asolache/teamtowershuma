@@ -155,7 +155,7 @@ export function contextClasse(codi, base, antic, gen = llegeixGenerats()) {
      i les transaccions de plantilla de la base, perquè no es repeteixin. */
   const germans = (gen.oficis || []).filter(o => o.cnae.slice(0, 4) === codi.slice(0, 4)).map(o => o.cnae + ' ' + o.es.nom);
   if (germans.length) ctx.ja_fets = germans;
-  const pl = plantilles(gen).slice(0, 6);
+  const pl = plantillesDe(gen).slice(0, 6);
   if (pl.length) ctx.plantilla = pl;
   return ctx;
 }
@@ -200,6 +200,10 @@ export function plantilles(gen) {
   }));
   return out.sort((a, b) => b.n - a.n).map(x => x.t);
 }
+/* Les plantilles d'una base es calculen una sola vegada per lot (30/12/2026): fer-ho per a cada classe
+   feia trigar cinc minuts un lot de 30. */
+const PLANTILLES = new WeakMap();
+function plantillesDe(gen) { if (!PLANTILLES.has(gen)) PLANTILLES.set(gen, plantilles(gen)); return PLANTILLES.get(gen); }
 /* Què té de plantilla un ofici nou i a quin dels que ja hi són s'assembla massa. */
 export function originalitat(o, gen) {
   const ofs = (gen.oficis || []).filter(x => x.cnae !== o.cnae);
