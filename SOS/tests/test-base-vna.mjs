@@ -30,6 +30,17 @@ console.log('Triar la peça');
 ok((BV.tria(B, 'bodega familiar de cava', 1)[0] || {}).id === 'ofici_celler', '«bodega familiar de cava» → el celler');
 ok((BV.tria(B, 'club de fútbol de barrio', 1)[0] || {}).id === 'dom_sports-team', '«club de fútbol» → l\'equip esportiu, no la botiga del barri');
 ok(BV.tria(B, '', 3).length === 0, 'sense text, cap peça');
+/* El cercador d'activitats: per paraules o pel codi CNAE, i només el mapa exacte */
+{
+  const c1 = BV.cerca(B, 'catering', 6);
+  ok(c1[0] && c1[0].codi === '56.21' && c1[0].peça && c1[0].mapa, 'cerca «catering» → 56.21 amb el seu mapa');
+  ok(BV.cerca(B, '56.2', 8).map(r => r.codi).join() === B.classes.filter(c => c.codi.indexOf('56.2') === 0).map(c => c.codi).join(), 'cerca pel codi «56.2» → les classes que hi comencen');
+  ok((BV.cerca(B, '5621', 8)[0] || {}).codi === '56.21', 'el codi també val sense punt');
+  const pend = BV.cerca(B, B.pendents[0], 3)[0];
+  ok(pend && pend.codi === B.pendents[0] && pend.peça === null, 'una classe pendent surt sense mapa, encara que tingui peces aproximades');
+  ok(BV.cerca(B, 'peluquería', 6).every(r => !/gas[oó]leo/i.test(r.mapa || '')), 'una paraula curta («pèl») no encerta com a prefix («peluquería»)');
+  ok(BV.cerca(B, '', 3).length === 0 && BV.cerca(B, '9', 3).length === 0 && BV.cerca(B, 'xyzzy', 3).length === 0, 'sense text, amb un sol dígit o sense res que s\'hi assembli, cap resultat');
+}
 
 console.log('El que falta');
 const f = BV.forats(B, 'ofici_celler', { roles: ['Bodega', 'Clientes'], pairs: [['Bodega', 'Clientes', 'tangible', 'vino', 'tangible', 'pago']] });

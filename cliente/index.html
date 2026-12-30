@@ -200,8 +200,26 @@ select{-webkit-appearance:none;appearance:none;padding-right:2.6rem;background-r
         .sug { margin-top: .8rem; padding: .8rem 1rem; border-left: 3px solid var(--indigo); background: var(--card); border-radius: 0 12px 12px 0; line-height: 1.55; }
         .sug .btn { margin-left: .4rem; }
         .model-xips { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .6rem; }
-        .busca-ofici { margin: .8rem 0 1rem; }
+        .busca-ofici { margin: .2rem 0 0; }
+        .ofici-vist + details.models { margin-top: .4rem; }
         .busca-ofici input { display: block; width: 100%; margin-top: .4rem; }
+        .busca-ofici label span { color: var(--muted); }
+        .busca-r { display: grid; gap: .4rem; margin-top: .6rem; max-width: 72ch; }
+        .busca-r button { display: grid; grid-template-columns: 1fr auto; gap: .1rem .6rem; align-items: center; text-align: left; font: inherit; font-size: var(--t0); min-height: 44px; padding: .5rem .8rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card); color: var(--text); cursor: pointer; }
+        .busca-r button:focus-visible { outline: 2px solid var(--indigo); outline-offset: 2px; }
+        .busca-r button b { font-weight: 600; }
+        .busca-r button small { grid-column: 1; color: var(--muted); }
+        .busca-r button i { grid-row: 1 / span 2; grid-column: 2; font-style: normal; font-size: var(--t0); color: var(--indigo); white-space: nowrap; }
+        .busca-r button.sense i { color: var(--muted); }
+        .ofici-vist[hidden] { display: none; }
+        .ofici-vist { position: fixed; inset: 0; z-index: 150; display: flex; flex-direction: column; background: var(--bg); }
+        .ov-cap { display: flex; gap: .6rem; align-items: center; justify-content: space-between; padding: .6rem .9rem; border-bottom: 1px solid var(--border); background: var(--panel); }
+        .ov-cap b { display: block; } .ov-cap span { display: block; font-size: var(--t0); color: var(--muted); }
+        .ov-cos { flex: 1; min-height: 0; overflow: auto; padding: .6rem .9rem; display: grid; gap: .5rem; align-content: start; }
+        .ov-cos .nota { margin: 0; } .ov-cos .viu-svg { margin: 0; }
+        .ov-cos svg { display: block; width: 100%; height: auto; max-height: 58vh; }
+        .ov-peu { display: flex; flex-wrap: wrap; gap: .6rem; align-items: center; justify-content: space-between; padding: .6rem .9rem calc(.6rem + env(safe-area-inset-bottom, 0px)); border-top: 1px solid var(--border); background: var(--panel); }
+        .ov-peu .nota { margin: 0; flex: 1 1 14rem; }
         .capes-mapa { margin-top: 1rem; padding: .8rem 1rem; border: 1px solid var(--border); border-radius: 12px; background: var(--card); }
         .capes-mapa h3 { margin: 0 0 .3rem; font-size: var(--t1, 1.05rem); }
         .capes-mapa .capes { display: flex; flex-wrap: wrap; gap: .4rem; margin: .5rem 0; padding: 0; list-style: none; }
@@ -760,14 +778,25 @@ select{-webkit-appearance:none;appearance:none;padding-right:2.6rem;background-r
             </div>
         </div>
         <div class="camps"><div class="camp"><label for="cl-casa">Cómo llamas a lo que haces tú</label><input id="cl-casa" data-c="casa" placeholder="Tu equipo, Equipo de formación, La bodega…"><small>Es el centro del dibujo.</small></div></div>
+        <div class="busca-ofici">
+            <label for="cl-busca"><b>Busca tu actividad</b> <span>y mira su mapa (opcional)</span></label>
+            <input id="cl-busca" type="search" autocomplete="off" inputmode="search" placeholder="Palabras o código CNAE: bodega, 56.21…">
+            <div class="busca-r" id="cl-busca-r" role="group" aria-label="Actividades que se parecen a la tuya" aria-live="polite"></div>
+        </div>
+        <div class="ofici-vist" id="cl-ov" role="dialog" aria-modal="true" aria-labelledby="cl-ov-tit" hidden>
+            <div class="ov-cap"><div><b id="cl-ov-tit"></b><span id="cl-ov-diu"></span></div>
+                <button type="button" class="btn btn-sm btn-ghost" id="cl-ov-tanca">Volver</button></div>
+            <div class="ov-cos">
+                <p class="nota" id="cl-ov-que"></p>
+                <div class="viu-svg" id="cl-ov-svg"></div>
+                <p class="nota" id="cl-ov-rols"></p>
+            </div>
+            <div class="ov-peu"><p class="nota">Es un punto de partida: luego lo cambias con tus palabras.</p>
+                <button type="button" class="btn btn-primary" id="cl-ov-tria"></button></div>
+        </div>
         <details class="models" id="cl-models-d">
             <summary>¿No sabes por dónde empezar? Empieza con un modelo</summary>
             <p>Elige el modelo que más se parece a lo que haces: rellena quién suele estar alrededor y qué se dan. Luego cambia lo que no encaje y ponlo con tus palabras.</p>
-            <div class="busca-ofici">
-                <label for="cl-busca"><b>Busca tu oficio</b> entre las 651 actividades oficiales y empieza con su mapa:</label>
-                <input id="cl-busca" type="search" autocomplete="off" placeholder="peluquería, bodega, academia de baile…">
-                <div class="model-xips" id="cl-busca-r" role="group" aria-label="Lo que se parece a tu oficio" aria-live="polite"></div>
-            </div>
             <p class="models-sec">O elige un modelo para empezar:</p>
             <div class="model-xips" id="cl-models" role="group" aria-label="Modelos para empezar"></div>
             <p class="models-sec">O por oficio, si eres una pyme o trabajas por tu cuenta:</p>
@@ -1547,7 +1576,12 @@ select{-webkit-appearance:none;appearance:none;padding-right:2.6rem;background-r
         'Aplicar todas': 'Aplicar-les totes', 'Tu respuesta, con tus palabras': 'La teva resposta, amb les teves paraules', '✦ Otra vuelta': '✦ Una altra volta', 'Otra': 'Una altra', 'Puedes elegir más de una.': 'En pots triar més d\'una.',
         'O por oficio, si eres una pyme o trabajas por tu cuenta:': 'O per ofici, si ets una pime o treballes pel teu compte:',
         'Quién suele estar en «{0}»': 'Qui sol haver-hi a «{0}»', 'Quién suele estar': 'Qui sol haver-hi',
-        'Busca tu oficio': 'Busca el teu ofici', 'entre las 651 actividades oficiales y empieza con su mapa:': 'entre les 651 activitats oficials i comença amb el seu mapa:',
+        'Busca tu actividad': 'Busca la teva activitat', 'y mira su mapa (opcional)': 'i mira el seu mapa (opcional)',
+        'Palabras o código CNAE: bodega, 56.21…': 'Paraules o codi CNAE: celler, 56.21…', 'Actividades que se parecen a la tuya': 'Activitats que s\'assemblen a la teva',
+        'ver su mapa': 'veure el seu mapa', 'Volver': 'Tornar', 'Mapa de valor de «{0}»': 'Mapa de valor de «{0}»', 'Actividad oficial {0} · {1}': 'Activitat oficial {0} · {1}', 'Modelo de la casa': 'Model de la casa',
+        '{0} roles y {1} transacciones. Línea continua: lo que se entrega o se paga. Discontinua: lo que no se factura y sostiene el resto.': '{0} rols i {1} transaccions. Línia contínua: el que es lliura o es paga. Discontínua: el que no es factura i sosté la resta.',
+        'Quién está: {0}.': 'Qui hi ha: {0}.', 'Es un punto de partida: luego lo cambias con tus palabras.': 'És un punt de partida: després el canvies amb les teves paraules.',
+        'Empezar mi mapa con este': 'Començar el meu mapa amb aquest', 'Añadir de este mapa al mío': 'Afegir d\'aquest mapa al meu',
         'peluquería, bodega, academia de baile…': 'perruqueria, celler, acadèmia de ball…', 'Lo que se parece a tu oficio': 'El que s\'assembla al teu ofici',
         'O elige un modelo para empezar:': 'O tria un model per començar:',
         'Ahora no podemos buscar: elige un modelo de abajo.': 'Ara no podem buscar: tria un model de sota.',
@@ -2677,33 +2711,55 @@ select{-webkit-appearance:none;appearance:none;padding-right:2.6rem;background-r
     /* Busca tu oficio: el que s'assembla a la base (BaseVna.tria) i les classes
        oficials pel nom. Una classe sense mapa propi ho diu i comença pel model
        de negoci, no per un sector que potser no hi toca. */
-    var buscaT = null;
+    var buscaT = null, OV = $('#cl-ov'), OV_X = null, OV_D = null;
+    /* Ver el mapa que ya existe antes de empezar el suyo (30/12/2026): el dibujo
+       de siempre (D.dibuix) a pantalla completa, con quién está, y un solo botón. */
+    function veuOfici(x, r, des) {
+        var m = mapaDe(x.id), tr = 0;
+        m.pairs.forEach(function (p) { if (p[3]) tr++; if (p[5]) tr++; });
+        OV_X = x; OV_D = des || null;
+        $('#cl-ov-tit').textContent = t('Mapa de valor de «{0}»', x[LL].nom);
+        $('#cl-ov-diu').textContent = r && r.codi ? t('Actividad oficial {0} · {1}', r.codi, r.nom) : t('Modelo de la casa');
+        $('#cl-ov-que').textContent = t('{0} roles y {1} transacciones. Línea continua: lo que se entrega o se paga. Discontinua: lo que no se factura y sostiene el resto.', m.roles.length, tr);
+        $('#cl-ov-svg').innerHTML = D.dibuix(m, {});
+        $('#cl-ov-rols').textContent = t('Quién está: {0}.', m.roles.join(', '));
+        $('#cl-ov-tria').textContent = t(buit() ? 'Empezar mi mapa con este' : 'Añadir de este mapa al mío');
+        OV.hidden = false; $('#cl-ov-tria').focus();
+    }
+    function tancaOfici() { if (OV.hidden) return; OV.hidden = true; if (OV_D && OV_D.isConnected) OV_D.focus(); else $('#cl-busca').focus(); }
+    $('#cl-ov-tanca').addEventListener('click', tancaOfici);
+    OV.addEventListener('keydown', function (ev) {
+        if (ev.key === 'Escape') { ev.preventDefault(); tancaOfici(); return; }
+        if (ev.key !== 'Tab') return;
+        var f = [$('#cl-ov-tanca'), $('#cl-ov-tria')], i = f.indexOf(document.activeElement);
+        ev.preventDefault(); f[(i + (ev.shiftKey ? f.length - 1 : 1)) % f.length].focus();
+    });
+    $('#cl-ov-tria').addEventListener('click', function () { var x = OV_X; OV.hidden = true; if (x) { mostraModel(x); pintaCapes(); $('#cl-rols').scrollIntoView({ block: 'nearest' }); } });
+    /* Busca tu actividad: BaseVna.cerca da una sola lista, por palabras o por el
+       código CNAE. La que tiene mapa lo enseña antes de empezar; la que no, lo
+       dice y empieza por el modelo de negocio, no por uno que no le toca. */
     function pintaBusca() {
         var q = $('#cl-busca').value.trim(), c = $('#cl-busca-r');
-        if (q.length < 3) { c.textContent = ''; return; }
+        if (q.length < 2 || (q.length < 3 && !/^\d/.test(q))) { c.textContent = ''; return; }
         baseVna().then(function (b) {
             if ($('#cl-busca').value.trim() !== q) return;
             c.textContent = '';
             if (!b) { c.appendChild(el('p', { class: 'nota' }, t('Ahora no podemos buscar: elige un modelo de abajo.'))); return; }
-            var vist = {}, n = 0;
-            BV.tria(b, q, 4).forEach(function (r) {
-                var p = BV.troba(b, r.id); if (!p || p.tipus === 'sector-antic' || vist[p.id]) return; vist[p.id] = 1; n++;
-                var x = deBase(p), bt = el('button', { type: 'button', title: x[LL].diu || '' }, x.icona + ' ' + x[LL].nom);
-                bt.addEventListener('click', function () { mostraModel(x); pintaCapes(); });
-                c.appendChild(bt);
-            });
-            var w = BV.norm(q).split(' ').filter(function (k) { return k.length > 3; }).map(function (k) { return k.slice(0, Math.max(4, k.length - 2)); });
-            b.classes.filter(function (cl) { var nm = ' ' + BV.norm(cl.es); return w.length && w.every(function (k) { return nm.indexOf(' ' + k) >= 0; }); }).slice(0, 4).forEach(function (cl) {
-                var id = (cl.peces || [])[0], p = id && BV.troba(b, id); if (p && vist[p.id]) return; n++;
-                var bt = el('button', { type: 'button', title: cl.codi }, '📋 ' + cl.es + (p ? '' : ' · ' + t('aún sin mapa propio')));
+            var rs = BV.cerca(b, q, 6);
+            rs.forEach(function (r) {
+                var p = r.peça && BV.troba(b, r.peça), x = p && deBase(p);
+                var bt = el('button', { type: 'button', class: p ? '' : 'sense' });
+                bt.appendChild(el('b', {}, (r.codi ? r.codi + ' · ' : '') + (x ? x[LL].nom : r.nom)));
+                if (x && r.codi) bt.appendChild(el('small', {}, r.nom));
+                bt.appendChild(el('i', {}, p ? t('ver su mapa') + ' ›' : t('aún sin mapa propio')));
                 bt.addEventListener('click', function () {
-                    var x = p ? deBase(p) : MM.MODELS[0];
-                    if (!p) aviso(t('Aún no tenemos el mapa de «{0}»: empieza con el de un negocio y lo aprendemos contigo', cl.es));
-                    mostraModel(x); pintaCapes();
+                    if (x) { veuOfici(x, r, bt); return; }
+                    aviso(t('Aún no tenemos el mapa de «{0}»: empieza con el de un negocio y lo aprendemos contigo', r.nom));
+                    mostraModel(MM.MODELS[0]); pintaCapes();
                 });
                 c.appendChild(bt);
             });
-            if (!n) c.appendChild(el('p', { class: 'nota' }, t('No lo encontramos todavía: escribe quién está a tu alrededor y lo aprendemos contigo.')));
+            if (!rs.length) c.appendChild(el('p', { class: 'nota' }, t('No lo encontramos todavía: escribe quién está a tu alrededor y lo aprendemos contigo.')));
         });
     }
     $('#cl-busca').addEventListener('input', function () { clearTimeout(buscaT); buscaT = setTimeout(pintaBusca, 300); });

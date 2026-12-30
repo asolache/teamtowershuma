@@ -71,8 +71,8 @@
      Un camp es mostra sencer (`.camp:has(#id)`), amb la seva etiqueta: un
      requadre en blanc sense dir què hi va no és un formulari (24/11/2026). */
   var PASSOS = [
-    { s: ['#alrededor'], veu: ['#cl-mapes', '.camp:has(#cl-org)', '#cl-mapa-tit', '.camp:has(#cl-casa)', '#cl-models', '#cl-bona', '#cl-rols'],
-      amaga: ['#alrededor .cabeza', '#alrededor .manera', '.models-sec', '#cl-oficis', '#cl-sectors', '.busca-ofici'] },
+    { s: ['#alrededor'], veu: ['#cl-mapes', '.camp:has(#cl-org)', '#cl-mapa-tit', '.camp:has(#cl-casa)', '.busca-ofici', '#cl-ov', '#cl-models', '#cl-bona', '#cl-rols'],
+      amaga: ['#alrededor .cabeza', '#alrededor .manera', '.models-sec', '#cl-oficis', '#cl-sectors'] },
     { s: ['#alrededor'], veu: ['#cl-files', '#cl-afegeix', '#gc-h-salut', '#cl-salut-n', '#cl-salut', '#gc-panteo', '#cl-ia'], amaga: ['#alrededor .cabeza'] },
     { s: ['#alrededor', '#tablero'], veu: ['#cl-auto', '#cl-caso', '#tablero > .container'], amaga: ['#alrededor .cabeza'] },
     { s: ['#web'], veu: ['#cl-nivells', '#gc-h-capes', '#cl-capes', '#cl-boceto', '#cl-boceto-r', '#cl-marc-caixa'], amaga: ['#web .cabeza'] },
@@ -236,10 +236,14 @@
   }
 
   /* El pas 1 porta sol al 2 quan es tria un model: el mapa ja té gent. */
-  ['#cl-models', '#cl-oficis', '#cl-sectors', '#cl-busca-r'].forEach(function (s) {
+  /* Un resultat del cercador amb mapa primer l'ensenya (#cl-ov): el pas només
+     avança quan diu «Empezar mi mapa con este», no en mirar-lo ni en tornar. */
+  ['#cl-models', '#cl-oficis', '#cl-sectors', '#cl-busca-r', '#cl-ov'].forEach(function (s) {
     var c = $(s); if (!c) return;
     c.addEventListener('click', function (e) {
-      if (!e.target.closest('button') || pas !== 0 || !document.body.classList.contains('gc-on')) return;
+      var b = e.target.closest('button');
+      if (!b || pas !== 0 || !document.body.classList.contains('gc-on')) return;
+      if ((s === '#cl-busca-r' && !b.classList.contains('sense')) || (s === '#cl-ov' && b.id !== 'cl-ov-tria')) return;
       setTimeout(function () { va(1, true); avis.textContent = T.auto; avis.hidden = false; }, 700);
     });
   });
