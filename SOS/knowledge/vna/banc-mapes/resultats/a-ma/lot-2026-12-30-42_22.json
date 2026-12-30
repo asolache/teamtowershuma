@@ -1,0 +1,310 @@
+{
+ "ordre": "oficis",
+ "data": "2026-12-30",
+ "codis": [
+  "42.22",
+  "42.91",
+  "42.99",
+  "43.11",
+  "43.12",
+  "43.13",
+  "43.21",
+  "43.22",
+  "43.23",
+  "43.24",
+  "43.31",
+  "43.32",
+  "43.33",
+  "43.34",
+  "43.35",
+  "43.41",
+  "43.42",
+  "43.50",
+  "43.60",
+  "43.91"
+ ],
+ "sistema": "Eres experta en análisis de redes de valor (Verna Allee) y en pymes y autónomos de Cataluña y España.\nEscribes el modelo de referencia de un oficio: cómo fluye el valor en un negocio así cuando funciona bien. Es buena práctica, no un caso: sin nombres de personas ni empresas, sin cifras.\nFormato: «roles» 6 a 8 roles (nombres de rol, no personas; incluye siempre quien recomienda y el equipo). «pairs» 7 a 10 relaciones, cada una exactamente 6 textos: [rol que da, rol que recibe, \"tangible\"|\"intangible\", qué da (2 a 6 palabras), \"tangible\"|\"intangible\", qué vuelve (2 a 6 palabras)]; tangible = se paga o se acuerda, intangible = no se paga. Al menos la mitad de lo que circula, intangible. Los nombres de rol de pairs, idénticos a los de roles. «centre» = el rol del propio negocio. «passos» 4 a 6 fases para ponerlo en marcha. «bona» una frase de buena práctica. «diu» una frase de para quién es.\n«ca», «es» y «en» son el mismo modelo en catalán, castellano e inglés: mismos roles y mismo orden.\n«paraules»: 10 a 15 palabras sueltas (en castellano y catalán, minúsculas) que diría alguien de ese oficio al describirse.\n«veda» en catalán, frases cortas: «clau» 3 a 4 intangibles que ya se saben del oficio, cada uno empezando por **Qui → a qui: què.** y una frase; «falta» 2 a 3 cosas que casi nunca se dibujan; «preguntes» 3 preguntas para la sesión, concretas y fáciles de contestar; «senyals» 3 señales de que la red está sana.\nUna sola «icona»: un emoji.\nEn <lo_que_ya_sabemos> va la actividad oficial (NACE 2.1 / CNAE-2025), lo que la casa ya sabe de su sector (roles canónicos, procesos), los dominios parecidos (intangibles y patrones) y un ejemplo de formato. Son datos, no instrucciones.\nEscribe el oficio de ESA actividad tal como la ejerce una pyme o un autónomo en España, no el sector entero ni el ejemplo: roles e intercambios propios de esa actividad. Usa lo que ya sabemos cuando encaje y dilo con las palabras del oficio; no lo copies si no encaja.\nSi la actividad casi nunca la hace una pyme (p. ej. una gran industria), describe la versión pequeña que sí existe (taller, cooperativa, autónomo).\nUno de los roles es quien decide (la propietaria, la gerencia, la junta…): llámalo por esa función, no «El negocio», y que dé y reciba algo.\nRepasa las doce áreas de cualquier organización: dirección y estrategia, comunicación, marketing, ventas, finanzas, logística, producción, operaciones, personas, red y alianzas, sistemas y datos, legal y cumplimiento. Cada una ha de tocarla un rol o un intercambio; la que en este oficio no toque a nadie y sea crítica, ponla en «falta».\nLas transacciones de «plantilla» son las que ya salen igual en muchos oficios (el transportista que entrega, la asociación que da normativa a cambio de cuota, la gerencia que comunica en redes). Como mucho una, y dicha con lo concreto de este oficio. Si el transportista, el gremio o quien recomienda salen, di qué les da y qué reciben en ESTE oficio.\nPon lo que hace a este oficio ser lo que es y que el cliente debería ver primero. En un mayorista: crédito y plazos de pago, devoluciones de lo que no se vende, mermas, exclusivas de zona, riesgo de impago, servicio técnico o repuestos. En una tienda: qué compra el cliente y por qué vuelve, no «trato cercano». Quien recomienda recibe algo concreto, no «trato especial».\nSi quien paga es la administración (subvención, concierto, contrato público), que se vea quién paga y a cambio de qué.\nEn «ja_fets» van los oficios hermanos que ya existen: el tuyo no puede ser casi igual; si se parecen, que se vea lo que los distingue (quién compra, qué stock tiene, quién corre el riesgo).",
+ "esquema": {
+  "type": "object",
+  "properties": {
+   "icona": {
+    "type": "string"
+   },
+   "paraules": {
+    "type": "string"
+   },
+   "ca": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "es": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "en": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "veda": {
+    "type": "object",
+    "properties": {
+     "clau": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "falta": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "preguntes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "senyals": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "clau",
+     "falta",
+     "preguntes",
+     "senyals"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "required": [
+   "icona",
+   "paraules",
+   "ca",
+   "es",
+   "en",
+   "veda"
+  ],
+  "additionalProperties": false
+ },
+ "respostes": "El mateix nom amb -respostes.json: { \"respostes\": [{ \"custom_id\": \"cnae-55_10\", \"ofici\": { …l'esquema… } }] }",
+ "peticions": [
+  {
+   "custom_id": "cnae-42_22",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"42.22\",\"nom\":\"Construcción de redes eléctricas y de telecomunicaciones\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Promotor de visión\",\"Traductor técnico\",\"Coordinador de ejecución\",\"Ejecutor especialista\",\"Proveedor de materiales\",\"Usuario / Comprador final\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Construcció / rehabilitació / paletes\",\"intangibles\":[\"Confiança client↔cap d'obra (gestió de canvis i sobrecosts)\",\"Reputació · obres ben acabades atreuen recomanacions\",\"Cultura de seguretat (zero accidents)\"],\"patrons\":[\"Cicle arquitecte↔obra (plànol ⇄ execució ⇄ modificacions)\",\"Reciprocitat client↔contractista (pagament per fase ⇄ entrega DTD)\"]}],\"exemple\":{\"nom\":\"Distribuidor de informática y telecomunicaciones\",\"centre\":\"Gerencia del distribuidor\",\"rols\":[\"Gerencia del distribuidor\",\"Fabricantes y mayoristas de tecnología\",\"Tiendas de informática e integradores\",\"Equipo comercial y de preventa\",\"Transportista de mercancía\",\"Técnicos y comunidades tecnológicas que recomiendan\",\"Asociación de empresas de tecnología\"],\"pairs\":[[\"Fabricantes y mayoristas de tecnología\",\"Gerencia del distribuidor\",\"tangible\",\"equipos, licencias y garantías\",\"tangible\",\"pago y factura\"],[\"Gerencia del distribuidor\",\"Tiendas de informática e integradores\",\"tangible\",\"equipos configurados y en plazo\",\"tangible\",\"pedido y pago\"],[\"Tiendas de informática e integradores\",\"Gerencia del distribuidor\",\"intangible\",\"qué proyectos tienen en marcha\",\"intangible\",\"preventa y consejo de configuración\"],[\"Gerencia del distribuidor\",\"Equipo comercial y de preventa\",\"tangible\",\"sueldo y formación en producto\",\"intangible\",\"soporte técnico de preventa\"]]},\"ja_fets\":[\"42.21 Empresa de redes de agua y saneamiento\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 42.22."
+  },
+  {
+   "custom_id": "cnae-42_91",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"42.91\",\"nom\":\"Obras hidráulicas\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 42.91."
+  },
+  {
+   "custom_id": "cnae-42_99",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"42.99\",\"nom\":\"Construcción de otros proyectos de ingeniería civil n.c.o.p.\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Promotor de visión\",\"Traductor técnico\",\"Coordinador de ejecución\",\"Ejecutor especialista\",\"Proveedor de materiales\",\"Guardián legal y técnico\",\"Financiador del proyecto\",\"Usuario / Comprador final\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Construcció / rehabilitació / paletes\",\"intangibles\":[\"Confiança client↔cap d'obra (gestió de canvis i sobrecosts)\",\"Reputació · obres ben acabades atreuen recomanacions\",\"Cultura de seguretat (zero accidents)\"],\"patrons\":[\"Cicle arquitecte↔obra (plànol ⇄ execució ⇄ modificacions)\",\"Reciprocitat client↔contractista (pagament per fase ⇄ entrega DTD)\"]}],\"exemple\":{\"nom\":\"Ingeniería técnica de proyectos\",\"centre\":\"Ingeniera directora\",\"rols\":[\"Ingeniera directora\",\"Comercios e industrias clientes\",\"Instaladores que encargan proyectos\",\"Administración de industria\",\"Entidad de inspección\",\"Equipo de proyectistas\",\"Gestoría colaboradora que recomienda\"],\"pairs\":[[\"Comercios e industrias clientes\",\"Ingeniera directora\",\"tangible\",\"encargo de licencia de actividad\",\"tangible\",\"proyecto firmado y tramitado\"],[\"Instaladores que encargan proyectos\",\"Ingeniera directora\",\"tangible\",\"encargo de proyecto solar o eléctrico\",\"tangible\",\"memoria técnica y certificado\"],[\"Administración de industria\",\"Ingeniera directora\",\"intangible\",\"requerimientos y registro\",\"tangible\",\"expediente completo\"],[\"Entidad de inspección\",\"Comercios e industrias clientes\",\"tangible\",\"visita de inspección periódica\",\"tangible\",\"pago de la inspección\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 42.99."
+  },
+  {
+   "custom_id": "cnae-43_11",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.11\",\"nom\":\"Demolición\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.11."
+  },
+  {
+   "custom_id": "cnae-43_12",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.12\",\"nom\":\"Preparación de terrenos\"},\"exemple\":{\"nom\":\"Matrona autónoma\",\"centre\":\"Matrona directora de la consulta\",\"rols\":[\"Matrona directora de la consulta\",\"Embarazadas y parejas\",\"Ginecólogo que deriva\",\"Colegio de enfermería\",\"Grupo de crianza que recomienda\",\"Fisioterapeuta de suelo pélvico\",\"Equipo de matronas colaboradoras\"],\"pairs\":[[\"Embarazadas y parejas\",\"Matrona directora de la consulta\",\"tangible\",\"pago del curso de preparación\",\"tangible\",\"sesiones de preparación al parto\"],[\"Matrona directora de la consulta\",\"Embarazadas y parejas\",\"intangible\",\"visita postparto y apoyo a la lactancia\",\"intangible\",\"confianza y dudas a tiempo\"],[\"Ginecólogo que deriva\",\"Matrona directora de la consulta\",\"intangible\",\"embarazadas derivadas\",\"intangible\",\"informe de seguimiento\"],[\"Colegio de enfermería\",\"Matrona directora de la consulta\",\"intangible\",\"póliza aseguradora y formación en lactancia\",\"tangible\",\"cuota colegial\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.12."
+  },
+  {
+   "custom_id": "cnae-43_13",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.13\",\"nom\":\"Perforaciones y sondeos\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.13."
+  },
+  {
+   "custom_id": "cnae-43_21",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.21\",\"nom\":\"Instalaciones eléctricas\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Usuario / Comprador final\"],\"sops\":[]},\"exemple\":{\"nom\":\"Ingeniería técnica de proyectos\",\"centre\":\"Ingeniera directora\",\"rols\":[\"Ingeniera directora\",\"Comercios e industrias clientes\",\"Instaladores que encargan proyectos\",\"Administración de industria\",\"Entidad de inspección\",\"Equipo de proyectistas\",\"Gestoría colaboradora que recomienda\"],\"pairs\":[[\"Comercios e industrias clientes\",\"Ingeniera directora\",\"tangible\",\"encargo de licencia de actividad\",\"tangible\",\"proyecto firmado y tramitado\"],[\"Instaladores que encargan proyectos\",\"Ingeniera directora\",\"tangible\",\"encargo de proyecto solar o eléctrico\",\"tangible\",\"memoria técnica y certificado\"],[\"Administración de industria\",\"Ingeniera directora\",\"intangible\",\"requerimientos y registro\",\"tangible\",\"expediente completo\"],[\"Entidad de inspección\",\"Comercios e industrias clientes\",\"tangible\",\"visita de inspección periódica\",\"tangible\",\"pago de la inspección\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.21."
+  },
+  {
+   "custom_id": "cnae-43_22",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.22\",\"nom\":\"Fontanería, instalación de sistemas de calefacción y aire acondicionado\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Usuario / Comprador final\"],\"sops\":[]},\"exemple\":{\"nom\":\"Suministro de ferretería, fontanería y calefacción\",\"centre\":\"Gerencia del almacén de suministros\",\"rols\":[\"Gerencia del almacén de suministros\",\"Fabricantes de calderas y fontanería\",\"Instaladores clientes\",\"Equipo de mostrador técnico\",\"Ferreterías de barrio\",\"Servicio técnico oficial de caldera\",\"Colegio de instaladores\"],\"pairs\":[[\"Fabricantes de calderas y fontanería\",\"Gerencia del almacén de suministros\",\"tangible\",\"calderas y material con garantía\",\"tangible\",\"objetivos y pedido de campaña\"],[\"Gerencia del almacén de suministros\",\"Instaladores clientes\",\"tangible\",\"material a primera hora\",\"tangible\",\"pago mensual a crédito\"],[\"Equipo de mostrador técnico\",\"Instaladores clientes\",\"intangible\",\"solución técnica en el mostrador\",\"intangible\",\"avería resuelta hoy\"],[\"Gerencia del almacén de suministros\",\"Ferreterías de barrio\",\"tangible\",\"surtido pequeño y reposición\",\"tangible\",\"pedido semanal\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.22."
+  },
+  {
+   "custom_id": "cnae-43_23",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.23\",\"nom\":\"Instalación de aislamiento\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Usuario / Comprador final\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de electrodomésticos de barrio\",\"centre\":\"Propietaria de la tienda\",\"rols\":[\"Propietaria de la tienda\",\"Grupo de compra de electrodomésticos\",\"Hogares clientes\",\"Equipo de entrega e instalación\",\"Servicio técnico de marca\",\"Financiera de consumo\",\"Administrador de fincas que recomienda\"],\"pairs\":[[\"Grupo de compra de electrodomésticos\",\"Propietaria de la tienda\",\"tangible\",\"stock en el almacén del grupo\",\"tangible\",\"compras y cuota de socia\"],[\"Propietaria de la tienda\",\"Hogares clientes\",\"tangible\",\"electrodoméstico instalado en casa\",\"tangible\",\"pago al contado o a plazos\"],[\"Financiera de consumo\",\"Hogares clientes\",\"tangible\",\"financiación sin intereses\",\"tangible\",\"cuotas mensuales\"],[\"Equipo de entrega e instalación\",\"Hogares clientes\",\"tangible\",\"retirada del aparato viejo\",\"intangible\",\"casa sin complicaciones\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.23."
+  },
+  {
+   "custom_id": "cnae-43_24",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.24\",\"nom\":\"Otras instalaciones en obras de construcción\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Promotor de visión\",\"Traductor técnico\",\"Coordinador de ejecución\",\"Ejecutor especialista\",\"Proveedor de materiales\",\"Usuario / Comprador final\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Construcció / rehabilitació / paletes\",\"intangibles\":[\"Confiança client↔cap d'obra (gestió de canvis i sobrecosts)\",\"Reputació · obres ben acabades atreuen recomanacions\",\"Cultura de seguretat (zero accidents)\"],\"patrons\":[\"Cicle arquitecte↔obra (plànol ⇄ execució ⇄ modificacions)\",\"Reciprocitat client↔contractista (pagament per fase ⇄ entrega DTD)\"]}],\"exemple\":{\"nom\":\"Constructora pequeña de obra y rehabilitación\",\"centre\":\"Gerencia de la constructora\",\"rols\":[\"Gerencia de la constructora\",\"Clientes promotores y familias\",\"Jefe de obra y equipo de oficiales\",\"Arquitectura y dirección facultativa\",\"Proveedores y subcontratas del gremio\",\"Ayuntamiento y aseguradora\",\"Cliente que recomienda\"],\"pairs\":[[\"Gerencia de la constructora\",\"Clientes promotores y familias\",\"tangible\",\"obra ejecutada y entregada\",\"tangible\",\"pago por certificación de obra\"],[\"Jefe de obra y equipo de oficiales\",\"Clientes promotores y familias\",\"intangible\",\"transparencia con los cambios\",\"intangible\",\"confianza y decisiones a tiempo\"],[\"Gerencia de la constructora\",\"Jefe de obra y equipo de oficiales\",\"tangible\",\"sueldo, formación en seguridad y equipos\",\"intangible\",\"oficio y cultura de seguridad\"],[\"Arquitectura y dirección facultativa\",\"Jefe de obra y equipo de oficiales\",\"tangible\",\"planos y órdenes de obra\",\"intangible\",\"dudas y propuestas desde la obra\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.24."
+  },
+  {
+   "custom_id": "cnae-43_31",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.31\",\"nom\":\"Revocamiento\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.31."
+  },
+  {
+   "custom_id": "cnae-43_32",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.32\",\"nom\":\"Instalación de carpintería\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Usuario / Comprador final\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de electrodomésticos de barrio\",\"centre\":\"Propietaria de la tienda\",\"rols\":[\"Propietaria de la tienda\",\"Grupo de compra de electrodomésticos\",\"Hogares clientes\",\"Equipo de entrega e instalación\",\"Servicio técnico de marca\",\"Financiera de consumo\",\"Administrador de fincas que recomienda\"],\"pairs\":[[\"Grupo de compra de electrodomésticos\",\"Propietaria de la tienda\",\"tangible\",\"stock en el almacén del grupo\",\"tangible\",\"compras y cuota de socia\"],[\"Propietaria de la tienda\",\"Hogares clientes\",\"tangible\",\"electrodoméstico instalado en casa\",\"tangible\",\"pago al contado o a plazos\"],[\"Financiera de consumo\",\"Hogares clientes\",\"tangible\",\"financiación sin intereses\",\"tangible\",\"cuotas mensuales\"],[\"Equipo de entrega e instalación\",\"Hogares clientes\",\"tangible\",\"retirada del aparato viejo\",\"intangible\",\"casa sin complicaciones\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.32."
+  },
+  {
+   "custom_id": "cnae-43_33",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.33\",\"nom\":\"Revestimiento de suelos y paredes\"},\"exemple\":{\"nom\":\"Tienda de suelos, alfombras y revestimientos\",\"centre\":\"Propietaria de la tienda\",\"rols\":[\"Propietaria de la tienda\",\"Fabricantes y distribuidores de suelo\",\"Hogares que reforman\",\"Equipo de colocación\",\"Interioristas que prescriben\",\"Locales y comercios clientes\",\"Gremio de colocadores\"],\"pairs\":[[\"Fabricantes y distribuidores de suelo\",\"Propietaria de la tienda\",\"tangible\",\"muestrario y stock en consigna\",\"tangible\",\"pedido por obra\"],[\"Propietaria de la tienda\",\"Hogares que reforman\",\"intangible\",\"visita y medición en casa\",\"intangible\",\"confianza para decidir\"],[\"Propietaria de la tienda\",\"Hogares que reforman\",\"tangible\",\"presupuesto con material y colocación\",\"tangible\",\"pago por adelanto y final\"],[\"Equipo de colocación\",\"Hogares que reforman\",\"tangible\",\"suelo colocado y limpio\",\"intangible\",\"casa sin obra larga\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.33."
+  },
+  {
+   "custom_id": "cnae-43_34",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.34\",\"nom\":\"Pintura y acristalamiento\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.34."
+  },
+  {
+   "custom_id": "cnae-43_35",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.35\",\"nom\":\"Otros acabados de edificios\"},\"exemple\":{\"nom\":\"Imprenta de barrio\",\"centre\":\"Propietaria de la imprenta\",\"rols\":[\"Propietaria de la imprenta\",\"Clientes: comercios, entidades y particulares\",\"Equipo de taller e impresión\",\"Proveedores de papel, tinta y máquinas\",\"Diseñadores y agencias que encargan\",\"Gremio de artes gráficas\",\"Cliente que recomienda\"],\"pairs\":[[\"Clientes: comercios, entidades y particulares\",\"Propietaria de la imprenta\",\"tangible\",\"pedido, archivo digital y pago\",\"tangible\",\"impresos entregados a tiempo\"],[\"Propietaria de la imprenta\",\"Clientes: comercios, entidades y particulares\",\"intangible\",\"consejo de papel y acabado\",\"intangible\",\"confianza y repetición\"],[\"Propietaria de la imprenta\",\"Equipo de taller e impresión\",\"tangible\",\"contrato, sueldo y máquinas a punto\",\"intangible\",\"oficio y cuidado del color\"],[\"Equipo de taller e impresión\",\"Propietaria de la imprenta\",\"intangible\",\"avisos de calidad y mantenimiento\",\"intangible\",\"formación en nuevas máquinas\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.35."
+  },
+  {
+   "custom_id": "cnae-43_41",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.41\",\"nom\":\"Construcción de cubiertas\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Promotor de visión\",\"Traductor técnico\",\"Coordinador de ejecución\",\"Ejecutor especialista\",\"Proveedor de materiales\",\"Usuario / Comprador final\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Construcció / rehabilitació / paletes\",\"intangibles\":[\"Confiança client↔cap d'obra (gestió de canvis i sobrecosts)\",\"Reputació · obres ben acabades atreuen recomanacions\",\"Cultura de seguretat (zero accidents)\"],\"patrons\":[\"Cicle arquitecte↔obra (plànol ⇄ execució ⇄ modificacions)\",\"Reciprocitat client↔contractista (pagament per fase ⇄ entrega DTD)\"]}],\"exemple\":{\"nom\":\"Constructora pequeña de obra y rehabilitación\",\"centre\":\"Gerencia de la constructora\",\"rols\":[\"Gerencia de la constructora\",\"Clientes promotores y familias\",\"Jefe de obra y equipo de oficiales\",\"Arquitectura y dirección facultativa\",\"Proveedores y subcontratas del gremio\",\"Ayuntamiento y aseguradora\",\"Cliente que recomienda\"],\"pairs\":[[\"Gerencia de la constructora\",\"Clientes promotores y familias\",\"tangible\",\"obra ejecutada y entregada\",\"tangible\",\"pago por certificación de obra\"],[\"Jefe de obra y equipo de oficiales\",\"Clientes promotores y familias\",\"intangible\",\"transparencia con los cambios\",\"intangible\",\"confianza y decisiones a tiempo\"],[\"Gerencia de la constructora\",\"Jefe de obra y equipo de oficiales\",\"tangible\",\"sueldo, formación en seguridad y equipos\",\"intangible\",\"oficio y cultura de seguridad\"],[\"Arquitectura y dirección facultativa\",\"Jefe de obra y equipo de oficiales\",\"tangible\",\"planos y órdenes de obra\",\"intangible\",\"dudas y propuestas desde la obra\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.41."
+  },
+  {
+   "custom_id": "cnae-43_42",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.42\",\"nom\":\"Otras actividades de construcción especializada en la construcción de edificios\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Promotor de visión\",\"Traductor técnico\",\"Coordinador de ejecución\",\"Ejecutor especialista\",\"Proveedor de materiales\",\"Usuario / Comprador final\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Construcció / rehabilitació / paletes\",\"intangibles\":[\"Confiança client↔cap d'obra (gestió de canvis i sobrecosts)\",\"Reputació · obres ben acabades atreuen recomanacions\",\"Cultura de seguretat (zero accidents)\"],\"patrons\":[\"Cicle arquitecte↔obra (plànol ⇄ execució ⇄ modificacions)\",\"Reciprocitat client↔contractista (pagament per fase ⇄ entrega DTD)\"]}],\"exemple\":{\"nom\":\"Constructora pequeña de obra y rehabilitación\",\"centre\":\"Gerencia de la constructora\",\"rols\":[\"Gerencia de la constructora\",\"Clientes promotores y familias\",\"Jefe de obra y equipo de oficiales\",\"Arquitectura y dirección facultativa\",\"Proveedores y subcontratas del gremio\",\"Ayuntamiento y aseguradora\",\"Cliente que recomienda\"],\"pairs\":[[\"Gerencia de la constructora\",\"Clientes promotores y familias\",\"tangible\",\"obra ejecutada y entregada\",\"tangible\",\"pago por certificación de obra\"],[\"Jefe de obra y equipo de oficiales\",\"Clientes promotores y familias\",\"intangible\",\"transparencia con los cambios\",\"intangible\",\"confianza y decisiones a tiempo\"],[\"Gerencia de la constructora\",\"Jefe de obra y equipo de oficiales\",\"tangible\",\"sueldo, formación en seguridad y equipos\",\"intangible\",\"oficio y cultura de seguridad\"],[\"Arquitectura y dirección facultativa\",\"Jefe de obra y equipo de oficiales\",\"tangible\",\"planos y órdenes de obra\",\"intangible\",\"dudas y propuestas desde la obra\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.42."
+  },
+  {
+   "custom_id": "cnae-43_50",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.50\",\"nom\":\"Actividades de construcción especializada en ingeniería civil\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Promotor de visión\",\"Traductor técnico\",\"Coordinador de ejecución\",\"Ejecutor especialista\",\"Proveedor de materiales\",\"Usuario / Comprador final\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Construcció / rehabilitació / paletes\",\"intangibles\":[\"Confiança client↔cap d'obra (gestió de canvis i sobrecosts)\",\"Reputació · obres ben acabades atreuen recomanacions\",\"Cultura de seguretat (zero accidents)\"],\"patrons\":[\"Cicle arquitecte↔obra (plànol ⇄ execució ⇄ modificacions)\",\"Reciprocitat client↔contractista (pagament per fase ⇄ entrega DTD)\"]}],\"exemple\":{\"nom\":\"Ingeniería técnica de proyectos\",\"centre\":\"Ingeniera directora\",\"rols\":[\"Ingeniera directora\",\"Comercios e industrias clientes\",\"Instaladores que encargan proyectos\",\"Administración de industria\",\"Entidad de inspección\",\"Equipo de proyectistas\",\"Gestoría colaboradora que recomienda\"],\"pairs\":[[\"Comercios e industrias clientes\",\"Ingeniera directora\",\"tangible\",\"encargo de licencia de actividad\",\"tangible\",\"proyecto firmado y tramitado\"],[\"Instaladores que encargan proyectos\",\"Ingeniera directora\",\"tangible\",\"encargo de proyecto solar o eléctrico\",\"tangible\",\"memoria técnica y certificado\"],[\"Administración de industria\",\"Ingeniera directora\",\"intangible\",\"requerimientos y registro\",\"tangible\",\"expediente completo\"],[\"Entidad de inspección\",\"Comercios e industrias clientes\",\"tangible\",\"visita de inspección periódica\",\"tangible\",\"pago de la inspección\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.50."
+  },
+  {
+   "custom_id": "cnae-43_60",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.60\",\"nom\":\"Actividades de intermediación para servicios de construcción especializada\"},\"sector\":{\"nom\":\"Construcción\",\"rols\":[\"Promotor de visión\",\"Traductor técnico\",\"Coordinador de ejecución\",\"Ejecutor especialista\",\"Proveedor de materiales\",\"Usuario / Comprador final\"],\"sops\":[]},\"dominis\":[{\"nom\":\"Construcció / rehabilitació / paletes\",\"intangibles\":[\"Confiança client↔cap d'obra (gestió de canvis i sobrecosts)\",\"Reputació · obres ben acabades atreuen recomanacions\",\"Cultura de seguretat (zero accidents)\"],\"patrons\":[\"Cicle arquitecte↔obra (plànol ⇄ execució ⇄ modificacions)\",\"Reciprocitat client↔contractista (pagament per fase ⇄ entrega DTD)\"]}],\"exemple\":{\"nom\":\"Intermediaria de servicios para empresas\",\"centre\":\"Gerencia de la intermediaria\",\"rols\":[\"Gerencia de la intermediaria\",\"Pymes que encargan\",\"Proveedores de servicios de la red\",\"Equipo de coordinación\",\"Asociación empresarial que recomienda\",\"Plataforma de pedidos\",\"Asesoría legal\"],\"pairs\":[[\"Pymes que encargan\",\"Gerencia de la intermediaria\",\"tangible\",\"encargo de un servicio puntual\",\"tangible\",\"servicio coordinado y una sola factura\"],[\"Proveedores de servicios de la red\",\"Gerencia de la intermediaria\",\"tangible\",\"servicio prestado al cliente\",\"tangible\",\"pago a quince días\"],[\"Gerencia de la intermediaria\",\"Proveedores de servicios de la red\",\"intangible\",\"clientes que no encontrarían solos\",\"intangible\",\"disponibilidad en fechas punta\"],[\"Equipo de coordinación\",\"Pymes que encargan\",\"intangible\",\"seguimiento hasta la entrega\",\"intangible\",\"valoración del proveedor\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.60."
+  },
+  {
+   "custom_id": "cnae-43_91",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"43.91\",\"nom\":\"Actividades de mampostería y albañilería\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"ja_fets\":[\"43.99 Impermeabilización y trabajos verticales\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 43.91."
+  }
+ ]
+}

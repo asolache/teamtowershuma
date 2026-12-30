@@ -4057,6 +4057,6650 @@
    }
   },
   {
+   "id": "4222_instaladora_de_redes_electricas_y_de_fibra",
+   "cnae": "42.22",
+   "classe": "Construcción de redes eléctricas y de telecomunicaciones",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🔌",
+   "paraules": "cable, fibra, línea, arqueta, empalme, descargo, poste, zanja, cablejat, fibra, línia, empalmament, pal",
+   "veda": {
+    "clau": [
+     "**Distribuïdora → instal·ladora: l'homologació.** Sense ser contractista de confiança no hi ha encàrrecs.",
+     "**Equip → distribuïdora: el que surt a l'arqueta.** El descàrrec a l'hora el fa possible.",
+     "**Ajuntament → instal·ladora: el permís de rasa.** Tornen talls avisats als veïns."
+    ],
+    "falta": [
+     "Qui paga el temps perdut quan el descàrrec no arriba",
+     "Els plànols reals del que ja hi ha sota la vorera"
+    ],
+    "preguntes": [
+     "Quina part de la feina ve de la distribuïdora i quina dels operadors?",
+     "Quant temps espereu un permís de rasa?",
+     "Com sabeu on hi ha un cable vell abans d'obrir?"
+    ],
+    "senyals": [
+     "Cap incident de seguretat a l'any",
+     "Els permisos arriben abans de la data d'obra",
+     "Els operadors tornen a trucar"
+    ]
+   },
+   "es": {
+    "nom": "Instaladora de redes eléctricas y de fibra",
+    "diu": "Para una empresa pequeña que tiende líneas eléctricas, centros de transformación y fibra por las calles para la distribuidora y los operadores.",
+    "roles": [
+     "Gerencia de la instaladora de redes",
+     "Distribuidora eléctrica",
+     "Operadores de fibra y telecomunicaciones",
+     "Equipo de linieros y empalmadores",
+     "Almacén de cable y material eléctrico",
+     "Ayuntamiento que da los permisos de zanja",
+     "Ingeniería prescriptora de proyectos"
+    ],
+    "pairs": [
+     [
+      "Distribuidora eléctrica",
+      "Gerencia de la instaladora de redes",
+      "tangible",
+      "encargo de líneas y centros",
+      "tangible",
+      "oferta cumplida y factura por fase"
+     ],
+     [
+      "Operadores de fibra y telecomunicaciones",
+      "Gerencia de la instaladora de redes",
+      "tangible",
+      "despliegue de fibra por calles",
+      "tangible",
+      "metros tendidos y planos digitales"
+     ],
+     [
+      "Almacén de cable y material eléctrico",
+      "Gerencia de la instaladora de redes",
+      "tangible",
+      "cable, postes y empalmes",
+      "tangible",
+      "pago a noventa días"
+     ],
+     [
+      "Gerencia de la instaladora de redes",
+      "Equipo de linieros y empalmadores",
+      "tangible",
+      "sueldo y formación en alta tensión",
+      "intangible",
+      "parte diario de producción"
+     ],
+     [
+      "Ayuntamiento que da los permisos de zanja",
+      "Gerencia de la instaladora de redes",
+      "tangible",
+      "licencia de zanja y calle",
+      "intangible",
+      "cortes comunicados a vecinos"
+     ],
+     [
+      "Equipo de linieros y empalmadores",
+      "Distribuidora eléctrica",
+      "intangible",
+      "lo que aparece en la arqueta",
+      "intangible",
+      "descargo a la hora pactada"
+     ],
+     [
+      "Ingeniería prescriptora de proyectos",
+      "Distribuidora eléctrica",
+      "intangible",
+      "la instaladora para urgencias",
+      "intangible",
+      "proyectos bien ejecutados"
+     ],
+     [
+      "Gerencia de la instaladora de redes",
+      "Ingeniería prescriptora de proyectos",
+      "intangible",
+      "datos de campo de cada tramo",
+      "intangible",
+      "soluciones que se pueden montar"
+     ],
+     [
+      "Operadores de fibra y telecomunicaciones",
+      "Equipo de linieros y empalmadores",
+      "intangible",
+      "acceso a la plataforma de replanteo",
+      "intangible",
+      "fotos de calidad de cada caja"
+     ],
+     [
+      "Distribuidora eléctrica",
+      "Gerencia de la instaladora de redes",
+      "intangible",
+      "homologación como contratista fiable",
+      "intangible",
+      "cero incidentes de seguridad"
+     ]
+    ],
+    "passos": [
+     "Homologarse con la distribuidora",
+     "Pedir permisos de zanja con tiempo",
+     "Coordinar descargos y avisos",
+     "Entregar cada tramo con datos"
+    ],
+    "centre": "Gerencia de la instaladora de redes",
+    "bona": "Que cada tramo se entregue con fotos y datos: la siguiente avería se encuentra en minutos."
+   },
+   "ca": {
+    "nom": "Instal·ladora de xarxes elèctriques i de fibra",
+    "diu": "Per a una empresa petita que estén línies elèctriques, centres de transformació i fibra pels carrers per a la distribuïdora i els operadors.",
+    "roles": [
+     "Gerència de la instal·ladora de xarxes",
+     "Distribuïdora elèctrica",
+     "Operadors de fibra i telecomunicacions",
+     "Equip de liniers i empalmadors",
+     "Magatzem de cable i material elèctric",
+     "Ajuntament que dona els permisos de rasa",
+     "Enginyeria prescriptora de projectes"
+    ],
+    "pairs": [
+     [
+      "Distribuïdora elèctrica",
+      "Gerència de la instal·ladora de xarxes",
+      "tangible",
+      "encàrrec de línies i centres",
+      "tangible",
+      "oferta complerta i factura per fase"
+     ],
+     [
+      "Operadors de fibra i telecomunicacions",
+      "Gerència de la instal·ladora de xarxes",
+      "tangible",
+      "desplegament de fibra pels carrers",
+      "tangible",
+      "metres estesos i plànols digitals"
+     ],
+     [
+      "Magatzem de cable i material elèctric",
+      "Gerència de la instal·ladora de xarxes",
+      "tangible",
+      "cable, pals i empalmaments",
+      "tangible",
+      "pagament a noranta dies"
+     ],
+     [
+      "Gerència de la instal·ladora de xarxes",
+      "Equip de liniers i empalmadors",
+      "tangible",
+      "sou i formació en alta tensió",
+      "intangible",
+      "part diari de producció"
+     ],
+     [
+      "Ajuntament que dona els permisos de rasa",
+      "Gerència de la instal·ladora de xarxes",
+      "tangible",
+      "llicència de rasa i carrer",
+      "intangible",
+      "talls comunicats als veïns"
+     ],
+     [
+      "Equip de liniers i empalmadors",
+      "Distribuïdora elèctrica",
+      "intangible",
+      "el que surt a l'arqueta",
+      "intangible",
+      "descàrrec a l'hora pactada"
+     ],
+     [
+      "Enginyeria prescriptora de projectes",
+      "Distribuïdora elèctrica",
+      "intangible",
+      "la instal·ladora per a urgències",
+      "intangible",
+      "projectes ben executats"
+     ],
+     [
+      "Gerència de la instal·ladora de xarxes",
+      "Enginyeria prescriptora de projectes",
+      "intangible",
+      "dades de camp de cada tram",
+      "intangible",
+      "solucions que es poden muntar"
+     ],
+     [
+      "Operadors de fibra i telecomunicacions",
+      "Equip de liniers i empalmadors",
+      "intangible",
+      "accés a la plataforma de replanteig",
+      "intangible",
+      "fotos de qualitat de cada caixa"
+     ],
+     [
+      "Distribuïdora elèctrica",
+      "Gerència de la instal·ladora de xarxes",
+      "intangible",
+      "homologació com a contractista fiable",
+      "intangible",
+      "zero incidents de seguretat"
+     ]
+    ],
+    "passos": [
+     "Homologar-se amb la distribuïdora",
+     "Demanar permisos de rasa amb temps",
+     "Coordinar descàrrecs i avisos",
+     "Lliurar cada tram amb dades"
+    ],
+    "centre": "Gerència de la instal·ladora de xarxes",
+    "bona": "Que cada tram es lliuri amb fotos i dades: la següent avaria es troba en minuts."
+   },
+   "en": {
+    "nom": "Power and fibre network contractor",
+    "diu": "For a small firm that lays power lines, substations and fibre through the streets for the distribution company and telecom operators.",
+    "roles": [
+     "Network contractor management",
+     "Electricity distribution company",
+     "Fibre and telecom operators",
+     "Line workers and splicers",
+     "Cable and electrical supply warehouse",
+     "Town council granting trench permits",
+     "Prescribing design engineers"
+    ],
+    "pairs": [
+     [
+      "Electricity distribution company",
+      "Network contractor management",
+      "tangible",
+      "lines and substations order",
+      "tangible",
+      "offer met and invoice per phase"
+     ],
+     [
+      "Fibre and telecom operators",
+      "Network contractor management",
+      "tangible",
+      "street fibre roll-out",
+      "tangible",
+      "laid metres and digital drawings"
+     ],
+     [
+      "Cable and electrical supply warehouse",
+      "Network contractor management",
+      "tangible",
+      "cable, poles and splices",
+      "tangible",
+      "payment at ninety days"
+     ],
+     [
+      "Network contractor management",
+      "Line workers and splicers",
+      "tangible",
+      "wages and high-voltage training",
+      "intangible",
+      "daily production report"
+     ],
+     [
+      "Town council granting trench permits",
+      "Network contractor management",
+      "tangible",
+      "trench and street licence",
+      "intangible",
+      "outages communicated to residents"
+     ],
+     [
+      "Line workers and splicers",
+      "Electricity distribution company",
+      "intangible",
+      "what turns up in the manhole",
+      "intangible",
+      "line cut-off at the agreed time"
+     ],
+     [
+      "Prescribing design engineers",
+      "Electricity distribution company",
+      "intangible",
+      "the contractor for emergencies",
+      "intangible",
+      "well-built designs"
+     ],
+     [
+      "Network contractor management",
+      "Prescribing design engineers",
+      "intangible",
+      "field data per section",
+      "intangible",
+      "solutions that can be built"
+     ],
+     [
+      "Fibre and telecom operators",
+      "Line workers and splicers",
+      "intangible",
+      "access to the layout platform",
+      "intangible",
+      "quality photos of each box"
+     ],
+     [
+      "Electricity distribution company",
+      "Network contractor management",
+      "intangible",
+      "approval as a trusted contractor",
+      "intangible",
+      "zero safety incidents"
+     ]
+    ],
+    "passos": [
+     "Get approved by the distribution company",
+     "Request trench permits early",
+     "Coordinate cut-offs and notices",
+     "Hand over every section with data"
+    ],
+    "centre": "Network contractor management",
+    "bona": "Hand over every section with photos and data: the next fault is found in minutes."
+   }
+  },
+  {
+   "id": "4291_empresa_de_obras_hidraulicas_de_rio_y_acequia",
+   "cnae": "42.91",
+   "classe": "Obras hidráulicas",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🌊",
+   "paraules": "acequia, cauce, escollera, balsa, riada, caudal, encauzamiento, séquia, llera, escullera, bassa, riuada, cabal",
+   "veda": {
+    "clau": [
+     "**Comunitat de regants → empresa: la paraula.** Les comunitats es recomanen entre elles.",
+     "**Pagesos → empresa: el pas per la finca.** Torna en camins refets.",
+     "**Agència → comunitat: el cabal ecològic.** Les dades de la presa el fan creïble."
+    ],
+    "falta": [
+     "Qui paga quan la riuada desfà una escullera nova",
+     "El calendari de reg dins del de l'obra"
+    ],
+    "preguntes": [
+     "Quina part de la feina és licitació pública i quina encàrrec de regants?",
+     "Quan us deixen treballar a la llera?",
+     "Qui us avisa d'una crescuda?"
+    ],
+    "senyals": [
+     "La séquia és a punt abans del reg",
+     "Cap pagès no es queixa del pas",
+     "L'informe ambiental surt net"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de obras hidráulicas de río y acequia",
+    "diu": "Para una empresa pequeña que limpia cauces, levanta escolleras y reviste acequias y balsas para la agencia del agua y las comunidades de regantes.",
+    "roles": [
+     "Gerencia de la empresa de obras hidráulicas",
+     "Agencia del agua de la cuenca",
+     "Comunidad de regantes del canal",
+     "Equipo de encofradores y maquinistas",
+     "Cantera de escollera y hormigón",
+     "Payeses con fincas junto al río",
+     "Técnico ambiental prescriptor"
+    ],
+    "pairs": [
+     [
+      "Agencia del agua de la cuenca",
+      "Gerencia de la empresa de obras hidráulicas",
+      "tangible",
+      "licitación de limpieza de cauce",
+      "tangible",
+      "servicio con informe ambiental"
+     ],
+     [
+      "Comunidad de regantes del canal",
+      "Gerencia de la empresa de obras hidráulicas",
+      "tangible",
+      "encargo de revestir la acequia",
+      "tangible",
+      "acequia lista y mantenimiento"
+     ],
+     [
+      "Cantera de escollera y hormigón",
+      "Gerencia de la empresa de obras hidráulicas",
+      "tangible",
+      "suministro de piedra de escollera",
+      "tangible",
+      "pago contra albarán de obra"
+     ],
+     [
+      "Gerencia de la empresa de obras hidráulicas",
+      "Equipo de encofradores y maquinistas",
+      "tangible",
+      "sueldo y formación junto al agua",
+      "intangible",
+      "aviso de crecidas y riesgos"
+     ],
+     [
+      "Payeses con fincas junto al río",
+      "Gerencia de la empresa de obras hidráulicas",
+      "intangible",
+      "paso por la finca",
+      "intangible",
+      "caminos repuestos y márgenes limpias"
+     ],
+     [
+      "Técnico ambiental prescriptor",
+      "Agencia del agua de la cuenca",
+      "intangible",
+      "soluciones blandas de ribera",
+      "intangible",
+      "criterio de la cuenca"
+     ],
+     [
+      "Equipo de encofradores y maquinistas",
+      "Técnico ambiental prescriptor",
+      "intangible",
+      "lo que la riada ha movido",
+      "intangible",
+      "planos de diseño corregidos"
+     ],
+     [
+      "Comunidad de regantes del canal",
+      "Payeses con fincas junto al río",
+      "intangible",
+      "turnos de riego compartidos",
+      "intangible",
+      "vigilancia vecinal de la acequia"
+     ],
+     [
+      "Agencia del agua de la cuenca",
+      "Comunidad de regantes del canal",
+      "intangible",
+      "normativa de caudal ecológico",
+      "intangible",
+      "datos de caudal en la toma"
+     ],
+     [
+      "Gerencia de la empresa de obras hidráulicas",
+      "Comunidad de regantes del canal",
+      "intangible",
+      "comunicación del calendario de obra",
+      "intangible",
+      "palabra a otras comunidades"
+     ]
+    ],
+    "passos": [
+     "Leer la normativa de la cuenca",
+     "Pactar la obra fuera de la campaña de riego",
+     "Pedir paso a las fincas",
+     "Medir caudal antes y después"
+    ],
+    "centre": "Gerencia de la empresa de obras hidráulicas",
+    "bona": "Que la obra se haga cuando el agua no corre y se mida el caudal antes y después."
+   },
+   "ca": {
+    "nom": "Empresa d'obres hidràuliques de riu i séquia",
+    "diu": "Per a una empresa petita que neteja lleres, aixeca esculleres i reviste séquies i basses per a l'agència de l'aigua i les comunitats de regants.",
+    "roles": [
+     "Gerència de l'empresa d'obres hidràuliques",
+     "Agència de l'aigua de la conca",
+     "Comunitat de regants del canal",
+     "Equip d'encofradors i maquinistes",
+     "Pedrera d'escullera i formigó",
+     "Pagesos amb finques vora el riu",
+     "Tècnic ambiental prescriptor"
+    ],
+    "pairs": [
+     [
+      "Agència de l'aigua de la conca",
+      "Gerència de l'empresa d'obres hidràuliques",
+      "tangible",
+      "licitació de neteja de llera",
+      "tangible",
+      "servei amb informe ambiental"
+     ],
+     [
+      "Comunitat de regants del canal",
+      "Gerència de l'empresa d'obres hidràuliques",
+      "tangible",
+      "encàrrec de revestir la séquia",
+      "tangible",
+      "séquia a punt i manteniment"
+     ],
+     [
+      "Pedrera d'escullera i formigó",
+      "Gerència de l'empresa d'obres hidràuliques",
+      "tangible",
+      "subministrament de pedra d'escullera",
+      "tangible",
+      "pagament contra albarà d'obra"
+     ],
+     [
+      "Gerència de l'empresa d'obres hidràuliques",
+      "Equip d'encofradors i maquinistes",
+      "tangible",
+      "sou i formació vora l'aigua",
+      "intangible",
+      "avís de crescudes i riscos"
+     ],
+     [
+      "Pagesos amb finques vora el riu",
+      "Gerència de l'empresa d'obres hidràuliques",
+      "intangible",
+      "pas per la finca",
+      "intangible",
+      "camins refets i marges nets"
+     ],
+     [
+      "Tècnic ambiental prescriptor",
+      "Agència de l'aigua de la conca",
+      "intangible",
+      "solucions toves de ribera",
+      "intangible",
+      "criteri de la conca"
+     ],
+     [
+      "Equip d'encofradors i maquinistes",
+      "Tècnic ambiental prescriptor",
+      "intangible",
+      "el que la riuada ha mogut",
+      "intangible",
+      "plànols de disseny corregits"
+     ],
+     [
+      "Comunitat de regants del canal",
+      "Pagesos amb finques vora el riu",
+      "intangible",
+      "torns de reg compartits",
+      "intangible",
+      "vigilància veïnal de la séquia"
+     ],
+     [
+      "Agència de l'aigua de la conca",
+      "Comunitat de regants del canal",
+      "intangible",
+      "normativa de cabal ecològic",
+      "intangible",
+      "dades de cabal a la presa"
+     ],
+     [
+      "Gerència de l'empresa d'obres hidràuliques",
+      "Comunitat de regants del canal",
+      "intangible",
+      "comunicació del calendari d'obra",
+      "intangible",
+      "paraula a altres comunitats"
+     ]
+    ],
+    "passos": [
+     "Llegir la normativa de la conca",
+     "Pactar l'obra fora de la campanya de reg",
+     "Demanar pas a les finques",
+     "Mesurar el cabal abans i després"
+    ],
+    "centre": "Gerència de l'empresa d'obres hidràuliques",
+    "bona": "Que l'obra es faci quan l'aigua no corre i es mesuri el cabal abans i després."
+   },
+   "en": {
+    "nom": "River and irrigation channel works contractor",
+    "diu": "For a small firm that clears riverbeds, builds rock revetments and lines irrigation channels and ponds for the water agency and irrigation communities.",
+    "roles": [
+     "Hydraulic works management",
+     "River basin water agency",
+     "Canal irrigation community",
+     "Formwork and machine crew",
+     "Rock and concrete quarry",
+     "Farmers with riverside land",
+     "Prescribing environmental expert"
+    ],
+    "pairs": [
+     [
+      "River basin water agency",
+      "Hydraulic works management",
+      "tangible",
+      "riverbed clearing tender",
+      "tangible",
+      "service with environmental report"
+     ],
+     [
+      "Canal irrigation community",
+      "Hydraulic works management",
+      "tangible",
+      "channel lining order",
+      "tangible",
+      "channel ready and maintained"
+     ],
+     [
+      "Rock and concrete quarry",
+      "Hydraulic works management",
+      "tangible",
+      "rock armour supply",
+      "tangible",
+      "payment against delivery note"
+     ],
+     [
+      "Hydraulic works management",
+      "Formwork and machine crew",
+      "tangible",
+      "wages and waterside training",
+      "intangible",
+      "flood and risk warnings"
+     ],
+     [
+      "Farmers with riverside land",
+      "Hydraulic works management",
+      "intangible",
+      "access across the land",
+      "intangible",
+      "tracks restored and banks cleared"
+     ],
+     [
+      "Prescribing environmental expert",
+      "River basin water agency",
+      "intangible",
+      "soft bank solutions",
+      "intangible",
+      "basin criteria"
+     ],
+     [
+      "Formwork and machine crew",
+      "Prescribing environmental expert",
+      "intangible",
+      "what the flood moved",
+      "intangible",
+      "corrected design drawings"
+     ],
+     [
+      "Canal irrigation community",
+      "Farmers with riverside land",
+      "intangible",
+      "shared irrigation turns",
+      "intangible",
+      "neighbourly watch on the channel"
+     ],
+     [
+      "River basin water agency",
+      "Canal irrigation community",
+      "intangible",
+      "environmental flow rules",
+      "intangible",
+      "flow data at the intake"
+     ],
+     [
+      "Hydraulic works management",
+      "Canal irrigation community",
+      "intangible",
+      "works calendar communicated",
+      "intangible",
+      "word to other communities"
+     ]
+    ],
+    "passos": [
+     "Read the basin rules",
+     "Schedule works outside the irrigation season",
+     "Ask landowners for access",
+     "Measure flow before and after"
+    ],
+    "centre": "Hydraulic works management",
+    "bona": "Work when the water is not running and measure the flow before and after."
+   }
+  },
+  {
+   "id": "4299_constructora_de_plazas_parques_infantiles_y_pist",
+   "cnae": "42.99",
+   "classe": "Construcción de otros proyectos de ingeniería civil n.c.o.p.",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🛝",
+   "paraules": "plaza, parque infantil, pista, urbanización, pavimento, juegos, plaça, parc infantil, pista, urbanització, paviment, jocs",
+   "veda": {
+    "clau": [
+     "**Veïns → ajuntament: el que el barri demana.** El procés participatiu ho torna en disseny.",
+     "**Paisatgista → ajuntament: l'ombra i l'aigua.** Una plaça que s'usa a l'estiu.",
+     "**Constructora → veïns: els desviaments avisats.** Tornen queixes a temps, no a la premsa."
+    ],
+    "falta": [
+     "Qui manté el parc quan acaba la garantia",
+     "Com arriba la veu dels infants al projecte"
+    ],
+    "preguntes": [
+     "Quina part de les obres us arriba per licitació?",
+     "Qui us diu què vol el barri?",
+     "Què passa amb el parc l'any després?"
+    ],
+    "senyals": [
+     "La plaça s'omple el primer cap de setmana",
+     "Cap queixa formal durant l'obra",
+     "L'ajuntament us convida a la següent"
+    ]
+   },
+   "es": {
+    "nom": "Constructora de plazas, parques infantiles y pistas",
+    "diu": "Para una constructora pequeña que urbaniza plazas, parques infantiles y pistas deportivas que licitan los ayuntamientos.",
+    "roles": [
+     "Gerencia de la constructora de urbanización",
+     "Ayuntamiento que licita la obra",
+     "Dirección facultativa municipal",
+     "Equipo de paletas y operadores de máquina",
+     "Fabricante de juegos y pavimento de caucho",
+     "Vecinos y entidades del barrio",
+     "Paisajista prescriptora del proyecto"
+    ],
+    "pairs": [
+     [
+      "Ayuntamiento que licita la obra",
+      "Gerencia de la constructora de urbanización",
+      "tangible",
+      "contrato de obra por licitación",
+      "tangible",
+      "plaza terminada y certificaciones"
+     ],
+     [
+      "Dirección facultativa municipal",
+      "Gerencia de la constructora de urbanización",
+      "intangible",
+      "órdenes de obra y criterio",
+      "intangible",
+      "dudas resueltas a pie de obra"
+     ],
+     [
+      "Fabricante de juegos y pavimento de caucho",
+      "Gerencia de la constructora de urbanización",
+      "tangible",
+      "suministro de juegos homologados",
+      "tangible",
+      "pedido, pago y montaje según norma"
+     ],
+     [
+      "Gerencia de la constructora de urbanización",
+      "Equipo de paletas y operadores de máquina",
+      "tangible",
+      "sueldo y formación en señalización",
+      "intangible",
+      "parte digital de avance"
+     ],
+     [
+      "Gerencia de la constructora de urbanización",
+      "Vecinos y entidades del barrio",
+      "intangible",
+      "comunicación de desvíos y plazos",
+      "intangible",
+      "paciencia y quejas a tiempo"
+     ],
+     [
+      "Vecinos y entidades del barrio",
+      "Ayuntamiento que licita la obra",
+      "intangible",
+      "lo que el barrio pide en la plaza",
+      "intangible",
+      "proceso participativo"
+     ],
+     [
+      "Paisajista prescriptora del proyecto",
+      "Ayuntamiento que licita la obra",
+      "intangible",
+      "un diseño con sombra y agua",
+      "tangible",
+      "encargo de proyecto"
+     ],
+     [
+      "Equipo de paletas y operadores de máquina",
+      "Paisajista prescriptora del proyecto",
+      "intangible",
+      "detalles que no se pueden montar",
+      "intangible",
+      "planos ajustados"
+     ],
+     [
+      "Fabricante de juegos y pavimento de caucho",
+      "Ayuntamiento que licita la obra",
+      "intangible",
+      "certificado de seguridad del parque",
+      "tangible",
+      "contrato de mantenimiento del parque"
+     ],
+     [
+      "Ayuntamiento que licita la obra",
+      "Gerencia de la constructora de urbanización",
+      "intangible",
+      "visibilidad ante otras licitaciones",
+      "intangible",
+      "obra entregada sin incidencias"
+     ]
+    ],
+    "passos": [
+     "Leer el pliego y visitar el sitio",
+     "Avisar al barrio antes de vallar",
+     "Montar los juegos con su certificado",
+     "Entregar con el plan de mantenimiento"
+    ],
+    "centre": "Gerencia de la constructora de urbanización",
+    "bona": "Que el barrio sepa cuándo se cierra la plaza y qué tendrá al reabrir."
+   },
+   "ca": {
+    "nom": "Constructora de places, parcs infantils i pistes",
+    "diu": "Per a una constructora petita que urbanitza places, parcs infantils i pistes esportives que liciten els ajuntaments.",
+    "roles": [
+     "Gerència de la constructora d'urbanització",
+     "Ajuntament que licita l'obra",
+     "Direcció facultativa municipal",
+     "Equip de paletes i operadors de màquina",
+     "Fabricant de jocs i paviment de cautxú",
+     "Veïns i entitats del barri",
+     "Paisatgista prescriptora del projecte"
+    ],
+    "pairs": [
+     [
+      "Ajuntament que licita l'obra",
+      "Gerència de la constructora d'urbanització",
+      "tangible",
+      "contracte d'obra per licitació",
+      "tangible",
+      "plaça acabada i certificacions"
+     ],
+     [
+      "Direcció facultativa municipal",
+      "Gerència de la constructora d'urbanització",
+      "intangible",
+      "ordres d'obra i criteri",
+      "intangible",
+      "dubtes resolts a peu d'obra"
+     ],
+     [
+      "Fabricant de jocs i paviment de cautxú",
+      "Gerència de la constructora d'urbanització",
+      "tangible",
+      "subministrament de jocs homologats",
+      "tangible",
+      "comanda, pagament i muntatge segons norma"
+     ],
+     [
+      "Gerència de la constructora d'urbanització",
+      "Equip de paletes i operadors de màquina",
+      "tangible",
+      "sou i formació en senyalització",
+      "intangible",
+      "part digital d'avenç"
+     ],
+     [
+      "Gerència de la constructora d'urbanització",
+      "Veïns i entitats del barri",
+      "intangible",
+      "comunicació de desviaments i terminis",
+      "intangible",
+      "paciència i queixes a temps"
+     ],
+     [
+      "Veïns i entitats del barri",
+      "Ajuntament que licita l'obra",
+      "intangible",
+      "el que el barri demana a la plaça",
+      "intangible",
+      "procés participatiu"
+     ],
+     [
+      "Paisatgista prescriptora del projecte",
+      "Ajuntament que licita l'obra",
+      "intangible",
+      "un disseny amb ombra i aigua",
+      "tangible",
+      "encàrrec de projecte"
+     ],
+     [
+      "Equip de paletes i operadors de màquina",
+      "Paisatgista prescriptora del projecte",
+      "intangible",
+      "detalls que no es poden muntar",
+      "intangible",
+      "plànols ajustats"
+     ],
+     [
+      "Fabricant de jocs i paviment de cautxú",
+      "Ajuntament que licita l'obra",
+      "intangible",
+      "certificat de seguretat del parc",
+      "tangible",
+      "contracte de manteniment del parc"
+     ],
+     [
+      "Ajuntament que licita l'obra",
+      "Gerència de la constructora d'urbanització",
+      "intangible",
+      "visibilitat davant d'altres licitacions",
+      "intangible",
+      "obra lliurada sense incidències"
+     ]
+    ],
+    "passos": [
+     "Llegir el plec i visitar el lloc",
+     "Avisar el barri abans de tancar",
+     "Muntar els jocs amb el seu certificat",
+     "Lliurar amb el pla de manteniment"
+    ],
+    "centre": "Gerència de la constructora d'urbanització",
+    "bona": "Que el barri sàpiga quan es tanca la plaça i què hi trobarà en reobrir."
+   },
+   "en": {
+    "nom": "Builder of squares, playgrounds and sports courts",
+    "diu": "For a small builder that lays out squares, playgrounds and sports courts tendered by town councils.",
+    "roles": [
+     "Public space builder management",
+     "Town council tendering the works",
+     "Council site supervisor",
+     "Masons and machine operators",
+     "Play equipment and rubber surface maker",
+     "Residents and local groups",
+     "Prescribing landscape architect"
+    ],
+    "pairs": [
+     [
+      "Town council tendering the works",
+      "Public space builder management",
+      "tangible",
+      "tendered works contract",
+      "tangible",
+      "finished square and certificates"
+     ],
+     [
+      "Council site supervisor",
+      "Public space builder management",
+      "intangible",
+      "site orders and judgement",
+      "intangible",
+      "questions solved on site"
+     ],
+     [
+      "Play equipment and rubber surface maker",
+      "Public space builder management",
+      "tangible",
+      "certified play equipment supply",
+      "tangible",
+      "order, payment and compliant fitting"
+     ],
+     [
+      "Public space builder management",
+      "Masons and machine operators",
+      "tangible",
+      "wages and signage training",
+      "intangible",
+      "digital progress report"
+     ],
+     [
+      "Public space builder management",
+      "Residents and local groups",
+      "intangible",
+      "detours and deadlines communicated",
+      "intangible",
+      "patience and timely complaints"
+     ],
+     [
+      "Residents and local groups",
+      "Town council tendering the works",
+      "intangible",
+      "what the neighbourhood wants",
+      "intangible",
+      "participatory process"
+     ],
+     [
+      "Prescribing landscape architect",
+      "Town council tendering the works",
+      "intangible",
+      "a design with shade and water",
+      "tangible",
+      "design commission"
+     ],
+     [
+      "Masons and machine operators",
+      "Prescribing landscape architect",
+      "intangible",
+      "details that cannot be built",
+      "intangible",
+      "adjusted drawings"
+     ],
+     [
+      "Play equipment and rubber surface maker",
+      "Town council tendering the works",
+      "intangible",
+      "playground safety certificate",
+      "tangible",
+      "playground maintenance contract"
+     ],
+     [
+      "Town council tendering the works",
+      "Public space builder management",
+      "intangible",
+      "standing for future tenders",
+      "intangible",
+      "works handed over without incidents"
+     ]
+    ],
+    "passos": [
+     "Read the tender and visit the site",
+     "Tell the neighbourhood before fencing off",
+     "Fit play equipment with its certificate",
+     "Hand over with the maintenance plan"
+    ],
+    "centre": "Public space builder management",
+    "bona": "Let the neighbourhood know when the square closes and what it will get back."
+   }
+  },
+  {
+   "id": "4311_empresa_de_derribos",
+   "cnae": "43.11",
+   "classe": "Demolición",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🏚️",
+   "paraules": "derribo, escombro, amianto, solar, medianera, residuos, enderroc, runa, amiant, solar, mitgera, residus",
+   "veda": {
+    "clau": [
+     "**Empresa → veïns: els dies de soroll.** Tornen avisos d'esquerdes abans que siguin plets.",
+     "**Equip → arquitectura: l'estat real.** L'ordre d'enderroc s'ajusta i ningú no pren mal.",
+     "**Gestor de residus → promotora: l'àrid reciclat.** La runa torna com a material."
+    ],
+    "falta": [
+     "L'acta de l'estat de les cases veïnes abans de començar",
+     "Qui respon si apareix amiant no previst"
+    ],
+    "preguntes": [
+     "Com sabeu si hi ha amiant abans de pressupostar?",
+     "Qui parla amb els veïns de mitgera?",
+     "On va cada tipus de runa?"
+    ],
+    "senyals": [
+     "Cap esquerda en disputa",
+     "La runa surt separada",
+     "Les promotores tornen a encarregar"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de derribos",
+    "diu": "Para una empresa pequeña que derriba casas y naves, retira amianto y deja el solar limpio para la obra nueva.",
+    "roles": [
+     "Gerencia de la empresa de derribos",
+     "Promotora que encarga el derribo",
+     "Gestor de residuos y planta de reciclaje",
+     "Equipo de demoledores y desamiantado",
+     "Ayuntamiento que da la licencia de derribo",
+     "Vecinos de las medianeras",
+     "Arquitectura técnica prescriptora"
+    ],
+    "pairs": [
+     [
+      "Promotora que encarga el derribo",
+      "Gerencia de la empresa de derribos",
+      "tangible",
+      "encargo de derribo con plazo",
+      "tangible",
+      "solar limpio según oferta"
+     ],
+     [
+      "Gerencia de la empresa de derribos",
+      "Gestor de residuos y planta de reciclaje",
+      "tangible",
+      "escombro separado y su transporte",
+      "tangible",
+      "certificado de residuos y coste"
+     ],
+     [
+      "Gerencia de la empresa de derribos",
+      "Equipo de demoledores y desamiantado",
+      "tangible",
+      "sueldo y formación en amianto",
+      "intangible",
+      "aviso de lo que puede ceder"
+     ],
+     [
+      "Ayuntamiento que da la licencia de derribo",
+      "Gerencia de la empresa de derribos",
+      "tangible",
+      "licencia de derribo",
+      "intangible",
+      "plan de seguridad cumplido"
+     ],
+     [
+      "Gerencia de la empresa de derribos",
+      "Vecinos de las medianeras",
+      "intangible",
+      "comunicación de días de ruido",
+      "intangible",
+      "avisos de grietas en su casa"
+     ],
+     [
+      "Arquitectura técnica prescriptora",
+      "Promotora que encarga el derribo",
+      "intangible",
+      "la empresa de derribos de confianza",
+      "tangible",
+      "proyecto de derribo encargado"
+     ],
+     [
+      "Equipo de demoledores y desamiantado",
+      "Arquitectura técnica prescriptora",
+      "intangible",
+      "estado real de la estructura",
+      "intangible",
+      "orden de derribo ajustado"
+     ],
+     [
+      "Gestor de residuos y planta de reciclaje",
+      "Promotora que encarga el derribo",
+      "intangible",
+      "datos de producción de árido reciclado",
+      "tangible",
+      "compra de árido para la obra nueva"
+     ],
+     [
+      "Vecinos de las medianeras",
+      "Ayuntamiento que da la licencia de derribo",
+      "intangible",
+      "quejas del vecindario",
+      "intangible",
+      "inspección de las medianeras"
+     ],
+     [
+      "Promotora que encarga el derribo",
+      "Gerencia de la empresa de derribos",
+      "intangible",
+      "reseña para otras promotoras",
+      "intangible",
+      "fotos y acta de entrega"
+     ]
+    ],
+    "passos": [
+     "Inspeccionar amianto y medianeras",
+     "Pedir la licencia con el plan de residuos",
+     "Avisar a los vecinos",
+     "Separar el escombro en el solar"
+    ],
+    "centre": "Gerencia de la empresa de derribos",
+    "bona": "Que el escombro salga separado del solar: lo que se recicla vuelve a la obra nueva."
+   },
+   "ca": {
+    "nom": "Empresa d'enderrocs",
+    "diu": "Per a una empresa petita que enderroca cases i naus, retira amiant i deixa el solar net per a l'obra nova.",
+    "roles": [
+     "Gerència de l'empresa d'enderrocs",
+     "Promotora que encarrega l'enderroc",
+     "Gestor de residus i planta de reciclatge",
+     "Equip d'enderrocadors i desamiantat",
+     "Ajuntament que dona la llicència d'enderroc",
+     "Veïns de les mitgeres",
+     "Arquitectura tècnica prescriptora"
+    ],
+    "pairs": [
+     [
+      "Promotora que encarrega l'enderroc",
+      "Gerència de l'empresa d'enderrocs",
+      "tangible",
+      "encàrrec d'enderroc amb termini",
+      "tangible",
+      "solar net segons l'oferta"
+     ],
+     [
+      "Gerència de l'empresa d'enderrocs",
+      "Gestor de residus i planta de reciclatge",
+      "tangible",
+      "runa separada i el seu transport",
+      "tangible",
+      "certificat de residus i cost"
+     ],
+     [
+      "Gerència de l'empresa d'enderrocs",
+      "Equip d'enderrocadors i desamiantat",
+      "tangible",
+      "sou i formació en amiant",
+      "intangible",
+      "avís del que pot cedir"
+     ],
+     [
+      "Ajuntament que dona la llicència d'enderroc",
+      "Gerència de l'empresa d'enderrocs",
+      "tangible",
+      "llicència d'enderroc",
+      "intangible",
+      "pla de seguretat complert"
+     ],
+     [
+      "Gerència de l'empresa d'enderrocs",
+      "Veïns de les mitgeres",
+      "intangible",
+      "comunicació de dies de soroll",
+      "intangible",
+      "avisos d'esquerdes a casa seva"
+     ],
+     [
+      "Arquitectura tècnica prescriptora",
+      "Promotora que encarrega l'enderroc",
+      "intangible",
+      "l'empresa d'enderrocs de confiança",
+      "tangible",
+      "projecte d'enderroc encarregat"
+     ],
+     [
+      "Equip d'enderrocadors i desamiantat",
+      "Arquitectura tècnica prescriptora",
+      "intangible",
+      "estat real de l'estructura",
+      "intangible",
+      "ordre d'enderroc ajustat"
+     ],
+     [
+      "Gestor de residus i planta de reciclatge",
+      "Promotora que encarrega l'enderroc",
+      "intangible",
+      "dades de producció d'àrid reciclat",
+      "tangible",
+      "compra d'àrid per a l'obra nova"
+     ],
+     [
+      "Veïns de les mitgeres",
+      "Ajuntament que dona la llicència d'enderroc",
+      "intangible",
+      "queixes del veïnat",
+      "intangible",
+      "inspecció de les mitgeres"
+     ],
+     [
+      "Promotora que encarrega l'enderroc",
+      "Gerència de l'empresa d'enderrocs",
+      "intangible",
+      "ressenya per a altres promotores",
+      "intangible",
+      "fotos i acta de lliurament"
+     ]
+    ],
+    "passos": [
+     "Inspeccionar amiant i mitgeres",
+     "Demanar la llicència amb el pla de residus",
+     "Avisar els veïns",
+     "Separar la runa al solar"
+    ],
+    "centre": "Gerència de l'empresa d'enderrocs",
+    "bona": "Que la runa surti separada del solar: el que es recicla torna a l'obra nova."
+   },
+   "en": {
+    "nom": "Demolition contractor",
+    "diu": "For a small firm that demolishes houses and sheds, removes asbestos and leaves the site clear for new building.",
+    "roles": [
+     "Demolition contractor management",
+     "Developer ordering the demolition",
+     "Waste handler and recycling plant",
+     "Demolition and asbestos crew",
+     "Town council granting the demolition licence",
+     "Neighbours sharing party walls",
+     "Prescribing building surveyor"
+    ],
+    "pairs": [
+     [
+      "Developer ordering the demolition",
+      "Demolition contractor management",
+      "tangible",
+      "demolition order with deadline",
+      "tangible",
+      "clear site as offered"
+     ],
+     [
+      "Demolition contractor management",
+      "Waste handler and recycling plant",
+      "tangible",
+      "sorted rubble and its haulage",
+      "tangible",
+      "waste certificate and cost"
+     ],
+     [
+      "Demolition contractor management",
+      "Demolition and asbestos crew",
+      "tangible",
+      "wages and asbestos training",
+      "intangible",
+      "warning of what may give way"
+     ],
+     [
+      "Town council granting the demolition licence",
+      "Demolition contractor management",
+      "tangible",
+      "demolition licence",
+      "intangible",
+      "safety plan followed"
+     ],
+     [
+      "Demolition contractor management",
+      "Neighbours sharing party walls",
+      "intangible",
+      "noisy days communicated",
+      "intangible",
+      "reports of cracks at home"
+     ],
+     [
+      "Prescribing building surveyor",
+      "Developer ordering the demolition",
+      "intangible",
+      "the trusted demolition firm",
+      "tangible",
+      "demolition design commission"
+     ],
+     [
+      "Demolition and asbestos crew",
+      "Prescribing building surveyor",
+      "intangible",
+      "actual state of the structure",
+      "intangible",
+      "adjusted demolition sequence"
+     ],
+     [
+      "Waste handler and recycling plant",
+      "Developer ordering the demolition",
+      "intangible",
+      "recycled aggregate output data",
+      "tangible",
+      "aggregate bought for the new build"
+     ],
+     [
+      "Neighbours sharing party walls",
+      "Town council granting the demolition licence",
+      "intangible",
+      "neighbourhood complaints",
+      "intangible",
+      "party wall inspection"
+     ],
+     [
+      "Developer ordering the demolition",
+      "Demolition contractor management",
+      "intangible",
+      "review for other developers",
+      "intangible",
+      "photos and handover record"
+     ]
+    ],
+    "passos": [
+     "Inspect asbestos and party walls",
+     "Apply for the licence with the waste plan",
+     "Tell the neighbours",
+     "Sort rubble on site"
+    ],
+    "centre": "Demolition contractor management",
+    "bona": "Sort rubble before it leaves: what is recycled comes back to the new build."
+   }
+  },
+  {
+   "id": "4312_empresa_de_movimiento_de_tierras",
+   "cnae": "43.12",
+   "classe": "Preparación de terrenos",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🚜",
+   "paraules": "excavación, vaciado, explanación, cota, desbroce, retro, tierras, excavació, buidat, esplanació, cota, desbrossada, terres",
+   "veda": {
+    "clau": [
+     "**Maquinistes → laboratori: l'aigua o la roca.** El criteri torna abans que la cota es perdi.",
+     "**Pagesos → empresa: la paraula entre veïns.** Tornen consells de drenatge.",
+     "**Empresa → abocador: les terres amb el seu document.** Sense permís no hi ha obra."
+    ],
+    "falta": [
+     "Qui paga quan surt roca on l'estudi deia terra",
+     "Les terres que podrien anar a una altra obra en comptes de l'abocador"
+    ],
+    "preguntes": [
+     "Quina part de la feina és de constructores i quina de pagesos?",
+     "On porteu les terres que sobren?",
+     "Qui us avisa quan surt aigua?"
+    ],
+    "senyals": [
+     "La cota es fa a la primera",
+     "Cap viatge a l'abocador sense document",
+     "Les constructores tornen cada temporada"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de movimiento de tierras",
+    "diu": "Para una empresa pequeña con máquinas que excava, vacía solares, explana y nivela fincas para constructoras y payeses.",
+    "roles": [
+     "Gerencia de la empresa de tierras",
+     "Constructoras clientes que subcontratan",
+     "Payeses que nivelan fincas",
+     "Equipo de maquinistas de retro y pala",
+     "Taller de maquinaria y repuestos",
+     "Laboratorio geotécnico prescriptor",
+     "Vertedero autorizado de tierras"
+    ],
+    "pairs": [
+     [
+      "Constructoras clientes que subcontratan",
+      "Gerencia de la empresa de tierras",
+      "tangible",
+      "subcontrata de vaciado",
+      "tangible",
+      "cota entregada y factura por metro"
+     ],
+     [
+      "Payeses que nivelan fincas",
+      "Gerencia de la empresa de tierras",
+      "tangible",
+      "encargo de nivelar la finca",
+      "tangible",
+      "finca lista para plantar"
+     ],
+     [
+      "Gerencia de la empresa de tierras",
+      "Equipo de maquinistas de retro y pala",
+      "tangible",
+      "sueldo y horas de máquina",
+      "intangible",
+      "lo que ven bajo el cazo"
+     ],
+     [
+      "Taller de maquinaria y repuestos",
+      "Gerencia de la empresa de tierras",
+      "tangible",
+      "mantenimiento y repuestos",
+      "tangible",
+      "pago mensual del taller"
+     ],
+     [
+      "Gerencia de la empresa de tierras",
+      "Vertedero autorizado de tierras",
+      "tangible",
+      "tierras sobrantes y su transporte",
+      "tangible",
+      "tasa de vertido y permiso"
+     ],
+     [
+      "Laboratorio geotécnico prescriptor",
+      "Constructoras clientes que subcontratan",
+      "intangible",
+      "la empresa de tierras que sabe leer el suelo",
+      "tangible",
+      "encargo de estudio del suelo"
+     ],
+     [
+      "Equipo de maquinistas de retro y pala",
+      "Laboratorio geotécnico prescriptor",
+      "intangible",
+      "agua o roca que aparece",
+      "intangible",
+      "criterio para seguir excavando"
+     ],
+     [
+      "Constructoras clientes que subcontratan",
+      "Equipo de maquinistas de retro y pala",
+      "intangible",
+      "replanteo digital",
+      "intangible",
+      "cota hecha a la primera"
+     ],
+     [
+      "Payeses que nivelan fincas",
+      "Gerencia de la empresa de tierras",
+      "intangible",
+      "colaboración entre payeses vecinos",
+      "intangible",
+      "consejo sobre drenajes"
+     ],
+     [
+      "Gerencia de la empresa de tierras",
+      "Constructoras clientes que subcontratan",
+      "intangible",
+      "comunicación de disponibilidad tras la lluvia",
+      "intangible",
+      "obras que vuelven cada temporada"
+     ]
+    ],
+    "passos": [
+     "Leer el estudio del suelo",
+     "Replantear la cota",
+     "Pactar dónde van las tierras",
+     "Entregar la cota medida"
+    ],
+    "centre": "Gerencia de la empresa de tierras",
+    "bona": "Que se sepa dónde van las tierras antes de mover la primera palada."
+   },
+   "ca": {
+    "nom": "Empresa de moviment de terres",
+    "diu": "Per a una empresa petita amb màquines que excava, buida solars, esplana i anivella finques per a constructores i pagesos.",
+    "roles": [
+     "Gerència de l'empresa de terres",
+     "Constructores clientes que subcontracten",
+     "Pagesos que anivellen finques",
+     "Equip de maquinistes de retro i pala",
+     "Taller de maquinària i recanvis",
+     "Laboratori geotècnic prescriptor",
+     "Abocador autoritzat de terres"
+    ],
+    "pairs": [
+     [
+      "Constructores clientes que subcontracten",
+      "Gerència de l'empresa de terres",
+      "tangible",
+      "subcontracta de buidat",
+      "tangible",
+      "cota lliurada i factura per metre"
+     ],
+     [
+      "Pagesos que anivellen finques",
+      "Gerència de l'empresa de terres",
+      "tangible",
+      "encàrrec d'anivellar la finca",
+      "tangible",
+      "finca a punt per plantar"
+     ],
+     [
+      "Gerència de l'empresa de terres",
+      "Equip de maquinistes de retro i pala",
+      "tangible",
+      "sou i hores de màquina",
+      "intangible",
+      "el que veuen sota el catúfol"
+     ],
+     [
+      "Taller de maquinària i recanvis",
+      "Gerència de l'empresa de terres",
+      "tangible",
+      "manteniment i recanvis",
+      "tangible",
+      "pagament mensual del taller"
+     ],
+     [
+      "Gerència de l'empresa de terres",
+      "Abocador autoritzat de terres",
+      "tangible",
+      "terres sobrants i el seu transport",
+      "tangible",
+      "taxa d'abocament i permís"
+     ],
+     [
+      "Laboratori geotècnic prescriptor",
+      "Constructores clientes que subcontracten",
+      "intangible",
+      "l'empresa de terres que sap llegir el sòl",
+      "tangible",
+      "encàrrec d'estudi del sòl"
+     ],
+     [
+      "Equip de maquinistes de retro i pala",
+      "Laboratori geotècnic prescriptor",
+      "intangible",
+      "aigua o roca que apareix",
+      "intangible",
+      "criteri per seguir excavant"
+     ],
+     [
+      "Constructores clientes que subcontracten",
+      "Equip de maquinistes de retro i pala",
+      "intangible",
+      "replanteig digital",
+      "intangible",
+      "cota feta a la primera"
+     ],
+     [
+      "Pagesos que anivellen finques",
+      "Gerència de l'empresa de terres",
+      "intangible",
+      "col·laboració entre pagesos veïns",
+      "intangible",
+      "consell sobre drenatges"
+     ],
+     [
+      "Gerència de l'empresa de terres",
+      "Constructores clientes que subcontracten",
+      "intangible",
+      "comunicació de disponibilitat després de la pluja",
+      "intangible",
+      "obres que tornen cada temporada"
+     ]
+    ],
+    "passos": [
+     "Llegir l'estudi del sòl",
+     "Replantejar la cota",
+     "Pactar on van les terres",
+     "Lliurar la cota mesurada"
+    ],
+    "centre": "Gerència de l'empresa de terres",
+    "bona": "Que se sàpiga on van les terres abans de moure la primera palada."
+   },
+   "en": {
+    "nom": "Earthworks contractor",
+    "diu": "For a small firm with machines that digs, excavates plots, levels ground and grades fields for builders and farmers.",
+    "roles": [
+     "Earthworks management",
+     "Builders who subcontract",
+     "Farmers levelling fields",
+     "Excavator and loader operators",
+     "Machinery workshop and parts",
+     "Prescribing geotechnical lab",
+     "Licensed spoil tip"
+    ],
+    "pairs": [
+     [
+      "Builders who subcontract",
+      "Earthworks management",
+      "tangible",
+      "excavation subcontract",
+      "tangible",
+      "level handed over and invoice per metre"
+     ],
+     [
+      "Farmers levelling fields",
+      "Earthworks management",
+      "tangible",
+      "field levelling order",
+      "tangible",
+      "field ready for planting"
+     ],
+     [
+      "Earthworks management",
+      "Excavator and loader operators",
+      "tangible",
+      "wages and machine hours",
+      "intangible",
+      "what they see under the bucket"
+     ],
+     [
+      "Machinery workshop and parts",
+      "Earthworks management",
+      "tangible",
+      "maintenance and parts",
+      "tangible",
+      "monthly workshop payment"
+     ],
+     [
+      "Earthworks management",
+      "Licensed spoil tip",
+      "tangible",
+      "surplus soil and its haulage",
+      "tangible",
+      "tipping fee and permit"
+     ],
+     [
+      "Prescribing geotechnical lab",
+      "Builders who subcontract",
+      "intangible",
+      "the earthworks firm that reads the ground",
+      "tangible",
+      "soil survey commission"
+     ],
+     [
+      "Excavator and loader operators",
+      "Prescribing geotechnical lab",
+      "intangible",
+      "water or rock that turns up",
+      "intangible",
+      "judgement to keep digging"
+     ],
+     [
+      "Builders who subcontract",
+      "Excavator and loader operators",
+      "intangible",
+      "digital setting-out",
+      "intangible",
+      "level right first time"
+     ],
+     [
+      "Farmers levelling fields",
+      "Earthworks management",
+      "intangible",
+      "word among neighbouring farmers",
+      "intangible",
+      "drainage advice"
+     ],
+     [
+      "Earthworks management",
+      "Builders who subcontract",
+      "intangible",
+      "availability after rain communicated",
+      "intangible",
+      "jobs that come back each season"
+     ]
+    ],
+    "passos": [
+     "Read the soil survey",
+     "Set out the level",
+     "Agree where the soil goes",
+     "Hand over the measured level"
+    ],
+    "centre": "Earthworks management",
+    "bona": "Know where the soil will go before the first scoop."
+   }
+  },
+  {
+   "id": "4313_empresa_de_sondeos_y_pozos",
+   "cnae": "43.13",
+   "classe": "Perforaciones y sondeos",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🕳️",
+   "paraules": "pozo, sondeo, perforadora, aforo, geotermia, testigo, acuífero, pou, sondeig, perforadora, aforament, geotèrmia, aqüífer",
+   "veda": {
+    "clau": [
+     "**Hidrogeòloga → masia: on perforar.** Sense aquest consell, el risc és tot del client.",
+     "**Sondistes → empresa: el registre de capes.** Les dades fan el següent pou més fàcil.",
+     "**Masia → masies veïnes: la ressenya.** Torna el seguiment del cabal."
+    ],
+    "falta": [
+     "Què es paga si el pou surt sec",
+     "Qui comparteix l'aqüífer amb el pou nou"
+    ],
+    "preguntes": [
+     "Quina part dels pous surten amb aigua?",
+     "Qui us diu on perforar?",
+     "Torneu a veure el pou després?"
+    ],
+    "senyals": [
+     "L'autorització arriba abans de la màquina",
+     "Els clients saben el risc abans de signar",
+     "Les masies veïnes truquen"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de sondeos y pozos",
+    "diu": "Para una empresa pequeña que perfora pozos de agua, sondeos para geotermia y sondeos de estudio del suelo.",
+    "roles": [
+     "Gerencia de la empresa de sondeos",
+     "Masías y payeses clientes que buscan agua",
+     "Instaladores de geotermia",
+     "Equipo de sondistas",
+     "Agencia del agua que autoriza el pozo",
+     "Laboratorio de análisis de agua",
+     "Hidrogeóloga que recomienda dónde perforar"
+    ],
+    "pairs": [
+     [
+      "Masías y payeses clientes que buscan agua",
+      "Gerencia de la empresa de sondeos",
+      "tangible",
+      "encargo de pozo con aforo",
+      "tangible",
+      "pozo con material de entubado"
+     ],
+     [
+      "Instaladores de geotermia",
+      "Gerencia de la empresa de sondeos",
+      "tangible",
+      "sondeos para geotermia",
+      "tangible",
+      "entrega de perforación sellada"
+     ],
+     [
+      "Gerencia de la empresa de sondeos",
+      "Equipo de sondistas",
+      "tangible",
+      "sueldo, dietas y formación",
+      "intangible",
+      "registro de cada capa"
+     ],
+     [
+      "Agencia del agua que autoriza el pozo",
+      "Masías y payeses clientes que buscan agua",
+      "tangible",
+      "autorización y normativa del pozo",
+      "tangible",
+      "solicitud y canon del agua"
+     ],
+     [
+      "Gerencia de la empresa de sondeos",
+      "Laboratorio de análisis de agua",
+      "tangible",
+      "muestras de agua",
+      "tangible",
+      "análisis y factura"
+     ],
+     [
+      "Hidrogeóloga que recomienda dónde perforar",
+      "Masías y payeses clientes que buscan agua",
+      "intangible",
+      "consejo de dónde perforar",
+      "tangible",
+      "encargo de estudio hidrogeológico"
+     ],
+     [
+      "Hidrogeóloga que recomienda dónde perforar",
+      "Gerencia de la empresa de sondeos",
+      "intangible",
+      "la empresa recomendada a clientes",
+      "intangible",
+      "datos de cada sondeo"
+     ],
+     [
+      "Masías y payeses clientes que buscan agua",
+      "Gerencia de la empresa de sondeos",
+      "intangible",
+      "reseña a masías vecinas",
+      "intangible",
+      "seguimiento del caudal el primer verano"
+     ],
+     [
+      "Instaladores de geotermia",
+      "Hidrogeóloga que recomienda dónde perforar",
+      "intangible",
+      "proyectos de geotermia en marcha",
+      "intangible",
+      "diseño del campo de sondeos"
+     ],
+     [
+      "Gerencia de la empresa de sondeos",
+      "Agencia del agua que autoriza el pozo",
+      "intangible",
+      "comunicación de lo que aparece",
+      "intangible",
+      "inspección sin sorpresas"
+     ]
+    ],
+    "passos": [
+     "Pedir el estudio y la autorización",
+     "Perforar con registro de capas",
+     "Aforar y analizar el agua",
+     "Volver el primer verano"
+    ],
+    "centre": "Gerencia de la empresa de sondeos",
+    "bona": "Que el cliente sepa antes de perforar que el agua no está garantizada y qué se hará si no sale."
+   },
+   "ca": {
+    "nom": "Empresa de sondejos i pous",
+    "diu": "Per a una empresa petita que perfora pous d'aigua, sondejos per a geotèrmia i sondejos d'estudi del sòl.",
+    "roles": [
+     "Gerència de l'empresa de sondejos",
+     "Masies i pagesos clients que busquen aigua",
+     "Instal·ladors de geotèrmia",
+     "Equip de sondistes",
+     "Agència de l'aigua que autoritza el pou",
+     "Laboratori d'anàlisi d'aigua",
+     "Hidrogeòloga que recomana on perforar"
+    ],
+    "pairs": [
+     [
+      "Masies i pagesos clients que busquen aigua",
+      "Gerència de l'empresa de sondejos",
+      "tangible",
+      "encàrrec de pou amb aforament",
+      "tangible",
+      "pou amb material d'entubat"
+     ],
+     [
+      "Instal·ladors de geotèrmia",
+      "Gerència de l'empresa de sondejos",
+      "tangible",
+      "sondejos per a geotèrmia",
+      "tangible",
+      "lliurament de perforació segellada"
+     ],
+     [
+      "Gerència de l'empresa de sondejos",
+      "Equip de sondistes",
+      "tangible",
+      "sou, dietes i formació",
+      "intangible",
+      "registre de cada capa"
+     ],
+     [
+      "Agència de l'aigua que autoritza el pou",
+      "Masies i pagesos clients que busquen aigua",
+      "tangible",
+      "autorització i normativa del pou",
+      "tangible",
+      "sol·licitud i cànon de l'aigua"
+     ],
+     [
+      "Gerència de l'empresa de sondejos",
+      "Laboratori d'anàlisi d'aigua",
+      "tangible",
+      "mostres d'aigua",
+      "tangible",
+      "anàlisi i factura"
+     ],
+     [
+      "Hidrogeòloga que recomana on perforar",
+      "Masies i pagesos clients que busquen aigua",
+      "intangible",
+      "consell d'on perforar",
+      "tangible",
+      "encàrrec d'estudi hidrogeològic"
+     ],
+     [
+      "Hidrogeòloga que recomana on perforar",
+      "Gerència de l'empresa de sondejos",
+      "intangible",
+      "l'empresa recomanada a clients",
+      "intangible",
+      "dades de cada sondeig"
+     ],
+     [
+      "Masies i pagesos clients que busquen aigua",
+      "Gerència de l'empresa de sondejos",
+      "intangible",
+      "ressenya a masies veïnes",
+      "intangible",
+      "seguiment del cabal el primer estiu"
+     ],
+     [
+      "Instal·ladors de geotèrmia",
+      "Hidrogeòloga que recomana on perforar",
+      "intangible",
+      "projectes de geotèrmia en marxa",
+      "intangible",
+      "disseny del camp de sondejos"
+     ],
+     [
+      "Gerència de l'empresa de sondejos",
+      "Agència de l'aigua que autoritza el pou",
+      "intangible",
+      "comunicació del que apareix",
+      "intangible",
+      "inspecció sense sorpreses"
+     ]
+    ],
+    "passos": [
+     "Demanar l'estudi i l'autorització",
+     "Perforar amb registre de capes",
+     "Aforar i analitzar l'aigua",
+     "Tornar el primer estiu"
+    ],
+    "centre": "Gerència de l'empresa de sondejos",
+    "bona": "Que el client sàpiga abans de perforar que l'aigua no està garantida i què es farà si no surt."
+   },
+   "en": {
+    "nom": "Drilling and well contractor",
+    "diu": "For a small firm that drills water wells, geothermal boreholes and site investigation holes.",
+    "roles": [
+     "Drilling firm management",
+     "Farmhouses and farmers looking for water",
+     "Geothermal installers",
+     "Drilling crew",
+     "Water agency authorising the well",
+     "Water testing lab",
+     "Hydrogeologist advising where to drill"
+    ],
+    "pairs": [
+     [
+      "Farmhouses and farmers looking for water",
+      "Drilling firm management",
+      "tangible",
+      "well order with yield test",
+      "tangible",
+      "well with casing material"
+     ],
+     [
+      "Geothermal installers",
+      "Drilling firm management",
+      "tangible",
+      "geothermal boreholes",
+      "tangible",
+      "sealed borehole handed over"
+     ],
+     [
+      "Drilling firm management",
+      "Drilling crew",
+      "tangible",
+      "wages, allowances and training",
+      "intangible",
+      "log of every layer"
+     ],
+     [
+      "Water agency authorising the well",
+      "Farmhouses and farmers looking for water",
+      "tangible",
+      "well permit and rules",
+      "tangible",
+      "application and water charge"
+     ],
+     [
+      "Drilling firm management",
+      "Water testing lab",
+      "tangible",
+      "water samples",
+      "tangible",
+      "analysis and invoice"
+     ],
+     [
+      "Hydrogeologist advising where to drill",
+      "Farmhouses and farmers looking for water",
+      "intangible",
+      "advice on where to drill",
+      "tangible",
+      "hydrogeological study commission"
+     ],
+     [
+      "Hydrogeologist advising where to drill",
+      "Drilling firm management",
+      "intangible",
+      "firm recommended to clients",
+      "intangible",
+      "data from every borehole"
+     ],
+     [
+      "Farmhouses and farmers looking for water",
+      "Drilling firm management",
+      "intangible",
+      "review to neighbouring farms",
+      "intangible",
+      "yield follow-up in the first summer"
+     ],
+     [
+      "Geothermal installers",
+      "Hydrogeologist advising where to drill",
+      "intangible",
+      "geothermal projects under way",
+      "intangible",
+      "borehole field design"
+     ],
+     [
+      "Drilling firm management",
+      "Water agency authorising the well",
+      "intangible",
+      "findings communicated",
+      "intangible",
+      "inspection without surprises"
+     ]
+    ],
+    "passos": [
+     "Get the study and the permit",
+     "Drill and log every layer",
+     "Test yield and water quality",
+     "Come back in the first summer"
+    ],
+    "centre": "Drilling firm management",
+    "bona": "Tell the client before drilling that water is not guaranteed and what happens if none comes."
+   }
+  },
+  {
+   "id": "4321_empresa_de_instalaciones_electricas",
+   "cnae": "43.21",
+   "classe": "Instalaciones eléctricas",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "💡",
+   "paraules": "cuadro, boletín, placas solares, cargador, cableado, enchufe, avería, quadre, butlletí, plaques solars, carregador, endoll",
+   "veda": {
+    "clau": [
+     "**Administrador → comunitat: l'electricista de confiança.** Torna una comunitat sense avaries.",
+     "**Empresa → organisme de control: el certificat.** Sense legalització no hi ha alta.",
+     "**Magatzem → equip: el producte nou.** Torna el que falla a l'obra."
+    ],
+    "falta": [
+     "Qui revisa la instal·lació anys després del butlletí",
+     "Com s'expliquen les plaques a qui no les entén"
+    ],
+    "preguntes": [
+     "Quina part de la feina és avaria i quina instal·lació nova?",
+     "Qui us recomana a les comunitats?",
+     "Com expliqueu el que heu fet?"
+    ],
+    "senyals": [
+     "Cap butlletí retornat",
+     "Les comunitats renoven el manteniment",
+     "Els aprenents es queden"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de instalaciones eléctricas",
+    "diu": "Para una empresa pequeña de electricistas que hace instalaciones en viviendas y locales, placas solares, cargadores y boletines.",
+    "roles": [
+     "Gerencia de la empresa de electricidad",
+     "Particulares y comunidades de vecinos",
+     "Constructoras y reformistas",
+     "Equipo de electricistas y aprendices",
+     "Almacén de material eléctrico",
+     "Distribuidora y organismo de control",
+     "Administradores de fincas que recomiendan"
+    ],
+    "pairs": [
+     [
+      "Particulares y comunidades de vecinos",
+      "Gerencia de la empresa de electricidad",
+      "tangible",
+      "encargo de reforma o placas",
+      "tangible",
+      "instalación con boletín y factura"
+     ],
+     [
+      "Constructoras y reformistas",
+      "Gerencia de la empresa de electricidad",
+      "tangible",
+      "subcontrata de la obra",
+      "tangible",
+      "cuadros montados a plazo"
+     ],
+     [
+      "Almacén de material eléctrico",
+      "Gerencia de la empresa de electricidad",
+      "tangible",
+      "material con descuento de cliente",
+      "tangible",
+      "pago a fin de mes"
+     ],
+     [
+      "Gerencia de la empresa de electricidad",
+      "Equipo de electricistas y aprendices",
+      "tangible",
+      "sueldo y formación en autoconsumo",
+      "intangible",
+      "fotos y datos de cada cuadro"
+     ],
+     [
+      "Gerencia de la empresa de electricidad",
+      "Distribuidora y organismo de control",
+      "tangible",
+      "certificado y legalización",
+      "tangible",
+      "alta de suministro"
+     ],
+     [
+      "Administradores de fincas que recomiendan",
+      "Particulares y comunidades de vecinos",
+      "intangible",
+      "el electricista de confianza",
+      "intangible",
+      "comunidad sin averías"
+     ],
+     [
+      "Particulares y comunidades de vecinos",
+      "Administradores de fincas que recomiendan",
+      "intangible",
+      "averías del edificio",
+      "intangible",
+      "mantenimiento previsto en la junta"
+     ],
+     [
+      "Equipo de electricistas y aprendices",
+      "Particulares y comunidades de vecinos",
+      "intangible",
+      "explicación de lo instalado",
+      "intangible",
+      "reseña en el barrio"
+     ],
+     [
+      "Almacén de material eléctrico",
+      "Equipo de electricistas y aprendices",
+      "intangible",
+      "cursos de producto nuevo",
+      "intangible",
+      "lo que falla en obra"
+     ],
+     [
+      "Gerencia de la empresa de electricidad",
+      "Constructoras y reformistas",
+      "intangible",
+      "comunicación de cambios y riesgos",
+      "intangible",
+      "nuevas obras"
+     ]
+    ],
+    "passos": [
+     "Visitar y medir el consumo",
+     "Pasar presupuesto con lo que exige la norma",
+     "Instalar y fotografiar el cuadro",
+     "Legalizar y explicar al cliente"
+    ],
+    "centre": "Gerencia de la empresa de electricidad",
+    "bona": "Que cada cuadro quede fotografiado y explicado: el siguiente que lo abra sabe qué hay."
+   },
+   "ca": {
+    "nom": "Empresa d'instal·lacions elèctriques",
+    "diu": "Per a una empresa petita d'electricistes que fa instal·lacions en habitatges i locals, plaques solars, carregadors i butlletins.",
+    "roles": [
+     "Gerència de l'empresa d'electricitat",
+     "Particulars i comunitats de veïns",
+     "Constructores i reformistes",
+     "Equip d'electricistes i aprenents",
+     "Magatzem de material elèctric",
+     "Distribuïdora i organisme de control",
+     "Administradors de finques que recomanen"
+    ],
+    "pairs": [
+     [
+      "Particulars i comunitats de veïns",
+      "Gerència de l'empresa d'electricitat",
+      "tangible",
+      "encàrrec de reforma o plaques",
+      "tangible",
+      "instal·lació amb butlletí i factura"
+     ],
+     [
+      "Constructores i reformistes",
+      "Gerència de l'empresa d'electricitat",
+      "tangible",
+      "subcontracta de l'obra",
+      "tangible",
+      "quadres muntats a termini"
+     ],
+     [
+      "Magatzem de material elèctric",
+      "Gerència de l'empresa d'electricitat",
+      "tangible",
+      "material amb descompte de client",
+      "tangible",
+      "pagament a final de mes"
+     ],
+     [
+      "Gerència de l'empresa d'electricitat",
+      "Equip d'electricistes i aprenents",
+      "tangible",
+      "sou i formació en autoconsum",
+      "intangible",
+      "fotos i dades de cada quadre"
+     ],
+     [
+      "Gerència de l'empresa d'electricitat",
+      "Distribuïdora i organisme de control",
+      "tangible",
+      "certificat i legalització",
+      "tangible",
+      "alta de subministrament"
+     ],
+     [
+      "Administradors de finques que recomanen",
+      "Particulars i comunitats de veïns",
+      "intangible",
+      "l'electricista de confiança",
+      "intangible",
+      "comunitat sense avaries"
+     ],
+     [
+      "Particulars i comunitats de veïns",
+      "Administradors de finques que recomanen",
+      "intangible",
+      "avaries de l'edifici",
+      "intangible",
+      "manteniment previst a la junta"
+     ],
+     [
+      "Equip d'electricistes i aprenents",
+      "Particulars i comunitats de veïns",
+      "intangible",
+      "explicació del que s'ha instal·lat",
+      "intangible",
+      "ressenya al barri"
+     ],
+     [
+      "Magatzem de material elèctric",
+      "Equip d'electricistes i aprenents",
+      "intangible",
+      "cursos de producte nou",
+      "intangible",
+      "el que falla a l'obra"
+     ],
+     [
+      "Gerència de l'empresa d'electricitat",
+      "Constructores i reformistes",
+      "intangible",
+      "comunicació de canvis i riscos",
+      "intangible",
+      "obres noves"
+     ]
+    ],
+    "passos": [
+     "Visitar i mesurar el consum",
+     "Passar pressupost amb el que exigeix la norma",
+     "Instal·lar i fotografiar el quadre",
+     "Legalitzar i explicar al client"
+    ],
+    "centre": "Gerència de l'empresa d'electricitat",
+    "bona": "Que cada quadre quedi fotografiat i explicat: el següent que l'obri sap què hi ha."
+   },
+   "en": {
+    "nom": "Electrical installation contractor",
+    "diu": "For a small electrical firm wiring homes and shops, fitting solar panels and chargers and issuing installation certificates.",
+    "roles": [
+     "Electrical firm management",
+     "Households and residents' associations",
+     "Builders and renovators",
+     "Electricians and apprentices",
+     "Electrical supply warehouse",
+     "Distributor and inspection body",
+     "Property managers who recommend"
+    ],
+    "pairs": [
+     [
+      "Households and residents' associations",
+      "Electrical firm management",
+      "tangible",
+      "rewiring or solar order",
+      "tangible",
+      "installation with certificate and invoice"
+     ],
+     [
+      "Builders and renovators",
+      "Electrical firm management",
+      "tangible",
+      "site subcontract",
+      "tangible",
+      "boards fitted on time"
+     ],
+     [
+      "Electrical supply warehouse",
+      "Electrical firm management",
+      "tangible",
+      "supplies at trade discount",
+      "tangible",
+      "end-of-month payment"
+     ],
+     [
+      "Electrical firm management",
+      "Electricians and apprentices",
+      "tangible",
+      "wages and self-consumption training",
+      "intangible",
+      "photos and data of each board"
+     ],
+     [
+      "Electrical firm management",
+      "Distributor and inspection body",
+      "tangible",
+      "certificate and legalisation",
+      "tangible",
+      "supply connection"
+     ],
+     [
+      "Property managers who recommend",
+      "Households and residents' associations",
+      "intangible",
+      "the trusted electrician",
+      "intangible",
+      "building without faults"
+     ],
+     [
+      "Households and residents' associations",
+      "Property managers who recommend",
+      "intangible",
+      "building faults",
+      "intangible",
+      "maintenance planned at the meeting"
+     ],
+     [
+      "Electricians and apprentices",
+      "Households and residents' associations",
+      "intangible",
+      "explanation of the work",
+      "intangible",
+      "local review"
+     ],
+     [
+      "Electrical supply warehouse",
+      "Electricians and apprentices",
+      "intangible",
+      "new product courses",
+      "intangible",
+      "what fails on site"
+     ],
+     [
+      "Electrical firm management",
+      "Builders and renovators",
+      "intangible",
+      "changes and risks communicated",
+      "intangible",
+      "new jobs"
+     ]
+    ],
+    "passos": [
+     "Visit and measure consumption",
+     "Quote what the rules require",
+     "Install and photograph the board",
+     "Legalise and explain to the client"
+    ],
+    "centre": "Electrical firm management",
+    "bona": "Photograph and explain every board: whoever opens it next knows what is there."
+   }
+  },
+  {
+   "id": "4322_taller_de_fontaneria_y_climatizacion",
+   "cnae": "43.22",
+   "classe": "Fontanería, instalación de sistemas de calefacción y aire acondicionado",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🔧",
+   "paraules": "fontanero, caldera, bomba de calor, fuga, desatasco, aire acondicionado, lampista, caldera, bomba de calor, fuita, desembussar, aire condicionat",
+   "veda": {
+    "clau": [
+     "**Administrador → veïns: el lampista de confiança.** Torna una comunitat sense queixes.",
+     "**Fabricant → taller: la formació en equips nous.** Tornen les dades d'avaries.",
+     "**Equip → client: el consell per gastar menys.** Torna el manteniment cada any."
+    ],
+    "falta": [
+     "Qui paga el temps d'espera d'una peça",
+     "El registre de cada caldera per saber quan toca revisar-la"
+    ],
+    "preguntes": [
+     "Quina part de la feina són urgències i quina reformes?",
+     "Qui us envia més clients?",
+     "Com recordeu als clients el manteniment?"
+    ],
+    "senyals": [
+     "Les urgències s'atenen el mateix dia",
+     "Els clients tornen per al manteniment",
+     "Cap peritatge en disputa"
+    ]
+   },
+   "es": {
+    "nom": "Taller de fontanería y climatización",
+    "diu": "Para un taller pequeño de fontaneros y frigoristas que repara averías, cambia calderas y monta bombas de calor y aire acondicionado.",
+    "roles": [
+     "Gerencia del taller de fontanería",
+     "Clientes particulares con avería o reforma",
+     "Administradores de fincas que recomiendan",
+     "Equipo de fontaneros y frigoristas",
+     "Almacén de sanitarios y climatización",
+     "Fabricantes de calderas y bombas de calor",
+     "Aseguradora del hogar que manda siniestros"
+    ],
+    "pairs": [
+     [
+      "Clientes particulares con avería o reforma",
+      "Gerencia del taller de fontanería",
+      "tangible",
+      "aviso de avería urgente",
+      "tangible",
+      "reparación el mismo día y factura"
+     ],
+     [
+      "Clientes particulares con avería o reforma",
+      "Gerencia del taller de fontanería",
+      "tangible",
+      "reforma de baño o bomba de calor",
+      "tangible",
+      "presupuesto cerrado y garantía"
+     ],
+     [
+      "Aseguradora del hogar que manda siniestros",
+      "Gerencia del taller de fontanería",
+      "tangible",
+      "siniestros de agua",
+      "tangible",
+      "peritaje y reparación a baremo"
+     ],
+     [
+      "Almacén de sanitarios y climatización",
+      "Gerencia del taller de fontanería",
+      "tangible",
+      "material y sanitarios en reparto",
+      "tangible",
+      "pago a treinta días"
+     ],
+     [
+      "Fabricantes de calderas y bombas de calor",
+      "Gerencia del taller de fontanería",
+      "intangible",
+      "formación en equipos nuevos",
+      "intangible",
+      "datos de averías de campo"
+     ],
+     [
+      "Gerencia del taller de fontanería",
+      "Equipo de fontaneros y frigoristas",
+      "tangible",
+      "sueldo, furgoneta y carnet de gases",
+      "intangible",
+      "parte de trabajo con fotos"
+     ],
+     [
+      "Administradores de fincas que recomiendan",
+      "Clientes particulares con avería o reforma",
+      "intangible",
+      "el fontanero de confianza",
+      "intangible",
+      "comunidad atendida sin quejas"
+     ],
+     [
+      "Gerencia del taller de fontanería",
+      "Administradores de fincas que recomiendan",
+      "intangible",
+      "comunicación de la avería a la comunidad",
+      "intangible",
+      "nuevos avisos de vecinos"
+     ],
+     [
+      "Equipo de fontaneros y frigoristas",
+      "Clientes particulares con avería o reforma",
+      "intangible",
+      "consejo para gastar menos energía",
+      "intangible",
+      "reseña y vuelta para el mantenimiento"
+     ]
+    ],
+    "passos": [
+     "Atender las urgencias el mismo día",
+     "Pasar presupuesto cerrado en las reformas",
+     "Fotografiar cada trabajo",
+     "Ofrecer el mantenimiento anual"
+    ],
+    "centre": "Gerencia del taller de fontanería",
+    "bona": "Que la urgencia se atienda el mismo día y la reforma se cierre con precio antes de empezar."
+   },
+   "ca": {
+    "nom": "Taller de lampisteria i climatització",
+    "diu": "Per a un taller petit de lampistes i frigoristes que repara avaries, canvia calderes i munta bombes de calor i aire condicionat.",
+    "roles": [
+     "Gerència del taller de lampisteria",
+     "Clients particulars amb avaria o reforma",
+     "Administradors de finques que recomanen",
+     "Equip de lampistes i frigoristes",
+     "Magatzem de sanitaris i climatització",
+     "Fabricants de calderes i bombes de calor",
+     "Asseguradora de la llar que envia sinistres"
+    ],
+    "pairs": [
+     [
+      "Clients particulars amb avaria o reforma",
+      "Gerència del taller de lampisteria",
+      "tangible",
+      "avís d'avaria urgent",
+      "tangible",
+      "reparació el mateix dia i factura"
+     ],
+     [
+      "Clients particulars amb avaria o reforma",
+      "Gerència del taller de lampisteria",
+      "tangible",
+      "reforma de bany o bomba de calor",
+      "tangible",
+      "pressupost tancat i garantia"
+     ],
+     [
+      "Asseguradora de la llar que envia sinistres",
+      "Gerència del taller de lampisteria",
+      "tangible",
+      "sinistres d'aigua",
+      "tangible",
+      "peritatge i reparació a barem"
+     ],
+     [
+      "Magatzem de sanitaris i climatització",
+      "Gerència del taller de lampisteria",
+      "tangible",
+      "material i sanitaris en repartiment",
+      "tangible",
+      "pagament a trenta dies"
+     ],
+     [
+      "Fabricants de calderes i bombes de calor",
+      "Gerència del taller de lampisteria",
+      "intangible",
+      "formació en equips nous",
+      "intangible",
+      "dades d'avaries de camp"
+     ],
+     [
+      "Gerència del taller de lampisteria",
+      "Equip de lampistes i frigoristes",
+      "tangible",
+      "sou, furgoneta i carnet de gasos",
+      "intangible",
+      "part de feina amb fotos"
+     ],
+     [
+      "Administradors de finques que recomanen",
+      "Clients particulars amb avaria o reforma",
+      "intangible",
+      "el lampista de confiança",
+      "intangible",
+      "comunitat atesa sense queixes"
+     ],
+     [
+      "Gerència del taller de lampisteria",
+      "Administradors de finques que recomanen",
+      "intangible",
+      "comunicació de l'avaria a la comunitat",
+      "intangible",
+      "nous avisos de veïns"
+     ],
+     [
+      "Equip de lampistes i frigoristes",
+      "Clients particulars amb avaria o reforma",
+      "intangible",
+      "consell per gastar menys energia",
+      "intangible",
+      "ressenya i tornada per al manteniment"
+     ]
+    ],
+    "passos": [
+     "Atendre les urgències el mateix dia",
+     "Passar pressupost tancat a les reformes",
+     "Fotografiar cada feina",
+     "Oferir el manteniment anual"
+    ],
+    "centre": "Gerència del taller de lampisteria",
+    "bona": "Que la urgència s'atengui el mateix dia i la reforma es tanqui amb preu abans de començar."
+   },
+   "en": {
+    "nom": "Plumbing and heating workshop",
+    "diu": "For a small plumbing and refrigeration workshop that fixes leaks, replaces boilers and fits heat pumps and air conditioning.",
+    "roles": [
+     "Plumbing workshop management",
+     "Households with a fault or refit",
+     "Property managers who recommend",
+     "Plumbers and refrigeration technicians",
+     "Bathroom and HVAC supplier",
+     "Boiler and heat pump makers",
+     "Home insurer sending claims"
+    ],
+    "pairs": [
+     [
+      "Households with a fault or refit",
+      "Plumbing workshop management",
+      "tangible",
+      "urgent call-out",
+      "tangible",
+      "same-day repair and invoice"
+     ],
+     [
+      "Households with a fault or refit",
+      "Plumbing workshop management",
+      "tangible",
+      "bathroom refit or heat pump",
+      "tangible",
+      "fixed quote and guarantee"
+     ],
+     [
+      "Home insurer sending claims",
+      "Plumbing workshop management",
+      "tangible",
+      "water damage claims",
+      "tangible",
+      "assessment and repair at set rates"
+     ],
+     [
+      "Bathroom and HVAC supplier",
+      "Plumbing workshop management",
+      "tangible",
+      "supplies and fittings delivered",
+      "tangible",
+      "payment at thirty days"
+     ],
+     [
+      "Boiler and heat pump makers",
+      "Plumbing workshop management",
+      "intangible",
+      "training on new units",
+      "intangible",
+      "field fault data"
+     ],
+     [
+      "Plumbing workshop management",
+      "Plumbers and refrigeration technicians",
+      "tangible",
+      "wages, van and gas licence",
+      "intangible",
+      "job sheet with photos"
+     ],
+     [
+      "Property managers who recommend",
+      "Households with a fault or refit",
+      "intangible",
+      "the trusted plumber",
+      "intangible",
+      "building served without complaints"
+     ],
+     [
+      "Plumbing workshop management",
+      "Property managers who recommend",
+      "intangible",
+      "fault communicated to the building",
+      "intangible",
+      "new calls from residents"
+     ],
+     [
+      "Plumbers and refrigeration technicians",
+      "Households with a fault or refit",
+      "intangible",
+      "advice to use less energy",
+      "intangible",
+      "review and return for servicing"
+     ]
+    ],
+    "passos": [
+     "Answer emergencies the same day",
+     "Give fixed quotes for refits",
+     "Photograph every job",
+     "Offer yearly servicing"
+    ],
+    "centre": "Plumbing workshop management",
+    "bona": "Answer the emergency the same day and fix the price of a refit before starting."
+   }
+  },
+  {
+   "id": "4323_empresa_de_aislamiento_termico_y_acustico",
+   "cnae": "43.23",
+   "classe": "Instalación de aislamiento",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧱",
+   "paraules": "aislamiento, sate, insuflado, puente térmico, fachada, ahorro energético, aïllament, insuflat, pont tèrmic, façana, estalvi energètic",
+   "veda": {
+    "clau": [
+     "**Administració → comunitat: la subvenció.** A canvi d'un certificat de millora justificat.",
+     "**Agent rehabilitador → comunitat: la paperassa.** Sense ell, la junta no s'hi atreveix.",
+     "**Equip → certificador: la termografia.** El certificat nou fa visible l'estalvi."
+    ],
+    "falta": [
+     "Qui avança els diners mentre l'ajut no arriba",
+     "Els veïns que no volen la bastida a casa seva"
+    ],
+    "preguntes": [
+     "Quina part de les obres van amb ajut?",
+     "Qui tramita els expedients?",
+     "Com demostreu l'estalvi després?"
+    ],
+    "senyals": [
+     "Cap ajut perdut per un termini",
+     "La termografia surt neta",
+     "Els veïns de l'escala del costat truquen"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de aislamiento térmico y acústico",
+    "diu": "Para una empresa pequeña que aísla fachadas con SATE, insufla cámaras y aísla techos para viviendas y comunidades que rehabilitan.",
+    "roles": [
+     "Gerencia de la empresa de aislamiento",
+     "Comunidades y propietarios clientes",
+     "Agente rehabilitador que tramita la ayuda",
+     "Equipo de aplicadores",
+     "Fabricante de paneles y lana mineral",
+     "Administración que paga la ayuda a la rehabilitación",
+     "Certificador energético prescriptor"
+    ],
+    "pairs": [
+     [
+      "Comunidades y propietarios clientes",
+      "Gerencia de la empresa de aislamiento",
+      "tangible",
+      "encargo de aislar fachada o cámara",
+      "tangible",
+      "obra entregada y factura"
+     ],
+     [
+      "Agente rehabilitador que tramita la ayuda",
+      "Comunidades y propietarios clientes",
+      "intangible",
+      "tramitación de la ayuda",
+      "tangible",
+      "honorarios de gestión"
+     ],
+     [
+      "Administración que paga la ayuda a la rehabilitación",
+      "Comunidades y propietarios clientes",
+      "tangible",
+      "subvención por ahorro energético",
+      "tangible",
+      "certificado de mejora y justificación"
+     ],
+     [
+      "Fabricante de paneles y lana mineral",
+      "Gerencia de la empresa de aislamiento",
+      "tangible",
+      "suministro de paneles y mortero",
+      "tangible",
+      "compras por obra y pago mensual"
+     ],
+     [
+      "Gerencia de la empresa de aislamiento",
+      "Equipo de aplicadores",
+      "tangible",
+      "sueldo y formación de aplicador",
+      "intangible",
+      "fotos de puentes térmicos tapados"
+     ],
+     [
+      "Certificador energético prescriptor",
+      "Comunidades y propietarios clientes",
+      "intangible",
+      "lo que más ahorra en su casa",
+      "intangible",
+      "datos de consumo"
+     ],
+     [
+      "Equipo de aplicadores",
+      "Certificador energético prescriptor",
+      "intangible",
+      "termografía tras la obra",
+      "intangible",
+      "certificado energético nuevo"
+     ],
+     [
+      "Fabricante de paneles y lana mineral",
+      "Equipo de aplicadores",
+      "intangible",
+      "formación en sistema homologado",
+      "intangible",
+      "fallos de aplicación en obra"
+     ],
+     [
+      "Comunidades y propietarios clientes",
+      "Agente rehabilitador que tramita la ayuda",
+      "intangible",
+      "recomendación a otros vecinos",
+      "intangible",
+      "papeleo sin sorpresas"
+     ],
+     [
+      "Gerencia de la empresa de aislamiento",
+      "Agente rehabilitador que tramita la ayuda",
+      "intangible",
+      "comunicación de plazos y precios",
+      "intangible",
+      "expedientes de comunidades"
+     ]
+    ],
+    "passos": [
+     "Medir el consumo de partida",
+     "Tramitar la ayuda antes de la obra",
+     "Aplicar con el sistema homologado",
+     "Hacer la termografía y el certificado"
+    ],
+    "centre": "Gerencia de la empresa de aislamiento",
+    "bona": "Que la ayuda esté pedida antes de empezar y la termografía final demuestre la mejora."
+   },
+   "ca": {
+    "nom": "Empresa d'aïllament tèrmic i acústic",
+    "diu": "Per a una empresa petita que aïlla façanes amb SATE, insufla cambres i aïlla sostres per a habitatges i comunitats que rehabiliten.",
+    "roles": [
+     "Gerència de l'empresa d'aïllament",
+     "Comunitats i propietaris clients",
+     "Agent rehabilitador que tramita l'ajut",
+     "Equip d'aplicadors",
+     "Fabricant de panells i llana mineral",
+     "Administració que paga l'ajut a la rehabilitació",
+     "Certificador energètic prescriptor"
+    ],
+    "pairs": [
+     [
+      "Comunitats i propietaris clients",
+      "Gerència de l'empresa d'aïllament",
+      "tangible",
+      "encàrrec d'aïllar façana o cambra",
+      "tangible",
+      "obra lliurada i factura"
+     ],
+     [
+      "Agent rehabilitador que tramita l'ajut",
+      "Comunitats i propietaris clients",
+      "intangible",
+      "tramitació de l'ajut",
+      "tangible",
+      "honoraris de gestió"
+     ],
+     [
+      "Administració que paga l'ajut a la rehabilitació",
+      "Comunitats i propietaris clients",
+      "tangible",
+      "subvenció per estalvi energètic",
+      "tangible",
+      "certificat de millora i justificació"
+     ],
+     [
+      "Fabricant de panells i llana mineral",
+      "Gerència de l'empresa d'aïllament",
+      "tangible",
+      "subministrament de panells i morter",
+      "tangible",
+      "compres per obra i pagament mensual"
+     ],
+     [
+      "Gerència de l'empresa d'aïllament",
+      "Equip d'aplicadors",
+      "tangible",
+      "sou i formació d'aplicador",
+      "intangible",
+      "fotos de ponts tèrmics tapats"
+     ],
+     [
+      "Certificador energètic prescriptor",
+      "Comunitats i propietaris clients",
+      "intangible",
+      "el que més estalvia a casa seva",
+      "intangible",
+      "dades de consum"
+     ],
+     [
+      "Equip d'aplicadors",
+      "Certificador energètic prescriptor",
+      "intangible",
+      "termografia després de l'obra",
+      "intangible",
+      "certificat energètic nou"
+     ],
+     [
+      "Fabricant de panells i llana mineral",
+      "Equip d'aplicadors",
+      "intangible",
+      "formació en sistema homologat",
+      "intangible",
+      "errors d'aplicació a l'obra"
+     ],
+     [
+      "Comunitats i propietaris clients",
+      "Agent rehabilitador que tramita l'ajut",
+      "intangible",
+      "recomanació a altres veïns",
+      "intangible",
+      "paperassa sense sorpreses"
+     ],
+     [
+      "Gerència de l'empresa d'aïllament",
+      "Agent rehabilitador que tramita l'ajut",
+      "intangible",
+      "comunicació de terminis i preus",
+      "intangible",
+      "expedients de comunitats"
+     ]
+    ],
+    "passos": [
+     "Mesurar el consum de partida",
+     "Tramitar l'ajut abans de l'obra",
+     "Aplicar amb el sistema homologat",
+     "Fer la termografia i el certificat"
+    ],
+    "centre": "Gerència de l'empresa d'aïllament",
+    "bona": "Que l'ajut estigui demanat abans de començar i la termografia final demostri la millora."
+   },
+   "en": {
+    "nom": "Thermal and acoustic insulation contractor",
+    "diu": "For a small firm that insulates façades, blows insulation into cavities and insulates ceilings for homes and buildings being refurbished.",
+    "roles": [
+     "Insulation firm management",
+     "Buildings and owners",
+     "Retrofit agent handling the grant",
+     "Applicator crew",
+     "Panel and mineral wool maker",
+     "Authority paying the retrofit grant",
+     "Prescribing energy assessor"
+    ],
+    "pairs": [
+     [
+      "Buildings and owners",
+      "Insulation firm management",
+      "tangible",
+      "façade or cavity insulation order",
+      "tangible",
+      "job handed over and invoice"
+     ],
+     [
+      "Retrofit agent handling the grant",
+      "Buildings and owners",
+      "intangible",
+      "grant paperwork",
+      "tangible",
+      "management fee"
+     ],
+     [
+      "Authority paying the retrofit grant",
+      "Buildings and owners",
+      "tangible",
+      "grant for energy savings",
+      "tangible",
+      "improvement certificate and proof"
+     ],
+     [
+      "Panel and mineral wool maker",
+      "Insulation firm management",
+      "tangible",
+      "panels and mortar supply",
+      "tangible",
+      "per-job purchases and monthly payment"
+     ],
+     [
+      "Insulation firm management",
+      "Applicator crew",
+      "tangible",
+      "wages and applicator training",
+      "intangible",
+      "photos of closed thermal bridges"
+     ],
+     [
+      "Prescribing energy assessor",
+      "Buildings and owners",
+      "intangible",
+      "what saves most in their home",
+      "intangible",
+      "consumption data"
+     ],
+     [
+      "Applicator crew",
+      "Prescribing energy assessor",
+      "intangible",
+      "thermal imaging after the job",
+      "intangible",
+      "new energy certificate"
+     ],
+     [
+      "Panel and mineral wool maker",
+      "Applicator crew",
+      "intangible",
+      "training on the approved system",
+      "intangible",
+      "application failures on site"
+     ],
+     [
+      "Buildings and owners",
+      "Retrofit agent handling the grant",
+      "intangible",
+      "word to other residents",
+      "intangible",
+      "paperwork without surprises"
+     ],
+     [
+      "Insulation firm management",
+      "Retrofit agent handling the grant",
+      "intangible",
+      "deadlines and prices communicated",
+      "intangible",
+      "building files"
+     ]
+    ],
+    "passos": [
+     "Measure starting consumption",
+     "Apply for the grant before the job",
+     "Apply with the approved system",
+     "Do the thermal scan and certificate"
+    ],
+    "centre": "Insulation firm management",
+    "bona": "Apply for the grant before starting and let the final thermal scan prove the gain."
+   }
+  },
+  {
+   "id": "4324_empresa_pequena_de_ascensores",
+   "cnae": "43.24",
+   "classe": "Otras instalaciones en obras de construcción",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🛗",
+   "paraules": "ascensor, mantenimiento, rescate, maniobra, inspección, accesibilidad, ascensor, manteniment, rescat, maniobra, inspecció, accessibilitat",
+   "veda": {
+    "clau": [
+     "**Veïns amb mobilitat reduïda → empresa: el que costa pujar.** Torna una botonera que els serveix.",
+     "**Empresa → administrador: la comunicació clara.** Torna la renovació del contracte.",
+     "**Organisme de control → comunitat: la inspecció.** Els defectes es corregeixen abans que siguin un perill."
+    ],
+    "falta": [
+     "Qui avisa la gent gran quan l'ascensor s'atura",
+     "La comparació honesta entre reparar i canviar"
+    ],
+    "preguntes": [
+     "Quant triga un rescat?",
+     "Com expliqueu una avaria a la junta?",
+     "Qui us demana obres d'accessibilitat?"
+    ],
+    "senyals": [
+     "Rescats en el temps pactat",
+     "Inspeccions sense defectes greus",
+     "Les comunitats renoven"
+    ]
+   },
+   "es": {
+    "nom": "Empresa pequeña de ascensores",
+    "diu": "Para una empresa pequeña que instala, mantiene y repara ascensores en comunidades de vecinos y hace obras de accesibilidad.",
+    "roles": [
+     "Gerencia de la empresa de ascensores",
+     "Comunidades de propietarios",
+     "Administradores de fincas prescriptores",
+     "Equipo de técnicos de ascensor",
+     "Fabricante de maniobras y repuestos",
+     "Organismo de control que inspecciona",
+     "Vecinos con movilidad reducida"
+    ],
+    "pairs": [
+     [
+      "Comunidades de propietarios",
+      "Gerencia de la empresa de ascensores",
+      "tangible",
+      "contrato de mantenimiento mensual",
+      "tangible",
+      "revisiones de servicio y rescate en horas"
+     ],
+     [
+      "Administradores de fincas prescriptores",
+      "Comunidades de propietarios",
+      "intangible",
+      "la mantenedora que funciona",
+      "intangible",
+      "quejas de la junta"
+     ],
+     [
+      "Gerencia de la empresa de ascensores",
+      "Administradores de fincas prescriptores",
+      "intangible",
+      "comunicación clara de cada avería",
+      "intangible",
+      "renovación del contrato"
+     ],
+     [
+      "Organismo de control que inspecciona",
+      "Comunidades de propietarios",
+      "tangible",
+      "inspección periódica obligatoria",
+      "tangible",
+      "pago de la tasa"
+     ],
+     [
+      "Gerencia de la empresa de ascensores",
+      "Organismo de control que inspecciona",
+      "intangible",
+      "ascensor preparado para inspección",
+      "intangible",
+      "defectos a corregir"
+     ],
+     [
+      "Fabricante de maniobras y repuestos",
+      "Gerencia de la empresa de ascensores",
+      "tangible",
+      "repuestos y material de maniobra",
+      "tangible",
+      "compra con garantía"
+     ],
+     [
+      "Gerencia de la empresa de ascensores",
+      "Equipo de técnicos de ascensor",
+      "tangible",
+      "sueldo, guardias y formación",
+      "intangible",
+      "datos de cada parada en la app"
+     ],
+     [
+      "Vecinos con movilidad reducida",
+      "Gerencia de la empresa de ascensores",
+      "intangible",
+      "lo que cuesta subir con silla",
+      "intangible",
+      "botonera accesible propuesta"
+     ],
+     [
+      "Comunidades de propietarios",
+      "Gerencia de la empresa de ascensores",
+      "tangible",
+      "obra de accesibilidad",
+      "tangible",
+      "ascensor nuevo instalado"
+     ],
+     [
+      "Equipo de técnicos de ascensor",
+      "Vecinos con movilidad reducida",
+      "intangible",
+      "trato en los rescates",
+      "intangible",
+      "avisos de ruidos raros"
+     ]
+    ],
+    "passos": [
+     "Revisar el ascensor y el contrato vigente",
+     "Pactar tiempos de rescate",
+     "Preparar la inspección",
+     "Explicar cada avería a la junta"
+    ],
+    "centre": "Gerencia de la empresa de ascensores",
+    "bona": "Que la junta reciba cada avería explicada en palabras claras y sepa cuándo vuelve el ascensor."
+   },
+   "ca": {
+    "nom": "Empresa petita d'ascensors",
+    "diu": "Per a una empresa petita que instal·la, manté i repara ascensors a comunitats de veïns i fa obres d'accessibilitat.",
+    "roles": [
+     "Gerència de l'empresa d'ascensors",
+     "Comunitats de propietaris",
+     "Administradors de finques prescriptors",
+     "Equip de tècnics d'ascensor",
+     "Fabricant de maniobres i recanvis",
+     "Organisme de control que inspecciona",
+     "Veïns amb mobilitat reduïda"
+    ],
+    "pairs": [
+     [
+      "Comunitats de propietaris",
+      "Gerència de l'empresa d'ascensors",
+      "tangible",
+      "contracte de manteniment mensual",
+      "tangible",
+      "revisions de servei i rescat en hores"
+     ],
+     [
+      "Administradors de finques prescriptors",
+      "Comunitats de propietaris",
+      "intangible",
+      "la mantenidora que funciona",
+      "intangible",
+      "queixes de la junta"
+     ],
+     [
+      "Gerència de l'empresa d'ascensors",
+      "Administradors de finques prescriptors",
+      "intangible",
+      "comunicació clara de cada avaria",
+      "intangible",
+      "renovació del contracte"
+     ],
+     [
+      "Organisme de control que inspecciona",
+      "Comunitats de propietaris",
+      "tangible",
+      "inspecció periòdica obligatòria",
+      "tangible",
+      "pagament de la taxa"
+     ],
+     [
+      "Gerència de l'empresa d'ascensors",
+      "Organisme de control que inspecciona",
+      "intangible",
+      "ascensor preparat per a la inspecció",
+      "intangible",
+      "defectes a corregir"
+     ],
+     [
+      "Fabricant de maniobres i recanvis",
+      "Gerència de l'empresa d'ascensors",
+      "tangible",
+      "recanvis i material de maniobra",
+      "tangible",
+      "compra amb garantia"
+     ],
+     [
+      "Gerència de l'empresa d'ascensors",
+      "Equip de tècnics d'ascensor",
+      "tangible",
+      "sou, guàrdies i formació",
+      "intangible",
+      "dades de cada parada a l'app"
+     ],
+     [
+      "Veïns amb mobilitat reduïda",
+      "Gerència de l'empresa d'ascensors",
+      "intangible",
+      "el que costa pujar amb cadira",
+      "intangible",
+      "botonera accessible proposada"
+     ],
+     [
+      "Comunitats de propietaris",
+      "Gerència de l'empresa d'ascensors",
+      "tangible",
+      "obra d'accessibilitat",
+      "tangible",
+      "ascensor nou instal·lat"
+     ],
+     [
+      "Equip de tècnics d'ascensor",
+      "Veïns amb mobilitat reduïda",
+      "intangible",
+      "tracte en els rescats",
+      "intangible",
+      "avisos de sorolls estranys"
+     ]
+    ],
+    "passos": [
+     "Revisar l'ascensor i el contracte vigent",
+     "Pactar temps de rescat",
+     "Preparar la inspecció",
+     "Explicar cada avaria a la junta"
+    ],
+    "centre": "Gerència de l'empresa d'ascensors",
+    "bona": "Que la junta rebi cada avaria explicada en paraules clares i sàpiga quan torna l'ascensor."
+   },
+   "en": {
+    "nom": "Small lift company",
+    "diu": "For a small firm that installs, services and repairs lifts in residential buildings and does accessibility works.",
+    "roles": [
+     "Lift firm management",
+     "Residents' associations",
+     "Prescribing property managers",
+     "Lift technicians",
+     "Controller and parts maker",
+     "Inspection body",
+     "Residents with reduced mobility"
+    ],
+    "pairs": [
+     [
+      "Residents' associations",
+      "Lift firm management",
+      "tangible",
+      "monthly service contract",
+      "tangible",
+      "service visits and rescue within hours"
+     ],
+     [
+      "Prescribing property managers",
+      "Residents' associations",
+      "intangible",
+      "the service firm that works",
+      "intangible",
+      "committee complaints"
+     ],
+     [
+      "Lift firm management",
+      "Prescribing property managers",
+      "intangible",
+      "clear report of every fault",
+      "intangible",
+      "contract renewal"
+     ],
+     [
+      "Inspection body",
+      "Residents' associations",
+      "tangible",
+      "mandatory periodic inspection",
+      "tangible",
+      "inspection fee paid"
+     ],
+     [
+      "Lift firm management",
+      "Inspection body",
+      "intangible",
+      "lift ready for inspection",
+      "intangible",
+      "defects to fix"
+     ],
+     [
+      "Controller and parts maker",
+      "Lift firm management",
+      "tangible",
+      "parts and controller hardware",
+      "tangible",
+      "purchase with warranty"
+     ],
+     [
+      "Lift firm management",
+      "Lift technicians",
+      "tangible",
+      "wages, on-call and training",
+      "intangible",
+      "data on each stoppage in the app"
+     ],
+     [
+      "Residents with reduced mobility",
+      "Lift firm management",
+      "intangible",
+      "how hard it is with a wheelchair",
+      "intangible",
+      "accessible controls proposed"
+     ],
+     [
+      "Residents' associations",
+      "Lift firm management",
+      "tangible",
+      "accessibility works",
+      "tangible",
+      "new lift installed"
+     ],
+     [
+      "Lift technicians",
+      "Residents with reduced mobility",
+      "intangible",
+      "care during rescues",
+      "intangible",
+      "reports of odd noises"
+     ]
+    ],
+    "passos": [
+     "Review the lift and current contract",
+     "Agree rescue times",
+     "Prepare the inspection",
+     "Explain every fault to the committee"
+    ],
+    "centre": "Lift firm management",
+    "bona": "Explain every fault to the committee in plain words and say when the lift will be back."
+   }
+  },
+  {
+   "id": "4331_taller_de_estucadores_y_yeseros",
+   "cnae": "43.31",
+   "classe": "Revocamiento",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🪣",
+   "paraules": "estuco, cal, yeso, enlucido, revoque, fachada antigua, estuc, calç, guix, arrebossat, enguixat, façana antiga",
+   "veda": {
+    "clau": [
+     "**Restauradora → propietari: l'estuc adequat.** Torna una casa catalogada en bones mans.",
+     "**Escola d'oficis → equip: la tècnica tradicional.** Tornen pràctiques en obra real.",
+     "**Taller → aprenents: l'ofici ensenyat.** Sense això, la xarxa d'ofici es perd."
+    ],
+    "falta": [
+     "Qui forma els estucadors quan els grans es jubilen",
+     "El temps d'assecat que el client no vol esperar"
+    ],
+    "preguntes": [
+     "Quina part de la feina és estuc de calç i quina enguixat?",
+     "Qui us recomana les cases antigues?",
+     "Quants aprenents formeu?"
+    ],
+    "senyals": [
+     "Els aprenents es queden",
+     "Les façanes de calç no s'esquerden",
+     "Les restauradores us criden"
+    ]
+   },
+   "es": {
+    "nom": "Taller de estucadores y yeseros",
+    "diu": "Para un taller pequeño que enyesa pisos, revoca fachadas y hace estucos de cal en casas antiguas.",
+    "roles": [
+     "Gerencia del taller de estucadores",
+     "Reformistas que subcontratan",
+     "Propietarios clientes de casas antiguas",
+     "Equipo de yeseros y aprendices",
+     "Almacén de cal, yeso y morteros",
+     "Restauradora de patrimonio prescriptora",
+     "Escuela de oficios"
+    ],
+    "pairs": [
+     [
+      "Propietarios clientes de casas antiguas",
+      "Gerencia del taller de estucadores",
+      "tangible",
+      "encargo de estuco a la cal",
+      "tangible",
+      "acabado artesano y presupuesto"
+     ],
+     [
+      "Reformistas que subcontratan",
+      "Gerencia del taller de estucadores",
+      "tangible",
+      "subcontrata de enyesado de pisos",
+      "tangible",
+      "paredes listas para pintar"
+     ],
+     [
+      "Almacén de cal, yeso y morteros",
+      "Gerencia del taller de estucadores",
+      "tangible",
+      "suministro de cal y arenas",
+      "tangible",
+      "pago y muestras de color"
+     ],
+     [
+      "Gerencia del taller de estucadores",
+      "Equipo de yeseros y aprendices",
+      "tangible",
+      "sueldo y oficio enseñado",
+      "intangible",
+      "manos para los acabados finos"
+     ],
+     [
+      "Restauradora de patrimonio prescriptora",
+      "Propietarios clientes de casas antiguas",
+      "intangible",
+      "el estuco de cal adecuado",
+      "intangible",
+      "casa catalogada en buenas manos"
+     ],
+     [
+      "Equipo de yeseros y aprendices",
+      "Restauradora de patrimonio prescriptora",
+      "intangible",
+      "lo que hay debajo del revoque",
+      "intangible",
+      "criterio de restauración"
+     ],
+     [
+      "Escuela de oficios",
+      "Equipo de yeseros y aprendices",
+      "intangible",
+      "formación en estuco tradicional",
+      "intangible",
+      "prácticas en obra real"
+     ],
+     [
+      "Gerencia del taller de estucadores",
+      "Escuela de oficios",
+      "tangible",
+      "contrato de aprendices",
+      "intangible",
+      "red de oficio que no se pierde"
+     ],
+     [
+      "Propietarios clientes de casas antiguas",
+      "Gerencia del taller de estucadores",
+      "intangible",
+      "fotos y reseña en redes",
+      "intangible",
+      "consejo de mantenimiento de la cal"
+     ],
+     [
+      "Reformistas que subcontratan",
+      "Gerencia del taller de estucadores",
+      "intangible",
+      "calendario en una app compartida",
+      "intangible",
+      "disponibilidad sin retrasos"
+     ]
+    ],
+    "passos": [
+     "Mirar qué hay bajo el revoque",
+     "Elegir cal o yeso según la pared",
+     "Hacer muestras con el cliente",
+     "Enseñar el oficio en la obra"
+    ],
+    "centre": "Gerencia del taller de estucadores",
+    "bona": "Que cada pared antigua se trate con el material que pide y el oficio pase a los aprendices."
+   },
+   "ca": {
+    "nom": "Taller d'estucadors i guixaires",
+    "diu": "Per a un taller petit que enguixa pisos, arrebossa façanes i fa estucs de calç en cases antigues.",
+    "roles": [
+     "Gerència del taller d'estucadors",
+     "Reformistes que subcontracten",
+     "Propietaris clients de cases antigues",
+     "Equip de guixaires i aprenents",
+     "Magatzem de calç, guix i morters",
+     "Restauradora de patrimoni prescriptora",
+     "Escola d'oficis"
+    ],
+    "pairs": [
+     [
+      "Propietaris clients de cases antigues",
+      "Gerència del taller d'estucadors",
+      "tangible",
+      "encàrrec d'estuc a la calç",
+      "tangible",
+      "acabat artesà i pressupost"
+     ],
+     [
+      "Reformistes que subcontracten",
+      "Gerència del taller d'estucadors",
+      "tangible",
+      "subcontracta d'enguixat de pisos",
+      "tangible",
+      "parets a punt per pintar"
+     ],
+     [
+      "Magatzem de calç, guix i morters",
+      "Gerència del taller d'estucadors",
+      "tangible",
+      "subministrament de calç i sorres",
+      "tangible",
+      "pagament i mostres de color"
+     ],
+     [
+      "Gerència del taller d'estucadors",
+      "Equip de guixaires i aprenents",
+      "tangible",
+      "sou i ofici ensenyat",
+      "intangible",
+      "mans per als acabats fins"
+     ],
+     [
+      "Restauradora de patrimoni prescriptora",
+      "Propietaris clients de cases antigues",
+      "intangible",
+      "l'estuc de calç adequat",
+      "intangible",
+      "casa catalogada en bones mans"
+     ],
+     [
+      "Equip de guixaires i aprenents",
+      "Restauradora de patrimoni prescriptora",
+      "intangible",
+      "el que hi ha sota l'arrebossat",
+      "intangible",
+      "criteri de restauració"
+     ],
+     [
+      "Escola d'oficis",
+      "Equip de guixaires i aprenents",
+      "intangible",
+      "formació en estuc tradicional",
+      "intangible",
+      "pràctiques en obra real"
+     ],
+     [
+      "Gerència del taller d'estucadors",
+      "Escola d'oficis",
+      "tangible",
+      "contracte d'aprenents",
+      "intangible",
+      "xarxa d'ofici que no es perd"
+     ],
+     [
+      "Propietaris clients de cases antigues",
+      "Gerència del taller d'estucadors",
+      "intangible",
+      "fotos i ressenya a les xarxes",
+      "intangible",
+      "consell de manteniment de la calç"
+     ],
+     [
+      "Reformistes que subcontracten",
+      "Gerència del taller d'estucadors",
+      "intangible",
+      "calendari en una app compartida",
+      "intangible",
+      "disponibilitat sense retards"
+     ]
+    ],
+    "passos": [
+     "Mirar què hi ha sota l'arrebossat",
+     "Triar calç o guix segons la paret",
+     "Fer mostres amb el client",
+     "Ensenyar l'ofici a l'obra"
+    ],
+    "centre": "Gerència del taller d'estucadors",
+    "bona": "Que cada paret antiga es tracti amb el material que demana i l'ofici passi als aprenents."
+   },
+   "en": {
+    "nom": "Plaster and render workshop",
+    "diu": "For a small workshop that plasters flats, renders façades and does lime stucco in old houses.",
+    "roles": [
+     "Plaster workshop management",
+     "Renovators who subcontract",
+     "Owners of old houses",
+     "Plasterers and apprentices",
+     "Lime, plaster and mortar supplier",
+     "Prescribing heritage restorer",
+     "Trade school"
+    ],
+    "pairs": [
+     [
+      "Owners of old houses",
+      "Plaster workshop management",
+      "tangible",
+      "lime stucco order",
+      "tangible",
+      "craft finish and quote"
+     ],
+     [
+      "Renovators who subcontract",
+      "Plaster workshop management",
+      "tangible",
+      "flat plastering subcontract",
+      "tangible",
+      "walls ready to paint"
+     ],
+     [
+      "Lime, plaster and mortar supplier",
+      "Plaster workshop management",
+      "tangible",
+      "lime and sand supply",
+      "tangible",
+      "payment and colour samples"
+     ],
+     [
+      "Plaster workshop management",
+      "Plasterers and apprentices",
+      "tangible",
+      "wages and trade taught",
+      "intangible",
+      "hands for fine finishes"
+     ],
+     [
+      "Prescribing heritage restorer",
+      "Owners of old houses",
+      "intangible",
+      "the right lime stucco",
+      "intangible",
+      "listed house in good hands"
+     ],
+     [
+      "Plasterers and apprentices",
+      "Prescribing heritage restorer",
+      "intangible",
+      "what lies under the render",
+      "intangible",
+      "restoration judgement"
+     ],
+     [
+      "Trade school",
+      "Plasterers and apprentices",
+      "intangible",
+      "traditional stucco training",
+      "intangible",
+      "placements on real jobs"
+     ],
+     [
+      "Plaster workshop management",
+      "Trade school",
+      "tangible",
+      "apprentice contracts",
+      "intangible",
+      "a trade network that survives"
+     ],
+     [
+      "Owners of old houses",
+      "Plaster workshop management",
+      "intangible",
+      "photos and online review",
+      "intangible",
+      "lime care advice"
+     ],
+     [
+      "Renovators who subcontract",
+      "Plaster workshop management",
+      "intangible",
+      "schedule in a shared app",
+      "intangible",
+      "availability without delays"
+     ]
+    ],
+    "passos": [
+     "See what is under the render",
+     "Choose lime or plaster for the wall",
+     "Make samples with the client",
+     "Teach the trade on site"
+    ],
+    "centre": "Plaster workshop management",
+    "bona": "Treat every old wall with the material it needs and pass the trade on to apprentices."
+   }
+  },
+  {
+   "id": "4332_instalador_de_ventanas_y_carpinteria",
+   "cnae": "43.32",
+   "classe": "Instalación de carpintería",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🪟",
+   "paraules": "ventanas, puertas, armarios, montaje, toma de medidas, herrajes, finestres, portes, armaris, muntatge, presa de mides, ferramenta",
+   "veda": {
+    "clau": [
+     "**Interiorista → client: l'instal·lador que remata bé.** Torna un projecte encarregat.",
+     "**Fàbrica → equip: la formació homologada.** Tornen les incidències de fàbrica.",
+     "**Client → equip: la ressenya.** Torna el consell de manteniment."
+    ],
+    "falta": [
+     "Qui paga una finestra mal mesurada",
+     "El reciclatge de les finestres velles"
+    ],
+    "preguntes": [
+     "Quina part de la feina és finestres i quina cuines?",
+     "Quant triga la fàbrica?",
+     "Qui us recomana?"
+    ],
+    "senyals": [
+     "Cap finestra tornada per mida",
+     "Els interioristes repeteixen",
+     "Les ressenyes parlen dels remats"
+    ]
+   },
+   "es": {
+    "nom": "Instalador de ventanas y carpintería",
+    "diu": "Para una empresa pequeña que mide, pide y monta ventanas, puertas y armarios, y monta muebles de cocina para tiendas.",
+    "roles": [
+     "Gerencia del instalador de carpintería",
+     "Clientes que cambian ventanas",
+     "Fábrica de ventanas de PVC y aluminio",
+     "Equipo de montadores",
+     "Interioristas que recomiendan",
+     "Tiendas de cocinas que subcontratan",
+     "Ayuntamiento que autoriza el cambio de fachada"
+    ],
+    "pairs": [
+     [
+      "Clientes que cambian ventanas",
+      "Gerencia del instalador de carpintería",
+      "tangible",
+      "pedido de ventanas a medida",
+      "tangible",
+      "montaje con garantía"
+     ],
+     [
+      "Gerencia del instalador de carpintería",
+      "Fábrica de ventanas de PVC y aluminio",
+      "tangible",
+      "medidas en datos digitales",
+      "tangible",
+      "ventanas fabricadas y transporte a obra"
+     ],
+     [
+      "Fábrica de ventanas de PVC y aluminio",
+      "Gerencia del instalador de carpintería",
+      "intangible",
+      "formación de montador homologado",
+      "intangible",
+      "incidencias de fábrica detectadas"
+     ],
+     [
+      "Gerencia del instalador de carpintería",
+      "Equipo de montadores",
+      "tangible",
+      "sueldo y herramientas",
+      "intangible",
+      "remates limpios y fotos"
+     ],
+     [
+      "Interioristas que recomiendan",
+      "Clientes que cambian ventanas",
+      "intangible",
+      "el instalador que remata bien",
+      "tangible",
+      "proyecto de interiorismo encargado"
+     ],
+     [
+      "Tiendas de cocinas que subcontratan",
+      "Gerencia del instalador de carpintería",
+      "tangible",
+      "montaje de muebles de cocina",
+      "tangible",
+      "factura por cocina montada"
+     ],
+     [
+      "Ayuntamiento que autoriza el cambio de fachada",
+      "Clientes que cambian ventanas",
+      "tangible",
+      "licencia de obra menor de fachada",
+      "tangible",
+      "solicitud y tasa"
+     ],
+     [
+      "Clientes que cambian ventanas",
+      "Equipo de montadores",
+      "intangible",
+      "reseña del montaje en redes",
+      "intangible",
+      "consejo de mantenimiento de herrajes"
+     ],
+     [
+      "Equipo de montadores",
+      "Interioristas que recomiendan",
+      "intangible",
+      "colaboración en huecos difíciles",
+      "intangible",
+      "diseños que se pueden montar"
+     ]
+    ],
+    "passos": [
+     "Tomar medidas exactas en casa",
+     "Comprobar si la fachada pide licencia",
+     "Pedir a fábrica con plazo",
+     "Montar y rematar en un día"
+    ],
+    "centre": "Gerencia del instalador de carpintería",
+    "bona": "Que la medida se tome una vez y bien: una ventana mal medida es una semana perdida."
+   },
+   "ca": {
+    "nom": "Instal·lador de finestres i fusteria",
+    "diu": "Per a una empresa petita que pren mides, demana i munta finestres, portes i armaris, i munta mobles de cuina per a botigues.",
+    "roles": [
+     "Gerència de l'instal·lador de fusteria",
+     "Clients que canvien finestres",
+     "Fàbrica de finestres de PVC i alumini",
+     "Equip de muntadors",
+     "Interioristes que recomanen",
+     "Botigues de cuines que subcontracten",
+     "Ajuntament que autoritza el canvi de façana"
+    ],
+    "pairs": [
+     [
+      "Clients que canvien finestres",
+      "Gerència de l'instal·lador de fusteria",
+      "tangible",
+      "comanda de finestres a mida",
+      "tangible",
+      "muntatge amb garantia"
+     ],
+     [
+      "Gerència de l'instal·lador de fusteria",
+      "Fàbrica de finestres de PVC i alumini",
+      "tangible",
+      "mides en dades digitals",
+      "tangible",
+      "finestres fabricades i transport a l'obra"
+     ],
+     [
+      "Fàbrica de finestres de PVC i alumini",
+      "Gerència de l'instal·lador de fusteria",
+      "intangible",
+      "formació de muntador homologat",
+      "intangible",
+      "incidències de fàbrica detectades"
+     ],
+     [
+      "Gerència de l'instal·lador de fusteria",
+      "Equip de muntadors",
+      "tangible",
+      "sou i eines",
+      "intangible",
+      "remats nets i fotos"
+     ],
+     [
+      "Interioristes que recomanen",
+      "Clients que canvien finestres",
+      "intangible",
+      "l'instal·lador que remata bé",
+      "tangible",
+      "projecte d'interiorisme encarregat"
+     ],
+     [
+      "Botigues de cuines que subcontracten",
+      "Gerència de l'instal·lador de fusteria",
+      "tangible",
+      "muntatge de mobles de cuina",
+      "tangible",
+      "factura per cuina muntada"
+     ],
+     [
+      "Ajuntament que autoritza el canvi de façana",
+      "Clients que canvien finestres",
+      "tangible",
+      "llicència d'obra menor de façana",
+      "tangible",
+      "sol·licitud i taxa"
+     ],
+     [
+      "Clients que canvien finestres",
+      "Equip de muntadors",
+      "intangible",
+      "ressenya del muntatge a les xarxes",
+      "intangible",
+      "consell de manteniment de la ferramenta"
+     ],
+     [
+      "Equip de muntadors",
+      "Interioristes que recomanen",
+      "intangible",
+      "col·laboració en forats difícils",
+      "intangible",
+      "dissenys que es poden muntar"
+     ]
+    ],
+    "passos": [
+     "Prendre mides exactes a casa",
+     "Comprovar si la façana demana llicència",
+     "Demanar a fàbrica amb termini",
+     "Muntar i rematar en un dia"
+    ],
+    "centre": "Gerència de l'instal·lador de fusteria",
+    "bona": "Que la mida es prengui una vegada i bé: una finestra mal mesurada és una setmana perduda."
+   },
+   "en": {
+    "nom": "Window and joinery fitter",
+    "diu": "For a small firm that measures, orders and fits windows, doors and wardrobes, and assembles kitchens for retailers.",
+    "roles": [
+     "Joinery fitter management",
+     "Customers replacing windows",
+     "PVC and aluminium window factory",
+     "Fitting crew",
+     "Interior designers who recommend",
+     "Kitchen shops that subcontract",
+     "Council approving façade changes"
+    ],
+    "pairs": [
+     [
+      "Customers replacing windows",
+      "Joinery fitter management",
+      "tangible",
+      "made-to-measure window order",
+      "tangible",
+      "fitting with guarantee"
+     ],
+     [
+      "Joinery fitter management",
+      "PVC and aluminium window factory",
+      "tangible",
+      "measurements as digital data",
+      "tangible",
+      "windows made and delivered to site"
+     ],
+     [
+      "PVC and aluminium window factory",
+      "Joinery fitter management",
+      "intangible",
+      "approved fitter training",
+      "intangible",
+      "factory defects reported"
+     ],
+     [
+      "Joinery fitter management",
+      "Fitting crew",
+      "tangible",
+      "wages and tools",
+      "intangible",
+      "clean finishes and photos"
+     ],
+     [
+      "Interior designers who recommend",
+      "Customers replacing windows",
+      "intangible",
+      "the fitter who finishes well",
+      "tangible",
+      "interior design commission"
+     ],
+     [
+      "Kitchen shops that subcontract",
+      "Joinery fitter management",
+      "tangible",
+      "kitchen assembly jobs",
+      "tangible",
+      "invoice per kitchen fitted"
+     ],
+     [
+      "Council approving façade changes",
+      "Customers replacing windows",
+      "tangible",
+      "minor works licence for the façade",
+      "tangible",
+      "application and fee"
+     ],
+     [
+      "Customers replacing windows",
+      "Fitting crew",
+      "intangible",
+      "online review of the fitting",
+      "intangible",
+      "hardware care advice"
+     ],
+     [
+      "Fitting crew",
+      "Interior designers who recommend",
+      "intangible",
+      "help with awkward openings",
+      "intangible",
+      "designs that can be fitted"
+     ]
+    ],
+    "passos": [
+     "Take exact measurements at home",
+     "Check whether the façade needs a licence",
+     "Order from the factory with a date",
+     "Fit and finish in one day"
+    ],
+    "centre": "Joinery fitter management",
+    "bona": "Measure once and right: a mismeasured window costs a week."
+   }
+  },
+  {
+   "id": "4333_colocador_de_pavimentos_y_alicatados",
+   "cnae": "43.33",
+   "classe": "Revestimiento de suelos y paredes",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🧩",
+   "paraules": "baldosa, alicatado, solado, gran formato, juntas, despiece, rajola, enrajolat, paviment, gran format, junts, especejament",
+   "veda": {
+    "clau": [
+     "**Botiga de ceràmica → soladors: els clients derivats.** Torna el consell de quina peça es col·loca bé.",
+     "**Fàbrica → botiga: la formació en gran format.** Tornen les dades de trencaments.",
+     "**Interiorista → client: el material i l'especejament.** Torna l'encàrrec de disseny."
+    ],
+    "falta": [
+     "Qui paga les peces que es trenquen",
+     "La runa del terra vell"
+    ],
+    "preguntes": [
+     "Quina part dels clients us arriba de la botiga?",
+     "Qui decideix l'especejament?",
+     "Com treballeu el gran format?"
+    ],
+    "senyals": [
+     "Cap peça repicada a la vista",
+     "La botiga deriva cada mes",
+     "Les ressenyes ensenyen el bany"
+    ]
+   },
+   "es": {
+    "nom": "Colocador de pavimentos y alicatados",
+    "diu": "Para un equipo pequeño de soladores que coloca suelos y alicata baños y cocinas para particulares, tiendas de cerámica y reformistas.",
+    "roles": [
+     "Gerencia del equipo de soladores",
+     "Particulares clientes que reforman",
+     "Tienda de cerámica que deriva clientes",
+     "Fábrica de cerámica",
+     "Equipo de soladores y alicatadores",
+     "Reformistas que subcontratan",
+     "Interiorista prescriptora"
+    ],
+    "pairs": [
+     [
+      "Particulares clientes que reforman",
+      "Gerencia del equipo de soladores",
+      "tangible",
+      "reforma de baño y cocina",
+      "tangible",
+      "colocación a escuadra y factura"
+     ],
+     [
+      "Tienda de cerámica que deriva clientes",
+      "Particulares clientes que reforman",
+      "tangible",
+      "baldosas elegidas y pedido",
+      "tangible",
+      "pago en tienda"
+     ],
+     [
+      "Tienda de cerámica que deriva clientes",
+      "Gerencia del equipo de soladores",
+      "intangible",
+      "clientes derivados en colaboración",
+      "intangible",
+      "consejo de qué pieza se coloca bien"
+     ],
+     [
+      "Fábrica de cerámica",
+      "Tienda de cerámica que deriva clientes",
+      "intangible",
+      "formación en gran formato",
+      "intangible",
+      "datos de roturas y quejas"
+     ],
+     [
+      "Gerencia del equipo de soladores",
+      "Equipo de soladores y alicatadores",
+      "tangible",
+      "sueldo por metro",
+      "intangible",
+      "planos de despiece cuidados"
+     ],
+     [
+      "Reformistas que subcontratan",
+      "Gerencia del equipo de soladores",
+      "tangible",
+      "contrato de suelos de la obra",
+      "tangible",
+      "suelos nivelados y entregados"
+     ],
+     [
+      "Interiorista prescriptora",
+      "Particulares clientes que reforman",
+      "intangible",
+      "materiales y despiece",
+      "tangible",
+      "encargo de diseño"
+     ],
+     [
+      "Equipo de soladores y alicatadores",
+      "Interiorista prescriptora",
+      "intangible",
+      "lo que el suelo viejo esconde",
+      "intangible",
+      "diseño ajustado a la obra"
+     ],
+     [
+      "Particulares clientes que reforman",
+      "Gerencia del equipo de soladores",
+      "intangible",
+      "reseña con fotos en redes",
+      "intangible",
+      "consejo de limpieza de juntas"
+     ]
+    ],
+    "passos": [
+     "Ver el suelo viejo antes de presupuestar",
+     "Hacer el despiece con el cliente",
+     "Pedir un poco más de pieza",
+     "Entregar con consejo de limpieza"
+    ],
+    "centre": "Gerencia del equipo de soladores",
+    "bona": "Que el despiece se decida con el cliente antes de cortar la primera pieza."
+   },
+   "ca": {
+    "nom": "Col·locador de paviments i enrajolats",
+    "diu": "Per a un equip petit de soladors que col·loca terres i enrajola banys i cuines per a particulars, botigues de ceràmica i reformistes.",
+    "roles": [
+     "Gerència de l'equip de soladors",
+     "Particulars clients que reformen",
+     "Botiga de ceràmica que deriva clients",
+     "Fàbrica de ceràmica",
+     "Equip de soladors i enrajoladors",
+     "Reformistes que subcontracten",
+     "Interiorista prescriptora"
+    ],
+    "pairs": [
+     [
+      "Particulars clients que reformen",
+      "Gerència de l'equip de soladors",
+      "tangible",
+      "reforma de bany i cuina",
+      "tangible",
+      "col·locació a escaire i factura"
+     ],
+     [
+      "Botiga de ceràmica que deriva clients",
+      "Particulars clients que reformen",
+      "tangible",
+      "rajoles triades i comanda",
+      "tangible",
+      "pagament a la botiga"
+     ],
+     [
+      "Botiga de ceràmica que deriva clients",
+      "Gerència de l'equip de soladors",
+      "intangible",
+      "clients derivats en col·laboració",
+      "intangible",
+      "consell de quina peça es col·loca bé"
+     ],
+     [
+      "Fàbrica de ceràmica",
+      "Botiga de ceràmica que deriva clients",
+      "intangible",
+      "formació en gran format",
+      "intangible",
+      "dades de trencaments i queixes"
+     ],
+     [
+      "Gerència de l'equip de soladors",
+      "Equip de soladors i enrajoladors",
+      "tangible",
+      "sou per metre",
+      "intangible",
+      "plànols d'especejament acurats"
+     ],
+     [
+      "Reformistes que subcontracten",
+      "Gerència de l'equip de soladors",
+      "tangible",
+      "contracte de terres de l'obra",
+      "tangible",
+      "terres anivellats i lliurats"
+     ],
+     [
+      "Interiorista prescriptora",
+      "Particulars clients que reformen",
+      "intangible",
+      "materials i especejament",
+      "tangible",
+      "encàrrec de disseny"
+     ],
+     [
+      "Equip de soladors i enrajoladors",
+      "Interiorista prescriptora",
+      "intangible",
+      "el que el terra vell amaga",
+      "intangible",
+      "disseny ajustat a l'obra"
+     ],
+     [
+      "Particulars clients que reformen",
+      "Gerència de l'equip de soladors",
+      "intangible",
+      "ressenya amb fotos a les xarxes",
+      "intangible",
+      "consell de neteja de junts"
+     ]
+    ],
+    "passos": [
+     "Veure el terra vell abans de pressupostar",
+     "Fer l'especejament amb el client",
+     "Demanar una mica més de peça",
+     "Lliurar amb consell de neteja"
+    ],
+    "centre": "Gerència de l'equip de soladors",
+    "bona": "Que l'especejament es decideixi amb el client abans de tallar la primera peça."
+   },
+   "en": {
+    "nom": "Tiler and floor layer",
+    "diu": "For a small tiling crew laying floors and tiling bathrooms and kitchens for households, tile shops and renovators.",
+    "roles": [
+     "Tiling crew management",
+     "Households renovating",
+     "Tile shop referring customers",
+     "Ceramics factory",
+     "Floor and wall tilers",
+     "Renovators who subcontract",
+     "Prescribing interior designer"
+    ],
+    "pairs": [
+     [
+      "Households renovating",
+      "Tiling crew management",
+      "tangible",
+      "bathroom and kitchen job",
+      "tangible",
+      "square laying and invoice"
+     ],
+     [
+      "Tile shop referring customers",
+      "Households renovating",
+      "tangible",
+      "chosen tiles and order",
+      "tangible",
+      "payment in store"
+     ],
+     [
+      "Tile shop referring customers",
+      "Tiling crew management",
+      "intangible",
+      "customers referred in partnership",
+      "intangible",
+      "advice on which tile lays well"
+     ],
+     [
+      "Ceramics factory",
+      "Tile shop referring customers",
+      "intangible",
+      "large-format training",
+      "intangible",
+      "breakage and complaint data"
+     ],
+     [
+      "Tiling crew management",
+      "Floor and wall tilers",
+      "tangible",
+      "pay per square metre",
+      "intangible",
+      "careful tile layouts"
+     ],
+     [
+      "Renovators who subcontract",
+      "Tiling crew management",
+      "tangible",
+      "flooring contract",
+      "tangible",
+      "level floors handed over"
+     ],
+     [
+      "Prescribing interior designer",
+      "Households renovating",
+      "intangible",
+      "materials and layout",
+      "tangible",
+      "design commission"
+     ],
+     [
+      "Floor and wall tilers",
+      "Prescribing interior designer",
+      "intangible",
+      "what the old floor hides",
+      "intangible",
+      "design adjusted to the site"
+     ],
+     [
+      "Households renovating",
+      "Tiling crew management",
+      "intangible",
+      "online review with photos",
+      "intangible",
+      "grout cleaning advice"
+     ]
+    ],
+    "passos": [
+     "Inspect the old floor before quoting",
+     "Plan the layout with the client",
+     "Order a little extra tile",
+     "Hand over with cleaning advice"
+    ],
+    "centre": "Tiling crew management",
+    "bona": "Agree the layout with the client before cutting the first tile."
+   }
+  },
+  {
+   "id": "4334_empresa_de_pintura_de_pisos_y_fachadas",
+   "cnae": "43.34",
+   "classe": "Pintura y acristalamiento",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🎨",
+   "paraules": "pintura, fachada, andamio, color, plástica, esmalte, pintor, pintura, façana, bastida, color, plàstic, esmalt, pintor",
+   "veda": {
+    "clau": [
+     "**Administrador → comunitat: pressupostos comparables.** La junta decideix tranquil·la.",
+     "**Arquitecta → comunitat: la inspecció tècnica.** Converteix l'obra en obligatòria.",
+     "**Pintor → particular: el consell de colors.** Torna la ressenya amb fotos."
+    ],
+    "falta": [
+     "Qui paga si plou el dia que es pinta la façana",
+     "El color que vol l'ajuntament al nucli antic"
+    ],
+    "preguntes": [
+     "Quina part de la feina són façanes i quina pisos?",
+     "Qui us porta les comunitats?",
+     "Com aviseu els veïns?"
+    ],
+    "senyals": [
+     "Cap queixa de taques",
+     "Els administradors repeteixen",
+     "Les juntes aproven a la primera"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de pintura de pisos y fachadas",
+    "diu": "Para una empresa pequeña de pintores que pinta pisos para particulares y fachadas para comunidades de vecinos.",
+    "roles": [
+     "Gerencia de la empresa de pintura",
+     "Comunidades de vecinos con fachada",
+     "Administradores de fincas prescriptores",
+     "Particulares clientes que pintan el piso",
+     "Equipo de pintores",
+     "Tienda de pinturas y material",
+     "Arquitecta de la inspección técnica del edificio"
+    ],
+    "pairs": [
+     [
+      "Comunidades de vecinos con fachada",
+      "Gerencia de la empresa de pintura",
+      "tangible",
+      "contrato de pintura de fachada",
+      "tangible",
+      "fachada entregada con garantía"
+     ],
+     [
+      "Administradores de fincas prescriptores",
+      "Comunidades de vecinos con fachada",
+      "intangible",
+      "presupuestos digitales comparables",
+      "intangible",
+      "junta que decide tranquila"
+     ],
+     [
+      "Particulares clientes que pintan el piso",
+      "Gerencia de la empresa de pintura",
+      "tangible",
+      "encargo de pintar el piso en una semana",
+      "tangible",
+      "piso limpio y factura"
+     ],
+     [
+      "Tienda de pinturas y material",
+      "Gerencia de la empresa de pintura",
+      "tangible",
+      "producción del color al momento",
+      "tangible",
+      "pago y descuento de oficio"
+     ],
+     [
+      "Tienda de pinturas y material",
+      "Equipo de pintores",
+      "intangible",
+      "formación en pinturas al agua",
+      "intangible",
+      "lo que funciona en obra"
+     ],
+     [
+      "Gerencia de la empresa de pintura",
+      "Equipo de pintores",
+      "tangible",
+      "sueldo y protección en altura",
+      "intangible",
+      "cuidado de muebles y suelos"
+     ],
+     [
+      "Arquitecta de la inspección técnica del edificio",
+      "Comunidades de vecinos con fachada",
+      "intangible",
+      "informe de la inspección técnica",
+      "tangible",
+      "honorarios y obra obligatoria"
+     ],
+     [
+      "Equipo de pintores",
+      "Particulares clientes que pintan el piso",
+      "intangible",
+      "consejo de colores y acabados",
+      "intangible",
+      "reseña con fotos del piso"
+     ],
+     [
+      "Gerencia de la empresa de pintura",
+      "Administradores de fincas prescriptores",
+      "intangible",
+      "comunicación de avance a los vecinos",
+      "intangible",
+      "nuevas comunidades"
+     ]
+    ],
+    "passos": [
+     "Leer el informe de la inspección",
+     "Pasar presupuesto comparable",
+     "Proteger muebles y vecinos",
+     "Entregar con la garantía escrita"
+    ],
+    "centre": "Gerencia de la empresa de pintura",
+    "bona": "Que la junta reciba presupuestos que se puedan comparar y los vecinos sepan cada semana cómo va."
+   },
+   "ca": {
+    "nom": "Empresa de pintura de pisos i façanes",
+    "diu": "Per a una empresa petita de pintors que pinta pisos per a particulars i façanes per a comunitats de veïns.",
+    "roles": [
+     "Gerència de l'empresa de pintura",
+     "Comunitats de veïns amb façana",
+     "Administradors de finques prescriptors",
+     "Particulars clients que pinten el pis",
+     "Equip de pintors",
+     "Botiga de pintures i material",
+     "Arquitecta de la inspecció tècnica de l'edifici"
+    ],
+    "pairs": [
+     [
+      "Comunitats de veïns amb façana",
+      "Gerència de l'empresa de pintura",
+      "tangible",
+      "contracte de pintura de façana",
+      "tangible",
+      "façana lliurada amb garantia"
+     ],
+     [
+      "Administradors de finques prescriptors",
+      "Comunitats de veïns amb façana",
+      "intangible",
+      "pressupostos digitals comparables",
+      "intangible",
+      "junta que decideix tranquil·la"
+     ],
+     [
+      "Particulars clients que pinten el pis",
+      "Gerència de l'empresa de pintura",
+      "tangible",
+      "encàrrec de pintar el pis en una setmana",
+      "tangible",
+      "pis net i factura"
+     ],
+     [
+      "Botiga de pintures i material",
+      "Gerència de l'empresa de pintura",
+      "tangible",
+      "producció del color al moment",
+      "tangible",
+      "pagament i descompte d'ofici"
+     ],
+     [
+      "Botiga de pintures i material",
+      "Equip de pintors",
+      "intangible",
+      "formació en pintures a l'aigua",
+      "intangible",
+      "el que funciona a l'obra"
+     ],
+     [
+      "Gerència de l'empresa de pintura",
+      "Equip de pintors",
+      "tangible",
+      "sou i protecció en alçada",
+      "intangible",
+      "cura de mobles i terres"
+     ],
+     [
+      "Arquitecta de la inspecció tècnica de l'edifici",
+      "Comunitats de veïns amb façana",
+      "intangible",
+      "informe de la inspecció tècnica",
+      "tangible",
+      "honoraris i obra obligatòria"
+     ],
+     [
+      "Equip de pintors",
+      "Particulars clients que pinten el pis",
+      "intangible",
+      "consell de colors i acabats",
+      "intangible",
+      "ressenya amb fotos del pis"
+     ],
+     [
+      "Gerència de l'empresa de pintura",
+      "Administradors de finques prescriptors",
+      "intangible",
+      "comunicació d'avenç als veïns",
+      "intangible",
+      "noves comunitats"
+     ]
+    ],
+    "passos": [
+     "Llegir l'informe de la inspecció",
+     "Passar pressupost comparable",
+     "Protegir mobles i veïns",
+     "Lliurar amb la garantia escrita"
+    ],
+    "centre": "Gerència de l'empresa de pintura",
+    "bona": "Que la junta rebi pressupostos que es puguin comparar i els veïns sàpiguen cada setmana com va."
+   },
+   "en": {
+    "nom": "Flat and façade painting firm",
+    "diu": "For a small painting firm that paints flats for households and façades for residential buildings.",
+    "roles": [
+     "Painting firm management",
+     "Residential buildings with a façade",
+     "Prescribing property managers",
+     "Households painting their flat",
+     "Painters",
+     "Paint and materials shop",
+     "Architect doing the building inspection"
+    ],
+    "pairs": [
+     [
+      "Residential buildings with a façade",
+      "Painting firm management",
+      "tangible",
+      "façade painting contract",
+      "tangible",
+      "façade handed over with guarantee"
+     ],
+     [
+      "Prescribing property managers",
+      "Residential buildings with a façade",
+      "intangible",
+      "comparable digital quotes",
+      "intangible",
+      "a committee that decides calmly"
+     ],
+     [
+      "Households painting their flat",
+      "Painting firm management",
+      "tangible",
+      "flat painted within a week",
+      "tangible",
+      "clean flat and invoice"
+     ],
+     [
+      "Paint and materials shop",
+      "Painting firm management",
+      "tangible",
+      "colour mixed on the spot",
+      "tangible",
+      "payment and trade discount"
+     ],
+     [
+      "Paint and materials shop",
+      "Painters",
+      "intangible",
+      "water-based paint training",
+      "intangible",
+      "what works on site"
+     ],
+     [
+      "Painting firm management",
+      "Painters",
+      "tangible",
+      "wages and fall protection",
+      "intangible",
+      "care of furniture and floors"
+     ],
+     [
+      "Architect doing the building inspection",
+      "Residential buildings with a façade",
+      "intangible",
+      "building inspection report",
+      "tangible",
+      "fees and mandatory works"
+     ],
+     [
+      "Painters",
+      "Households painting their flat",
+      "intangible",
+      "advice on colours and finishes",
+      "intangible",
+      "review with photos of the flat"
+     ],
+     [
+      "Painting firm management",
+      "Prescribing property managers",
+      "intangible",
+      "progress communicated to residents",
+      "intangible",
+      "new buildings"
+     ]
+    ],
+    "passos": [
+     "Read the inspection report",
+     "Send a comparable quote",
+     "Protect furniture and residents",
+     "Hand over with a written guarantee"
+    ],
+    "centre": "Painting firm management",
+    "bona": "Give the committee quotes it can compare and tell residents weekly how it is going."
+   }
+  },
+  {
+   "id": "4335_montador_de_pladur_y_techos_acusticos",
+   "cnae": "43.35",
+   "classe": "Otros acabados de edificios",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "📐",
+   "paraules": "pladur, falso techo, tabique, perfiles, acústica, local, placa, fals sostre, envà, perfils, acústica, local",
+   "veda": {
+    "clau": [
+     "**Enginyeria acústica → local: el sostre adequat.** Els veïns no es queixen del soroll.",
+     "**Empresa → tècnic municipal: el certificat de foc.** Sense ell no hi ha llicència.",
+     "**Local → altres locals: la recomanació.** Torna l'obra nocturna que no fa tancar."
+    ],
+    "falta": [
+     "Qui paga quan la inspecció demana refer un sostre",
+     "Els veïns de dalt del local"
+    ],
+    "preguntes": [
+     "Quina part de la feina és obra nova i quina locals?",
+     "Qui us demana l'estudi acústic?",
+     "Treballeu de nit?"
+    ],
+    "senyals": [
+     "Cap inspecció suspesa",
+     "Els locals obren el dia previst",
+     "Les acústiques us recomanen"
+    ]
+   },
+   "es": {
+    "nom": "Montador de pladur y techos acústicos",
+    "diu": "Para una empresa pequeña que levanta tabiques de placa, falsos techos y techos acústicos en obras nuevas y en locales que se reforman.",
+    "roles": [
+     "Gerencia de la empresa de pladur",
+     "Constructoras y promotoras",
+     "Locales comerciales que se reforman",
+     "Equipo de montadores de placa",
+     "Distribuidor de placas y perfiles",
+     "Ingeniería acústica prescriptora",
+     "Técnico municipal de licencias de actividad"
+    ],
+    "pairs": [
+     [
+      "Constructoras y promotoras",
+      "Gerencia de la empresa de pladur",
+      "tangible",
+      "subcontrata de tabiquería por planta",
+      "tangible",
+      "plantas cerradas y certificación"
+     ],
+     [
+      "Locales comerciales que se reforman",
+      "Gerencia de la empresa de pladur",
+      "tangible",
+      "reforma rápida de local",
+      "tangible",
+      "local listo para abrir"
+     ],
+     [
+      "Distribuidor de placas y perfiles",
+      "Gerencia de la empresa de pladur",
+      "tangible",
+      "suministro de placas a obra",
+      "tangible",
+      "pago y crédito comercial"
+     ],
+     [
+      "Gerencia de la empresa de pladur",
+      "Equipo de montadores de placa",
+      "tangible",
+      "sueldo por horas o por metro",
+      "intangible",
+      "trucos de montaje que se enseñan"
+     ],
+     [
+      "Ingeniería acústica prescriptora",
+      "Locales comerciales que se reforman",
+      "intangible",
+      "techos acústicos adecuados",
+      "tangible",
+      "estudio acústico encargado"
+     ],
+     [
+      "Equipo de montadores de placa",
+      "Ingeniería acústica prescriptora",
+      "intangible",
+      "medidas de calidad tras el montaje",
+      "intangible",
+      "soluciones de diseño montables"
+     ],
+     [
+      "Técnico municipal de licencias de actividad",
+      "Locales comerciales que se reforman",
+      "tangible",
+      "licencia de actividad y normativa de fuego",
+      "tangible",
+      "solicitud y tasa"
+     ],
+     [
+      "Gerencia de la empresa de pladur",
+      "Técnico municipal de licencias de actividad",
+      "intangible",
+      "certificado de resistencia al fuego",
+      "intangible",
+      "inspección aprobada"
+     ],
+     [
+      "Locales comerciales que se reforman",
+      "Gerencia de la empresa de pladur",
+      "intangible",
+      "recomendación a otros locales",
+      "intangible",
+      "obra nocturna comunicada a vecinos"
+     ],
+     [
+      "Ingeniería acústica prescriptora",
+      "Gerencia de la empresa de pladur",
+      "intangible",
+      "datos acústicos del local",
+      "intangible",
+      "montaje fiel al estudio"
+     ]
+    ],
+    "passos": [
+     "Leer la licencia de actividad",
+     "Pedir el estudio acústico si hace falta",
+     "Montar fuera del horario del local",
+     "Entregar los certificados de fuego"
+    ],
+    "centre": "Gerencia de la empresa de pladur",
+    "bona": "Que el local tenga el certificado de fuego y el estudio acústico antes de la inspección, no después."
+   },
+   "ca": {
+    "nom": "Muntador de pladur i sostres acústics",
+    "diu": "Per a una empresa petita que aixeca envans de placa, falsos sostres i sostres acústics en obres noves i en locals que es reformen.",
+    "roles": [
+     "Gerència de l'empresa de pladur",
+     "Constructores i promotores",
+     "Locals comercials que es reformen",
+     "Equip de muntadors de placa",
+     "Distribuïdor de plaques i perfils",
+     "Enginyeria acústica prescriptora",
+     "Tècnic municipal de llicències d'activitat"
+    ],
+    "pairs": [
+     [
+      "Constructores i promotores",
+      "Gerència de l'empresa de pladur",
+      "tangible",
+      "subcontracta d'envans per planta",
+      "tangible",
+      "plantes tancades i certificació"
+     ],
+     [
+      "Locals comercials que es reformen",
+      "Gerència de l'empresa de pladur",
+      "tangible",
+      "reforma ràpida de local",
+      "tangible",
+      "local a punt per obrir"
+     ],
+     [
+      "Distribuïdor de plaques i perfils",
+      "Gerència de l'empresa de pladur",
+      "tangible",
+      "subministrament de plaques a l'obra",
+      "tangible",
+      "pagament i crèdit comercial"
+     ],
+     [
+      "Gerència de l'empresa de pladur",
+      "Equip de muntadors de placa",
+      "tangible",
+      "sou per hores o per metre",
+      "intangible",
+      "trucs de muntatge que s'ensenyen"
+     ],
+     [
+      "Enginyeria acústica prescriptora",
+      "Locals comercials que es reformen",
+      "intangible",
+      "sostres acústics adequats",
+      "tangible",
+      "estudi acústic encarregat"
+     ],
+     [
+      "Equip de muntadors de placa",
+      "Enginyeria acústica prescriptora",
+      "intangible",
+      "mesures de qualitat després del muntatge",
+      "intangible",
+      "solucions de disseny muntables"
+     ],
+     [
+      "Tècnic municipal de llicències d'activitat",
+      "Locals comercials que es reformen",
+      "tangible",
+      "llicència d'activitat i normativa de foc",
+      "tangible",
+      "sol·licitud i taxa"
+     ],
+     [
+      "Gerència de l'empresa de pladur",
+      "Tècnic municipal de llicències d'activitat",
+      "intangible",
+      "certificat de resistència al foc",
+      "intangible",
+      "inspecció aprovada"
+     ],
+     [
+      "Locals comercials que es reformen",
+      "Gerència de l'empresa de pladur",
+      "intangible",
+      "recomanació a altres locals",
+      "intangible",
+      "obra nocturna comunicada als veïns"
+     ],
+     [
+      "Enginyeria acústica prescriptora",
+      "Gerència de l'empresa de pladur",
+      "intangible",
+      "dades acústiques del local",
+      "intangible",
+      "muntatge fidel a l'estudi"
+     ]
+    ],
+    "passos": [
+     "Llegir la llicència d'activitat",
+     "Demanar l'estudi acústic si cal",
+     "Muntar fora de l'horari del local",
+     "Lliurar els certificats de foc"
+    ],
+    "centre": "Gerència de l'empresa de pladur",
+    "bona": "Que el local tingui el certificat de foc i l'estudi acústic abans de la inspecció, no després."
+   },
+   "en": {
+    "nom": "Drywall and acoustic ceiling fitter",
+    "diu": "For a small firm that builds drywall partitions, suspended and acoustic ceilings in new builds and shop refits.",
+    "roles": [
+     "Drywall firm management",
+     "Builders and developers",
+     "Shops and restaurants refitting",
+     "Board fitters",
+     "Board and profile distributor",
+     "Prescribing acoustic engineers",
+     "Council activity licence officer"
+    ],
+    "pairs": [
+     [
+      "Builders and developers",
+      "Drywall firm management",
+      "tangible",
+      "partitions subcontract per floor",
+      "tangible",
+      "floors closed and certified"
+     ],
+     [
+      "Shops and restaurants refitting",
+      "Drywall firm management",
+      "tangible",
+      "fast shop refit",
+      "tangible",
+      "shop ready to open"
+     ],
+     [
+      "Board and profile distributor",
+      "Drywall firm management",
+      "tangible",
+      "boards delivered to site",
+      "tangible",
+      "payment and trade credit"
+     ],
+     [
+      "Drywall firm management",
+      "Board fitters",
+      "tangible",
+      "hourly or per-metre pay",
+      "intangible",
+      "fitting tricks passed on"
+     ],
+     [
+      "Prescribing acoustic engineers",
+      "Shops and restaurants refitting",
+      "intangible",
+      "the right acoustic ceilings",
+      "tangible",
+      "acoustic study commission"
+     ],
+     [
+      "Board fitters",
+      "Prescribing acoustic engineers",
+      "intangible",
+      "quality readings after fitting",
+      "intangible",
+      "buildable design solutions"
+     ],
+     [
+      "Council activity licence officer",
+      "Shops and restaurants refitting",
+      "tangible",
+      "activity licence and fire rules",
+      "tangible",
+      "application and fee"
+     ],
+     [
+      "Drywall firm management",
+      "Council activity licence officer",
+      "intangible",
+      "fire resistance certificate",
+      "intangible",
+      "inspection passed"
+     ],
+     [
+      "Shops and restaurants refitting",
+      "Drywall firm management",
+      "intangible",
+      "word to other shops",
+      "intangible",
+      "night work communicated to residents"
+     ],
+     [
+      "Prescribing acoustic engineers",
+      "Drywall firm management",
+      "intangible",
+      "acoustic data for the shop",
+      "intangible",
+      "fitting true to the study"
+     ]
+    ],
+    "passos": [
+     "Read the activity licence",
+     "Commission the acoustic study if needed",
+     "Fit outside opening hours",
+     "Hand over the fire certificates"
+    ],
+    "centre": "Drywall firm management",
+    "bona": "Have the fire certificate and acoustic study before the inspection, not after."
+   }
+  },
+  {
+   "id": "4341_empresa_de_cubiertas_y_tejados",
+   "cnae": "43.41",
+   "classe": "Construcción de cubiertas",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🏠",
+   "paraules": "tejado, teja, gotera, cubierta, chapa, temporal, línea de vida, teulada, teula, gotera, coberta, xapa, temporal",
+   "veda": {
+    "clau": [
+     "**Equip → arquitecte: l'estat real de les bigues.** La solució s'ajusta abans que caigui res.",
+     "**Empresa → asseguradora: els danys amb fotos.** Tornen més sinistres.",
+     "**Client → xarxes: la ressenya després de la tempesta.** Torna l'avís abans de les pluges."
+    ],
+    "falta": [
+     "Qui paga la bastida quan la comunitat no es posa d'acord",
+     "Els nius i les teules antigues que es podrien reaprofitar"
+    ],
+    "preguntes": [
+     "Quina part de la feina són goteres i quina teulades senceres?",
+     "Quantes urgències us arriben d'asseguradores?",
+     "Com treballeu en alçada?"
+    ],
+    "senyals": [
+     "Cap accident en alçada",
+     "Les goteres no tornen",
+     "Les asseguradores assignen més"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de cubiertas y tejados",
+    "diu": "Para una empresa pequeña de tejadores que repara goteras, rehace tejados de comunidades y atiende siniestros de temporal.",
+    "roles": [
+     "Gerencia de la empresa de cubiertas",
+     "Propietarios clientes con goteras",
+     "Comunidades de vecinos que rehabilitan",
+     "Equipo de tejadores",
+     "Almacén de teja y material",
+     "Aseguradora que manda siniestros",
+     "Arquitecto técnico prescriptor"
+    ],
+    "pairs": [
+     [
+      "Propietarios clientes con goteras",
+      "Gerencia de la empresa de cubiertas",
+      "tangible",
+      "aviso de gotera",
+      "tangible",
+      "revisión y mantenimiento con fotos"
+     ],
+     [
+      "Comunidades de vecinos que rehabilitan",
+      "Gerencia de la empresa de cubiertas",
+      "tangible",
+      "rehabilitación de cubierta",
+      "tangible",
+      "tejado nuevo y garantía"
+     ],
+     [
+      "Aseguradora que manda siniestros",
+      "Gerencia de la empresa de cubiertas",
+      "tangible",
+      "partes de temporal",
+      "tangible",
+      "reparación a baremo y factura"
+     ],
+     [
+      "Almacén de teja y material",
+      "Gerencia de la empresa de cubiertas",
+      "tangible",
+      "teja, lámina y chapa",
+      "tangible",
+      "pago con crédito de temporada"
+     ],
+     [
+      "Gerencia de la empresa de cubiertas",
+      "Equipo de tejadores",
+      "tangible",
+      "sueldo, línea de vida y formación",
+      "intangible",
+      "fotos de lo que hay bajo la teja"
+     ],
+     [
+      "Arquitecto técnico prescriptor",
+      "Comunidades de vecinos que rehabilitan",
+      "intangible",
+      "la solución de cubierta",
+      "tangible",
+      "honorarios de dirección de obra"
+     ],
+     [
+      "Equipo de tejadores",
+      "Arquitecto técnico prescriptor",
+      "intangible",
+      "estado real de las vigas",
+      "intangible",
+      "diseño de solución ajustado"
+     ],
+     [
+      "Propietarios clientes con goteras",
+      "Gerencia de la empresa de cubiertas",
+      "intangible",
+      "reseña en redes tras la tormenta",
+      "intangible",
+      "aviso antes de las lluvias"
+     ],
+     [
+      "Gerencia de la empresa de cubiertas",
+      "Aseguradora que manda siniestros",
+      "intangible",
+      "datos de daños con fotos",
+      "intangible",
+      "más siniestros asignados"
+     ]
+    ],
+    "passos": [
+     "Subir con línea de vida",
+     "Fotografiar antes de tocar",
+     "Pasar la solución al técnico",
+     "Avisar a los clientes antes de las lluvias"
+    ],
+    "centre": "Gerencia de la empresa de cubiertas",
+    "bona": "Que nadie suba sin línea de vida y que cada tejado quede fotografiado antes y después."
+   },
+   "ca": {
+    "nom": "Empresa de cobertes i teulades",
+    "diu": "Per a una empresa petita de teuladers que repara goteres, refà teulades de comunitats i atén sinistres de temporal.",
+    "roles": [
+     "Gerència de l'empresa de cobertes",
+     "Propietaris clients amb goteres",
+     "Comunitats de veïns que rehabiliten",
+     "Equip de teuladers",
+     "Magatzem de teula i material",
+     "Asseguradora que envia sinistres",
+     "Arquitecte tècnic prescriptor"
+    ],
+    "pairs": [
+     [
+      "Propietaris clients amb goteres",
+      "Gerència de l'empresa de cobertes",
+      "tangible",
+      "avís de gotera",
+      "tangible",
+      "revisió i manteniment amb fotos"
+     ],
+     [
+      "Comunitats de veïns que rehabiliten",
+      "Gerència de l'empresa de cobertes",
+      "tangible",
+      "rehabilitació de coberta",
+      "tangible",
+      "teulada nova i garantia"
+     ],
+     [
+      "Asseguradora que envia sinistres",
+      "Gerència de l'empresa de cobertes",
+      "tangible",
+      "parts de temporal",
+      "tangible",
+      "reparació a barem i factura"
+     ],
+     [
+      "Magatzem de teula i material",
+      "Gerència de l'empresa de cobertes",
+      "tangible",
+      "teula, làmina i xapa",
+      "tangible",
+      "pagament amb crèdit de temporada"
+     ],
+     [
+      "Gerència de l'empresa de cobertes",
+      "Equip de teuladers",
+      "tangible",
+      "sou, línia de vida i formació",
+      "intangible",
+      "fotos del que hi ha sota la teula"
+     ],
+     [
+      "Arquitecte tècnic prescriptor",
+      "Comunitats de veïns que rehabiliten",
+      "intangible",
+      "la solució de coberta",
+      "tangible",
+      "honoraris de direcció d'obra"
+     ],
+     [
+      "Equip de teuladers",
+      "Arquitecte tècnic prescriptor",
+      "intangible",
+      "estat real de les bigues",
+      "intangible",
+      "disseny de solució ajustat"
+     ],
+     [
+      "Propietaris clients amb goteres",
+      "Gerència de l'empresa de cobertes",
+      "intangible",
+      "ressenya a les xarxes després de la tempesta",
+      "intangible",
+      "avís abans de les pluges"
+     ],
+     [
+      "Gerència de l'empresa de cobertes",
+      "Asseguradora que envia sinistres",
+      "intangible",
+      "dades de danys amb fotos",
+      "intangible",
+      "més sinistres assignats"
+     ]
+    ],
+    "passos": [
+     "Pujar amb línia de vida",
+     "Fotografiar abans de tocar",
+     "Passar la solució al tècnic",
+     "Avisar els clients abans de les pluges"
+    ],
+    "centre": "Gerència de l'empresa de cobertes",
+    "bona": "Que ningú no pugi sense línia de vida i que cada teulada quedi fotografiada abans i després."
+   },
+   "en": {
+    "nom": "Roofing contractor",
+    "diu": "For a small roofing firm that fixes leaks, re-roofs residential buildings and handles storm damage claims.",
+    "roles": [
+     "Roofing firm management",
+     "Owners with leaks",
+     "Buildings re-roofing",
+     "Roofers",
+     "Tile and materials supplier",
+     "Insurer sending claims",
+     "Prescribing building surveyor"
+    ],
+    "pairs": [
+     [
+      "Owners with leaks",
+      "Roofing firm management",
+      "tangible",
+      "leak call-out",
+      "tangible",
+      "inspection and upkeep with photos"
+     ],
+     [
+      "Buildings re-roofing",
+      "Roofing firm management",
+      "tangible",
+      "roof refurbishment",
+      "tangible",
+      "new roof and guarantee"
+     ],
+     [
+      "Insurer sending claims",
+      "Roofing firm management",
+      "tangible",
+      "storm claims",
+      "tangible",
+      "repair at set rates and invoice"
+     ],
+     [
+      "Tile and materials supplier",
+      "Roofing firm management",
+      "tangible",
+      "tiles, membrane and sheeting",
+      "tangible",
+      "payment on seasonal credit"
+     ],
+     [
+      "Roofing firm management",
+      "Roofers",
+      "tangible",
+      "wages, safety line and training",
+      "intangible",
+      "photos of what is under the tiles"
+     ],
+     [
+      "Prescribing building surveyor",
+      "Buildings re-roofing",
+      "intangible",
+      "the roofing solution",
+      "tangible",
+      "site supervision fees"
+     ],
+     [
+      "Roofers",
+      "Prescribing building surveyor",
+      "intangible",
+      "actual state of the beams",
+      "intangible",
+      "adjusted design solution"
+     ],
+     [
+      "Owners with leaks",
+      "Roofing firm management",
+      "intangible",
+      "online review after the storm",
+      "intangible",
+      "reminder before the rains"
+     ],
+     [
+      "Roofing firm management",
+      "Insurer sending claims",
+      "intangible",
+      "damage data with photos",
+      "intangible",
+      "more claims assigned"
+     ]
+    ],
+    "passos": [
+     "Go up with a safety line",
+     "Photograph before touching",
+     "Share the solution with the surveyor",
+     "Remind clients before the rains"
+    ],
+    "centre": "Roofing firm management",
+    "bona": "Nobody goes up without a safety line, and every roof is photographed before and after."
+   }
+  },
+  {
+   "id": "4342_empresa_de_estructuras_de_hormigon",
+   "cnae": "43.42",
+   "classe": "Otras actividades de construcción especializada en la construcción de edificios",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🏗️",
+   "paraules": "encofrado, forjado, ferralla, hormigón, estructura, probetas, encofrat, forjat, ferralla, formigó, estructura, provetes",
+   "veda": {
+    "clau": [
+     "**Encofradors → laboratori: els lots identificats.** Els resultats arriben a temps per desencofrar.",
+     "**Coordinadora → equip: les xerrades.** Tornen els riscos vistos a peu d'obra.",
+     "**Constructora → taller: els canvis de disseny.** La ferralla arriba bé a la primera."
+    ],
+    "falta": [
+     "Qui paga l'espera quan el formigó arriba tard",
+     "La fusta d'encofrat que es llença"
+    ],
+    "preguntes": [
+     "Quantes plantes feu al mes?",
+     "Qui us avisa d'un canvi de plànol?",
+     "Com sabeu quan podeu desencofrar?"
+    ],
+    "senyals": [
+     "Cap accident en alçada",
+     "Les provetes surten bé",
+     "La constructora us torna a cridar"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de estructuras de hormigón",
+    "diu": "Para una empresa pequeña de encofradores que levanta la estructura de hormigón de edificios para una constructora principal.",
+    "roles": [
+     "Gerencia de la empresa de estructuras",
+     "Constructora principal cliente",
+     "Central de hormigón",
+     "Taller de ferralla",
+     "Equipo de encofradores",
+     "Laboratorio de control de calidad",
+     "Coordinadora de seguridad y salud"
+    ],
+    "pairs": [
+     [
+      "Constructora principal cliente",
+      "Gerencia de la empresa de estructuras",
+      "tangible",
+      "subcontrata de la estructura",
+      "tangible",
+      "forjados hechos y certificación mensual"
+     ],
+     [
+      "Central de hormigón",
+      "Gerencia de la empresa de estructuras",
+      "tangible",
+      "suministro de hormigón a la hora",
+      "tangible",
+      "pago y programación de vertidos"
+     ],
+     [
+      "Taller de ferralla",
+      "Gerencia de la empresa de estructuras",
+      "tangible",
+      "armaduras cortadas y dobladas",
+      "tangible",
+      "planos de despiece y pago"
+     ],
+     [
+      "Gerencia de la empresa de estructuras",
+      "Equipo de encofradores",
+      "tangible",
+      "sueldo y formación en encofrado",
+      "intangible",
+      "cuidado en cada planta"
+     ],
+     [
+      "Laboratorio de control de calidad",
+      "Constructora principal cliente",
+      "intangible",
+      "ensayos de probetas",
+      "tangible",
+      "control de calidad contratado"
+     ],
+     [
+      "Coordinadora de seguridad y salud",
+      "Equipo de encofradores",
+      "intangible",
+      "charlas y colaboración en seguridad",
+      "intangible",
+      "riesgos detectados a pie de obra"
+     ],
+     [
+      "Equipo de encofradores",
+      "Laboratorio de control de calidad",
+      "intangible",
+      "lotes de hormigón identificados",
+      "intangible",
+      "resultados en la plataforma a tiempo"
+     ],
+     [
+      "Constructora principal cliente",
+      "Taller de ferralla",
+      "intangible",
+      "comunicación de cambios de diseño",
+      "intangible",
+      "producción de taller a tiempo"
+     ],
+     [
+      "Constructora principal cliente",
+      "Gerencia de la empresa de estructuras",
+      "intangible",
+      "prescriptor ante otras promotoras",
+      "intangible",
+      "estructura sin repasos"
+     ]
+    ],
+    "passos": [
+     "Recibir planos y plan de seguridad",
+     "Programar los vertidos con la central",
+     "Identificar cada lote para el laboratorio",
+     "Desencofrar con los resultados"
+    ],
+    "centre": "Gerencia de la empresa de estructuras",
+    "bona": "Que ningún forjado se desencofre sin el resultado de sus probetas."
+   },
+   "ca": {
+    "nom": "Empresa d'estructures de formigó",
+    "diu": "Per a una empresa petita d'encofradors que aixeca l'estructura de formigó d'edificis per a una constructora principal.",
+    "roles": [
+     "Gerència de l'empresa d'estructures",
+     "Constructora principal clienta",
+     "Central de formigó",
+     "Taller de ferralla",
+     "Equip d'encofradors",
+     "Laboratori de control de qualitat",
+     "Coordinadora de seguretat i salut"
+    ],
+    "pairs": [
+     [
+      "Constructora principal clienta",
+      "Gerència de l'empresa d'estructures",
+      "tangible",
+      "subcontracta de l'estructura",
+      "tangible",
+      "forjats fets i certificació mensual"
+     ],
+     [
+      "Central de formigó",
+      "Gerència de l'empresa d'estructures",
+      "tangible",
+      "subministrament de formigó a l'hora",
+      "tangible",
+      "pagament i programació d'abocaments"
+     ],
+     [
+      "Taller de ferralla",
+      "Gerència de l'empresa d'estructures",
+      "tangible",
+      "armadures tallades i doblegades",
+      "tangible",
+      "plànols d'especejament i pagament"
+     ],
+     [
+      "Gerència de l'empresa d'estructures",
+      "Equip d'encofradors",
+      "tangible",
+      "sou i formació en encofrat",
+      "intangible",
+      "cura a cada planta"
+     ],
+     [
+      "Laboratori de control de qualitat",
+      "Constructora principal clienta",
+      "intangible",
+      "assajos de provetes",
+      "tangible",
+      "control de qualitat contractat"
+     ],
+     [
+      "Coordinadora de seguretat i salut",
+      "Equip d'encofradors",
+      "intangible",
+      "xerrades i col·laboració en seguretat",
+      "intangible",
+      "riscos detectats a peu d'obra"
+     ],
+     [
+      "Equip d'encofradors",
+      "Laboratori de control de qualitat",
+      "intangible",
+      "lots de formigó identificats",
+      "intangible",
+      "resultats a la plataforma a temps"
+     ],
+     [
+      "Constructora principal clienta",
+      "Taller de ferralla",
+      "intangible",
+      "comunicació de canvis de disseny",
+      "intangible",
+      "producció de taller a temps"
+     ],
+     [
+      "Constructora principal clienta",
+      "Gerència de l'empresa d'estructures",
+      "intangible",
+      "prescriptor davant d'altres promotores",
+      "intangible",
+      "estructura sense repassos"
+     ]
+    ],
+    "passos": [
+     "Rebre plànols i pla de seguretat",
+     "Programar els abocaments amb la central",
+     "Identificar cada lot per al laboratori",
+     "Desencofrar amb els resultats"
+    ],
+    "centre": "Gerència de l'empresa d'estructures",
+    "bona": "Que cap forjat es desencofri sense el resultat de les seves provetes."
+   },
+   "en": {
+    "nom": "Concrete frame contractor",
+    "diu": "For a small formwork firm that builds the concrete frame of buildings for a main contractor.",
+    "roles": [
+     "Frame contractor management",
+     "Main contractor",
+     "Concrete plant",
+     "Rebar workshop",
+     "Formwork crew",
+     "Quality control lab",
+     "Health and safety coordinator"
+    ],
+    "pairs": [
+     [
+      "Main contractor",
+      "Frame contractor management",
+      "tangible",
+      "frame subcontract",
+      "tangible",
+      "slabs built and monthly certificate"
+     ],
+     [
+      "Concrete plant",
+      "Frame contractor management",
+      "tangible",
+      "concrete delivered on time",
+      "tangible",
+      "payment and pour schedule"
+     ],
+     [
+      "Rebar workshop",
+      "Frame contractor management",
+      "tangible",
+      "cut and bent rebar",
+      "tangible",
+      "bar schedules and payment"
+     ],
+     [
+      "Frame contractor management",
+      "Formwork crew",
+      "tangible",
+      "wages and formwork training",
+      "intangible",
+      "care on every floor"
+     ],
+     [
+      "Quality control lab",
+      "Main contractor",
+      "intangible",
+      "cube test results",
+      "tangible",
+      "contracted quality control"
+     ],
+     [
+      "Health and safety coordinator",
+      "Formwork crew",
+      "intangible",
+      "safety talks and teamwork",
+      "intangible",
+      "hazards spotted on site"
+     ],
+     [
+      "Formwork crew",
+      "Quality control lab",
+      "intangible",
+      "concrete batches labelled",
+      "intangible",
+      "results on the platform in time"
+     ],
+     [
+      "Main contractor",
+      "Rebar workshop",
+      "intangible",
+      "design changes communicated",
+      "intangible",
+      "workshop output on time"
+     ],
+     [
+      "Main contractor",
+      "Frame contractor management",
+      "intangible",
+      "advocate to other developers",
+      "intangible",
+      "frame without rework"
+     ]
+    ],
+    "passos": [
+     "Get drawings and the safety plan",
+     "Schedule pours with the plant",
+     "Label each batch for the lab",
+     "Strike formwork once results are in"
+    ],
+    "centre": "Frame contractor management",
+    "bona": "No slab is struck before its cube results are in."
+   }
+  },
+  {
+   "id": "4350_empresa_de_senalizacion_viaria",
+   "cnae": "43.50",
+   "classe": "Actividades de construcción especializada en ingeniería civil",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🚧",
+   "paraules": "señalización, marcas viales, barrera, pintura reflectante, corte de carretera, senyalització, marques vials, barrera, pintura reflectant, tall de carretera",
+   "veda": {
+    "clau": [
+     "**Veïns → ajuntament: les queixes de senyals esborrats.** Tornen carrers més segurs.",
+     "**Empresa → conductors: els talls avisats.** Tornen paciència i avisos de perill.",
+     "**Concessionària → empresa: les urgències de barreres.** La disponibilitat nocturna és el contracte."
+    ],
+    "falta": [
+     "Qui revisa la pintura quan perd reflexió",
+     "El risc de l'equip quan un conductor no respecta el tall"
+    ],
+    "preguntes": [
+     "Quina part de la feina és licitació i quina urgència?",
+     "Com aviseu d'un tall?",
+     "Qui us diu quan un senyal s'ha esborrat?"
+    ],
+    "senyals": [
+     "Cap accident en un tall",
+     "Les urgències s'atenen la mateixa nit",
+     "L'ajuntament renova el contracte"
+    ]
+   },
+   "es": {
+    "nom": "Empresa de señalización viaria",
+    "diu": "Para una empresa pequeña que pinta marcas viales, monta señales y repone barreras en carreteras y calles.",
+    "roles": [
+     "Gerencia de la empresa de señalización",
+     "Diputación y ayuntamientos que contratan",
+     "Concesionaria de autopista",
+     "Equipo de pintores viales y montadores",
+     "Fabricante de señales y pintura reflectante",
+     "Policía local que autoriza los cortes",
+     "Conductores y vecinos"
+    ],
+    "pairs": [
+     [
+      "Diputación y ayuntamientos que contratan",
+      "Gerencia de la empresa de señalización",
+      "tangible",
+      "contrato de repintado por licitación",
+      "tangible",
+      "marcas viales y certificación"
+     ],
+     [
+      "Concesionaria de autopista",
+      "Gerencia de la empresa de señalización",
+      "tangible",
+      "servicio de urgencias de barreras",
+      "tangible",
+      "barrera repuesta en horas"
+     ],
+     [
+      "Fabricante de señales y pintura reflectante",
+      "Gerencia de la empresa de señalización",
+      "tangible",
+      "señales y material homologado",
+      "tangible",
+      "compra por campaña y pago"
+     ],
+     [
+      "Gerencia de la empresa de señalización",
+      "Equipo de pintores viales y montadores",
+      "tangible",
+      "sueldo, nocturnidad y formación",
+      "intangible",
+      "seguridad del corte en cada tramo"
+     ],
+     [
+      "Policía local que autoriza los cortes",
+      "Gerencia de la empresa de señalización",
+      "intangible",
+      "permiso y apoyo en los cortes",
+      "intangible",
+      "plan de corte con tiempo"
+     ],
+     [
+      "Conductores y vecinos",
+      "Diputación y ayuntamientos que contratan",
+      "intangible",
+      "quejas de señales borradas",
+      "intangible",
+      "calles más seguras"
+     ],
+     [
+      "Gerencia de la empresa de señalización",
+      "Conductores y vecinos",
+      "intangible",
+      "comunicación de cortes en redes",
+      "intangible",
+      "paciencia y avisos de peligro"
+     ],
+     [
+      "Equipo de pintores viales y montadores",
+      "Diputación y ayuntamientos que contratan",
+      "intangible",
+      "datos de cada tramo pintado",
+      "intangible",
+      "mantenimiento previsto"
+     ],
+     [
+      "Concesionaria de autopista",
+      "Gerencia de la empresa de señalización",
+      "intangible",
+      "visibilidad como contratista de urgencias",
+      "intangible",
+      "disponibilidad nocturna"
+     ]
+    ],
+    "passos": [
+     "Pedir el permiso de corte",
+     "Avisar a conductores y vecinos",
+     "Pintar de noche con el tramo protegido",
+     "Entregar los datos de cada tramo"
+    ],
+    "centre": "Gerencia de la empresa de señalización",
+    "bona": "Que el corte esté avisado y protegido antes de abrir el primer bote de pintura."
+   },
+   "ca": {
+    "nom": "Empresa de senyalització viària",
+    "diu": "Per a una empresa petita que pinta marques vials, munta senyals i reposa barreres a carreteres i carrers.",
+    "roles": [
+     "Gerència de l'empresa de senyalització",
+     "Diputació i ajuntaments que contracten",
+     "Concessionària d'autopista",
+     "Equip de pintors vials i muntadors",
+     "Fabricant de senyals i pintura reflectant",
+     "Policia local que autoritza els talls",
+     "Conductors i veïns"
+    ],
+    "pairs": [
+     [
+      "Diputació i ajuntaments que contracten",
+      "Gerència de l'empresa de senyalització",
+      "tangible",
+      "contracte de repintat per licitació",
+      "tangible",
+      "marques vials i certificació"
+     ],
+     [
+      "Concessionària d'autopista",
+      "Gerència de l'empresa de senyalització",
+      "tangible",
+      "servei d'urgències de barreres",
+      "tangible",
+      "barrera reposada en hores"
+     ],
+     [
+      "Fabricant de senyals i pintura reflectant",
+      "Gerència de l'empresa de senyalització",
+      "tangible",
+      "senyals i material homologat",
+      "tangible",
+      "compra per campanya i pagament"
+     ],
+     [
+      "Gerència de l'empresa de senyalització",
+      "Equip de pintors vials i muntadors",
+      "tangible",
+      "sou, nocturnitat i formació",
+      "intangible",
+      "seguretat del tall a cada tram"
+     ],
+     [
+      "Policia local que autoritza els talls",
+      "Gerència de l'empresa de senyalització",
+      "intangible",
+      "permís i suport en els talls",
+      "intangible",
+      "pla de tall amb temps"
+     ],
+     [
+      "Conductors i veïns",
+      "Diputació i ajuntaments que contracten",
+      "intangible",
+      "queixes de senyals esborrats",
+      "intangible",
+      "carrers més segurs"
+     ],
+     [
+      "Gerència de l'empresa de senyalització",
+      "Conductors i veïns",
+      "intangible",
+      "comunicació de talls a les xarxes",
+      "intangible",
+      "paciència i avisos de perill"
+     ],
+     [
+      "Equip de pintors vials i muntadors",
+      "Diputació i ajuntaments que contracten",
+      "intangible",
+      "dades de cada tram pintat",
+      "intangible",
+      "manteniment previst"
+     ],
+     [
+      "Concessionària d'autopista",
+      "Gerència de l'empresa de senyalització",
+      "intangible",
+      "visibilitat com a contractista d'urgències",
+      "intangible",
+      "disponibilitat nocturna"
+     ]
+    ],
+    "passos": [
+     "Demanar el permís de tall",
+     "Avisar conductors i veïns",
+     "Pintar de nit amb el tram protegit",
+     "Lliurar les dades de cada tram"
+    ],
+    "centre": "Gerència de l'empresa de senyalització",
+    "bona": "Que el tall estigui avisat i protegit abans d'obrir el primer pot de pintura."
+   },
+   "en": {
+    "nom": "Road marking and safety barrier firm",
+    "diu": "For a small firm that paints road markings, installs signs and replaces safety barriers on roads and streets.",
+    "roles": [
+     "Road marking firm management",
+     "County and town councils",
+     "Motorway concession holder",
+     "Road painters and fitters",
+     "Sign and reflective paint maker",
+     "Local police authorising closures",
+     "Drivers and residents"
+    ],
+    "pairs": [
+     [
+      "County and town councils",
+      "Road marking firm management",
+      "tangible",
+      "tendered repainting contract",
+      "tangible",
+      "road markings and certificate"
+     ],
+     [
+      "Motorway concession holder",
+      "Road marking firm management",
+      "tangible",
+      "barrier emergency service",
+      "tangible",
+      "barrier replaced within hours"
+     ],
+     [
+      "Sign and reflective paint maker",
+      "Road marking firm management",
+      "tangible",
+      "signs and approved materials",
+      "tangible",
+      "seasonal purchase and payment"
+     ],
+     [
+      "Road marking firm management",
+      "Road painters and fitters",
+      "tangible",
+      "wages, night pay and training",
+      "intangible",
+      "safe closures on every stretch"
+     ],
+     [
+      "Local police authorising closures",
+      "Road marking firm management",
+      "intangible",
+      "permit and support for closures",
+      "intangible",
+      "closure plan in good time"
+     ],
+     [
+      "Drivers and residents",
+      "County and town councils",
+      "intangible",
+      "complaints about faded signs",
+      "intangible",
+      "safer streets"
+     ],
+     [
+      "Road marking firm management",
+      "Drivers and residents",
+      "intangible",
+      "closures announced online",
+      "intangible",
+      "patience and hazard reports"
+     ],
+     [
+      "Road painters and fitters",
+      "County and town councils",
+      "intangible",
+      "data on each painted stretch",
+      "intangible",
+      "planned maintenance"
+     ],
+     [
+      "Motorway concession holder",
+      "Road marking firm management",
+      "intangible",
+      "standing as emergency contractor",
+      "intangible",
+      "night availability"
+     ]
+    ],
+    "passos": [
+     "Request the closure permit",
+     "Warn drivers and residents",
+     "Paint at night with the stretch protected",
+     "Hand over data on each stretch"
+    ],
+    "centre": "Road marking firm management",
+    "bona": "Announce and protect the closure before opening the first tin of paint."
+   }
+  },
+  {
+   "id": "4360_plataforma_local_de_reformas",
+   "cnae": "43.60",
+   "classe": "Actividades de intermediación para servicios de construcción especializada",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🤝",
+   "paraules": "plataforma de reformas, presupuestos, oficios, visita técnica, garantía de obra, plataforma de reformes, pressupostos, oficis, visita tècnica, garantia d'obra",
+   "veda": {
+    "clau": [
+     "**Plataforma → ofici: el client amb obra ben definida.** Torna una comissió i menys malentesos.",
+     "**Llar → plataforma: el pagament retingut.** La confiança que fa signar.",
+     "**Veïns → llars: les ressenyes reals.** Tornen consells per triar ofici."
+    ],
+    "falta": [
+     "Qui decideix quan una fase està ben feta",
+     "Els oficis que no volen dependre d'una plataforma"
+    ],
+    "preguntes": [
+     "Quants oficis teniu associats?",
+     "Qui fa la visita tècnica?",
+     "Com allibereu el pagament?"
+    ],
+    "senyals": [
+     "Cap pagament en disputa",
+     "Els oficis es queden",
+     "Les ressenyes parlen de terminis complerts"
+    ]
+   },
+   "es": {
+    "nom": "Plataforma local de reformas",
+    "diu": "Para una empresa pequeña que visita la casa, define la reforma y la encarga a oficios de confianza de la comarca, con el pago guardado hasta que la obra está bien.",
+    "roles": [
+     "Gerencia de la plataforma de reformas",
+     "Hogares que buscan reformista",
+     "Oficios asociados de la comarca",
+     "Equipo de visitadores técnicos",
+     "Almacén de materiales con precio de oficio",
+     "Aseguradora de la garantía de obra",
+     "Vecinos que dejan reseñas"
+    ],
+    "pairs": [
+     [
+      "Hogares que buscan reformista",
+      "Gerencia de la plataforma de reformas",
+      "intangible",
+      "solicitud de reforma con fotos",
+      "intangible",
+      "visita técnica y diseño de la obra"
+     ],
+     [
+      "Gerencia de la plataforma de reformas",
+      "Oficios asociados de la comarca",
+      "intangible",
+      "clientes con obra bien definida",
+      "tangible",
+      "comisión por obra cerrada"
+     ],
+     [
+      "Oficios asociados de la comarca",
+      "Hogares que buscan reformista",
+      "tangible",
+      "obra ejecutada",
+      "tangible",
+      "pago por fases retenido en la plataforma"
+     ],
+     [
+      "Gerencia de la plataforma de reformas",
+      "Equipo de visitadores técnicos",
+      "tangible",
+      "sueldo y formación en visitar obra",
+      "intangible",
+      "datos de cada visita"
+     ],
+     [
+      "Almacén de materiales con precio de oficio",
+      "Oficios asociados de la comarca",
+      "tangible",
+      "material con precio de oficio",
+      "tangible",
+      "compras agrupadas"
+     ],
+     [
+      "Aseguradora de la garantía de obra",
+      "Gerencia de la plataforma de reformas",
+      "tangible",
+      "póliza de garantía de obra",
+      "tangible",
+      "prima e historial de incidencias"
+     ],
+     [
+      "Vecinos que dejan reseñas",
+      "Hogares que buscan reformista",
+      "intangible",
+      "reseñas de obras reales",
+      "intangible",
+      "confianza para pedir la suya"
+     ],
+     [
+      "Equipo de visitadores técnicos",
+      "Oficios asociados de la comarca",
+      "intangible",
+      "comunicación de obra sin malentendidos",
+      "intangible",
+      "plazos y fotos de avance"
+     ],
+     [
+      "Hogares que buscan reformista",
+      "Vecinos que dejan reseñas",
+      "intangible",
+      "experiencia de la reforma",
+      "intangible",
+      "consejo para elegir oficio"
+     ]
+    ],
+    "passos": [
+     "Visitar y definir la obra por escrito",
+     "Elegir el oficio que encaja",
+     "Guardar el pago por fases",
+     "Pedir la reseña al acabar"
+    ],
+    "centre": "Gerencia de la plataforma de reformas",
+    "bona": "Que la obra esté definida por escrito antes de que entre el oficio y el pago se libere por fases bien hechas."
+   },
+   "ca": {
+    "nom": "Plataforma local de reformes",
+    "diu": "Per a una empresa petita que visita la casa, defineix la reforma i l'encarrega a oficis de confiança de la comarca, amb el pagament guardat fins que l'obra està bé.",
+    "roles": [
+     "Gerència de la plataforma de reformes",
+     "Llars que busquen reformista",
+     "Oficis associats de la comarca",
+     "Equip de visitadors tècnics",
+     "Magatzem de materials amb preu d'ofici",
+     "Asseguradora de la garantia d'obra",
+     "Veïns que deixen ressenyes"
+    ],
+    "pairs": [
+     [
+      "Llars que busquen reformista",
+      "Gerència de la plataforma de reformes",
+      "intangible",
+      "sol·licitud de reforma amb fotos",
+      "intangible",
+      "visita tècnica i disseny de l'obra"
+     ],
+     [
+      "Gerència de la plataforma de reformes",
+      "Oficis associats de la comarca",
+      "intangible",
+      "clients amb obra ben definida",
+      "tangible",
+      "comissió per obra tancada"
+     ],
+     [
+      "Oficis associats de la comarca",
+      "Llars que busquen reformista",
+      "tangible",
+      "obra executada",
+      "tangible",
+      "pagament per fases retingut a la plataforma"
+     ],
+     [
+      "Gerència de la plataforma de reformes",
+      "Equip de visitadors tècnics",
+      "tangible",
+      "sou i formació en visitar obra",
+      "intangible",
+      "dades de cada visita"
+     ],
+     [
+      "Magatzem de materials amb preu d'ofici",
+      "Oficis associats de la comarca",
+      "tangible",
+      "material amb preu d'ofici",
+      "tangible",
+      "compres agrupades"
+     ],
+     [
+      "Asseguradora de la garantia d'obra",
+      "Gerència de la plataforma de reformes",
+      "tangible",
+      "pòlissa de garantia d'obra",
+      "tangible",
+      "prima i historial d'incidències"
+     ],
+     [
+      "Veïns que deixen ressenyes",
+      "Llars que busquen reformista",
+      "intangible",
+      "ressenyes d'obres reals",
+      "intangible",
+      "confiança per demanar la seva"
+     ],
+     [
+      "Equip de visitadors tècnics",
+      "Oficis associats de la comarca",
+      "intangible",
+      "comunicació d'obra sense malentesos",
+      "intangible",
+      "terminis i fotos d'avenç"
+     ],
+     [
+      "Llars que busquen reformista",
+      "Veïns que deixen ressenyes",
+      "intangible",
+      "experiència de la reforma",
+      "intangible",
+      "consell per triar ofici"
+     ]
+    ],
+    "passos": [
+     "Visitar i definir l'obra per escrit",
+     "Triar l'ofici que encaixa",
+     "Guardar el pagament per fases",
+     "Demanar la ressenya en acabar"
+    ],
+    "centre": "Gerència de la plataforma de reformes",
+    "bona": "Que l'obra estigui definida per escrit abans que entri l'ofici i el pagament s'alliberi per fases ben fetes."
+   },
+   "en": {
+    "nom": "Local renovation matchmaking service",
+    "diu": "For a small firm that visits the home, scopes the job and passes it to trusted local trades, holding payment until the work is right.",
+    "roles": [
+     "Renovation platform management",
+     "Households looking for a builder",
+     "Partner local trades",
+     "Site visitors",
+     "Supplier with trade prices",
+     "Insurer of the works guarantee",
+     "Residents leaving reviews"
+    ],
+    "pairs": [
+     [
+      "Households looking for a builder",
+      "Renovation platform management",
+      "intangible",
+      "renovation request with photos",
+      "intangible",
+      "site visit and job design"
+     ],
+     [
+      "Renovation platform management",
+      "Partner local trades",
+      "intangible",
+      "clients with a well-scoped job",
+      "tangible",
+      "fee per job won"
+     ],
+     [
+      "Partner local trades",
+      "Households looking for a builder",
+      "tangible",
+      "work carried out",
+      "tangible",
+      "staged payment held by the platform"
+     ],
+     [
+      "Renovation platform management",
+      "Site visitors",
+      "tangible",
+      "wages and site-visit training",
+      "intangible",
+      "data from every visit"
+     ],
+     [
+      "Supplier with trade prices",
+      "Partner local trades",
+      "tangible",
+      "materials at trade price",
+      "tangible",
+      "pooled purchases"
+     ],
+     [
+      "Insurer of the works guarantee",
+      "Renovation platform management",
+      "tangible",
+      "works guarantee policy",
+      "tangible",
+      "premium and incident record"
+     ],
+     [
+      "Residents leaving reviews",
+      "Households looking for a builder",
+      "intangible",
+      "reviews of real jobs",
+      "intangible",
+      "confidence to ask for theirs"
+     ],
+     [
+      "Site visitors",
+      "Partner local trades",
+      "intangible",
+      "clear job briefing",
+      "intangible",
+      "deadlines and progress photos"
+     ],
+     [
+      "Households looking for a builder",
+      "Residents leaving reviews",
+      "intangible",
+      "renovation experience",
+      "intangible",
+      "advice on choosing a trade"
+     ]
+    ],
+    "passos": [
+     "Visit and scope the job in writing",
+     "Pick the right trade",
+     "Hold payment by stages",
+     "Ask for a review at the end"
+    ],
+    "centre": "Renovation platform management",
+    "bona": "Scope the job in writing before the trade starts and release payment stage by stage."
+   }
+  },
+  {
+   "id": "4391_albanil_de_pequenas_obras_y_piedra_seca",
+   "cnae": "43.91",
+   "classe": "Actividades de mampostería y albañilería",
+   "estat": "esborrany",
+   "data": "2026-12-30",
+   "model": "sessio",
+   "salut": 100,
+   "falla": [],
+   "arees_falten": [],
+   "icona": "🪨",
+   "paraules": "albañil, paleta, piedra seca, margen, obra menor, mortero, paleta, pedra seca, marge, obra menor, morter",
+   "veda": {
+    "clau": [
+     "**Veïns → veïns: la recomanació.** Al poble, la feina ve de boca en boca.",
+     "**Paleta → aprenent: la pedra seca.** Sense ell, els marges cauen i el paisatge es perd.",
+     "**Lampista i electricista → paleta: els clients derivats.** Torna la col·laboració a la mateixa obra."
+    ],
+    "falta": [
+     "Qui fa la feina quan el paleta es posa malalt",
+     "Els marges que cauen perquè ningú no els encarrega"
+    ],
+    "preguntes": [
+     "Quina part de la feina són petites obres i quina pedra seca?",
+     "Amb quins oficis treballeu?",
+     "Qui aprèn l'ofici amb vosaltres?"
+    ],
+    "senyals": [
+     "La llista d'espera és de setmanes, no de mesos",
+     "L'aprenent ja fa marges sol",
+     "Els veïns tornen cada hivern"
+    ]
+   },
+   "es": {
+    "nom": "Albañil de pequeñas obras y piedra seca",
+    "diu": "Para un albañil autónomo con un peón que hace pequeñas obras en el pueblo y rehace muros y márgenes de piedra seca.",
+    "roles": [
+     "Albañil propietario del negocio",
+     "Vecinos clientes con pequeñas obras",
+     "Payeses con márgenes de piedra seca",
+     "Peón y aprendiz del oficio",
+     "Almacén de materiales del pueblo",
+     "Ayuntamiento que da la licencia de obra menor",
+     "Fontanero y electricista con quienes colabora"
+    ],
+    "pairs": [
+     [
+      "Vecinos clientes con pequeñas obras",
+      "Albañil propietario del negocio",
+      "tangible",
+      "encargo de pequeña obra",
+      "tangible",
+      "obra hecha, fotos digitales y factura"
+     ],
+     [
+      "Payeses con márgenes de piedra seca",
+      "Albañil propietario del negocio",
+      "tangible",
+      "diseño del margen de piedra seca",
+      "tangible",
+      "muro recuperado y mantenimiento"
+     ],
+     [
+      "Almacén de materiales del pueblo",
+      "Albañil propietario del negocio",
+      "tangible",
+      "material del almacén a fiado",
+      "tangible",
+      "pago a fin de mes"
+     ],
+     [
+      "Albañil propietario del negocio",
+      "Peón y aprendiz del oficio",
+      "tangible",
+      "sueldo y oficio enseñado",
+      "intangible",
+      "manos y ganas de aprender"
+     ],
+     [
+      "Ayuntamiento que da la licencia de obra menor",
+      "Vecinos clientes con pequeñas obras",
+      "tangible",
+      "licencia de obra menor",
+      "tangible",
+      "solicitud y tasa"
+     ],
+     [
+      "Fontanero y electricista con quienes colabora",
+      "Albañil propietario del negocio",
+      "intangible",
+      "clientes derivados de otras reformas",
+      "intangible",
+      "colaboración en la misma obra"
+     ],
+     [
+      "Vecinos clientes con pequeñas obras",
+      "Fontanero y electricista con quienes colabora",
+      "intangible",
+      "recomendación entre vecinos",
+      "intangible",
+      "trabajos bien coordinados"
+     ],
+     [
+      "Peón y aprendiz del oficio",
+      "Payeses con márgenes de piedra seca",
+      "intangible",
+      "técnica de piedra seca aprendida",
+      "intangible",
+      "paisaje que se conserva"
+     ],
+     [
+      "Albañil propietario del negocio",
+      "Vecinos clientes con pequeñas obras",
+      "intangible",
+      "consejo de qué obra hacer primero",
+      "intangible",
+      "reseña en redes y vuelta cada invierno"
+     ]
+    ],
+    "passos": [
+     "Visitar y decir qué va primero",
+     "Pedir la licencia de obra menor",
+     "Coordinar con fontanero y electricista",
+     "Enseñar la piedra seca al aprendiz"
+    ],
+    "centre": "Albañil propietario del negocio",
+    "bona": "Que el vecino sepa qué obra va primero y que la piedra seca pase al aprendiz."
+   },
+   "ca": {
+    "nom": "Paleta de petites obres i pedra seca",
+    "diu": "Per a un paleta autònom amb un peó que fa petites obres al poble i refà murs i marges de pedra seca.",
+    "roles": [
+     "Paleta propietari del negoci",
+     "Veïns clients amb petites obres",
+     "Pagesos amb marges de pedra seca",
+     "Peó i aprenent de l'ofici",
+     "Magatzem de materials del poble",
+     "Ajuntament que dona la llicència d'obra menor",
+     "Lampista i electricista amb qui col·labora"
+    ],
+    "pairs": [
+     [
+      "Veïns clients amb petites obres",
+      "Paleta propietari del negoci",
+      "tangible",
+      "encàrrec de petita obra",
+      "tangible",
+      "obra feta, fotos digitals i factura"
+     ],
+     [
+      "Pagesos amb marges de pedra seca",
+      "Paleta propietari del negoci",
+      "tangible",
+      "disseny del marge de pedra seca",
+      "tangible",
+      "mur recuperat i manteniment"
+     ],
+     [
+      "Magatzem de materials del poble",
+      "Paleta propietari del negoci",
+      "tangible",
+      "material del magatzem a crèdit",
+      "tangible",
+      "pagament a final de mes"
+     ],
+     [
+      "Paleta propietari del negoci",
+      "Peó i aprenent de l'ofici",
+      "tangible",
+      "sou i ofici ensenyat",
+      "intangible",
+      "mans i ganes d'aprendre"
+     ],
+     [
+      "Ajuntament que dona la llicència d'obra menor",
+      "Veïns clients amb petites obres",
+      "tangible",
+      "llicència d'obra menor",
+      "tangible",
+      "sol·licitud i taxa"
+     ],
+     [
+      "Lampista i electricista amb qui col·labora",
+      "Paleta propietari del negoci",
+      "intangible",
+      "clients derivats d'altres reformes",
+      "intangible",
+      "col·laboració a la mateixa obra"
+     ],
+     [
+      "Veïns clients amb petites obres",
+      "Lampista i electricista amb qui col·labora",
+      "intangible",
+      "recomanació entre veïns",
+      "intangible",
+      "feines ben coordinades"
+     ],
+     [
+      "Peó i aprenent de l'ofici",
+      "Pagesos amb marges de pedra seca",
+      "intangible",
+      "tècnica de pedra seca apresa",
+      "intangible",
+      "paisatge que es conserva"
+     ],
+     [
+      "Paleta propietari del negoci",
+      "Veïns clients amb petites obres",
+      "intangible",
+      "consell de quina obra fer primer",
+      "intangible",
+      "ressenya a les xarxes i tornada cada hivern"
+     ]
+    ],
+    "passos": [
+     "Visitar i dir què va primer",
+     "Demanar la llicència d'obra menor",
+     "Coordinar amb lampista i electricista",
+     "Ensenyar la pedra seca a l'aprenent"
+    ],
+    "centre": "Paleta propietari del negoci",
+    "bona": "Que el veí sàpiga quina obra va primer i que la pedra seca passi a l'aprenent."
+   },
+   "en": {
+    "nom": "Small-works mason and dry-stone waller",
+    "diu": "For a self-employed mason with a labourer who does small village jobs and rebuilds dry-stone walls and terraces.",
+    "roles": [
+     "Mason who owns the business",
+     "Residents with small jobs",
+     "Farmers with dry-stone terraces",
+     "Labourer and apprentice",
+     "Village builders' merchant",
+     "Council granting minor works licences",
+     "Partner plumber and electrician"
+    ],
+    "pairs": [
+     [
+      "Residents with small jobs",
+      "Mason who owns the business",
+      "tangible",
+      "small job order",
+      "tangible",
+      "job done, digital photos and invoice"
+     ],
+     [
+      "Farmers with dry-stone terraces",
+      "Mason who owns the business",
+      "tangible",
+      "dry-stone terrace design",
+      "tangible",
+      "wall restored and maintained"
+     ],
+     [
+      "Village builders' merchant",
+      "Mason who owns the business",
+      "tangible",
+      "materials on account",
+      "tangible",
+      "end-of-month payment"
+     ],
+     [
+      "Mason who owns the business",
+      "Labourer and apprentice",
+      "tangible",
+      "wages and trade taught",
+      "intangible",
+      "hands and eagerness to learn"
+     ],
+     [
+      "Council granting minor works licences",
+      "Residents with small jobs",
+      "tangible",
+      "minor works licence",
+      "tangible",
+      "application and fee"
+     ],
+     [
+      "Partner plumber and electrician",
+      "Mason who owns the business",
+      "intangible",
+      "clients passed on from other jobs",
+      "intangible",
+      "teamwork on the same job"
+     ],
+     [
+      "Residents with small jobs",
+      "Partner plumber and electrician",
+      "intangible",
+      "word among neighbours",
+      "intangible",
+      "well-coordinated jobs"
+     ],
+     [
+      "Labourer and apprentice",
+      "Farmers with dry-stone terraces",
+      "intangible",
+      "dry-stone technique learned",
+      "intangible",
+      "landscape preserved"
+     ],
+     [
+      "Mason who owns the business",
+      "Residents with small jobs",
+      "intangible",
+      "advice on what to do first",
+      "intangible",
+      "online review and return each winter"
+     ]
+    ],
+    "passos": [
+     "Visit and say what comes first",
+     "Apply for the minor works licence",
+     "Coordinate with plumber and electrician",
+     "Teach dry-stone walling to the apprentice"
+    ],
+    "centre": "Mason who owns the business",
+    "bona": "Tell the neighbour which job comes first and pass dry-stone skills to the apprentice."
+   }
+  },
+  {
    "id": "4399_impermeabilizacion_y_trabajos_verticales",
    "cnae": "43.99",
    "classe": "Otras actividades de construcción especializada n.c.o.p.",
