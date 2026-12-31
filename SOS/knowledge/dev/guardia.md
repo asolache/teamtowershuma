@@ -181,6 +181,9 @@ per setmana, la volta sencera en sis setmanes)
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
   [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [x] persones (#464) ·
   [x] xarxa i aliances (#469) · [x] sistemes i dades (#475) · [x] legal i compliment (#479)
+- Segona volta (des del 31/12/2026, el mateix ordre): [x] direcció i estratègia (#PR) · [ ] comunicació · [ ] màrqueting ·
+  [ ] vendes · [ ] finances · [ ] logística · [ ] producció · [ ] operacions · [ ] persones · [ ] xarxa i aliances ·
+  [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
   - Documents: de 25 amb el tronc comú, només `vna/sectors/negoci.md` porta el
     rol; el pla de negoci de la casa (ara a `Teamtowers-estrategia/negocio-huma/formacio-mentoria.md`, privat) i els altres
@@ -475,6 +478,27 @@ per setmana, la volta sencera en sis setmanes)
     assegurança, contracte, dades personals) i qui l'hi demana o l'hi revisa,
     amb el que dona i rep, i no la normativa del gremi per la quota; o
     `arees.legal: "no-aplica"` si de debò no n'hi ha.
+
+- Torn de **direcció i estratègia**, segona volta (31/12/2026, dijous · #PR):
+  - Documents: 7 del tronc comú porten el rol (README del cervell, auditoria de
+    mapes, mapa estratègic de la regió, les quatre preguntes, revisió del flux de
+    valor, README dels sectors i `vna/sectors/negoci.md`); a la primera volta
+    només n'hi havia un. Hi faltava `negoci/equip-gestor-v1.md`, que és tot de
+    governança: l'equip que posa un territori en marxa, qui decideix i qui no
+    («no decideix ella: fa que es decideixi»), el relleu previst i la sessió que
+    decideix si hi ha segon any. Ara porta `estrategia`, sense canviar res més.
+    Cap enllaç relatiu mort als vuit; `cervell.js --check` en verd.
+  - VNA (`MapaValor.arees` sobre les 225 peces de `base.json` de main, lots 1–13):
+    200 cobreixen l'àrea (sobretot per «gerencia», «propietaria», «dirección»), 25
+    no. **Els 190 oficis generats hi són tots** i diuen qui decideix
+    (`MapaValor.decideix`): la cua D ho exigeix des del 22/11. El forat és tot de
+    les peces escrites a mà: 3 de 7 models (servei tècnic, cura social, formació),
+    11 de 14 sectors i 11 de 14 oficis antics. I `decideix` falla a **33 peces**,
+    totes les escrites a mà menys dues: el centre («El negocio», «Bodega
+    familiar», «Núcleo gestor», «Ente de destino») decideix, però el mapa no ho
+    diu. És la peça 19 de la cua D, que no s'ha mogut des del 22/11: és la que
+    tancaria l'àrea. Els lots 14–17 (#481, #484, #487, #488) no hi són perquè
+    encara no s'han mergejat.
 
 ## Esperen l'Álvaro (el guardià no les toca)
 

@@ -1,7 +1,7 @@
 ---
 tipo: plan
 de: huma
-rol: [personas, red]
+rol: [personas, red, estrategia]
 fase: transforma
 sector: [social, público]
 visible: pública
