@@ -181,7 +181,7 @@ per setmana, la volta sencera en sis setmanes)
 - [x] direcció i estratègia (#417) · [x] comunicació (#433) · [x] màrqueting (#439) · [x] vendes (#446) ·
   [x] finances (#449) · [x] logística (#454) · [x] producció (#458) · [x] operacions (#460) · [x] persones (#464) ·
   [x] xarxa i aliances (#469) · [x] sistemes i dades (#475) · [x] legal i compliment (#479)
-- Segona volta (des del 31/12/2026, el mateix ordre): [x] direcció i estratègia (#PR) · [ ] comunicació · [ ] màrqueting ·
+- Segona volta (des del 31/12/2026, el mateix ordre): [x] direcció i estratègia (#489) · [ ] comunicació · [ ] màrqueting ·
   [ ] vendes · [ ] finances · [ ] logística · [ ] producció · [ ] operacions · [ ] persones · [ ] xarxa i aliances ·
   [ ] sistemes i dades · [ ] legal i compliment
 - Torn de **direcció i estratègia** (22/11/2026, #417):
@@ -479,7 +479,7 @@ per setmana, la volta sencera en sis setmanes)
     amb el que dona i rep, i no la normativa del gremi per la quota; o
     `arees.legal: "no-aplica"` si de debò no n'hi ha.
 
-- Torn de **direcció i estratègia**, segona volta (31/12/2026, dijous · #PR):
+- Torn de **direcció i estratègia**, segona volta (31/12/2026, dijous · #489):
   - Documents: 7 del tronc comú porten el rol (README del cervell, auditoria de
     mapes, mapa estratègic de la regió, les quatre preguntes, revisió del flux de
     valor, README dels sectors i `vna/sectors/negoci.md`); a la primera volta
