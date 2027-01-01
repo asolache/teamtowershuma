@@ -19,6 +19,7 @@ import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createRequire } from 'node:module';
 import { readFileSync } from 'node:fs';
+import { serve } from './serve.mjs';
 
 /* ⚠ **Tres pàgines des de l'endreça** (04/10/2026). El catàleg i «qui hi ha
    darrere» eren seccions d'aquesta pàgina i ara són `cataleg.html` i
@@ -26,7 +27,11 @@ import { readFileSync } from 'node:fs';
    part passarien en verd **per absència**, que és el defecte que el pla de
    l'endreça deia que podia cometre en silenci. */
 const ARREL = join(dirname(fileURLToPath(import.meta.url)), '..', '..');
-const APP = 'file://' + join(ARREL, 'index.html');
+/* La portada carrega els seus mòduls des de l'arrel (`/SOS/lib/portada.js`).
+   Amb file:// no hi arriben: la portada es queda en la versió curta sense el
+   botó «Mira-ho tot» i la prova no veia res del que mira. Per això, http. */
+const SRV = await serve(ARREL, 0);
+const APP = 'http://127.0.0.1:' + SRV.address().port + '/index.html';
 const CAT = 'file://' + join(ARREL, 'cataleg.html');
 const QS = 'file://' + join(ARREL, 'qui-som.html');
 const { TOTS } = createRequire(import.meta.url)('../tools/build-clients.js');
@@ -41,7 +46,10 @@ const nova = async (w = 1280, h = 900, url = APP) => {
   const p = await ctx.newPage();
   const errs = []; p.on('pageerror', e => errs.push(e.message));
   await p.goto(url);
-  if (url === APP) await p.waitForSelector('#ctBtn');
+  /* Des del 14/11/2026 (lib/portada.js) la portada ensenya primer «Què vols
+     fer?» i amaga la resta fins a «Mira-ho tot». Aquesta prova mira la portada
+     sencera: hi entra com qualsevol visitant, pel botó. */
+  if (url === APP) { await p.click('button.pt-tot'); await p.waitForSelector('#ctBtn', { state: 'visible' }); }
   /* L'idioma es guarda al navegador i aquesta prova el vol conegut. */
   await p.evaluate(() => { try { localStorage.removeItem('tt_lang'); } catch (e) { } });
   return { ctx, p, errs };
@@ -263,7 +271,9 @@ console.log('\n6 · El que ja hi havia segueix sent-hi');
       flux: /flu(x|eix) (de |el )?valor/i.test(hero.textContent),
       /* 02/11/2026 · el diagnòstic de 3 min surt del hero (una sola acció:
          el mapa, PR #335) i la crida porta al dibuix, a /cliente/#alrededor. */
-      mapa: !!hero.querySelector('a.btn-primary[href^="/cliente/"]'),
+      /* 19/11/2026 · «Crea el teu mapa» porta al diagnòstic d'un minut, i el
+         mapa es fa des d'allà (f5150e9, fil del diagnòstic i l'espot). */
+      mapa: !!hero.querySelector('a.btn-primary[href="/SOS/diagnostic.html"]'),
       /* La segona sortida era «veure el SOS en viu» i ara és demanar
          pressupost. Les dues tornen alguna cosa sense demanar res a canvi, que
          és el que la fa una sortida i no una crida a l'acció qualsevol; i el
@@ -278,7 +288,7 @@ console.log('\n6 · El que ja hi havia segueix sent-hi');
     };
   });
   ok(r.dolor === 0, 'el repte ja no és a la portada: ha marxat a /SOS/, on és l\'eina que el resol');
-  ok(r.mapa, 'la crida principal del hero és crear el mapa de valor a /cliente/');
+  ok(r.mapa, 'la crida principal del hero és crear el mapa de valor, pel diagnòstic d\'un minut');
   /* 24/10/2026 · Àlvaro: hi falten els anys de direcció de persones (1996–2005). */
   ok(r.evo === 4, '«Per què nosaltres» explica d\'on ve la casa en quatre passos, des de la direcció de persones');
   ok(r.llinatge, 'i nomena les dues cases i l\'any: TeamTowers → TeamTowers Humà');
@@ -572,5 +582,6 @@ console.log('\n10 · I les objeccions cobreixen els tres sectors, a qui-som');
 }
 
 await b.close();
+SRV.close();
 console.log('\n' + (fail ? '❌ ' + fail + ' fallen de ' + (pass + fail) : '✅ ' + pass + ' assercions, totes verdes'));
 process.exit(fail ? 1 : 0);
