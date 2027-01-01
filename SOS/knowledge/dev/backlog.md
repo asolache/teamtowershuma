@@ -49,6 +49,21 @@ que es tanca es tanca **amb el que s'ha mesurat**, no amb un «fet».
 
 ## Bloc pendent (prioritzat)
 
+### El cercador d'activitats (CNAE) en crear el mapa (demanat 30/12/2026)
+
+L'Álvaro, 30/12/2026 (fil «Buscar mapas por CNAE al crear tu mapa»): qui crea
+el seu mapa ha de poder buscar la seva activitat per paraules clau o pel codi
+CNAE, veure el mapa de valor que ja existeix i, si vol, començar el seu a
+partir d'aquest. Es tanca quan l'Álvaro ho valida a la preview.
+
+- [x] `BaseVna.cerca(base, text, n)` a `SOS/lib/base-vna.js`: una sola llista
+  per paraules o per codi («56.2», «5621»); només compta el mapa exacte.
+- [x] `/cliente/#alrededor`: el cercador a la vista (ja no dins del
+  desplegable, i també al pas a pas), cada resultat amb el codi i «ver su
+  mapa»; el mapa es mira a pantalla completa abans de començar.
+- [ ] La mateixa cerca a l'app del SOS i a `cervell.html` («Qui fa què»), amb
+  `BaseVna.cerca`. I un enllaç propi per a cada mapa d'ofici.
+
 ### Les cinc capes amb paraules de tothom (demanat 24/11/2026, veda 188)
 
 L'Álvaro, 24/11/2026 (fil «Usar nombres comprensibles para las 5 capas»): a

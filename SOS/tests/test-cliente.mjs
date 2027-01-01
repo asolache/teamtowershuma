@@ -11,6 +11,7 @@
      pas 2 queda marcat.
    · **Al mòbil** la pàgina no es desplaça de costat. */
 import { chromium } from 'playwright';
+import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { createRequire } from 'node:module';
@@ -542,16 +543,29 @@ console.log('\n══ /cliente/ · en català i la suggeriment de model ══')
   await p.waitForFunction(() => document.querySelectorAll('#cl-busca-r button').length > 0);
   const r1 = await p.textContent('#cl-busca-r');
   ok(/Bodega|celler/i.test(r1), 'busca «bodega familiar de cava» y propone la bodega: ' + r1.slice(0, 80));
+  ok(await p.evaluate(() => !document.querySelector('#cl-busca').closest('details')), 'el buscador está a la vista, sin abrir ningún desplegable');
+  ok(/11\.02/.test(r1) && /ver su mapa/.test(r1), 'cada resultado dice su código CNAE y que tiene mapa');
   await p.click('#cl-busca-r button');
+  await p.waitForSelector('#cl-ov:not([hidden]) #cl-ov-svg svg');
+  ok(await p.evaluate(() => document.querySelectorAll('#cl-ov-svg .mv-n').length >= 5 && /11\.02/.test(document.querySelector('#cl-ov-diu').textContent)), 'antes de empezar enseña el mapa que ya existe, dibujado, con su actividad oficial');
+  ok(await p.evaluate(() => document.querySelectorAll('#cl-files .fila input').length && [...document.querySelectorAll('#cl-files .fila input')].every(i => !i.value)), 'mirar el mapa no toca el suyo');
+  ok(await p.evaluate(() => { const o = document.querySelector('#cl-ov'); return o.scrollHeight <= innerHeight + 1 && document.querySelector('#cl-ov-tria').getBoundingClientRect().bottom <= innerHeight; }), 'el mapa cabe en una pantalla de móvil, con el botón a la vista');
+  await p.keyboard.press('Escape');
+  ok(await p.evaluate(() => document.querySelector('#cl-ov').hidden && document.activeElement.closest('#cl-busca-r')), 'Escape vuelve al resultado, sin perder el sitio');
+  await p.click('#cl-busca-r button');
+  await p.click('#cl-ov-tria');
   await p.waitForFunction(() => !document.querySelector('#cl-kosha').hidden && document.querySelectorAll('#cl-kosha .capes li').length === 5);
   ok(await p.evaluate(() => document.querySelectorAll('#cl-files .fila').length >= 3), 'con un toque, su mapa: quién está alrededor y qué se dan');
   const capes = await p.textContent('#cl-kosha');
   ok(/Cuerpo/.test(capes) && /Propósito/.test(capes), 'enseña las cinco capas del mapa, de Cuerpo a Propósito');
   ok(!(await p.evaluate(() => document.querySelector('#cl-models-d').open)), 'elegido el oficio, la lista de modelos se pliega');
-  await p.click('#cl-models-d > summary');
-  await p.fill('#cl-busca', 'peluquería');
-  await p.waitForFunction(() => /Peluquería/.test(document.querySelector('#cl-busca-r').textContent));
-  ok(/aún sin mapa propio/.test(await p.textContent('#cl-busca-r')), 'una actividad oficial sin mapa propio lo dice, sin inventarse uno');
+  await p.fill('#cl-busca', '56.2');
+  await p.waitForFunction(() => /56\.21/.test(document.querySelector('#cl-busca-r').textContent));
+  ok(/56\.22/.test(await p.textContent('#cl-busca-r')), 'por código CNAE («56.2») salen las actividades que empiezan así');
+  const pend = JSON.parse(readFileSync(new URL('../knowledge/vna/base.json', import.meta.url), 'utf8')).pendents[0];
+  await p.fill('#cl-busca', pend);
+  await p.waitForFunction(c => document.querySelector('#cl-busca-r').textContent.includes(c), pend);
+  ok(/aún sin mapa propio/.test(await p.textContent('#cl-busca-r')), 'una actividad oficial sin mapa propio (' + pend + ') lo dice, sin inventarse uno');
   /* L'escena 9 de «La font i la colla» porta amb ?org=: si el nom diu l'ofici, la cerca ja s'obre feta */
   await p.evaluate(() => { localStorage.removeItem('tt.cliente.v1'); localStorage.removeItem('tt.cliente.mapas'); });
   await p.goto(URL_ + '?org=' + encodeURIComponent('Bodega del Penedès') + '#alrededor');
@@ -565,6 +579,19 @@ console.log('\n══ /cliente/ · en català i la suggeriment de model ══')
   await p.goto(URL_ + '?ofici=' + encodeURIComponent('escuela de idiomas') + '#alrededor');
   await p.waitForFunction(() => document.querySelectorAll('#cl-busca-r button').length > 0);
   ok(await p.inputValue('#cl-busca') === 'escuela de idiomas', '?ofici= abre la búsqueda ya hecha');
+  /* Quien llega por primera vez va paso a paso: el buscador también está, y mirar un mapa no le cambia de paso */
+  await p.evaluate(() => { localStorage.clear(); sessionStorage.setItem('fet', '1'); localStorage.setItem('tt_lang', 'es'); });
+  await p.goto(URL_ + '?guia=1#alrededor');
+  if (await p.evaluate(() => document.body.classList.contains('gc-on'))) {
+    await p.fill('#cl-busca', 'catering');
+    await p.click('#cl-busca-r button');
+    await p.waitForSelector('#cl-ov:not([hidden]) #cl-ov-svg svg');
+    await p.waitForTimeout(900);
+    ok(await p.isVisible('#cl-ov-tria'), 'paso a paso: el mapa que mira sigue en pantalla, sin saltar de paso');
+    await p.click('#cl-ov-tria');
+    await p.waitForFunction(() => document.querySelectorAll('#cl-files .fila').length >= 3 && document.querySelector('#cl-files').offsetParent, null, { timeout: 5000 });
+    ok(true, 'paso a paso: al empezar con ese mapa pasa solo al paso siguiente, con su gente ya puesta');
+  } else ok(false, 'paso a paso: una visita nueva tendría que entrar en el paso a paso');
   ok(!errs.length, 'sense errors de JavaScript' + (errs.length ? ': ' + errs[0] : ''));
   await ctx.close();
 }

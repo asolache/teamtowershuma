@@ -370,7 +370,6 @@ function build() {
 </div>
 <!--TT-PEU-->
 <!--/TT-PEU-->
-<script src="lib/pantalla.js" defer></script>
 <script>${JS}</script>
 </body>
 </html>
