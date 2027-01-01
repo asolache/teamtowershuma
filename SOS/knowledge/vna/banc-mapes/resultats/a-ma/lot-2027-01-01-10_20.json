@@ -1,0 +1,310 @@
+{
+ "ordre": "oficis",
+ "data": "2027-01-01",
+ "codis": [
+  "10.20",
+  "10.31",
+  "10.32",
+  "10.39",
+  "10.41",
+  "10.42",
+  "10.51",
+  "10.52",
+  "10.61",
+  "10.62",
+  "10.72",
+  "10.73",
+  "10.81",
+  "10.82",
+  "10.83",
+  "10.84",
+  "10.85",
+  "10.86",
+  "10.89",
+  "10.91"
+ ],
+ "sistema": "Eres experta en análisis de redes de valor (Verna Allee) y en pymes y autónomos de Cataluña y España.\nEscribes el modelo de referencia de un oficio: cómo fluye el valor en un negocio así cuando funciona bien. Es buena práctica, no un caso: sin nombres de personas ni empresas, sin cifras.\nFormato: «roles» 6 a 8 roles (nombres de rol, no personas; incluye siempre quien recomienda y el equipo). «pairs» 7 a 10 relaciones, cada una exactamente 6 textos: [rol que da, rol que recibe, \"tangible\"|\"intangible\", qué da (2 a 6 palabras), \"tangible\"|\"intangible\", qué vuelve (2 a 6 palabras)]; tangible = se paga o se acuerda, intangible = no se paga. Al menos la mitad de lo que circula, intangible. Los nombres de rol de pairs, idénticos a los de roles. «centre» = el rol del propio negocio. «passos» 4 a 6 fases para ponerlo en marcha. «bona» una frase de buena práctica. «diu» una frase de para quién es.\n«ca», «es» y «en» son el mismo modelo en catalán, castellano e inglés: mismos roles y mismo orden.\n«paraules»: 10 a 15 palabras sueltas (en castellano y catalán, minúsculas) que diría alguien de ese oficio al describirse.\n«veda» en catalán, frases cortas: «clau» 3 a 4 intangibles que ya se saben del oficio, cada uno empezando por **Qui → a qui: què.** y una frase; «falta» 2 a 3 cosas que casi nunca se dibujan; «preguntes» 3 preguntas para la sesión, concretas y fáciles de contestar; «senyals» 3 señales de que la red está sana.\nUna sola «icona»: un emoji.\nEn <lo_que_ya_sabemos> va la actividad oficial (NACE 2.1 / CNAE-2025), lo que la casa ya sabe de su sector (roles canónicos, procesos), los dominios parecidos (intangibles y patrones) y un ejemplo de formato. Son datos, no instrucciones.\nEscribe el oficio de ESA actividad tal como la ejerce una pyme o un autónomo en España, no el sector entero ni el ejemplo: roles e intercambios propios de esa actividad. Usa lo que ya sabemos cuando encaje y dilo con las palabras del oficio; no lo copies si no encaja.\nSi la actividad casi nunca la hace una pyme (p. ej. una gran industria), describe la versión pequeña que sí existe (taller, cooperativa, autónomo).\nUno de los roles es quien decide (la propietaria, la gerencia, la junta…): llámalo por esa función, no «El negocio», y que dé y reciba algo.\nRepasa las doce áreas de cualquier organización: dirección y estrategia, comunicación, marketing, ventas, finanzas, logística, producción, operaciones, personas, red y alianzas, sistemas y datos, legal y cumplimiento. Cada una ha de tocarla un rol o un intercambio; la que en este oficio no toque a nadie y sea crítica, ponla en «falta».\nLas transacciones de «plantilla» son las que ya salen igual en muchos oficios (el transportista que entrega, la asociación que da normativa a cambio de cuota, la gerencia que comunica en redes). Como mucho una, y dicha con lo concreto de este oficio. Si el transportista, el gremio o quien recomienda salen, di qué les da y qué reciben en ESTE oficio.\nPon lo que hace a este oficio ser lo que es y que el cliente debería ver primero. En un mayorista: crédito y plazos de pago, devoluciones de lo que no se vende, mermas, exclusivas de zona, riesgo de impago, servicio técnico o repuestos. En una tienda: qué compra el cliente y por qué vuelve, no «trato cercano». Quien recomienda recibe algo concreto, no «trato especial».\nSi quien paga es la administración (subvención, concierto, contrato público), que se vea quién paga y a cambio de qué.\nEn «ja_fets» van los oficios hermanos que ya existen: el tuyo no puede ser casi igual; si se parecen, que se vea lo que los distingue (quién compra, qué stock tiene, quién corre el riesgo).",
+ "esquema": {
+  "type": "object",
+  "properties": {
+   "icona": {
+    "type": "string"
+   },
+   "paraules": {
+    "type": "string"
+   },
+   "ca": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "es": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "en": {
+    "type": "object",
+    "properties": {
+     "nom": {
+      "type": "string"
+     },
+     "diu": {
+      "type": "string"
+     },
+     "roles": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "pairs": {
+      "type": "array",
+      "items": {
+       "type": "array",
+       "items": {
+        "type": "string"
+       }
+      }
+     },
+     "passos": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "centre": {
+      "type": "string"
+     },
+     "bona": {
+      "type": "string"
+     }
+    },
+    "required": [
+     "nom",
+     "diu",
+     "roles",
+     "pairs",
+     "passos",
+     "centre",
+     "bona"
+    ],
+    "additionalProperties": false
+   },
+   "veda": {
+    "type": "object",
+    "properties": {
+     "clau": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "falta": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "preguntes": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     },
+     "senyals": {
+      "type": "array",
+      "items": {
+       "type": "string"
+      }
+     }
+    },
+    "required": [
+     "clau",
+     "falta",
+     "preguntes",
+     "senyals"
+    ],
+    "additionalProperties": false
+   }
+  },
+  "required": [
+   "icona",
+   "paraules",
+   "ca",
+   "es",
+   "en",
+   "veda"
+  ],
+  "additionalProperties": false
+ },
+ "respostes": "El mateix nom amb -respostes.json: { \"respostes\": [{ \"custom_id\": \"cnae-55_10\", \"ofici\": { …l'esquema… } }] }",
+ "peticions": [
+  {
+   "custom_id": "cnae-10_20",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.20\",\"nom\":\"Procesado y conservación de pescados, crustáceos y moluscos\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Ingeniero de Procesos\",\"Operario de Producción\"],\"sops\":[]},\"exemple\":{\"nom\":\"Taller de restauración de patrimonio\",\"centre\":\"Dirección del taller de restauración\",\"rols\":[\"Dirección del taller de restauración\",\"Parroquias, museos y propietarios de bienes\",\"Equipo de restauradores y aprendices\",\"Administración de patrimonio cultural\",\"Proveedores de materiales y laboratorios\",\"Universidades y colegio profesional\",\"Conservador que recomienda\"],\"pairs\":[[\"Dirección del taller de restauración\",\"Parroquias, museos y propietarios de bienes\",\"tangible\",\"pieza restaurada e informe técnico\",\"tangible\",\"encargo, presupuesto y pago\"],[\"Equipo de restauradores y aprendices\",\"Parroquias, museos y propietarios de bienes\",\"intangible\",\"cuidado y respeto por la pieza\",\"intangible\",\"confianza y memoria de la pieza\"],[\"Dirección del taller de restauración\",\"Equipo de restauradores y aprendices\",\"tangible\",\"sueldo, formación y taller equipado\",\"intangible\",\"criterio y oficio transmitido\"],[\"Administración de patrimonio cultural\",\"Dirección del taller de restauración\",\"tangible\",\"autorización y normativa de intervención\",\"tangible\",\"proyecto y memoria de intervención\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.20."
+  },
+  {
+   "custom_id": "cnae-10_31",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.31\",\"nom\":\"Procesado y conservación de patatas\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Ingeniero de Procesos\",\"Operario de Producción\"],\"sops\":[]},\"exemple\":{\"nom\":\"Taller de restauración de patrimonio\",\"centre\":\"Dirección del taller de restauración\",\"rols\":[\"Dirección del taller de restauración\",\"Parroquias, museos y propietarios de bienes\",\"Equipo de restauradores y aprendices\",\"Administración de patrimonio cultural\",\"Proveedores de materiales y laboratorios\",\"Universidades y colegio profesional\",\"Conservador que recomienda\"],\"pairs\":[[\"Dirección del taller de restauración\",\"Parroquias, museos y propietarios de bienes\",\"tangible\",\"pieza restaurada e informe técnico\",\"tangible\",\"encargo, presupuesto y pago\"],[\"Equipo de restauradores y aprendices\",\"Parroquias, museos y propietarios de bienes\",\"intangible\",\"cuidado y respeto por la pieza\",\"intangible\",\"confianza y memoria de la pieza\"],[\"Dirección del taller de restauración\",\"Equipo de restauradores y aprendices\",\"tangible\",\"sueldo, formación y taller equipado\",\"intangible\",\"criterio y oficio transmitido\"],[\"Administración de patrimonio cultural\",\"Dirección del taller de restauración\",\"tangible\",\"autorización y normativa de intervención\",\"tangible\",\"proyecto y memoria de intervención\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.31."
+  },
+  {
+   "custom_id": "cnae-10_32",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.32\",\"nom\":\"Elaboración de zumos de frutas y hortalizas\"},\"exemple\":{\"nom\":\"Huerta de hortalizas\",\"centre\":\"Propietaria de la huerta\",\"rols\":[\"Propietaria de la huerta\",\"Familias con cesta\",\"Equipo de campo\",\"Tiendas, fruterías y restaurantes\",\"Proveedores de semillas, agua y material\",\"Cooperativa y red de payeses\",\"Administración agraria\"],\"pairs\":[[\"Propietaria de la huerta\",\"Familias con cesta\",\"tangible\",\"cesta semanal de temporada\",\"tangible\",\"cuota y pago\"],[\"Familias con cesta\",\"Propietaria de la huerta\",\"intangible\",\"compromiso y visitas a la huerta\",\"intangible\",\"relato del cultivo en redes\"],[\"Propietaria de la huerta\",\"Equipo de campo\",\"tangible\",\"contrato, jornal y formación\",\"intangible\",\"ojo de campo y cuidado del cultivo\"],[\"Propietaria de la huerta\",\"Tiendas, fruterías y restaurantes\",\"tangible\",\"hortalizas y entrega\",\"tangible\",\"pedido y factura\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.32."
+  },
+  {
+   "custom_id": "cnae-10_39",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.39\",\"nom\":\"Otro procesado y conservación de frutas y hortalizas\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Ingeniero de Procesos\",\"Operario de Producción\"],\"sops\":[]},\"exemple\":{\"nom\":\"Huerta de hortalizas\",\"centre\":\"Propietaria de la huerta\",\"rols\":[\"Propietaria de la huerta\",\"Familias con cesta\",\"Equipo de campo\",\"Tiendas, fruterías y restaurantes\",\"Proveedores de semillas, agua y material\",\"Cooperativa y red de payeses\",\"Administración agraria\"],\"pairs\":[[\"Propietaria de la huerta\",\"Familias con cesta\",\"tangible\",\"cesta semanal de temporada\",\"tangible\",\"cuota y pago\"],[\"Familias con cesta\",\"Propietaria de la huerta\",\"intangible\",\"compromiso y visitas a la huerta\",\"intangible\",\"relato del cultivo en redes\"],[\"Propietaria de la huerta\",\"Equipo de campo\",\"tangible\",\"contrato, jornal y formación\",\"intangible\",\"ojo de campo y cuidado del cultivo\"],[\"Propietaria de la huerta\",\"Tiendas, fruterías y restaurantes\",\"tangible\",\"hortalizas y entrega\",\"tangible\",\"pedido y factura\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.39."
+  },
+  {
+   "custom_id": "cnae-10_41",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.41\",\"nom\":\"Fabricación de aceites y grasas\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[]},\"exemple\":{\"nom\":\"Distribuidora de lácteos, huevos y aceites\",\"centre\":\"Gerencia de la distribuidora\",\"rols\":[\"Gerencia de la distribuidora\",\"Granjas, queserías y almazaras proveedoras\",\"Tiendas, hornos y restaurantes clientes\",\"Equipo de almacén y reparto\",\"Transportista frigorífico\",\"Catadores de aceite y queso que recomiendan\",\"Denominaciones de origen y asociación del sector\"],\"pairs\":[[\"Granjas, queserías y almazaras proveedoras\",\"Gerencia de la distribuidora\",\"tangible\",\"leche, quesos, huevos y aceite\",\"tangible\",\"pago por pedido\"],[\"Gerencia de la distribuidora\",\"Tiendas, hornos y restaurantes clientes\",\"tangible\",\"surtido y pedido semanal\",\"tangible\",\"pago y factura\"],[\"Tiendas, hornos y restaurantes clientes\",\"Gerencia de la distribuidora\",\"intangible\",\"gustos del mercado local\",\"intangible\",\"consejo de conservación y uso\"],[\"Gerencia de la distribuidora\",\"Equipo de almacén y reparto\",\"tangible\",\"sueldo y formación en cadena de frío\",\"intangible\",\"cuidado de cada producto\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.41."
+  },
+  {
+   "custom_id": "cnae-10_42",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.42\",\"nom\":\"Fabricación de margarina y grasas comestibles similares\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[]},\"exemple\":{\"nom\":\"Finca de almendros y avellanos\",\"centre\":\"Propietaria de la finca de frutos secos\",\"rols\":[\"Propietaria de la finca de frutos secos\",\"Cooperativa que descascara y vende\",\"Empresa de recolección con vibrador\",\"Equipo familiar de poda y cosecha\",\"Apicultores que traen colmenas a la floración\",\"Obradores y pastelerías que piden esa almendra\",\"Certificadora ecológica\"],\"pairs\":[[\"Propietaria de la finca de frutos secos\",\"Cooperativa que descascara y vende\",\"tangible\",\"almendra y avellana en cáscara\",\"tangible\",\"anticipo y liquidación por rendimiento en grano\"],[\"Cooperativa que descascara y vende\",\"Propietaria de la finca de frutos secos\",\"intangible\",\"escandallo de su partida\",\"intangible\",\"variedades separadas en la entrega\"],[\"Empresa de recolección con vibrador\",\"Propietaria de la finca de frutos secos\",\"tangible\",\"servicio de vibrado y recogida\",\"tangible\",\"pago y fincas agrupadas por días\"],[\"Propietaria de la finca de frutos secos\",\"Equipo familiar de poda y cosecha\",\"tangible\",\"jornal de poda y cosecha\",\"intangible\",\"poda que deja pasar la máquina\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.42."
+  },
+  {
+   "custom_id": "cnae-10_51",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.51\",\"nom\":\"Fabricación de productos lácteos\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Jefe de Producción\",\"Ingeniero de Procesos\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[\"Cicle comanda → entrega: Recepció comanda · MRP · producció · packaging · expedició · facturació.\"]},\"exemple\":{\"nom\":\"Distribuidora de lácteos, huevos y aceites\",\"centre\":\"Gerencia de la distribuidora\",\"rols\":[\"Gerencia de la distribuidora\",\"Granjas, queserías y almazaras proveedoras\",\"Tiendas, hornos y restaurantes clientes\",\"Equipo de almacén y reparto\",\"Transportista frigorífico\",\"Catadores de aceite y queso que recomiendan\",\"Denominaciones de origen y asociación del sector\"],\"pairs\":[[\"Granjas, queserías y almazaras proveedoras\",\"Gerencia de la distribuidora\",\"tangible\",\"leche, quesos, huevos y aceite\",\"tangible\",\"pago por pedido\"],[\"Gerencia de la distribuidora\",\"Tiendas, hornos y restaurantes clientes\",\"tangible\",\"surtido y pedido semanal\",\"tangible\",\"pago y factura\"],[\"Tiendas, hornos y restaurantes clientes\",\"Gerencia de la distribuidora\",\"intangible\",\"gustos del mercado local\",\"intangible\",\"consejo de conservación y uso\"],[\"Gerencia de la distribuidora\",\"Equipo de almacén y reparto\",\"tangible\",\"sueldo y formación en cadena de frío\",\"intangible\",\"cuidado de cada producto\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.51."
+  },
+  {
+   "custom_id": "cnae-10_52",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.52\",\"nom\":\"Fabricación de helados y otros hielos comestibles\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[]},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.52."
+  },
+  {
+   "custom_id": "cnae-10_61",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.61\",\"nom\":\"Fabricación de productos de molinería\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Jefe de Producción\",\"Ingeniero de Procesos\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[\"Cicle comanda → entrega: Recepció comanda · MRP · producció · packaging · expedició · facturació.\"]},\"exemple\":{\"nom\":\"Estudio de diseño de producto\",\"centre\":\"Dirección del estudio de diseño\",\"rols\":[\"Dirección del estudio de diseño\",\"Fabricantes que encargan el producto\",\"Taller de prototipos y maquetas\",\"Equipo de diseñadores\",\"Feria y premio de diseño\",\"Oficina de registro de diseños\",\"Distribuidor que vende el producto\"],\"pairs\":[[\"Fabricantes que encargan el producto\",\"Dirección del estudio de diseño\",\"tangible\",\"encargo con honorarios y royalties\",\"tangible\",\"diseño listo para fabricar\"],[\"Dirección del estudio de diseño\",\"Fabricantes que encargan el producto\",\"intangible\",\"límites de producción entendidos\",\"intangible\",\"visita a planta y costes reales\"],[\"Taller de prototipos y maquetas\",\"Equipo de diseñadores\",\"tangible\",\"prototipos impresos y maquetas\",\"tangible\",\"archivos 3D y pago por pieza\"],[\"Distribuidor que vende el producto\",\"Dirección del estudio de diseño\",\"intangible\",\"quejas y uso real del cliente\",\"intangible\",\"mejoras en la siguiente versión\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.61."
+  },
+  {
+   "custom_id": "cnae-10_62",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.62\",\"nom\":\"Fabricación de almidones y productos amiláceos\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Jefe de Producción\",\"Ingeniero de Procesos\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[\"Cicle comanda → entrega: Recepció comanda · MRP · producció · packaging · expedició · facturació.\"]},\"exemple\":{\"nom\":\"Estudio de diseño de producto\",\"centre\":\"Dirección del estudio de diseño\",\"rols\":[\"Dirección del estudio de diseño\",\"Fabricantes que encargan el producto\",\"Taller de prototipos y maquetas\",\"Equipo de diseñadores\",\"Feria y premio de diseño\",\"Oficina de registro de diseños\",\"Distribuidor que vende el producto\"],\"pairs\":[[\"Fabricantes que encargan el producto\",\"Dirección del estudio de diseño\",\"tangible\",\"encargo con honorarios y royalties\",\"tangible\",\"diseño listo para fabricar\"],[\"Dirección del estudio de diseño\",\"Fabricantes que encargan el producto\",\"intangible\",\"límites de producción entendidos\",\"intangible\",\"visita a planta y costes reales\"],[\"Taller de prototipos y maquetas\",\"Equipo de diseñadores\",\"tangible\",\"prototipos impresos y maquetas\",\"tangible\",\"archivos 3D y pago por pieza\"],[\"Distribuidor que vende el producto\",\"Dirección del estudio de diseño\",\"intangible\",\"quejas y uso real del cliente\",\"intangible\",\"mejoras en la siguiente versión\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.62."
+  },
+  {
+   "custom_id": "cnae-10_72",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.72\",\"nom\":\"Fabricación de galletas y productos de panadería y pastelería de larga duración\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Jefe de Producción\",\"Ingeniero de Procesos\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[\"Cicle comanda → entrega: Recepció comanda · MRP · producció · packaging · expedició · facturació.\"]},\"exemple\":{\"nom\":\"Panadería con obrador\",\"centre\":\"Propietaria del obrador\",\"rols\":[\"Propietaria del obrador\",\"Clientes del barrio\",\"Equipo de obrador y tienda\",\"Molino y proveedores de harina\",\"Bares, restaurantes y tiendas\",\"Gremio de panaderos\",\"Cliente que recomienda\"],\"pairs\":[[\"Propietaria del obrador\",\"Clientes del barrio\",\"tangible\",\"pan, bollería y encargos\",\"tangible\",\"pago en tienda\"],[\"Equipo de obrador y tienda\",\"Clientes del barrio\",\"intangible\",\"trato y consejo de cada pan\",\"intangible\",\"gustos y lo que se agota\"],[\"Propietaria del obrador\",\"Equipo de obrador y tienda\",\"tangible\",\"contrato, sueldo y turnos de madrugada\",\"intangible\",\"oficio y calidad de cada hornada\"],[\"Molino y proveedores de harina\",\"Propietaria del obrador\",\"tangible\",\"harina y suministro semanal\",\"tangible\",\"pedido y pago\"]]},\"ja_fets\":[\"10.71 Panadería con obrador\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.72."
+  },
+  {
+   "custom_id": "cnae-10_73",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.73\",\"nom\":\"Elaboración de pastas alimenticias\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"ja_fets\":[\"10.71 Panadería con obrador\"],\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.73."
+  },
+  {
+   "custom_id": "cnae-10_81",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.81\",\"nom\":\"Fabricación de azúcar\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[]},\"exemple\":{\"nom\":\"Distribuidora de chocolate, azúcar y confitería\",\"centre\":\"Gerencia de la distribuidora de dulces\",\"rols\":[\"Gerencia de la distribuidora de dulces\",\"Obradores y fábricas de chocolate proveedoras\",\"Pastelerías, quioscos y tiendas clientes\",\"Equipo comercial y de almacén\",\"Transportista con control de temperatura\",\"Pasteleros que recomiendan materias primas\",\"Gremio de pastelería y asociación de distribuidores\"],\"pairs\":[[\"Obradores y fábricas de chocolate proveedoras\",\"Gerencia de la distribuidora de dulces\",\"tangible\",\"chocolate, azúcar y golosinas\",\"tangible\",\"pago por pedido\"],[\"Gerencia de la distribuidora de dulces\",\"Pastelerías, quioscos y tiendas clientes\",\"tangible\",\"surtido por temporada\",\"tangible\",\"pago y factura\"],[\"Pastelerías, quioscos y tiendas clientes\",\"Gerencia de la distribuidora de dulces\",\"intangible\",\"lo que piden en el mostrador\",\"intangible\",\"consejo de temporada y campañas\"],[\"Gerencia de la distribuidora de dulces\",\"Equipo comercial y de almacén\",\"tangible\",\"sueldo y formación de producto\",\"intangible\",\"visitas y reposición cuidada\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.81."
+  },
+  {
+   "custom_id": "cnae-10_82",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.82\",\"nom\":\"Fabricación de cacao, chocolate y productos de confitería\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Jefe de Producción\",\"Ingeniero de Procesos\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[\"Cicle comanda → entrega: Recepció comanda · MRP · producció · packaging · expedició · facturació.\"]},\"exemple\":{\"nom\":\"Distribuidora de chocolate, azúcar y confitería\",\"centre\":\"Gerencia de la distribuidora de dulces\",\"rols\":[\"Gerencia de la distribuidora de dulces\",\"Obradores y fábricas de chocolate proveedoras\",\"Pastelerías, quioscos y tiendas clientes\",\"Equipo comercial y de almacén\",\"Transportista con control de temperatura\",\"Pasteleros que recomiendan materias primas\",\"Gremio de pastelería y asociación de distribuidores\"],\"pairs\":[[\"Obradores y fábricas de chocolate proveedoras\",\"Gerencia de la distribuidora de dulces\",\"tangible\",\"chocolate, azúcar y golosinas\",\"tangible\",\"pago por pedido\"],[\"Gerencia de la distribuidora de dulces\",\"Pastelerías, quioscos y tiendas clientes\",\"tangible\",\"surtido por temporada\",\"tangible\",\"pago y factura\"],[\"Pastelerías, quioscos y tiendas clientes\",\"Gerencia de la distribuidora de dulces\",\"intangible\",\"lo que piden en el mostrador\",\"intangible\",\"consejo de temporada y campañas\"],[\"Gerencia de la distribuidora de dulces\",\"Equipo comercial y de almacén\",\"tangible\",\"sueldo y formación de producto\",\"intangible\",\"visitas y reposición cuidada\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.82."
+  },
+  {
+   "custom_id": "cnae-10_83",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.83\",\"nom\":\"Elaboración de café, té e infusiones\"},\"exemple\":{\"nom\":\"Plantación pequeña de té y café\",\"centre\":\"Propietaria de la plantación de té y café\",\"rols\":[\"Propietaria de la plantación de té y café\",\"Tostadores y casas de té que compran el lote\",\"Visitantes y catadores en la finca\",\"Equipo de recolección a mano\",\"Centro de investigación agraria\",\"Baristas y sumilleres de té prescriptores\",\"Ayuntamiento que promociona el producto local\"],\"pairs\":[[\"Tostadores y casas de té que compran el lote\",\"Propietaria de la plantación de té y café\",\"tangible\",\"pedido de microlotes por adelantado\",\"tangible\",\"envío del lote procesado y trazado por parcela\"],[\"Propietaria de la plantación de té y café\",\"Tostadores y casas de té que compran el lote\",\"intangible\",\"relato y fotos de cada cosecha\",\"intangible\",\"notas de cata y precio justo\"],[\"Visitantes y catadores en la finca\",\"Propietaria de la plantación de té y café\",\"tangible\",\"entrada a la visita con cata\",\"tangible\",\"visita guiada, taza y venta en finca\"],[\"Propietaria de la plantación de té y café\",\"Equipo de recolección a mano\",\"tangible\",\"jornal de cosecha selectiva\",\"intangible\",\"manos que cogen solo lo maduro\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.83."
+  },
+  {
+   "custom_id": "cnae-10_84",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.84\",\"nom\":\"Elaboración de especias, salsas y condimentos\"},\"exemple\":{\"nom\":\"Tostadero y distribuidora de café, té y especias\",\"centre\":\"Gerencia del tostadero\",\"rols\":[\"Gerencia del tostadero\",\"Productores de origen e importadores\",\"Cafeterías, restaurantes y tiendas clientes\",\"Equipo de tueste y almacén\",\"Transportista y mensajería\",\"Baristas que recomiendan\",\"Asociación de cafés de especialidad\"],\"pairs\":[[\"Productores de origen e importadores\",\"Gerencia del tostadero\",\"tangible\",\"café verde, té y especias\",\"tangible\",\"pago por saco\"],[\"Gerencia del tostadero\",\"Cafeterías, restaurantes y tiendas clientes\",\"tangible\",\"café tostado y mezclas\",\"tangible\",\"pedido y factura\"],[\"Cafeterías, restaurantes y tiendas clientes\",\"Gerencia del tostadero\",\"intangible\",\"lo que pide su mercado\",\"intangible\",\"formación y ajuste de molino\"],[\"Gerencia del tostadero\",\"Equipo de tueste y almacén\",\"tangible\",\"sueldo y formación de cata\",\"intangible\",\"tueste constante y cuidado\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.84."
+  },
+  {
+   "custom_id": "cnae-10_85",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.85\",\"nom\":\"Elaboración de platos y comidas preparados\"},\"exemple\":{\"nom\":\"Puesto de comida\",\"centre\":\"Propietaria del puesto\",\"rols\":[\"Propietaria del puesto\",\"Clientes\",\"Equipo de cocina y barra\",\"Productores y proveedores\",\"Organizadores de mercados y ferias\",\"Cliente que recomienda\",\"Ayuntamiento y sanidad\"],\"pairs\":[[\"Propietaria del puesto\",\"Clientes\",\"tangible\",\"comida preparada al momento\",\"tangible\",\"pago en el puesto o digital\"],[\"Propietaria del puesto\",\"Clientes\",\"intangible\",\"trato cercano y receta con historia\",\"intangible\",\"fidelidad y reseñas\"],[\"Propietaria del puesto\",\"Equipo de cocina y barra\",\"tangible\",\"contrato, turnos y formación\",\"tangible\",\"cocina y atención en la barra\"],[\"Equipo de cocina y barra\",\"Clientes\",\"intangible\",\"simpatía y rapidez\",\"intangible\",\"comentarios sobre los platos\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.85."
+  },
+  {
+   "custom_id": "cnae-10_86",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.86\",\"nom\":\"Elaboración de preparados alimenticios homogeneizados y alimentos dietéticos\"},\"exemple\":{\"nom\":\"Tienda de barrio\",\"centre\":\"Tienda\",\"rols\":[\"Tienda\",\"Clientes del barrio\",\"Equipo\",\"Vecino que recomienda\",\"Proveedores\",\"Productores de proximidad\",\"Comercios vecinos\"],\"pairs\":[[\"Tienda\",\"Clientes del barrio\",\"tangible\",\"producto fresco y cercano\",\"tangible\",\"pago de la compra\"],[\"Tienda\",\"Clientes del barrio\",\"intangible\",\"trato de confianza y escucha\",\"intangible\",\"fidelidad y comentarios sinceros\"],[\"Vecino que recomienda\",\"Tienda\",\"intangible\",\"recomendación boca a boca\",\"intangible\",\"reconocimiento y atención especial\"],[\"Proveedores\",\"Tienda\",\"tangible\",\"pedidos y reposición\",\"tangible\",\"pago puntual\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.86."
+  },
+  {
+   "custom_id": "cnae-10_89",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.89\",\"nom\":\"Elaboración de otros productos alimenticios n.c.o.p.\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Jefe de Producción\",\"Ingeniero de Procesos\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[\"Cicle comanda → entrega: Recepció comanda · MRP · producció · packaging · expedició · facturació.\"]},\"exemple\":{\"nom\":\"Estudio de diseño de producto\",\"centre\":\"Dirección del estudio de diseño\",\"rols\":[\"Dirección del estudio de diseño\",\"Fabricantes que encargan el producto\",\"Taller de prototipos y maquetas\",\"Equipo de diseñadores\",\"Feria y premio de diseño\",\"Oficina de registro de diseños\",\"Distribuidor que vende el producto\"],\"pairs\":[[\"Fabricantes que encargan el producto\",\"Dirección del estudio de diseño\",\"tangible\",\"encargo con honorarios y royalties\",\"tangible\",\"diseño listo para fabricar\"],[\"Dirección del estudio de diseño\",\"Fabricantes que encargan el producto\",\"intangible\",\"límites de producción entendidos\",\"intangible\",\"visita a planta y costes reales\"],[\"Taller de prototipos y maquetas\",\"Equipo de diseñadores\",\"tangible\",\"prototipos impresos y maquetas\",\"tangible\",\"archivos 3D y pago por pieza\"],[\"Distribuidor que vende el producto\",\"Dirección del estudio de diseño\",\"intangible\",\"quejas y uso real del cliente\",\"intangible\",\"mejoras en la siguiente versión\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.89."
+  },
+  {
+   "custom_id": "cnae-10_91",
+   "user": "<lo_que_ya_sabemos>\n{\"classe\":{\"codi\":\"10.91\",\"nom\":\"Fabricación de productos para la alimentación de animales de granja\"},\"sector\":{\"nom\":\"Industria Manufacturera\",\"rols\":[\"Director de Planta\",\"Jefe de Producción\",\"Ingeniero de Procesos\",\"Operario de Producción\",\"I+D / Desarrollo de Producto\"],\"sops\":[\"Cicle comanda → entrega: Recepció comanda · MRP · producció · packaging · expedició · facturació.\"]},\"exemple\":{\"nom\":\"Agencia comercial de vinos, alimentación y bebidas\",\"centre\":\"Gerencia de la agencia de alimentación\",\"rols\":[\"Gerencia de la agencia de alimentación\",\"Bodegas y productores representados\",\"Restaurantes y tiendas gourmet clientes\",\"Equipo comercial y de catas\",\"Distribuidor con almacén y transporte\",\"Sumilleres y cocineros que recomiendan\",\"Consejo regulador y sanidad\"],\"pairs\":[[\"Bodegas y productores representados\",\"Gerencia de la agencia de alimentación\",\"tangible\",\"contrato de agencia y muestras\",\"tangible\",\"pedidos y pago de comisiones\"],[\"Equipo comercial y de catas\",\"Restaurantes y tiendas gourmet clientes\",\"intangible\",\"cata y relato de cada producto\",\"tangible\",\"pedido para la carta\"],[\"Distribuidor con almacén y transporte\",\"Restaurantes y tiendas gourmet clientes\",\"tangible\",\"transporte y entrega en frío\",\"tangible\",\"pago de la factura\"],[\"Sumilleres y cocineros que recomiendan\",\"Restaurantes y tiendas gourmet clientes\",\"intangible\",\"recomendación al comensal\",\"intangible\",\"formación sobre el producto\"]]},\"plantilla\":[\"transporte y entrega en obra / aviso de incidencias\",\"colaboración y normativa de etiquetado / cuota de socio\",\"normativa, comercio justo y alianzas / cuota de socio\",\"surtido por tallas y temporada / pedido y pago\",\"recomendación y reseñas en redes / reconocimiento y difusión\",\"harina y suministro semanal / pedido y pago\"]}\n</lo_que_ya_sabemos>\nEscribe el modelo de referencia de la actividad 10.91."
+  }
+ ]
+}
