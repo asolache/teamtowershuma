@@ -100,7 +100,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
 6. [x] `SOS/blog.html`: llista d'entrades que llisca i una entrada per pantalla. Quatre pantalles: Entrades (la llista, feta sola dels `<article>`, bilingüe i amb la data; llisca ella, 1,6 alçades) · Lectura (una entrada: la de l'URL o la més nova, amb «Més nova · Totes · Més antiga») · Avisa'm · Per on començar. **Una entrada nova va dins de `<section id="lectura">`, la primera.** La més llarga, la tanda del 22/10 20:00, fa 5,6 alçades: és una sola lectura. `test-blog-pantalles.mjs` (#477)
    - Saltada el 24/11/2026: el PR #430 toca `SOS/blog.html`; el #430 es va mergejar el 17/12.
 7. [x] `SOS/vedes.html`: filtre fix a dalt; Inici · Índex · Les vedes · Context; índex i vedes llisquen (≤ 1,4 alçades) (#431)
-8. [ ] Quan n'hi hagi 8 o més: el `<script>` dins de les marques de `build-nav.js`
+8. [x] Quan n'hi hagi 8 o més: el `<script>` dins de les marques de `build-nav.js`. Diumenge 27/12/2026: la cua E ja havia fet la volta sencera de les dotze àrees, i la nit va a A–C. N'hi havia 15 amb `data-pantalla`; ara el peu generat (`<!--TT-PEU-->`) hi posa `pantalla.js` (relatiu al SOS, `/SOS/lib/` a l'arrel), `build-vedes.js` ja no l'escriu, i `build-nav.js --check` falla si una pàgina el torna a portar fora del peu. `/cliente/` es queda amb el seu (el seu fil) (#483)
 
 **B · Que el que diu el repo sigui veritat**
 9. [ ] Passar `node SOS/tests/run.mjs` sencer i arreglar la causa dels que fallin (un per PR)
