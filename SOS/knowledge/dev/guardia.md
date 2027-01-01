@@ -60,6 +60,17 @@ El context de cada classe porta els germans ja fets (`ja_fets`) i les plantilles
 crèdit, devolucions, mermes, exclusives, impagament) i qui paga quan paga
 l'administració. És el que va dir la jutgessa del 19/12 (#472).
 
+**Més de pressa (l'Álvaro, 30/12/2026).** «Un sprint para acabar con los CNAEs
+más rápido». Dues coses fan que un lot costi menys sense baixar el llistó:
+demanar el lot ja no triga cinc minuts sinó dotze segons (les plantilles de la
+base es calculen un sol cop per lot), i el lot es pot escriure en **format
+compacte** (`SOS/tools/lot-compacte.mjs`): cada text un sol cop com
+«castellà|català|anglès» i els rols de cada transacció per número, un terç menys
+de text. La mateixa eina comprova el lot **abans** d'ingerir-lo (salut, les
+dotze àrees, qui decideix, casi duplicats, plantilles, rols solts, la meitat
+d'intangibles) i diu què falla a cada ofici, sense tocar la base. Amb això un
+esprint de dia pot fer dos lots de 30 seguits.
+
 **Que no pari (l'Álvaro, 02/12/2026).** L'ordre de `pendents` el marquen els
 quatre focus del negoci (`FOCUS` a `build-base-vna.js`): lot A Fent Pinya,
 B Events Penedès, C TeamTowers Humà, D SOS comunitari, E la resta del barri;
@@ -158,6 +169,8 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] lot 13 · el segon de 20 (dimecres 23/12/2026, nit) · joc i apostes, esport (gestora de poliesportiu en concessió, gimnàs de barri, parc d'aventura), salut (clínica quirúrgica petita, medicina de família, especialista, clínica dental, laboratori d'anàlisis, ambulàncies, llevadora, plataforma de cites, podologia), residències (convalescència, comunitat terapèutica, assessoria per buscar residència, pisos per a joves extutelats), oficina central d'un grup familiar, estudi d'arquitectura i enginyeria de projectes · 92.00 93.11 93.13 93.21 86.10 86.21 86.22 86.23 86.91 86.92 86.94 86.97 86.99 87.10 87.20 87.91 87.99 70.10 71.11 71.12 · 20/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat ni cap transacció de plantilla; on paga l'administració (concessió, concert, contracte de zona, places contractades) es diu a canvi de què; va sobre el #476 (#478)
     - [x] lot 14 · el tercer de 20 (divendres 25/12/2026, nit) · laboratori d'assajos de materials, R+D aplicada per a pimes, exclusiva comercial de mitjans locals, gabinet de premsa, disseny (de producte, interiorisme, gràfic i de marca), traducció, agent de propietat industrial, pèrit taxador, clínica veterinària i lloguers (cotxes, camions, bicis i caiacs, material de nadó i ajudes tècniques, maquinària agrícola i d'obra, rènting d'ordinadors, xàrter nàutic, avionetes) · 71.20 72.10 73.12 73.30 74.11 74.13 74.14 74.30 74.91 74.99 75.00 77.11 77.12 77.21 77.22 77.31 77.32 77.33 77.34 77.35 · 20/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat ni cap transacció de plantilla; on paga l'administració (ajut d'innovació, contracte menor, ajut a maquinària compartida) es diu a canvi de què (#481)
     - [x] lot 15 · el primer de 20 de la setmana (dilluns 28/12/2026, nit) · torna la 47.76 com a **floristeria de barri** sola (la jutgessa del 26/12: el viver i els animals, a «falta»), i franquiciadora de marca local, intermediaris de lloguer (autocaravanes entre particulars, plataforma d'eines del barri), ETT de comarca, detectiu, vigilància i alarmes, serveis integrals a comunitats, neteja (oficines, industrial i façanes, pisos turístics), oficina administrativa per a autònoms, centre de trucades, intermediària de serveis, recobrament amistós, taller de manipulat i obra civil petita (camins i asfaltat, manteniment de via, passeres i obres de pas, xarxes d'aigua) · 47.76 77.40 77.51 77.52 78.20 80.01 80.09 81.10 81.21 81.22 81.23 82.10 82.20 82.40 82.91 82.92 42.11 42.12 42.13 42.21 · 20/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat ni cap transacció de plantilla; on paga l'administració (licitació, contracte públic, certificació) es diu a canvi de què; va sobre el #482 (#484)
+    - [x] lot 16 · tercer esprint de dia (30/12/2026, l'Álvaro: «un sprint para acabar con los CNAEs más rápido»), 30 classes · construcció especialitzada (xarxes elèctriques i de fibra, basses de reg, pistes esportives i parcs infantils, enderrocs i desamiantatge, excavacions, sondejos, instal·ladora elèctrica, lampisteria i clima, aïllament, ascensors, guixos, muntadors de cuines, paviments, pintura i vidrieria, neteja de final d'obra, teulades, bastides, perforació dirigida, plataforma de reformes, colla de paletes) i conreus (cereal de secà, arròs, canya de sucre, tabac, cotó, alfals, alvocat i mango, cítrics, fruita dolça, fruita seca) · 42.22–43.91 i 01.11–01.25 · 30/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat ni cap transacció de plantilla; va sobre el #484 (#488)
+    - [x] lot 17 · el mateix esprint (30/12/2026), 30 classes més · oliverar, te i cafè, safrà i aromàtiques, arbres de Nadal, viver, vaques de llet, boví de carn en extensiu, eugassada, camells, ramat amb pastor, porcs en integració, gallines camperes, apicultor, granja mixta, serveis agrícoles i ramaders, assecador de gra, vedat de caça, finca forestal, tales, lleva de suro, treballs forestals, barca artesanal, pescador de maresma i llac, batea de musclo, piscifactoria de truita, xarxeres, escorxador comarcal, escorxador d'aus i obrador d'embotits · 01.26–03.30 i 10.11–10.13 · 30/0 · salut 100, les dotze àrees i qui decideix a tots; cap casi duplicat ni cap transacció de plantilla; on paga l'administració (ajut per rotació, per pasturar, per inundar, concessió) es diu a canvi de què (#488)
 17. [ ] La jutgessa del dissabte: `rubrica-ofici.md` sobre els oficis de la
     setmana; els de nota baixa tornen a `pendents` amb el motiu.
     També mira les dotze àrees: les que falten, ¿són de debò fora de l'ofici?
@@ -172,6 +185,7 @@ La nit tria la cua (taula «Quina cola li toca cada nit»); dins de cada cua, de
     - [x] 21/12/2026, després del lot 11: 169 exactes, 356 aproximades i 126 només sector; 150 oficis generats, tots esborrany (#474)
     - [x] 23/12/2026, després del lot 13: 209 exactes, 349 aproximades i 93 només sector; 190 oficis generats, tots esborrany (#478)
     - [x] 25/12/2026, després del lot 14: 229 exactes, 344 aproximades i 78 només sector; 210 oficis generats, tots esborrany (#481)
+    - [x] 30/12/2026, després del lot 17: 308 exactes, 289 aproximades i 54 només sector; 289 oficis generats, tots esborrany; en queden 343 a `pendents` (#488)
     - [x] 18/12/2026, després del lot 9 (la del lot 8 no es va fer): de 651 classes, 109 exactes, 359 aproximades i 183 només sector (cap sense res); 90 oficis generats a la base, tots esborrany (#471)
 19. [ ] Qui decideix (`MapaValor.decideix`, 22/11/2026): a cada ofici i model
     sense ningú que decideixi, el rol que ho fa (propietària, gerència, junta)
