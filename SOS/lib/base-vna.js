@@ -8,6 +8,9 @@
    models-mapa.js, els oficis generats, els dominis i sectors del SOS antic i
    els casos del banc). Aquí només hi ha com llegir-la, sense IA ni xarxa:
      · tria(base, text, n)    les peces que més s'assemblen al que diu la persona
+     · cerca(base, text, n)   el cercador d'activitats: per paraules o pel codi
+                              CNAE, cada resultat amb el mapa que ja existeix
+                              (només l'exacte) o sense
      · peces(peça)            el mapa d'una peça, en parells del motor
                               (mapa-valor.js), cada un amb la seva capa
      · capa(que, tipus)       la capa (kosha) d'un intercanvi
@@ -83,6 +86,50 @@ function tria(base, text, n) {
 
 var troba = function (base, id) { return (base.peces || []).filter(function (p) { return p.id === id; })[0] || null; };
 
+/* El cercador d'activitats (30/12/2026, l'Àlvar: «un buscador del CNAE por
+   palabras clave para ver los mapas de valor existentes»). Una sola llista per
+   a qualsevol vista: primer les peces que s'assemblen al text, després les
+   classes oficials pel nom; o, si el text és un codi («56.2», «5621»), les
+   classes que hi comencen. Cada resultat diu el codi, el nom i la peça que té
+   el mapa. Només compta el mapa exacte (la peça porta el codi): una classe amb
+   peces «aproximades» surt sense mapa, perquè no enganyi. */
+function exacta(base, cl) {
+  return (cl.peces || []).map(function (id) { return troba(base, id); }).filter(function (p) { return p && (p.cnae || []).indexOf(cl.codi) >= 0; })[0] || null;
+}
+function cerca(base, text, n) {
+  var q = String(text == null ? '' : text).trim(), r = [], vist = {}, cls = base.classes || [];
+  var posa = function (cl, p) {
+    var k = p ? p.id : cl.codi; if (vist[k] || (cl && vist[cl.codi])) return; vist[k] = 1; if (cl) vist[cl.codi] = 1;
+    r.push({ codi: cl ? cl.codi : null, nom: cl ? cl.es : p.nom, peça: p ? p.id : null, mapa: p ? p.nom : null });
+  };
+  var dig = q.replace(/[^0-9]/g, '');
+  if (/^[0-9][0-9. ]*$/.test(q)) {
+    if (dig.length < 2) return [];
+    cls.filter(function (cl) { return cl.codi.replace('.', '').indexOf(dig) === 0; }).forEach(function (cl) { posa(cl, exacta(base, cl)); });
+    return r.slice(0, n || 8);
+  }
+  /* tria encerta per prefix («pèl» dins «peluquería», «tall» dins «taller»): aquí
+     una peça només entra si alguna paraula seva llarga, o sencera, és al text,
+     o si el seu nom en comparteix una. (tria no es toca: en surt base.json.) */
+  var tq = ' ' + norm(q) + ' ', wq = paraules(q);
+  var ferma = function (p) {
+    return (p.paraules || []).some(function (k) { var kk = norm(k); return kk.length > 2 && BUIDES.indexOf(kk) < 0 && tq.indexOf(' ' + kk + (kk.length < 5 ? ' ' : '')) >= 0; }) ||
+      paraules(p.nom).some(function (k) { return wq.indexOf(k) >= 0; });
+  };
+  var millors = tria(base, q, (n || 8) + 4), top = 0;
+  millors.forEach(function (x) {
+    var p = troba(base, x.id); if (!p || p.tipus === 'sector-antic' || !ferma(p)) return;
+    if (!top) top = x.punts; if (x.punts < top * 0.5) return;
+    var cl = cls.filter(function (c) { return (p.cnae || []).indexOf(c.codi) >= 0; })[0] || null;
+    posa(cl, p);
+  });
+  var w = norm(q).split(' ').filter(function (k) { return k.length > 3; }).map(function (k) { return k.slice(0, Math.max(4, k.length - 2)); });
+  var noms = cls.filter(function (cl) { var nm = ' ' + norm(cl.es); return w.length && w.every(function (k) { return nm.indexOf(' ' + k) >= 0; }); })
+    .map(function (cl) { return [cl, exacta(base, cl)]; });
+  noms.filter(function (x) { return x[1]; }).concat(noms.filter(function (x) { return !x[1]; })).forEach(function (x) { posa(x[0], x[1]); });
+  return r.slice(0, n || 8);
+}
+
 /* El mapa d'una peça en parells [qui dona, qui rep, tipus, què, tipus, què torna]
    (el format de models-mapa.js i del motor), cada un amb la capa d'anada i de tornada. */
 function peces(p) {
@@ -116,6 +163,6 @@ function forats(base, idOPeça, m) {
   return { peça: p.id, rols: falten, intangibles: intang, capesBuides: buides, complet: !falten.length && !intang.length && !buides.length };
 }
 
-var BaseVna = { CAPES: CAPES, capa: capa, tria: tria, troba: troba, peces: peces, forats: forats, sembla: sembla, norm: norm };
+var BaseVna = { CAPES: CAPES, capa: capa, tria: tria, cerca: cerca, troba: troba, peces: peces, forats: forats, sembla: sembla, norm: norm };
 if (typeof module !== 'undefined' && module.exports) module.exports = BaseVna; else g.BaseVna = BaseVna;
 })(typeof window !== 'undefined' ? window : this);
